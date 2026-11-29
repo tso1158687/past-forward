@@ -247,3 +247,73 @@
     inset 0 0 0 1.5px rgb(0 0 0 / 45%);
   box-sizing: border-box;
 }
+
+/*
+ * The guessing game: the reader's guess is a white pin, the answer a ring in the accent colour.
+ * Both labels sit above their point, like a highlighted place.
+ */
+.guess-marker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.guess-marker .label-text {
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 55%);
+}
+
+.guess-marker::after {
+  content: '';
+  box-sizing: border-box;
+}
+
+.guess-marker[data-kind='guess'] {
+  /* Half the dot, so that its centre sits on the guessed point. */
+  margin-top: 6px;
+}
+
+.guess-marker[data-kind='guess'] .label-text {
+  background: #fdfdf8;
+  color: #1b1708;
+}
+
+.guess-marker[data-kind='guess']::after {
+  width: 12px;
+  height: 12px;
+  border: 2px solid #1b1708;
+  border-radius: 50%;
+  background: #fdfdf8;
+  box-shadow: 0 0 0 1.5px rgb(255 255 255 / 70%);
+}
+
+.guess-marker[data-kind='actual'] {
+  /* Half the ring, so that it circles the piece standing on the answer. */
+  margin-top: 23px;
+}
+
+.guess-marker[data-kind='actual'] .label-text {
+  background: #ffd35c;
+  color: #1b1708;
+}
+
+.guess-marker[data-kind='actual']::after {
+  width: 46px;
+  height: 46px;
+  border: 3px solid #ffd35c;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 1.5px rgb(0 0 0 / 60%),
+    inset 0 0 0 1.5px rgb(0 0 0 / 45%);
+}
+
+/* While the map waits for a guess, the pointer aims instead of grabbing. */
+[data-picking='true'] > canvas {
+  cursor: crosshair;
+}

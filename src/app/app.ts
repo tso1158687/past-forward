@@ -14,6 +14,7 @@ import {
 import { GeographicLocation } from './core/geo/geo-types';
 import { reachedLine } from './core/history/front-situation';
 import { HistoricalEvent } from './core/history/historical-event';
+import { revealCamera } from './core/history/story-guess';
 import { Title } from '@angular/platform-browser';
 import { City } from './data/map/city';
 import { CHAPTERS } from './data/chapters/chapters';
@@ -29,6 +30,7 @@ import {
   situationWithLayers,
   trailsWithLayers,
 } from './ui/map-view/map-layers';
+import { toGuessView } from './ui/map-view/guess-view';
 import { MapView } from './ui/map-view/map-view';
 import { toPlaceMarkers } from './ui/map-view/place-markers';
 import { toSituationView } from './ui/map-view/situation-view';
@@ -44,6 +46,11 @@ import { UnitPanel } from './ui/units/unit-panel';
 
 /** Wide enough that the open data notice leaves most of the map in view. */
 const WIDE_SCREEN_QUERY = '(min-width: 1200px)';
+/**
+ * How close the camera may come when it shows a guess beside its answer on a stop that has no
+ * view of its own.
+ */
+const CLOSEST_REVEAL_KM = 260;
 /** A touch screen with no mouse or trackpad. */
 const TOUCH_ONLY_QUERY = '(hover: none) and (pointer: coarse)';
 
@@ -142,6 +149,20 @@ export class App {
     toPlaceMarkers(this.timeline.selectedEvent(), (text) => this.i18n.text(text)),
   );
 
+  /**
+   * The reader's guess for the stop the story is on, and its answer once the map has got there.
+   * Nothing while a question is open, so that an earlier guess is not in the way of the next.
+   */
+  protected readonly guessView = computed(() => {
+    if (this.story.question()) return undefined;
+    const messages = this.i18n.messages().story.guess;
+    const place = this.story.currentStop()?.guess?.answerPlace;
+    return toGuessView(this.story.currentResult(), this.story.arrived(), {
+      guess: messages.yourGuess,
+      actual: place ? messages.actual(this.i18n.text(place)) : '',
+    });
+  });
+
   private readonly selectedCityId = signal<string | null>(null);
   protected readonly selectedCity = computed<City | undefined>(() =>
     this.cities.find((city) => city.id === this.selectedCityId()),
@@ -156,12 +177,29 @@ export class App {
     // Only a notice that opened by itself closes by itself; one the reader opened stays open.
     if (this.noticeOpen()) this.closeNoticeOnceTheReaderStarts();
     // Each stop of the story turns the camera to where it happens, or back to the whole map.
+    // After a guess it looks at the guess and the answer together instead.
     effect(() => {
       const stop = this.story.currentStop();
       if (!stop) return;
       this.selectedCityId.set(null);
-      if (stop.camera) this.focusClear(stop.camera.target, stop.camera.distanceKm);
+      const result = untracked(this.story.currentResult);
+      if (result) {
+        const camera = revealCamera(result, stop.camera?.distanceKm ?? CLOSEST_REVEAL_KM);
+        this.mapView().focusOn(camera.target, camera.distanceKm);
+        this.revealAfterRender(result.actual);
+      } else if (stop.camera) this.focusClear(stop.camera.target, stop.camera.distanceKm);
       else this.mapView().resetView();
+    });
+    // A question turns the camera to the region it is about, which holds the answer without
+    // pointing at it, and keeps the answer out from under the panels.
+    effect(() => {
+      const question = this.story.question();
+      if (!question) return;
+      this.selectedCityId.set(null);
+      const { camera } = question.guess;
+      if (camera) this.mapView().focusOn(camera.target, camera.distanceKm);
+      else this.mapView().resetView();
+      this.revealAfterRender(question.position.location);
     });
   }
 
@@ -172,9 +210,15 @@ export class App {
   }
 
   protected selectCity(cityId: string): void {
+    const city = this.cities.find((candidate) => candidate.id === cityId);
+    if (!city) return;
+    // While a question is open, a city's name is a place to point at like any other.
+    if (this.story.question()) {
+      this.story.answer(city.location);
+      return;
+    }
     this.selectedCityId.set(cityId);
-    const city = this.selectedCity();
-    if (city) this.focusClear(city.location);
+    this.focusClear(city.location);
   }
 
   /** Jumps the timeline to an event and turns the camera to where it happened. */

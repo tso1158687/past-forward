@@ -15,13 +15,14 @@ import {
 } from 'three';
 import { CSS2DRenderer } from 'three/addons/renderers/CSS2DRenderer.js';
 import { ElevationGrid } from '../core/geo/elevation-grid';
-import { GeographicLocation } from '../core/geo/geo-types';
+import { GeoBounds, GeographicLocation } from '../core/geo/geo-types';
 import { clearScreenPoint, ScreenRect } from './camera/clear-point';
 import { createMapControls, moveToInitialView } from './camera/map-controls';
 import { createBorderLayer, SceneBorder } from './layers/border-layer';
 import { CityMarker, createCityLayer } from './layers/city-layer';
 import { createRiverLayer, SceneRiver } from './layers/river-layer';
 import { createRailwayLayer, SceneRailway } from './layers/railway-layer';
+import { GuessLayer, GuessView } from './layers/guess-layer';
 import { KeyedLabelLayer } from './layers/keyed-label-layer';
 import { createPlaceLayer, placeLabels, PlaceMarker } from './layers/place-layer';
 import { SituationLayer, SituationView } from './layers/situation-layer';
@@ -44,9 +45,17 @@ export interface MapSceneContent {
 export interface MapSceneEvents {
   onCitySelected(cityId: string): void;
   onUnitSelected(unitId: string): void;
+  /** A point of the ground was picked while the scene was asked to pick; see `setPicking`. */
+  onMapPicked(location: GeographicLocation): void;
 }
 
 const MAX_PIXEL_RATIO = 2;
+/**
+ * The ground under the pointer is found by meeting the pointer's ray with a level plane, then
+ * again with a plane at the height of the ground found, a few times over; the terrain is gentle
+ * enough at map scale that this settles within a fraction of a kilometre.
+ */
+const GROUND_PICK_PASSES = 4;
 
 /**
  * The 3D presentation of the map. It owns the three.js renderer, camera and layers, renders into
@@ -63,7 +72,10 @@ export class MapScene {
   private readonly situationLayer: SituationLayer;
   private readonly raycaster = new Raycaster();
   private readonly placeLayer: KeyedLabelLayer;
+  private readonly guessLayer: GuessLayer;
   private readonly resizeObserver: ResizeObserver;
+  /** While true, a click on the bare map picks a point of the ground instead of a piece. */
+  private picking = false;
 
   private animationFrame = 0;
   private lastFrameTime = performance.now();
@@ -87,6 +99,7 @@ export class MapScene {
     this.unitLayer = new UnitLayer(this.surface);
     this.situationLayer = new SituationLayer(this.surface, surfaceGeometry);
     this.placeLayer = createPlaceLayer(this.surface);
+    this.guessLayer = new GuessLayer(this.surface);
     this.scene.add(
       this.createTerrain(surfaceGeometry),
       this.situationLayer.object,
@@ -96,6 +109,7 @@ export class MapScene {
       createCityLayer(content.cities, this.surface, (id) => events.onCitySelected(id)),
       this.unitLayer.object,
       this.placeLayer.object,
+      this.guessLayer.object,
     );
 
     this.camera = new PerspectiveCamera(SCENE_CONFIG.camera.fieldOfViewDegrees, 1, 1, 6000);
@@ -103,7 +117,7 @@ export class MapScene {
     this.resize();
     // Controls listen on the host so that drags starting on a label still move the map.
     this.controls = createMapControls(this.camera, host, mapSize);
-    this.listenForUnits(events);
+    this.listenForPointer(events);
 
     this.resizeObserver = new ResizeObserver(() => this.resize());
     this.resizeObserver.observe(host);
@@ -188,6 +202,22 @@ export class MapScene {
     this.needsRender = true;
   }
 
+  /** Shows exactly this guess and, if it has one, its answer; or none. */
+  setGuess(view: GuessView | undefined): void {
+    this.guessLayer.update(view);
+    this.needsRender = true;
+  }
+
+  /**
+   * While picking, a click on the bare map reports the point of the ground under it and the
+   * pieces no longer answer the pointer. City names keep answering clicks as they always do.
+   */
+  setPicking(picking: boolean): void {
+    this.picking = picking;
+    this.host.dataset['picking'] = String(picking);
+    if (picking && this.unitLayer.setHovered(undefined)) this.needsRender = true;
+  }
+
   resetView(): void {
     moveToInitialView(
       this.controls,
@@ -204,11 +234,13 @@ export class MapScene {
     this.controls.dispose();
     this.unitLayer.dispose();
     this.situationLayer.dispose();
+    this.guessLayer.dispose();
     this.scene.traverse(disposeObject);
     this.renderer.dispose();
     this.renderer.domElement.remove();
     this.labelRenderer.domElement.remove();
     delete this.host.dataset['zoom'];
+    delete this.host.dataset['picking'];
   }
 
   private createTerrain(surfaceGeometry: BufferGeometry): Object3D {
@@ -232,10 +264,10 @@ export class MapScene {
    * Only the bare map counts: a pointer on a label that answers it itself (a city's name, say)
    * must not also reach a piece that happens to lie under that label.
    */
-  private listenForUnits(events: MapSceneEvents): void {
+  private listenForPointer(events: MapSceneEvents): void {
     const onBareMap = (event: Event) => event.target === this.renderer.domElement;
     this.host.addEventListener('pointermove', (event) => {
-      const unitId = onBareMap(event) ? this.unitUnderPointer(event) : undefined;
+      const unitId = onBareMap(event) && !this.picking ? this.unitUnderPointer(event) : undefined;
       this.host.style.cursor = unitId ? 'pointer' : '';
       if (this.unitLayer.setHovered(unitId)) this.needsRender = true;
     });
@@ -244,19 +276,45 @@ export class MapScene {
     });
     onClickWithoutDrag(this.host, (event) => {
       if (!onBareMap(event)) return;
+      if (this.picking) {
+        const location = this.groundUnderPointer(event);
+        if (location) events.onMapPicked(location);
+        return;
+      }
       const unitId = this.unitUnderPointer(event);
       if (unitId) events.onUnitSelected(unitId);
     });
   }
 
   private unitUnderPointer(event: MouseEvent): string | undefined {
+    this.aimRay(event);
+    return this.unitLayer.unitAt(this.raycaster);
+  }
+
+  /** The place on the map under the pointer, or undefined when the pointer is off the map. */
+  private groundUnderPointer(event: MouseEvent): GeographicLocation | undefined {
+    this.aimRay(event);
+    const { projection } = this.surface;
+    const level = new Plane(new Vector3(0, 1, 0), 0);
+    const hit = new Vector3();
+    let location: GeographicLocation | undefined;
+    for (let pass = 0; pass < GROUND_PICK_PASSES; pass++) {
+      if (!this.raycaster.ray.intersectPlane(level, hit)) return undefined;
+      location = projection.unproject({ x: hit.x, z: hit.z });
+      if (!isWithin(location, projection.bounds)) return undefined;
+      level.constant = -this.surface.positionAt(location).y;
+    }
+    return location;
+  }
+
+  /** Points the ray from the camera through the pointer. */
+  private aimRay(event: MouseEvent): void {
     const bounds = this.host.getBoundingClientRect();
     const pointer = new Vector2(
       ((event.clientX - bounds.left) / bounds.width) * 2 - 1,
       1 - ((event.clientY - bounds.top) / bounds.height) * 2,
     );
     this.raycaster.setFromCamera(pointer, this.camera);
-    return this.unitLayer.unitAt(this.raycaster);
   }
 
   private mountDomElements(): void {
@@ -300,6 +358,10 @@ export class MapScene {
     this.renderer.render(this.scene, this.camera);
     this.labelRenderer.render(this.scene, this.camera);
   };
+}
+
+function isWithin({ lon, lat }: GeographicLocation, bounds: GeoBounds): boolean {
+  return lon >= bounds.west && lon <= bounds.east && lat >= bounds.south && lat <= bounds.north;
 }
 
 function disposeObject(object: Object3D): void {

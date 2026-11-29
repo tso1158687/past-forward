@@ -140,7 +140,7 @@ dd {
 app-story-panel {
   flex: 0 1 420px;
   min-width: 0;
-  max-height: 52vh;
+  max-height: 56vh;
   overflow-y: auto;
 }
 

@@ -1,4 +1,6 @@
 import { TestBed } from '@angular/core/testing';
+import { FRANCE_CHAPTER } from '../../data/scenarios/france-1940/chapter';
+import { CURRENT_CHAPTER } from '../chapters/current-chapter';
 import { TimelineStore } from '../timeline/timeline-store';
 import { StoryStore } from './story-store';
 
@@ -78,5 +80,133 @@ describe('StoryStore', () => {
     story.leave();
     expect(timeline.timeline().playing).toBe(false);
     expect(timeline.timeline().currentDay).toBe(0);
+  });
+});
+
+describe('StoryStore on a chapter that asks questions', () => {
+  beforeEach(() => {
+    vi.stubGlobal('requestAnimationFrame', () => 0);
+    TestBed.overrideProvider(CURRENT_CHAPTER, { useValue: FRANCE_CHAPTER });
+  });
+
+  afterEach(() => vi.unstubAllGlobals());
+
+  function setUp() {
+    const story = TestBed.inject(StoryStore);
+    const timeline = TestBed.inject(TimelineStore);
+    const indexOf = (id: string) => story.stops.findIndex((stop) => stop.id === id);
+    /** Starts the story and steps to `id`, passing every question on the way. */
+    const goTo = (id: string) => {
+      story.start();
+      while (story.currentIndex() !== indexOf(id) || story.question()) story.next();
+    };
+    return { story, timeline, indexOf, goTo };
+  }
+
+  it('asks before a stop that has a question, and stays on the stop before it', () => {
+    const { story, timeline, indexOf, goTo } = setUp();
+    goTo('albert-canal');
+    story.next();
+
+    expect(story.question()?.stop.id).toBe('hannut');
+    expect(story.question()?.unit.id).toBe('xv-motorized-corps');
+    expect(story.currentIndex()).toBe(indexOf('albert-canal'));
+    expect(timeline.timeline()).toMatchObject({ currentDay: 1, playing: false });
+    expect(timeline.userActions()).toBe(0);
+  });
+
+  it('measures the guess against the stated position and goes on to the stop', () => {
+    const { story, timeline, indexOf, goTo } = setUp();
+    goTo('albert-canal');
+    story.next();
+    story.answer({ lon: 4.912, lat: 50.258 });
+
+    expect(story.question()).toBeUndefined();
+    expect(story.currentIndex()).toBe(indexOf('hannut'));
+    expect(story.currentResult()).toMatchObject({
+      stopId: 'hannut',
+      distanceKm: 0,
+      closeness: 'close',
+    });
+    // The answer is held back while the pieces are still on their way.
+    expect(story.arrived()).toBe(false);
+    timeline.travelTo(2);
+    expect(story.arrived()).toBe(true);
+  });
+
+  it('goes on without a guess when the question is passed, by the button or by the next arrow', () => {
+    const { story, indexOf, goTo } = setUp();
+    goTo('albert-canal');
+    story.next();
+    story.passQuestion();
+    expect(story.currentIndex()).toBe(indexOf('hannut'));
+    expect(story.currentResult()).toBeUndefined();
+
+    goTo('breakthrough');
+    story.next();
+    expect(story.question()?.stop.id).toBe('channel');
+    story.next();
+    expect(story.currentIndex()).toBe(indexOf('channel'));
+  });
+
+  it('closes the question on the way back and asks it again on the way forward', () => {
+    const { story, indexOf, goTo } = setUp();
+    goTo('albert-canal');
+    story.next();
+    story.previous();
+    expect(story.question()).toBeUndefined();
+    expect(story.currentIndex()).toBe(indexOf('albert-canal'));
+
+    story.next();
+    expect(story.question()?.stop.id).toBe('hannut');
+  });
+
+  it('asks each question once in a run, and again after starting over', () => {
+    const { story, indexOf, goTo } = setUp();
+    goTo('albert-canal');
+    story.next();
+    story.answer({ lon: 5, lat: 50 });
+    story.previous();
+    story.next();
+    expect(story.question()).toBeUndefined();
+    expect(story.currentIndex()).toBe(indexOf('hannut'));
+    expect(story.currentResult()).toBeDefined();
+
+    goTo('albert-canal');
+    expect(story.guesses().every((entry) => entry.result === undefined)).toBe(true);
+    story.next();
+    expect(story.question()?.stop.id).toBe('hannut');
+  });
+
+  it('drops the question when the user moves the timeline, and does not ask on resuming', () => {
+    const { story, timeline, indexOf, goTo } = setUp();
+    goTo('albert-canal');
+    story.next();
+    timeline.seek(5);
+    expect(story.question()).toBeUndefined();
+
+    story.resume();
+    expect(story.question()).toBeUndefined();
+    expect(story.currentIndex()).toBe(indexOf('albert-canal'));
+  });
+
+  it('ignores an answer when no question is open', () => {
+    const { story, goTo } = setUp();
+    goTo('albert-canal');
+    story.answer({ lon: 5, lat: 50 });
+    expect(story.guesses().every((entry) => entry.result === undefined)).toBe(true);
+  });
+
+  it('lists the four questions with the guesses made in this run', () => {
+    const { story, goTo } = setUp();
+    goTo('albert-canal');
+    story.next();
+    story.answer({ lon: 5, lat: 50 });
+    expect(story.guesses().map((entry) => [entry.stop.id, entry.result !== undefined])).toEqual([
+      ['hannut', true],
+      ['channel', false],
+      ['halt-order', false],
+      ['belgium', false],
+    ]);
   });
 });

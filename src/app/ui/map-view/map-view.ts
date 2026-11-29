@@ -17,6 +17,7 @@ import { HistoricalBorder, HistoricalRailway } from '../../core/history/scenario
 import { mapAssetsPath } from '../../data/chapters/chapter';
 import { City } from '../../data/map/city';
 import { loadMapAssets, MapAssets } from '../../data/map/map-assets';
+import type { GuessView } from '../../scene/layers/guess-layer';
 import type { PlaceMarker } from '../../scene/layers/place-layer';
 import type { SituationView } from '../../scene/layers/situation-layer';
 import type { UnitMarker, UnitTrail, UnitTransition } from '../../scene/layers/unit-layer';
@@ -52,8 +53,16 @@ export class MapView {
   readonly unitTransition = input<UnitTransition>({ seconds: 0, easing: 'eased' });
   /** Places to point out, such as where the selected event happened. */
   readonly places = input<readonly PlaceMarker[]>([]);
+  /** The reader's guess to show, with its answer once that is revealed. */
+  readonly guess = input<GuessView | undefined>(undefined);
+  /**
+   * While true, a click on the bare map emits `mapPicked` with the place under it instead of
+   * selecting a unit. A click on a city's name still emits `citySelected`.
+   */
+  readonly picking = input(false);
   readonly citySelected = output<string>();
   readonly unitSelected = output<string>();
+  readonly mapPicked = output<GeographicLocation>();
 
   protected readonly i18n = inject(LocaleService);
   private readonly chapter = inject(CURRENT_CHAPTER);
@@ -82,6 +91,14 @@ export class MapView {
     effect(() => {
       const places = this.places();
       this.scene?.setPlaces(places);
+    });
+    effect(() => {
+      const guess = this.guess();
+      this.scene?.setGuess(guess);
+    });
+    effect(() => {
+      const picking = this.picking();
+      this.scene?.setPicking(picking);
     });
     inject(DestroyRef).onDestroy(() => {
       this.destroyed = true;
@@ -123,11 +140,14 @@ export class MapView {
       this.scene = new MapScene(this.host().nativeElement, this.toSceneContent(assets), {
         onCitySelected: (cityId) => this.citySelected.emit(cityId),
         onUnitSelected: (unitId) => this.unitSelected.emit(unitId),
+        onMapPicked: (location) => this.mapPicked.emit(location),
       });
       // The effects above could not reach the scene while it was still loading.
       this.scene.setUnits(this.units(), this.unitTrails(), { seconds: 0, easing: 'eased' });
       this.scene.setSituation(this.situation(), 0);
       this.scene.setPlaces(this.places());
+      this.scene.setGuess(this.guess());
+      this.scene.setPicking(this.picking());
       this.status.set('ready');
     } catch (error) {
       console.error('Map failed to initialise', error);

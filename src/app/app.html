@@ -10,8 +10,11 @@
   [unitTransition]="unitTransition()"
   [situation]="situationView()"
   [places]="placeMarkers()"
+  [guess]="guessView()"
+  [picking]="story.question() !== undefined"
   (citySelected)="selectCity($event)"
   (unitSelected)="selectUnit($event)"
+  (mapPicked)="story.answer($event)"
 />
 
 <div class="dock top-dock">

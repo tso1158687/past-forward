@@ -4,7 +4,8 @@ import { june, may } from './unit-positions';
 
 /*
  * The guided story of the France 1940 chapter. Every sentence is listed, with what it rests on,
- * in docs/research/france-story.md; change that document first.
+ * in docs/research/france-story.md; change that document first. So is every question a stop asks
+ * (`guess`): its answer is the unit's own stated position for that evening, never a second copy.
  */
 
 /** The camera of an event, so that a stop about it looks where the event panel does. */
@@ -22,15 +23,22 @@ export const FRANCE_STORY: readonly StoryStop[] = [
     narration: [
       {
         'zh-TW':
-          '這一章是 1940 年 5 月 10 日到 6 月 4 日的 26 天：從德軍在西線發動進攻，到敦克爾克的撤退結束。6 月 5 日以後德軍向南的第二階段攻勢，不在這一章裡。',
+          '1940 年 5 月 10 日清晨，德軍在西線發動進攻。第十一天，它的戰車到了英吉利海峽的海邊，把盟軍切成兩半。',
       },
       {
         'zh-TW':
-          '深色虛線是開戰時的國界，紅褐色的粗短線是馬其諾防線。藍色的棋子是德軍，「甲」是摩托化軍，「步」是集團軍；盟軍的棋子寫的是國別：法、英、比、荷。畫面上的每一天，都是那天晚上的情況。',
+          '這一章看的是到 6 月 4 日為止的 26 天：德軍怎麼走到海邊，在敦克爾克前面停下來的那幾天發生了什麼，被圍的軍隊又怎麼離開。',
       },
       {
         'zh-TW':
-          '這場戰役沒有找到像上一章那樣逐日的德軍圖集。棋子只有在來源寫到的晚上才是確定的位置，其餘的晚上是前後兩筆之間的推算，外圈畫成虛線。淡藍色的德軍戰線後方與紅色斜線的盟軍，讀自幾張公開的態勢圖；沒有圖的晚上沿用前一張，標籤上會寫是哪一晚的。這些都是估計。',
+          '藍色的棋子是德軍，「甲」是摩托化軍，「步」是集團軍；盟軍的棋子寫的是國別：法、英、比、荷。畫面上的每一天，都是那天晚上的情況。',
+      },
+      {
+        'zh-TW':
+          '這場戰役沒有找到逐日的德軍圖集：外圈是虛線的棋子，位置是推算的；淡藍色與紅色斜線的範圍是估計。',
+      },
+      {
+        'zh-TW': '途中有四處會請你先猜再看，也可以跳過。',
       },
     ],
     eventIds: [],
@@ -53,6 +61,9 @@ export const FRANCE_STORY: readonly StoryStop[] = [
         'zh-TW':
           'A 集團軍群的 7 個裝甲師，對面是守默茲河的法第 9 與第 2 集團軍；在色當承擔正面的，是幾乎沒有正規軍官的後備師。',
       },
+      {
+        'zh-TW': '這 7 個裝甲師要先穿過阿登，再渡過默茲河。要花幾天？',
+      },
     ],
     eventIds: [],
     sourceIds: ['ellis'],
@@ -73,6 +84,9 @@ export const FRANCE_STORY: readonly StoryStop[] = [
       {
         'zh-TW':
           '在最南邊，古德里安的先頭上午已到巴斯托涅附近。哈爾德在日記裡記下：比利時境內還沒有看到部隊調動。',
+      },
+      {
+        'zh-TW': '盟軍趕往的防線前面，還有比軍守的艾伯特運河。它能擋幾天？',
       },
     ],
     eventIds: ['invasion'],
@@ -108,7 +122,19 @@ export const FRANCE_STORY: readonly StoryStop[] = [
         'zh-TW':
           '同一天傍晚，南邊的德軍已經穿過阿登，第 7 裝甲師到達迪南。隔天清晨哈爾德記下，克萊斯特集群已經聚集在色當附近。',
       },
+      {
+        'zh-TW': '默茲河是盟軍防線的一段。對岸的守軍擋得住嗎？',
+      },
     ],
+    guess: {
+      unitId: 'xv-motorized-corps',
+      question: {
+        'zh-TW':
+          '南邊還有一路德軍正在穿過阿登。5 月 12 日傍晚，霍特的第 15 摩托化軍（藍色棋子「甲」，番號 15）最前面的師到了哪裡？',
+      },
+      answerPlace: { 'zh-TW': '迪南' },
+      camera: { target: { lon: 5.45, lat: 50.3 }, distanceKm: 430 },
+    },
     camera: cameraOf('hannut'),
     eventIds: ['hannut'],
     sourceIds: ['halder', 'ellis', 'belgium-account', 'wiki-hannut'],
@@ -127,7 +153,8 @@ export const FRANCE_STORY: readonly StoryStop[] = [
           '最重的一擊在色當。德軍用大規模空襲代替砲兵轟炸，古德里安的第 19 摩托化軍午後強渡，傍晚拿下色當。',
       },
       {
-        'zh-TW': '哈爾德當晚記下，三個軍都已經到了西岸。',
+        'zh-TW':
+          '哈爾德當晚記下，三個軍都已經到了西岸。同一天晚上，北邊的荷蘭野戰軍正在退往「荷蘭要塞」。',
       },
     ],
     camera: { target: { lon: 4.85, lat: 49.98 }, distanceKm: 260 },
@@ -154,6 +181,9 @@ export const FRANCE_STORY: readonly StoryStop[] = [
       {
         'zh-TW':
           '趕到荷蘭南部的法第 7 集團軍，先頭到了蒂爾堡一線又退回布雷達；幾天後，這個集團軍除兩個師之外都調往南邊。',
+      },
+      {
+        'zh-TW': '回到默茲河：德軍過了河，前面還有誰擋著？',
       },
     ],
     camera: cameraOf('dutch-capitulation'),
@@ -195,7 +225,19 @@ export const FRANCE_STORY: readonly StoryStop[] = [
         'zh-TW':
           '從色當渡河算起只有七天。北邊的英國遠征軍、法第 1 集團軍與比利時軍，和南邊的法軍主力被切開了。下一站起，地圖上的紅色斜線就是被切斷在北邊的盟軍。',
       },
+      {
+        'zh-TW': '被切斷的一方會不會反擊？',
+      },
     ],
+    guess: {
+      unitId: 'xix-motorized-corps',
+      question: {
+        'zh-TW':
+          '18 日裝甲部隊恢復西進。到 5 月 20 日晚上，古德里安的第 19 摩托化軍（藍色棋子「甲」，番號 19）最前面的師到了哪裡？',
+      },
+      answerPlace: { 'zh-TW': '阿布維爾' },
+      camera: { target: { lon: 3.3, lat: 50.0 }, distanceKm: 560 },
+    },
     camera: cameraOf('channel'),
     eventIds: ['channel'],
     sourceIds: ['ellis', 'halder'],
@@ -234,7 +276,19 @@ export const FRANCE_STORY: readonly StoryStop[] = [
       {
         'zh-TW': '停止令到 26 日下午才解除。這兩天多的時間裡，布洛涅與加來相繼陷落。',
       },
+      {
+        'zh-TW': '被圍在北邊的軍隊，還走得掉嗎？',
+      },
     ],
+    guess: {
+      unitId: 'xix-motorized-corps',
+      question: {
+        'zh-TW':
+          '裝甲部隊轉向北邊的海峽港口。5 月 24 日晚上，古德里安的第 19 摩托化軍（藍色棋子「甲」，番號 19）最前面的師到了哪裡？',
+      },
+      answerPlace: { 'zh-TW': '格拉沃利訥' },
+      camera: { target: { lon: 2.3, lat: 50.55 }, distanceKm: 400 },
+    },
     camera: cameraOf('halt-order'),
     eventIds: ['halt-order', 'channel-ports'],
     sourceIds: ['ellis', 'halder'],
@@ -273,7 +327,19 @@ export const FRANCE_STORY: readonly StoryStop[] = [
         'zh-TW':
           '撤走的人一天比一天多：28 日有 17,804 人在英國上岸，29 日 47,310 人，31 日 68,014 人，是整個行動裡最多的一天。',
       },
+      {
+        'zh-TW': '德軍還要幾天才進得了敦克爾克？',
+      },
     ],
+    guess: {
+      unitId: 'bef',
+      question: {
+        'zh-TW':
+          '英國遠征軍的總司令部（棋子「英」）這時在里爾附近的普雷梅克。5 月 28 日下午，它搬到了哪裡？',
+      },
+      answerPlace: { 'zh-TW': '拉帕訥' },
+      camera: { target: { lon: 2.85, lat: 50.8 }, distanceKm: 330 },
+    },
     camera: { target: { lon: 2.95, lat: 50.9 }, distanceKm: 210 },
     eventIds: ['belgian-capitulation', 'lille-pocket'],
     sourceIds: ['belgium-account', 'ellis', 'halder', 'wiki-lille'],
@@ -289,7 +355,7 @@ export const FRANCE_STORY: readonly StoryStop[] = [
       },
       {
         'zh-TW':
-          '依英國官方戰史，發電機行動共撤出 338,226 人；行動開始之前，還先撤出了 27,936 人。',
+          '依英國官方戰史，發電機行動共撤出 338,226 人，是行動開始時倫敦估計的 45,000 人的七倍多；行動開始之前，還先撤出了 27,936 人。',
       },
       {
         'zh-TW':

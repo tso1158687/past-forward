@@ -1,6 +1,7 @@
 import { situationOn } from '../../../core/history/front-situation';
 import { eventLastDay } from '../../../core/history/historical-event';
 import { distanceKm } from '../../../core/history/movement-arrows';
+import { guessAnswer, isFirmAnswer } from '../../../core/history/story-guess';
 import { deriveWorldState } from '../../../core/history/world-state';
 import { totalDays } from '../../../core/timeline/timeline-state';
 import { FRANCE_CITIES } from './cities';
@@ -211,6 +212,60 @@ describe('France 1940 scenario', () => {
     it('keeps every camera target on the map', () => {
       for (const stop of story)
         if (stop.camera) expect(isOnMap(stop.camera.target), stop.id).toBe(true);
+    });
+
+    describe('questions', () => {
+      const asking = story.filter((stop) => stop.guess);
+      const stopBefore = (stopId: string) =>
+        story[story.findIndex((stop) => stop.id === stopId) - 1];
+      /** Where the piece stands on the map while the question is open. */
+      const pieceOn = (day: number, unitId: string) =>
+        deriveWorldState(FRANCE_SCENARIO, day).units.find((state) => state.unitId === unitId);
+
+      it('are asked before four stops', () => {
+        expect(asking.map((stop) => stop.id)).toEqual([
+          'hannut',
+          'channel',
+          'halt-order',
+          'belgium',
+        ]);
+      });
+
+      it('each have as their answer a position read first-hand and pinned to a place', () => {
+        for (const stop of asking) {
+          const answer = guessAnswer(units, stop);
+          expect(answer, stop.id).toBeDefined();
+          expect(isFirmAnswer(answer!.position), stop.id).toBe(true);
+        }
+      });
+
+      it('are each asked from an earlier evening, on which the unit is on the map', () => {
+        for (const stop of asking) {
+          const before = stopBefore(stop.id);
+          expect(before.day, stop.id).toBeLessThan(stop.day);
+          expect(pieceOn(before.day, stop.guess!.unitId), stop.id).toBeDefined();
+        }
+      });
+
+      it('do not give the answer away: neither the piece nor the middle of the view is on it', () => {
+        for (const stop of asking) {
+          const answer = guessAnswer(units, stop)!.position.location;
+          const piece = pieceOn(stopBefore(stop.id).day, stop.guess!.unitId)!;
+          expect(distanceKm(piece.location, answer), stop.id).toBeGreaterThan(40);
+          expect(stop.guess!.camera, stop.id).toBeDefined();
+          expect(isOnMap(stop.guess!.camera!.target), stop.id).toBe(true);
+          expect(distanceKm(stop.guess!.camera!.target, answer), stop.id).toBeGreaterThan(25);
+        }
+      });
+
+      it('each have a question and name the place of the answer', () => {
+        for (const stop of asking) {
+          expect(stop.guess!.question['zh-TW'], stop.id).toBeTruthy();
+          expect(stop.guess!.answerPlace['zh-TW'], stop.id).toBeTruthy();
+          const said = guessAnswer(units, stop)!.position.description['zh-TW'];
+          expect(said, stop.id).toContain(stop.guess!.answerPlace['zh-TW']);
+        }
+      });
     });
   });
 

@@ -1,5 +1,40 @@
 @let messages = i18n.messages().story;
-@if (story.currentStop(); as stop) {
+@if (story.question(); as question) {
+  <header class="panel-header">
+    <button
+      type="button"
+      class="step"
+      [attr.aria-label]="messages.guess.back"
+      (click)="story.previous()"
+    >
+      ‹
+    </button>
+    <p class="heading">{{ messages.progress((story.currentIndex() ?? 0) + 1, stopCount) }}</p>
+    <button
+      type="button"
+      class="step"
+      [attr.aria-label]="messages.guess.pass"
+      (click)="story.passQuestion()"
+    >
+      ›
+    </button>
+  </header>
+
+  <article class="question" aria-live="polite">
+    <p class="date">{{ messages.guess.heading }}</p>
+    <h2>{{ i18n.text(question.guess.question) }}</h2>
+    <p class="narration">{{ messages.guess.hint }}</p>
+  </article>
+
+  <footer class="actions">
+    <button type="button" class="secondary" (click)="story.passQuestion()">
+      {{ messages.guess.pass }}
+    </button>
+    <button type="button" class="secondary" (click)="story.previous()">
+      {{ messages.guess.back }}
+    </button>
+  </footer>
+} @else if (story.currentStop(); as stop) {
   <header class="panel-header">
     <button
       type="button"
@@ -25,8 +60,40 @@
   <article class="stop" aria-live="polite">
     <p class="date">{{ dateLabel() }}</p>
     <h2>{{ i18n.text(stop.title) }}</h2>
+
+    @if (story.currentResult(); as result) {
+      <aside class="guess-result" [attr.data-closeness]="result.closeness">
+        @if (story.arrived()) {
+          <p>
+            <strong>{{ resultText() }}</strong>
+            {{ messages.guess.closeness[result.closeness] }}
+          </p>
+          @if (recorded(); as description) {
+            <p class="recorded">{{ messages.guess.recorded }}{{ description }}</p>
+          }
+        } @else {
+          <p>{{ messages.guess.waiting }}</p>
+        }
+      </aside>
+    }
+
     @for (paragraph of stop.narration; track $index) {
       <p class="narration">{{ i18n.text(paragraph) }}</p>
+    }
+
+    @if (summary().length > 0) {
+      <section class="guess-summary">
+        <h3>{{ messages.guess.summaryHeading }}</h3>
+        <ul>
+          @for (entry of summary(); track entry.stopId) {
+            <li [class.passed]="!entry.guessed">
+              <span class="date">{{ entry.date }}</span>
+              <span class="place">{{ entry.place }}</span>
+              <span class="outcome">{{ entry.outcome }}</span>
+            </li>
+          }
+        </ul>
+      </section>
     }
 
     <details class="sources">
@@ -49,6 +116,11 @@
   <footer class="actions">
     @if (isLast()) {
       <button type="button" class="primary" (click)="story.leave()">{{ messages.finish }}</button>
+      @if (summary().length > 0) {
+        <button type="button" class="secondary" (click)="story.start()">
+          {{ messages.again }}
+        </button>
+      }
     } @else {
       <button type="button" class="primary" (click)="story.next()">{{ messages.next }}</button>
       <button type="button" class="secondary" (click)="story.leave()">{{ messages.leave }}</button>

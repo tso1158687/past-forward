@@ -141,6 +141,26 @@ export const MESSAGES_ZH_TW: Messages = {
     next: '下一站',
     leave: '離開導覽',
     finish: '結束導覽',
+    again: '從頭再走一次',
+    guess: {
+      heading: '先猜猜看',
+      hint: '在地圖上點一下你猜的位置，也可以直接點城市的名字。地圖可以照常拖曳與縮放。',
+      pass: '不猜，直接看',
+      back: '回到這一站',
+      yourGuess: '你的猜測',
+      actual: (place) => `來源記載：${place}`,
+      waiting: '你的猜測已經標在地圖上，看它實際到了哪裡。',
+      distance: (km) => (km < 1 ? '不到 1 公里' : `約 ${Math.round(km)} 公里`),
+      result: (distance) => `你的猜測離來源記載的位置${distance}。`,
+      closeness: {
+        close: '幾乎就是這裡。',
+        near: '相去不遠。',
+        far: '差得不少。',
+      },
+      recorded: '來源記載：',
+      summaryHeading: '這一趟你的猜測',
+      notGuessed: '沒有猜',
+    },
   },
   units: {
     faction: {

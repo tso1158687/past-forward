@@ -18,6 +18,26 @@ export interface StoryStop {
   readonly eventIds: readonly string[];
   /** Sources the narration rests on; at least one. */
   readonly sourceIds: readonly string[];
+  /** A question put to the reader before the story moves on to this stop. */
+  readonly guess?: StoryGuess;
+}
+
+/**
+ * "Where was this unit on the evening the stop shows?", asked while the map still shows the
+ * stop before. The answer is not stored here: it is the unit's stated position for that evening,
+ * so what is revealed is exactly what the unit data and its sources say. See
+ * `core/history/story-guess.ts`.
+ */
+export interface StoryGuess {
+  readonly unitId: string;
+  readonly question: LocalizedText;
+  /** The name of the place the answer is at. */
+  readonly answerPlace: LocalizedText;
+  /**
+   * Where to look while the question is open: wide enough to hold the answer without pointing at
+   * it. Omitted for the whole map.
+   */
+  readonly camera?: CameraKeyframe;
 }
 
 /** How the timeline gets to a stop: playing through the days in between, or jumping there. */

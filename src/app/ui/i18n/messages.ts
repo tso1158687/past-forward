@@ -1,5 +1,6 @@
 import { Certainty, SourceKind } from '../../core/history/historical-event';
 import { Faction, UnitType } from '../../core/history/scenario';
+import { GuessCloseness } from '../../core/history/story-guess';
 import { PerLocale } from '../../core/i18n/localized-text';
 import { ChapterId } from '../../data/chapters/chapter';
 import { MESSAGES_ZH_TW } from './messages.zh-TW';
@@ -106,6 +107,36 @@ export interface Messages {
     readonly next: string;
     readonly leave: string;
     readonly finish: string;
+    /** Starts the story over from its last stop, with every question open again. */
+    readonly again: string;
+    /** The questions some stops ask before they are shown. */
+    readonly guess: {
+      /** Shown above an open question. */
+      readonly heading: string;
+      /** How to answer. */
+      readonly hint: string;
+      /** Goes on without guessing. */
+      readonly pass: string;
+      /** Closes the question and stays on the stop it was asked on. */
+      readonly back: string;
+      /** On the map, at the reader's guess. */
+      readonly yourGuess: string;
+      /** On the map, at the answer; `place` is the name of the place it is at. */
+      readonly actual: (place: string) => string;
+      /** Shown while the timeline is still on its way to the answer. */
+      readonly waiting: string;
+      /** A distance over the ground, rounded as far as the data can bear. */
+      readonly distance: (km: number) => string;
+      /** How far the guess was from the answer; `distance` is already written out. */
+      readonly result: (distance: string) => string;
+      readonly closeness: Readonly<Record<GuessCloseness, string>>;
+      /** Introduces what the source says about the answer. */
+      readonly recorded: string;
+      /** Heading of the list of guesses on the last stop. */
+      readonly summaryHeading: string;
+      /** In that list, for a question the reader passed. */
+      readonly notGuessed: string;
+    };
   };
   readonly units: {
     readonly faction: Readonly<Record<Faction, string>>;

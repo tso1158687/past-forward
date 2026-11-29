@@ -1,9 +1,11 @@
 import { Component, input, output } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { App } from './app';
+import { GeographicLocation } from './core/geo/geo-types';
 import { HistoricalBorder } from './core/history/scenario';
 import { City } from './data/map/city';
 import { FRANCE_CHAPTER } from './data/scenarios/france-1940/chapter';
+import type { GuessView } from './scene/layers/guess-layer';
 import type { PlaceMarker } from './scene/layers/place-layer';
 import type { SituationView } from './scene/layers/situation-layer';
 import type { UnitMarker, UnitTrail, UnitTransition } from './scene/layers/unit-layer';
@@ -29,8 +31,11 @@ class MapViewStub {
   readonly unitTransition = input<UnitTransition>({ seconds: 0, easing: 'eased' });
   readonly situation = input<SituationView | undefined>(undefined);
   readonly places = input<readonly PlaceMarker[]>([]);
+  readonly guess = input<GuessView | undefined>(undefined);
+  readonly picking = input(false);
   readonly citySelected = output<string>();
   readonly unitSelected = output<string>();
+  readonly mapPicked = output<GeographicLocation>();
   readonly cameraRequests: unknown[] = [];
   focusOn(location: unknown, distanceKm?: number): void {
     this.cameraRequests.push({ location, distanceKm });
@@ -408,5 +413,96 @@ describe('App on the France chapter', () => {
     store.seek(3.5);
     await fixture.whenStable();
     expect(map.situation()).toBeUndefined();
+  });
+
+  describe('guessing before a stop', () => {
+    beforeEach(() => vi.stubGlobal('requestAnimationFrame', () => 0));
+    afterEach(() => vi.unstubAllGlobals());
+
+    const button = (element: HTMLElement, text: string) =>
+      [...element.querySelectorAll<HTMLButtonElement>('button')].find((candidate) =>
+        candidate.textContent?.includes(text),
+      );
+    const panelText = (element: HTMLElement) =>
+      element.querySelector('app-story-panel')?.textContent ?? '';
+
+    /** Starts the story and steps to the stop before the first question (stop 4 of 14). */
+    async function reachFirstQuestion() {
+      const rendered = await render();
+      const { fixture, element } = rendered;
+      button(element, '開始導覽')!.click();
+      await fixture.whenStable();
+      for (let i = 0; i < 3; i++) {
+        button(element, '下一站')!.click();
+        await fixture.whenStable();
+      }
+      expect(panelText(element)).toContain('導覽 4／14');
+      button(element, '下一站')!.click();
+      await fixture.whenStable();
+      return rendered;
+    }
+
+    it('asks where the corps got to, on the evening before, and waits for a point on the map', async () => {
+      const { element, map, store } = await reachFirstQuestion();
+      expect(panelText(element)).toContain('先猜猜看');
+      expect(panelText(element)).toContain('第 15 摩托化軍');
+      expect(panelText(element)).not.toContain('平原上的坦克戰');
+      expect(map.picking()).toBe(true);
+      // Still the evening of 11 May: the answer is not on the map yet.
+      expect(store.calendarDay()).toBe(1);
+      expect(map.guess()).toBeUndefined();
+      expect(map.cameraRequests.at(-1)).toMatchObject({ distanceKm: 430 });
+    });
+
+    it('measures a point picked on the map against the stated position and shows both', async () => {
+      const { fixture, element, map, store } = await reachFirstQuestion();
+      map.mapPicked.emit({ lon: 5.3, lat: 50.2 });
+      await fixture.whenStable();
+      expect(map.picking()).toBe(false);
+      expect(panelText(element)).toContain('導覽 5／14');
+      // The timeline is playing through to 12 May; until it arrives only the guess is shown.
+      expect(map.guess()).toEqual({
+        guess: { label: '你的猜測', location: { lon: 5.3, lat: 50.2 } },
+      });
+      expect(panelText(element)).toContain('看它實際到了哪裡');
+
+      store.travelTo(2);
+      await fixture.whenStable();
+      expect(map.guess()?.actual).toEqual({
+        label: '來源記載：迪南',
+        location: { lon: 4.912, lat: 50.258 },
+      });
+      expect(panelText(element)).toContain('你的猜測離來源記載的位置約 28 公里。');
+      expect(panelText(element)).toContain('相去不遠。');
+      expect(panelText(element)).toContain('來源記載：哈爾德日記：第 7 裝甲師到達迪南。');
+    });
+
+    it("takes a click on a city's name as the guess instead of opening the city card", async () => {
+      const { fixture, element, map, store } = await reachFirstQuestion();
+      map.citySelected.emit('dinant');
+      await fixture.whenStable();
+      store.travelTo(2);
+      await fixture.whenStable();
+      expect(element.querySelector('.city-panel')).toBeNull();
+      expect(panelText(element)).toContain('幾乎就是這裡。');
+    });
+
+    it('goes on without a guess when the reader passes, and shows no markers', async () => {
+      const { fixture, element, map } = await reachFirstQuestion();
+      button(element, '不猜，直接看')!.click();
+      await fixture.whenStable();
+      expect(panelText(element)).toContain('平原上的坦克戰');
+      expect(panelText(element)).not.toContain('你的猜測');
+      expect(map.guess()).toBeUndefined();
+      expect(map.picking()).toBe(false);
+    });
+
+    it('goes back to the stop the question was asked on', async () => {
+      const { fixture, element, map } = await reachFirstQuestion();
+      button(element, '回到這一站')!.click();
+      await fixture.whenStable();
+      expect(panelText(element)).toContain('艾伯特運河');
+      expect(map.picking()).toBe(false);
+    });
   });
 });
