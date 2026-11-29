@@ -1,4 +1,5 @@
 @let messages = i18n.messages();
+@let chapterMessages = i18n.chapterMessages();
 
 <app-map-view
   [cities]="cities"
@@ -16,8 +17,16 @@
 <div class="dock top-dock">
   <header class="panel title-bar">
     <p class="brand">{{ messages.brandName }} · Past Forward</p>
-    <h1>{{ messages.chapterTitle }}</h1>
-    <p class="scope">{{ messages.chapterScope }}</p>
+    <h1>{{ chapterMessages.title }}</h1>
+    <p class="scope">{{ chapterMessages.scope }}</p>
+    @if (otherChapters.length > 0) {
+      <nav class="chapter-menu" [attr.aria-label]="messages.chapterMenu">
+        <span class="chapter-menu-heading">{{ messages.chapterMenu }}</span>
+        @for (other of otherChapters; track other.id) {
+          <a [href]="other.link">{{ messages.chapters[other.id].menuLabel }}</a>
+        }
+      </nav>
+    }
     @if (!story.active()) {
       <div class="story-entry">
         @if (story.resumeIndex(); as index) {
@@ -47,7 +56,7 @@
       {{ messages.dataNoticeTitle }}
     </summary>
     <ul>
-      @for (line of messages.dataNotice; track line) {
+      @for (line of chapterMessages.dataNotice; track line) {
         <li>{{ line }}</li>
       }
     </ul>
@@ -81,11 +90,11 @@
           <p class="romanized">{{ romanized }}</p>
         }
         <dl>
-          <dt>{{ messages.cityPanel.heldBy1941 }}</dt>
-          <dd>{{ i18n.text(city.in1941.heldBy) }}</dd>
-          <dt>{{ messages.cityPanel.officialNames1941 }}</dt>
+          <dt>{{ chapterMessages.cityPanel.heldBy }}</dt>
+          <dd>{{ i18n.text(city.period.heldBy) }}</dd>
+          <dt>{{ chapterMessages.cityPanel.officialNames }}</dt>
           <dd>
-            @for (official of city.in1941.officialNames; track official.name) {
+            @for (official of city.period.officialNames; track official.name) {
               <span class="period-entry">
                 <span class="period-name" [attr.lang]="official.lang">{{ official.name }}</span>
                 <span class="note">（{{ i18n.text(official.language) }}）</span>
@@ -94,12 +103,12 @@
               <span class="note">{{ messages.cityPanel.noOfficialName }}</span>
             }
           </dd>
-          @if (city.in1941.atlasSpelling; as spelling) {
-            <dt>{{ messages.cityPanel.atlasSpelling }}</dt>
+          @if (city.period.atlasSpelling; as spelling) {
+            <dt>{{ chapterMessages.cityPanel.atlasSpelling }}</dt>
             <dd>{{ spelling }}</dd>
           }
-          @if (city.in1941.note; as note) {
-            <dt>{{ messages.cityPanel.note1941 }}</dt>
+          @if (city.period.note; as note) {
+            <dt>{{ chapterMessages.cityPanel.note }}</dt>
             <dd class="period-note">{{ i18n.text(note) }}</dd>
           }
           <dt>{{ messages.cityPanel.coordinates }}</dt>

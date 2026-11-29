@@ -3,7 +3,7 @@ import type { UnitTrail } from '../../scene/layers/unit-layer';
 
 /** The overlays a reader can switch off when the map gets crowded. */
 export interface MapLayers {
-  /** The evening's front, the area reached behind it and the Soviet pockets. */
+  /** The evening's front, the area reached behind it and the pockets. */
   readonly front: boolean;
   /** The German arrows of the evening. */
   readonly arrows: boolean;
@@ -23,7 +23,7 @@ export function situationWithLayers(
   if (!view || (layers.front && layers.arrows)) return view;
   return {
     ...view,
-    ...(layers.front ? {} : { front: [], reach: [], pockets: [] }),
+    ...(layers.front ? {} : { front: [], reach: [], reachAreas: [], pockets: [] }),
     ...(layers.arrows ? {} : { arrows: [] }),
   };
 }

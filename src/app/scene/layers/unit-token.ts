@@ -33,6 +33,10 @@ interface FactionColors {
 const COLORS: Readonly<Record<Faction, FactionColors>> = {
   german: { face: '#27496f', side: '#162c45', rim: '#e9e4d2', symbol: '#f4f1e4' },
   soviet: { face: '#8f2c23', side: '#571a14', rim: '#f0d9a0', symbol: '#ffd95a' },
+  french: { face: '#8f2c23', side: '#571a14', rim: '#f0e3c8', symbol: '#fbf3df' },
+  british: { face: '#6d5f2c', side: '#40381a', rim: '#efe6c4', symbol: '#fbf3df' },
+  belgian: { face: '#9a6712', side: '#5c3e0b', rim: '#f3e6bd', symbol: '#fff7e0' },
+  dutch: { face: '#b4551c', side: '#6c3311', rim: '#f6e2c6', symbol: '#fff5e6' },
 };
 
 const HIGHLIGHT_COLOR = '#ffd95a';
@@ -124,8 +128,10 @@ export function drawTokenFace(face: TokenFace): CanvasTexture {
   context.textAlign = 'center';
   context.textBaseline = 'middle';
   if (face.symbol.kind === 'character') {
-    context.font = `700 118px ${FONT_FAMILY}`;
-    context.fillText(face.symbol.character, centre, 104);
+    // A piece without a number has the character to itself, in the middle and larger.
+    const alone = face.number === '';
+    context.font = `700 ${alone ? 150 : 118}px ${FONT_FAMILY}`;
+    context.fillText(face.symbol.character, centre, alone ? centre + 6 : 104);
   } else {
     fillStar(context, centre, 100, 58);
   }

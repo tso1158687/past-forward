@@ -1,49 +1,12 @@
-import { GeographicLocation } from '../../core/geo/geo-types';
-import { LocalizedText } from '../../core/i18n/localized-text';
-
-/** A name as written in one language. */
-export interface NameInLanguage {
-  readonly name: string;
-  /** BCP 47 code of the language, so that the name is announced and hyphenated correctly. */
-  readonly lang: string;
-  /** The language's name, for display. */
-  readonly language: LocalizedText;
-}
-
-/**
- * What a place was called in June 1941. Every entry is backed by
- * docs/research/minsk-place-names.md; change that document first.
- */
-export interface PlaceIn1941 {
-  /** The state and region that held the place on 22 June 1941. */
-  readonly heldBy: LocalizedText;
-  /** The place's official names under that administration, in the languages it used. */
-  readonly officialNames: readonly NameInLanguage[];
-  /**
-   * How the 1942 German General Staff atlas prints the name. Absent where the print could not be
-   * read with certainty.
-   */
-  readonly atlasSpelling?: string;
-  /** What is uncertain about the above, or what was found instead of an official name. */
-  readonly note?: LocalizedText;
-}
-
-export interface City {
-  readonly id: string;
-  /** The name shown on the map: a common present-day form. */
-  readonly name: LocalizedText;
-  readonly location: GeographicLocation;
-  /** Map importance, 1 (major) to 3 (minor). An editorial choice for label density. */
-  readonly rank: 1 | 2 | 3;
-  readonly in1941: PlaceIn1941;
-}
+import { LocalizedText } from '../../../core/i18n/localized-text';
+import { City, PlaceInPeriod } from '../../map/city';
 
 /**
  * Reference places for the map.
  *
  * Coordinates are present-day locations (Natural Earth 1:10m populated places; the six rank-3
  * towns marked "OSM" were checked against OpenStreetMap Nominatim) and `name` is a common
- * present-day form, except Königsberg. `in1941` is researched history: see
+ * present-day form, except Königsberg. `period` is researched history: see
  * docs/research/minsk-place-names.md.
  */
 const RUSSIAN = { lang: 'ru', language: { 'zh-TW': '俄文', en: 'Russian' } } as const;
@@ -79,20 +42,20 @@ const belarusian = (
   russianName: string,
   atlasSpelling?: string,
   note?: LocalizedText,
-): PlaceIn1941 => ({
+): PlaceInPeriod => ({
   heldBy: SOVIET_BELARUS,
   officialNames: [{ name: russianName, ...RUSSIAN }],
   atlasSpelling,
   note,
 });
 
-export const CITIES: readonly City[] = [
+export const MINSK_CITIES: readonly City[] = [
   {
     id: 'warsaw',
     name: { 'zh-TW': '華沙', en: 'Warsaw' },
     location: { lon: 21.005, lat: 52.231 },
     rank: 1,
-    in1941: {
+    period: {
       heldBy: GENERAL_GOVERNMENT,
       officialNames: [{ name: 'Warschau', ...GERMAN }],
       atlasSpelling: 'Warschau',
@@ -104,14 +67,14 @@ export const CITIES: readonly City[] = [
     name: { 'zh-TW': '明斯克', en: 'Minsk' },
     location: { lon: 27.565, lat: 53.902 },
     rank: 1,
-    in1941: belarusian('Минск', 'Minsk'),
+    period: belarusian('Минск', 'Minsk'),
   },
   {
     id: 'brest',
     name: { 'zh-TW': '布列斯特', en: 'Brest' },
     location: { lon: 23.7, lat: 52.1 },
     rank: 1,
-    in1941: belarusian('Брест', 'Brześć', {
+    period: belarusian('Брест', 'Brześć', {
       'zh-TW': '圖集印的是 1939 年以前的波蘭名。',
       en: 'The atlas prints the pre-1939 Polish name.',
     }),
@@ -121,14 +84,14 @@ export const CITIES: readonly City[] = [
     name: { 'zh-TW': '比亞維斯托克', en: 'Białystok' },
     location: { lon: 23.182, lat: 53.132 },
     rank: 1,
-    in1941: belarusian('Белосток', 'Białystok'),
+    period: belarusian('Белосток', 'Białystok'),
   },
   {
     id: 'vilnius',
     name: { 'zh-TW': '維爾紐斯', en: 'Vilnius' },
     location: { lon: 25.317, lat: 54.683 },
     rank: 1,
-    in1941: {
+    period: {
       heldBy: SOVIET_LITHUANIA,
       officialNames: [],
       atlasSpelling: 'Wilna',
@@ -145,7 +108,7 @@ export const CITIES: readonly City[] = [
     name: { 'zh-TW': '柯尼斯堡', en: 'Königsberg' },
     location: { lon: 20.497, lat: 54.7 },
     rank: 2,
-    in1941: {
+    period: {
       heldBy: EAST_PRUSSIA,
       officialNames: [{ name: 'Königsberg', ...GERMAN }],
       atlasSpelling: 'Königsberg',
@@ -157,7 +120,7 @@ export const CITIES: readonly City[] = [
     name: { 'zh-TW': '考納斯', en: 'Kaunas' },
     location: { lon: 23.88, lat: 54.95 },
     rank: 2,
-    in1941: {
+    period: {
       heldBy: SOVIET_LITHUANIA,
       officialNames: [],
       atlasSpelling: 'Kowno',
@@ -172,14 +135,14 @@ export const CITIES: readonly City[] = [
     name: { 'zh-TW': '格羅德諾', en: 'Grodno' },
     location: { lon: 23.834, lat: 53.678 },
     rank: 2,
-    in1941: belarusian('Гродно', 'Grodno'),
+    period: belarusian('Гродно', 'Grodno'),
   },
   {
     id: 'lublin',
     name: { 'zh-TW': '盧布林', en: 'Lublin' },
     location: { lon: 22.573, lat: 51.25 },
     rank: 2,
-    in1941: {
+    period: {
       heldBy: GENERAL_GOVERNMENT,
       officialNames: [{ name: 'Lublin', ...GERMAN }],
       atlasSpelling: 'Lublin',
@@ -191,42 +154,42 @@ export const CITIES: readonly City[] = [
     name: { 'zh-TW': '巴拉諾維奇', en: 'Baranovichi' },
     location: { lon: 26.013, lat: 53.137 },
     rank: 2,
-    in1941: belarusian('Барановичи', 'Baranowicze'),
+    period: belarusian('Барановичи', 'Baranowicze'),
   },
   {
     id: 'borisov',
     name: { 'zh-TW': '鮑里索夫', en: 'Borisov' },
     location: { lon: 28.492, lat: 54.226 },
     rank: 2,
-    in1941: belarusian('Борисов', 'Borissow'),
+    period: belarusian('Борисов', 'Borissow'),
   },
   {
     id: 'bobruisk',
     name: { 'zh-TW': '博布魯伊斯克', en: 'Bobruisk' },
     location: { lon: 29.193, lat: 53.127 },
     rank: 2,
-    in1941: belarusian('Бобруйск', 'Bobruisk'),
+    period: belarusian('Бобруйск', 'Bobruisk'),
   },
   {
     id: 'mogilev',
     name: { 'zh-TW': '莫吉廖夫', en: 'Mogilev' },
     location: { lon: 30.325, lat: 53.899 },
     rank: 2,
-    in1941: belarusian('Могилев', 'Mogilew'),
+    period: belarusian('Могилев', 'Mogilew'),
   },
   {
     id: 'vitebsk',
     name: { 'zh-TW': '維捷布斯克', en: 'Vitebsk' },
     location: { lon: 30.185, lat: 55.189 },
     rank: 2,
-    in1941: belarusian('Витебск', 'Witebsk'),
+    period: belarusian('Витебск', 'Witebsk'),
   },
   {
     id: 'gomel',
     name: { 'zh-TW': '戈梅利', en: 'Gomel' },
     location: { lon: 31.0, lat: 52.43 },
     rank: 2,
-    in1941: belarusian('Гомель', 'Gomel'),
+    period: belarusian('Гомель', 'Gomel'),
   },
 
   {
@@ -234,35 +197,35 @@ export const CITIES: readonly City[] = [
     name: { 'zh-TW': '奧爾沙', en: 'Orsha' },
     location: { lon: 30.422, lat: 54.515 },
     rank: 3,
-    in1941: belarusian('Орша', 'Orscha'),
+    period: belarusian('Орша', 'Orscha'),
   },
   {
     id: 'pinsk',
     name: { 'zh-TW': '平斯克', en: 'Pinsk' },
     location: { lon: 26.094, lat: 52.128 },
     rank: 3,
-    in1941: belarusian('Пинск', 'Pińsk'),
+    period: belarusian('Пинск', 'Pińsk'),
   },
   {
     id: 'lida',
     name: { 'zh-TW': '利達', en: 'Lida' },
     location: { lon: 25.285, lat: 53.888 },
     rank: 3,
-    in1941: belarusian('Лида', 'Lida'),
+    period: belarusian('Лида', 'Lida'),
   },
   {
     id: 'molodechno',
     name: { 'zh-TW': '莫洛傑奇諾', en: 'Molodechno' },
     location: { lon: 26.865, lat: 54.319 },
     rank: 3,
-    in1941: belarusian('Молодечно', 'Mołodeczno'),
+    period: belarusian('Молодечно', 'Mołodeczno'),
   },
   {
     id: 'daugavpils',
     name: { 'zh-TW': '陶格夫匹爾斯', en: 'Daugavpils' },
     location: { lon: 26.51, lat: 55.88 },
     rank: 3,
-    in1941: {
+    period: {
       heldBy: SOVIET_LATVIA,
       officialNames: [],
       atlasSpelling: 'Dünaburg',
@@ -278,14 +241,14 @@ export const CITIES: readonly City[] = [
     name: { 'zh-TW': '斯洛寧', en: 'Slonim' },
     location: { lon: 25.319, lat: 53.093 },
     rank: 3,
-    in1941: belarusian('Слоним', 'Słonim'),
+    period: belarusian('Слоним', 'Słonim'),
   },
   {
     id: 'volkovysk',
     name: { 'zh-TW': '沃爾科維斯克', en: 'Volkovysk' },
     location: { lon: 24.458, lat: 53.165 },
     rank: 3,
-    in1941: belarusian('Волковыск', undefined, {
+    period: belarusian('Волковыск', undefined, {
       'zh-TW': '圖集上的寫法看不清 l 上有沒有斜線，所以不列。',
       en: 'Whether the atlas prints the l with a stroke cannot be made out, so its spelling is not given.',
     }),
@@ -295,14 +258,14 @@ export const CITIES: readonly City[] = [
     name: { 'zh-TW': '新格魯多克', en: 'Novogrudok' },
     location: { lon: 25.822, lat: 53.594 },
     rank: 3,
-    in1941: belarusian('Новогрудок', 'Nowogródek'),
+    period: belarusian('Новогрудок', 'Nowogródek'),
   },
   {
     id: 'suwalki',
     name: { 'zh-TW': '蘇瓦烏基', en: 'Suwałki' },
     location: { lon: 22.928, lat: 54.099 },
     rank: 3,
-    in1941: {
+    period: {
       heldBy: EAST_PRUSSIA,
       officialNames: [{ name: 'Sudauen', ...GERMAN }],
       note: {
@@ -317,13 +280,13 @@ export const CITIES: readonly City[] = [
     name: { 'zh-TW': '科布林', en: 'Kobrin' },
     location: { lon: 24.354, lat: 52.209 },
     rank: 3,
-    in1941: belarusian('Кобрин', 'Kobryn'),
+    period: belarusian('Кобрин', 'Kobryn'),
   },
   {
     id: 'slutsk',
     name: { 'zh-TW': '斯盧茨克', en: 'Slutsk' },
     location: { lon: 27.552, lat: 53.028 },
     rank: 3,
-    in1941: belarusian('Слуцк', 'Sluzk'),
+    period: belarusian('Слуцк', 'Sluzk'),
   },
 ];

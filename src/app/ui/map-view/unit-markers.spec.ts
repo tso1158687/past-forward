@@ -16,7 +16,7 @@ const unit = (
   id: string,
   faction: MilitaryUnit['faction'],
   type: MilitaryUnit['type'],
-  ordinal: number,
+  ordinal: number | undefined,
   positions: UnitPosition[] = [],
 ): MilitaryUnit => ({
   id,
@@ -33,10 +33,13 @@ const UNITS = [
   unit('corps', 'german', 'motorized-corps', 47),
   unit('army', 'german', 'army', 4),
   unit('soviet', 'soviet', 'army', 13),
+  unit('french', 'french', 'army', 9),
+  unit('bef', 'british', 'army', undefined),
 ];
 const TEXT = {
   text: (value: { 'zh-TW': string }) => value['zh-TW'],
   typeCharacter: { 'motorized-corps': '甲', army: '步' },
+  factionCharacter: { french: '法' },
 };
 
 describe('toUnitMarkers', () => {
@@ -87,6 +90,40 @@ describe('toUnitMarkers', () => {
   it('puts the red star on a Soviet piece, whatever its type', () => {
     expect(marker('soviet').symbol).toEqual({ kind: 'star' });
     expect(marker('soviet').number).toBe('13');
+  });
+
+  it('puts the character of its country on the piece of a side that has one', () => {
+    const allied = toUnitMarkers(
+      {
+        day: 0,
+        events: [],
+        units: [
+          { unitId: 'french', location: { lon: 4, lat: 50 }, basis: 'anchor', run: 0 },
+          { unitId: 'bef', location: { lon: 3, lat: 50.5 }, basis: 'anchor', run: 0 },
+        ],
+      },
+      UNITS,
+      undefined,
+      TEXT,
+    );
+    expect(allied[0].symbol).toEqual({ kind: 'character', character: '法' });
+    expect(allied[0].number).toBe('9');
+    // No character is given for the British side here, so the piece falls back to the type.
+    expect(allied[1].symbol).toEqual({ kind: 'character', character: '步' });
+  });
+
+  it('leaves the number off the piece of a unit that has none', () => {
+    const [bef] = toUnitMarkers(
+      {
+        day: 0,
+        events: [],
+        units: [{ unitId: 'bef', location: { lon: 3, lat: 50.5 }, basis: 'anchor', run: 0 }],
+      },
+      UNITS,
+      undefined,
+      TEXT,
+    );
+    expect(bef.number).toBe('');
   });
 
   it('tells stated, estimated and interpolated locations apart', () => {

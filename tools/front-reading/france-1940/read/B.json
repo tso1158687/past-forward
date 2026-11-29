@@ -1,0 +1,2358 @@
+{
+  "reader": "B",
+  "method": "Pixel positions of line vertices were read from zoomed crops (and, for usma12/usma13 lines, snapped to a colour mask), then converted to lon/lat with a polynomial fit on labelled city dots of each map. \"place\" and \"where\" are generated afterwards from the nearest gazetteer town (Natural Earth, then Wikipedia geo tags; Nominatim was rate-limited). Vertices were thinned with a 1 to 2 km tolerance and filled so that no straight run exceeds 30 km (15 km on the Dunkirk maps); filled points say so in \"note\".",
+  "mapNotes": {
+    "usma11.jpg": "1256x956 JPG, scale bar 25 miles; calibrated with 34 city dots (affine, rms 2.3 km, max 5 km at Huy). Pink area = ground gained by the Germans between the dashed 14 May line (east edge) and the solid 16 May line (west edge). Only these two lines exist for the front; 10 to 13 May are arrows and boxed labels only.",
+    "usma12.png": "2000x1536 PNG, scale about 4.4 px per km; calibrated with 37 city dots (quadratic fit, rms 1.9 km). Thick solid blue = 21 May (west/south edge of pink), navy dotted = 18 May, dashed east edge = 16 May. I traced the lines with the help of a colour mask, then converted. The Maubeuge marker on this map is about 20 km north of the real town and was excluded from the fit.",
+    "ellis-map-2.jpg": "800x537, grayscale. Only German leading-unit symbols and axes. No front, no Allied symbols (colours lost), so no line read.",
+    "ellis-map-14.jpg": "1200x919 grayscale scan of a German situation map with Allied positions overlaid in colour (lost in the scan). Thick lines are Allied fronts, double-dashed is the canal line, thick arcs and ovals are German divisions. No town labels; calibrated on 4 identified features (Calais, Amiens, Lille, Ghent), error about 3 km.",
+    "ellis-map-5.jpg": "1200x665, grayscale. Legend: British red, French green, Belgian brown, German blue (colours lost). Dashed line in the NE is the Belgian front. Thin crescents \"(\" on the west are Allied; thick double arcs are German. Calibrated with 50 town dots (affine, rms 1.1 km).",
+    "ellis-map-6.jpg": "1200x675, same style as map 5 (38 town dots, rms 1.1 km). The page gutter shades the left part of the map.",
+    "ellis-map-8.jpg": "1200x668, same style (27 town dots, rms 1.2 km). Belgian front is no longer drawn (Belgian army surrendered 28 May).",
+    "ellis-map-9.jpg": "1200x668, same style (23 town dots, rms 1.05 km). Title partly hidden by the gutter; the date was given by the task.",
+    "ellis-map-10.jpg": "1200x652, Dunkirk perimeter at about 3 miles across (15 town dots, rms 0.7 km). Units are labelled; no line drawn.",
+    "ellis-map-11.jpg": "1200x642, same plate as map 10 for 1 June (15 town dots, rms 1.0 km).",
+    "usma13.jpg": "1256x956 JPG; calibrated with 38 city dots (quadratic, rms 1.8 km). Solid thick blue = 4 June south line. Navy dotted = 26 May (twice labelled), thick dashed = 21 May (outer edge of pink) and, around Dunkirk, the perimeter of 28 May. Pink = ground the Germans gained since 21 May."
+  },
+  "evenings": [
+    {
+      "date": "1940-05-14",
+      "map": "usma11.jpg",
+      "lineOnMap": "dark blue thick dashed line, label \"14 May\"",
+      "confidence": "medium",
+      "front": [
+        {
+          "place": "Breskens",
+          "where": "11 km northwest of",
+          "lon": 3.471,
+          "lat": 51.483,
+          "note": "Walcheren west tip: north end of the dashed 14 May line (it runs along the north shore of Zeeland)."
+        },
+        {
+          "place": "Breskens",
+          "where": "11 km north of",
+          "lon": 3.574,
+          "lat": 51.494,
+          "note": ""
+        },
+        {
+          "place": "Breskens",
+          "where": "14 km northeast of",
+          "lon": 3.728,
+          "lat": 51.468,
+          "note": ""
+        },
+        {
+          "place": "Terneuzen",
+          "where": "16 km north of",
+          "lon": 3.899,
+          "lat": 51.47,
+          "note": ""
+        },
+        {
+          "place": "Hulst",
+          "where": "15 km north of",
+          "lon": 4.069,
+          "lat": 51.415,
+          "note": ""
+        },
+        {
+          "place": "Hulst",
+          "where": "19 km northeast of",
+          "lon": 4.257,
+          "lat": 51.394,
+          "note": ""
+        },
+        {
+          "place": "Antwerpen",
+          "where": "16 km northwest of",
+          "lon": 4.267,
+          "lat": 51.329,
+          "note": ""
+        },
+        {
+          "place": "Antwerpen",
+          "where": "8 km northwest of",
+          "lon": 4.359,
+          "lat": 51.286,
+          "note": ""
+        },
+        {
+          "place": "Antwerpen",
+          "where": "8 km northeast of",
+          "lon": 4.496,
+          "lat": 51.276,
+          "note": ""
+        },
+        {
+          "place": "Antwerpen",
+          "where": "9 km east of",
+          "lon": 4.53,
+          "lat": 51.249,
+          "note": ""
+        },
+        {
+          "place": "Mechelen",
+          "where": "4 km east of",
+          "lon": 4.537,
+          "lat": 51.039,
+          "note": ""
+        },
+        {
+          "place": "Leuven",
+          "where": "8 km north of",
+          "lon": 4.673,
+          "lat": 50.954,
+          "note": ""
+        },
+        {
+          "place": "Wavre",
+          "where": "9 km north of",
+          "lon": 4.609,
+          "lat": 50.8,
+          "note": "interpolated on a straight run"
+        },
+        {
+          "place": "Wavre",
+          "where": "9 km southwest of",
+          "lon": 4.546,
+          "lat": 50.647,
+          "note": ""
+        },
+        {
+          "place": "Gembloux",
+          "where": "3 km south of",
+          "lon": 4.687,
+          "lat": 50.529,
+          "note": ""
+        },
+        {
+          "place": "Namur",
+          "where": "3 km northwest of",
+          "lon": 4.849,
+          "lat": 50.491,
+          "note": ""
+        },
+        {
+          "place": "Dinant",
+          "where": "9 km northwest of",
+          "lon": 4.828,
+          "lat": 50.315,
+          "note": "interpolated on a straight run"
+        },
+        {
+          "place": "Givet",
+          "where": "at",
+          "lon": 4.807,
+          "lat": 50.139,
+          "note": ""
+        },
+        {
+          "place": "Givet",
+          "where": "7 km southwest of",
+          "lon": 4.744,
+          "lat": 50.109,
+          "note": ""
+        },
+        {
+          "place": "Revin",
+          "where": "3 km northwest of",
+          "lon": 4.609,
+          "lat": 49.964,
+          "note": ""
+        },
+        {
+          "place": "Charleville-Mezieres",
+          "where": "7 km north of",
+          "lon": 4.711,
+          "lat": 49.835,
+          "note": ""
+        },
+        {
+          "place": "Charleville-Mezieres",
+          "where": "7 km west of",
+          "lon": 4.63,
+          "lat": 49.773,
+          "note": ""
+        },
+        {
+          "place": "Charleville-Mezieres",
+          "where": "6 km southwest of",
+          "lon": 4.656,
+          "lat": 49.738,
+          "note": ""
+        },
+        {
+          "place": "Charleville-Mezieres",
+          "where": "8 km south of",
+          "lon": 4.758,
+          "lat": 49.706,
+          "note": ""
+        },
+        {
+          "place": "Stonne",
+          "where": "9 km northwest of",
+          "lon": 4.808,
+          "lat": 49.587,
+          "note": ""
+        },
+        {
+          "place": "Stonne",
+          "where": "6 km northwest of",
+          "lon": 4.86,
+          "lat": 49.575,
+          "note": ""
+        },
+        {
+          "place": "Carignan",
+          "where": "3 km northwest of",
+          "lon": 5.134,
+          "lat": 49.647,
+          "note": ""
+        },
+        {
+          "place": "Carignan",
+          "where": "3 km south of",
+          "lon": 5.168,
+          "lat": 49.604,
+          "note": ""
+        },
+        {
+          "place": "Montmedy",
+          "where": "6 km southeast of",
+          "lon": 5.403,
+          "lat": 49.468,
+          "note": "Joins the Maginot Line band at the Montmedy/Longuyon junction."
+        }
+      ],
+      "northFront": null,
+      "southFront": null,
+      "notes": "Drawn along the whole Zeeland north shore and then down the pink area east boundary. The north end is taken at the Walcheren tip because the dashed line is drawn there; the Zeeland leg (first 8 points) is the least certain part. Passes close to Namur, Givet, Sedan (Meuse crossing) and ends at the Maginot band. Lines for 11, 12, 13 May: none. Those dates appear only as boxed labels with arrows (11 May at Libramont, 13 May at Hannut and Sedan), so they are not read."
+    },
+    {
+      "date": "1940-05-16",
+      "map": "usma11.jpg",
+      "lineOnMap": "dark blue thick solid line, label \"16 May\"",
+      "confidence": "high",
+      "front": [
+        {
+          "place": "Antwerpen",
+          "where": "14 km northwest of",
+          "lon": 4.265,
+          "lat": 51.306,
+          "note": "Starts at the Scheldt estuary west of Antwerp. The short solid 16 May segment on Walcheren is not included (see notes)."
+        },
+        {
+          "place": "Antwerpen",
+          "where": "at",
+          "lon": 4.419,
+          "lat": 51.244,
+          "note": ""
+        },
+        {
+          "place": "Mechelen",
+          "where": "5 km northwest of",
+          "lon": 4.439,
+          "lat": 51.061,
+          "note": ""
+        },
+        {
+          "place": "Mechelen",
+          "where": "8 km southeast of",
+          "lon": 4.536,
+          "lat": 50.964,
+          "note": ""
+        },
+        {
+          "place": "Leuven",
+          "where": "11 km west of",
+          "lon": 4.548,
+          "lat": 50.91,
+          "note": ""
+        },
+        {
+          "place": "Brussels",
+          "where": "8 km southeast of",
+          "lon": 4.438,
+          "lat": 50.802,
+          "note": ""
+        },
+        {
+          "place": "Brussels",
+          "where": "12 km southeast of",
+          "lon": 4.418,
+          "lat": 50.738,
+          "note": ""
+        },
+        {
+          "place": "Nivelles",
+          "where": "9 km northeast of",
+          "lon": 4.436,
+          "lat": 50.628,
+          "note": ""
+        },
+        {
+          "place": "Gembloux",
+          "where": "9 km southwest of",
+          "lon": 4.644,
+          "lat": 50.486,
+          "note": ""
+        },
+        {
+          "place": "Namur",
+          "where": "10 km west of",
+          "lon": 4.738,
+          "lat": 50.453,
+          "note": ""
+        },
+        {
+          "place": "Namur",
+          "where": "10 km southwest of",
+          "lon": 4.755,
+          "lat": 50.416,
+          "note": ""
+        },
+        {
+          "place": "Florennes",
+          "where": "12 km northeast of",
+          "lon": 4.694,
+          "lat": 50.346,
+          "note": ""
+        },
+        {
+          "place": "Philippeville",
+          "where": "12 km northwest of",
+          "lon": 4.411,
+          "lat": 50.262,
+          "note": "interpolated on a straight run"
+        },
+        {
+          "place": "Beaumont",
+          "where": "10 km southwest of",
+          "lon": 4.129,
+          "lat": 50.178,
+          "note": ""
+        },
+        {
+          "place": "Avesnes",
+          "where": "9 km east of",
+          "lon": 4.06,
+          "lat": 50.124,
+          "note": ""
+        },
+        {
+          "place": "Avesnes",
+          "where": "11 km southeast of",
+          "lon": 4.047,
+          "lat": 50.059,
+          "note": ""
+        },
+        {
+          "place": "Hirson",
+          "where": "7 km north of",
+          "lon": 4.093,
+          "lat": 49.984,
+          "note": ""
+        },
+        {
+          "place": "Vervins",
+          "where": "3 km north of",
+          "lon": 3.916,
+          "lat": 49.865,
+          "note": ""
+        },
+        {
+          "place": "Vervins",
+          "where": "4 km south of",
+          "lon": 3.895,
+          "lat": 49.8,
+          "note": ""
+        },
+        {
+          "place": "Montcornet",
+          "where": "8 km northwest of",
+          "lon": 3.929,
+          "lat": 49.736,
+          "note": ""
+        },
+        {
+          "place": "Montcornet",
+          "where": "5 km south of",
+          "lon": 4.005,
+          "lat": 49.65,
+          "note": ""
+        },
+        {
+          "place": "Rethel",
+          "where": "11 km west of",
+          "lon": 4.218,
+          "lat": 49.495,
+          "note": ""
+        },
+        {
+          "place": "Rethel",
+          "where": "17 km east of",
+          "lon": 4.585,
+          "lat": 49.458,
+          "note": ""
+        },
+        {
+          "place": "Stonne",
+          "where": "4 km south of",
+          "lon": 4.91,
+          "lat": 49.518,
+          "note": ""
+        },
+        {
+          "place": "Carignan",
+          "where": "3 km south of",
+          "lon": 5.168,
+          "lat": 49.604,
+          "note": ""
+        },
+        {
+          "place": "Montmedy",
+          "where": "6 km southeast of",
+          "lon": 5.403,
+          "lat": 49.468,
+          "note": "Joins the west end of the Maginot hatch band between Montmedy and Longuyon."
+        }
+      ],
+      "northFront": null,
+      "southFront": null,
+      "notes": "Solid line is the west edge of the pink area. North end is taken at the Scheldt estuary west of Antwerp: the map draws a separate short solid piece on Walcheren (about 15 km) with no line across Zeeland, so it is left out. Joins the Maginot band at the west end near Montmedy."
+    },
+    {
+      "date": "1940-05-18",
+      "map": "usma12.png",
+      "lineOnMap": "navy dotted line (the only dotted line), label \"18 May\"",
+      "confidence": "low",
+      "front": [
+        {
+          "place": "Hulst",
+          "where": "12 km northeast of",
+          "lon": 4.206,
+          "lat": 51.338,
+          "note": "North end: Scheldt, just north of Antwerp."
+        },
+        {
+          "place": "Antwerpen",
+          "where": "13 km northwest of",
+          "lon": 4.251,
+          "lat": 51.274,
+          "note": ""
+        },
+        {
+          "place": "Antwerpen",
+          "where": "5 km west of",
+          "lon": 4.341,
+          "lat": 51.23,
+          "note": ""
+        },
+        {
+          "place": "Antwerpen",
+          "where": "10 km southwest of",
+          "lon": 4.284,
+          "lat": 51.182,
+          "note": ""
+        },
+        {
+          "place": "Dendermonde",
+          "where": "10 km north of",
+          "lon": 4.139,
+          "lat": 51.121,
+          "note": ""
+        },
+        {
+          "place": "Dendermonde",
+          "where": "at",
+          "lon": 4.073,
+          "lat": 51.044,
+          "note": ""
+        },
+        {
+          "place": "Aalst",
+          "where": "4 km north of",
+          "lon": 4.035,
+          "lat": 50.976,
+          "note": ""
+        },
+        {
+          "place": "Aalst",
+          "where": "6 km south of",
+          "lon": 4.067,
+          "lat": 50.887,
+          "note": ""
+        },
+        {
+          "place": "Aalst",
+          "where": "12 km south of",
+          "lon": 4.001,
+          "lat": 50.832,
+          "note": ""
+        },
+        {
+          "place": "Enghien",
+          "where": "15 km northwest of",
+          "lon": 3.896,
+          "lat": 50.796,
+          "note": ""
+        },
+        {
+          "place": "Ath",
+          "where": "12 km north of",
+          "lon": 3.806,
+          "lat": 50.719,
+          "note": ""
+        },
+        {
+          "place": "Ath",
+          "where": "4 km north of",
+          "lon": 3.752,
+          "lat": 50.654,
+          "note": ""
+        },
+        {
+          "place": "Conde-sur-l'Escaut",
+          "where": "9 km northeast of",
+          "lon": 3.699,
+          "lat": 50.488,
+          "note": ""
+        },
+        {
+          "place": "Conde-sur-l'Escaut",
+          "where": "13 km southeast of",
+          "lon": 3.715,
+          "lat": 50.367,
+          "note": ""
+        },
+        {
+          "place": "Maubeuge",
+          "where": "13 km northwest of",
+          "lon": 3.812,
+          "lat": 50.328,
+          "note": "Start of a hook: the dotted line runs east along the Franco-Belgian border, then returns west along the Sambre (the map draws it so)."
+        },
+        {
+          "place": "Maubeuge",
+          "where": "6 km north of",
+          "lon": 3.973,
+          "lat": 50.331,
+          "note": ""
+        },
+        {
+          "place": "Maubeuge",
+          "where": "7 km northeast of",
+          "lon": 4.059,
+          "lat": 50.306,
+          "note": ""
+        },
+        {
+          "place": "Maubeuge",
+          "where": "3 km southeast of",
+          "lon": 3.997,
+          "lat": 50.255,
+          "note": ""
+        },
+        {
+          "place": "Maubeuge",
+          "where": "13 km southwest of",
+          "lon": 3.801,
+          "lat": 50.229,
+          "note": ""
+        },
+        {
+          "place": "Landrecies",
+          "where": "13 km northwest of",
+          "lon": 3.58,
+          "lat": 50.223,
+          "note": "interpolated on a straight run"
+        },
+        {
+          "place": "Cambrai",
+          "where": "10 km northeast of",
+          "lon": 3.36,
+          "lat": 50.217,
+          "note": "The line reaches Cambrai from the east, then a second branch leaves Cambrai to the southeast (toward the NINTH/GIRAUD box)."
+        },
+        {
+          "place": "Cambrai",
+          "where": "3 km northwest of",
+          "lon": 3.212,
+          "lat": 50.194,
+          "note": ""
+        },
+        {
+          "place": "Cambrai",
+          "where": "6 km southeast of",
+          "lon": 3.311,
+          "lat": 50.157,
+          "note": ""
+        },
+        {
+          "place": "Le Cateau",
+          "where": "3 km northeast of",
+          "lon": 3.584,
+          "lat": 50.122,
+          "note": "interpolated on a straight run"
+        },
+        {
+          "place": "Avesnes",
+          "where": "6 km southwest of",
+          "lon": 3.857,
+          "lat": 50.088,
+          "note": ""
+        },
+        {
+          "place": "Avesnes",
+          "where": "13 km south of",
+          "lon": 3.882,
+          "lat": 50.011,
+          "note": ""
+        },
+        {
+          "place": "Vervins",
+          "where": "13 km north of",
+          "lon": 3.839,
+          "lat": 49.939,
+          "note": ""
+        },
+        {
+          "place": "Guise",
+          "where": "5 km east of",
+          "lon": 3.689,
+          "lat": 49.91,
+          "note": ""
+        },
+        {
+          "place": "Guise",
+          "where": "13 km northwest of",
+          "lon": 3.465,
+          "lat": 49.961,
+          "note": "interpolated on a straight run"
+        },
+        {
+          "place": "Cambrai",
+          "where": "18 km south of",
+          "lon": 3.241,
+          "lat": 50.013,
+          "note": ""
+        },
+        {
+          "place": "Peronne",
+          "where": "at",
+          "lon": 2.937,
+          "lat": 49.943,
+          "note": "Line reaches Peronne from the east along the Oise, then a second branch leaves Peronne to the southeast via St. Quentin and Marle."
+        },
+        {
+          "place": "Peronne",
+          "where": "4 km southeast of",
+          "lon": 2.977,
+          "lat": 49.905,
+          "note": ""
+        },
+        {
+          "place": "Peronne",
+          "where": "13 km southeast of",
+          "lon": 3.082,
+          "lat": 49.868,
+          "note": ""
+        },
+        {
+          "place": "Saint-Quentin",
+          "where": "11 km southeast of",
+          "lon": 3.423,
+          "lat": 49.794,
+          "note": "interpolated on a straight run"
+        },
+        {
+          "place": "Marle",
+          "where": "at",
+          "lon": 3.764,
+          "lat": 49.72,
+          "note": ""
+        },
+        {
+          "place": "Montcornet",
+          "where": "12 km southwest of",
+          "lon": 3.945,
+          "lat": 49.596,
+          "note": ""
+        },
+        {
+          "place": "Montcornet",
+          "where": "22 km south of",
+          "lon": 4.039,
+          "lat": 49.493,
+          "note": ""
+        },
+        {
+          "place": "Rethel",
+          "where": "19 km west of",
+          "lon": 4.104,
+          "lat": 49.473,
+          "note": "South end: the Aisne west of Rethel (where the 21 May south line is)."
+        }
+      ],
+      "northFront": null,
+      "southFront": null,
+      "notes": "The dotted line is one continuous curve but it folds back on itself: (1) east along the Franco-Belgian border near Maubeuge and back west along the Sambre to Cambrai, (2) from Cambrai southeast to the NINTH/GIRAUD box (hidden under the box, joined straight), then west along the Oise to Peronne, (3) from Peronne southeast via St. Quentin and Marle/Montcornet to the Aisne. I read the curve exactly in that order, so the polyline has folds. Confidence is low because it is unclear which side of the folds counts as German-held. The map Maubeuge marker is about 20 km north of the real town, so I did not use it for calibration. North end: Scheldt just north of Antwerp."
+    },
+    {
+      "date": "1940-05-20",
+      "map": "ellis-map-2.jpg",
+      "lineOnMap": "no line drawn",
+      "confidence": "low",
+      "front": null,
+      "northFront": null,
+      "southFront": null,
+      "notes": "This map shows leading German armoured units (circles for the evening of 19 May, arcs for the evening of 20 May) and axes of advance, but no front and no Allied unit symbols (the grayscale scan has no red/green). So northFront and southFront are null. For reference, extra.leadingTroops20May lists the towns where the 20 May arc symbols sit (at the town, no offsets). Not used to build a line.",
+      "extra": {
+        "leadingTroops20May": [
+          {
+            "place": "Arras",
+            "where": "at",
+            "lon": 2.783,
+            "lat": 50.283,
+            "note": "7th armd arc + SST arc"
+          },
+          {
+            "place": "Hesdin",
+            "where": "at",
+            "lon": 2.038,
+            "lat": 50.374,
+            "note": "arc, \"6\""
+          },
+          {
+            "place": "Le Boisle",
+            "where": "at",
+            "lon": 1.985,
+            "lat": 50.272,
+            "note": "arc, \"8\""
+          },
+          {
+            "place": "Abbeville",
+            "where": "at",
+            "lon": 1.834,
+            "lat": 50.106,
+            "note": "arc, \"2\""
+          },
+          {
+            "place": "Amiens",
+            "where": "at",
+            "lon": 2.3,
+            "lat": 49.9,
+            "note": "arc, \"1\""
+          },
+          {
+            "place": "Peronne",
+            "where": "at",
+            "lon": 2.932,
+            "lat": 49.929,
+            "note": "arc/circle near Peronne"
+          }
+        ]
+      }
+    },
+    {
+      "date": "1940-05-21",
+      "map": "usma12.png",
+      "lineOnMap": "thick solid blue line = west and south edge of the pink area, label \"21 May\"",
+      "confidence": "high",
+      "front": null,
+      "northFront": [
+        {
+          "place": "Terneuzen",
+          "where": "3 km west of",
+          "lon": 3.791,
+          "lat": 51.34,
+          "note": "North end: Scheldt estuary just west of Terneuzen."
+        },
+        {
+          "place": "Terneuzen",
+          "where": "5 km southwest of",
+          "lon": 3.794,
+          "lat": 51.294,
+          "note": ""
+        },
+        {
+          "place": "Gent",
+          "where": "at",
+          "lon": 3.687,
+          "lat": 51.051,
+          "note": ""
+        },
+        {
+          "place": "Deinze",
+          "where": "6 km east of",
+          "lon": 3.62,
+          "lat": 50.984,
+          "note": ""
+        },
+        {
+          "place": "Oudenaarde",
+          "where": "8 km north of",
+          "lon": 3.609,
+          "lat": 50.918,
+          "note": ""
+        },
+        {
+          "place": "Oudenaarde",
+          "where": "4 km west of",
+          "lon": 3.553,
+          "lat": 50.848,
+          "note": ""
+        },
+        {
+          "place": "Spiere-Helkijn",
+          "where": "at",
+          "lon": 3.328,
+          "lat": 50.726,
+          "note": ""
+        },
+        {
+          "place": "Pecq",
+          "where": "5 km southwest of",
+          "lon": 3.306,
+          "lat": 50.643,
+          "note": ""
+        },
+        {
+          "place": "Conde-sur-l'Escaut",
+          "where": "11 km west of",
+          "lon": 3.439,
+          "lat": 50.443,
+          "note": ""
+        },
+        {
+          "place": "Denain",
+          "where": "7 km north of",
+          "lon": 3.396,
+          "lat": 50.388,
+          "note": ""
+        },
+        {
+          "place": "Denain",
+          "where": "6 km northwest of",
+          "lon": 3.326,
+          "lat": 50.359,
+          "note": ""
+        },
+        {
+          "place": "Marchiennes",
+          "where": "8 km southwest of",
+          "lon": 3.214,
+          "lat": 50.349,
+          "note": ""
+        },
+        {
+          "place": "Douai",
+          "where": "5 km southeast of",
+          "lon": 3.138,
+          "lat": 50.344,
+          "note": ""
+        },
+        {
+          "place": "Douai",
+          "where": "at",
+          "lon": 3.093,
+          "lat": 50.366,
+          "note": ""
+        },
+        {
+          "place": "Douai",
+          "where": "11 km southwest of",
+          "lon": 2.968,
+          "lat": 50.307,
+          "note": ""
+        },
+        {
+          "place": "Arras",
+          "where": "4 km west of",
+          "lon": 2.731,
+          "lat": 50.278,
+          "note": ""
+        },
+        {
+          "place": "Vimy",
+          "where": "12 km west of",
+          "lon": 2.641,
+          "lat": 50.35,
+          "note": ""
+        },
+        {
+          "place": "St Pol",
+          "where": "9 km east of",
+          "lon": 2.459,
+          "lat": 50.386,
+          "note": ""
+        },
+        {
+          "place": "St Pol",
+          "where": "7 km north of",
+          "lon": 2.348,
+          "lat": 50.447,
+          "note": "The line runs under the caption box \"British counterattack 21 May\" here; joined along the edge of the pink area, so this stretch is interpolated."
+        },
+        {
+          "place": "St Pol",
+          "where": "12 km northwest of",
+          "lon": 2.241,
+          "lat": 50.467,
+          "note": ""
+        },
+        {
+          "place": "St Pol",
+          "where": "13 km northwest of",
+          "lon": 2.183,
+          "lat": 50.45,
+          "note": ""
+        },
+        {
+          "place": "Le Boisle",
+          "where": "6 km east of",
+          "lon": 2.066,
+          "lat": 50.28,
+          "note": ""
+        },
+        {
+          "place": "Le Boisle",
+          "where": "6 km south of",
+          "lon": 1.964,
+          "lat": 50.215,
+          "note": ""
+        },
+        {
+          "place": "Abbeville",
+          "where": "9 km north of",
+          "lon": 1.839,
+          "lat": 50.188,
+          "note": ""
+        },
+        {
+          "place": "St Valery",
+          "where": "9 km north of",
+          "lon": 1.633,
+          "lat": 50.274,
+          "note": ""
+        },
+        {
+          "place": "St Valery",
+          "where": "11 km northwest of",
+          "lon": 1.57,
+          "lat": 50.279,
+          "note": "Reaches the coast on the north side of the Somme/Authie area (pink tip)."
+        }
+      ],
+      "southFront": [
+        {
+          "place": "St Valery",
+          "where": "at",
+          "lon": 1.627,
+          "lat": 50.186,
+          "note": "Starts at the coast at the Baie de Somme (south side of the pink tip)."
+        },
+        {
+          "place": "St Valery",
+          "where": "6 km southeast of",
+          "lon": 1.676,
+          "lat": 50.141,
+          "note": ""
+        },
+        {
+          "place": "Abbeville",
+          "where": "4 km south of",
+          "lon": 1.827,
+          "lat": 50.071,
+          "note": ""
+        },
+        {
+          "place": "Amiens",
+          "where": "19 km northwest of",
+          "lon": 2.082,
+          "lat": 49.995,
+          "note": ""
+        },
+        {
+          "place": "Amiens",
+          "where": "15 km northwest of",
+          "lon": 2.106,
+          "lat": 49.953,
+          "note": ""
+        },
+        {
+          "place": "Amiens",
+          "where": "8 km northwest of",
+          "lon": 2.197,
+          "lat": 49.938,
+          "note": ""
+        },
+        {
+          "place": "Amiens",
+          "where": "4 km southwest of",
+          "lon": 2.255,
+          "lat": 49.876,
+          "note": ""
+        },
+        {
+          "place": "Corbie",
+          "where": "5 km southwest of",
+          "lon": 2.461,
+          "lat": 49.879,
+          "note": ""
+        },
+        {
+          "place": "Peronne",
+          "where": "5 km west of",
+          "lon": 2.859,
+          "lat": 49.932,
+          "note": ""
+        },
+        {
+          "place": "Peronne",
+          "where": "at",
+          "lon": 2.927,
+          "lat": 49.924,
+          "note": ""
+        },
+        {
+          "place": "Ham",
+          "where": "9 km west of",
+          "lon": 2.953,
+          "lat": 49.773,
+          "note": ""
+        },
+        {
+          "place": "Ham",
+          "where": "3 km south of",
+          "lon": 3.089,
+          "lat": 49.723,
+          "note": ""
+        },
+        {
+          "place": "La Fere",
+          "where": "10 km northwest of",
+          "lon": 3.247,
+          "lat": 49.715,
+          "note": ""
+        },
+        {
+          "place": "La Fere",
+          "where": "6 km northwest of",
+          "lon": 3.291,
+          "lat": 49.688,
+          "note": ""
+        },
+        {
+          "place": "Chauny",
+          "where": "4 km northeast of",
+          "lon": 3.268,
+          "lat": 49.633,
+          "note": ""
+        },
+        {
+          "place": "Chauny",
+          "where": "3 km southwest of",
+          "lon": 3.189,
+          "lat": 49.603,
+          "note": ""
+        },
+        {
+          "place": "Chauny",
+          "where": "8 km south of",
+          "lon": 3.225,
+          "lat": 49.541,
+          "note": ""
+        },
+        {
+          "place": "Soissons",
+          "where": "11 km north of",
+          "lon": 3.316,
+          "lat": 49.487,
+          "note": ""
+        },
+        {
+          "place": "Laon",
+          "where": "14 km southwest of",
+          "lon": 3.53,
+          "lat": 49.454,
+          "note": ""
+        },
+        {
+          "place": "Laon",
+          "where": "24 km south of",
+          "lon": 3.727,
+          "lat": 49.361,
+          "note": ""
+        },
+        {
+          "place": "Reims",
+          "where": "20 km northwest of",
+          "lon": 3.907,
+          "lat": 49.407,
+          "note": ""
+        },
+        {
+          "place": "Reims",
+          "where": "18 km north of",
+          "lon": 4.002,
+          "lat": 49.411,
+          "note": ""
+        },
+        {
+          "place": "Rethel",
+          "where": "8 km west of",
+          "lon": 4.258,
+          "lat": 49.509,
+          "note": ""
+        },
+        {
+          "place": "Rethel",
+          "where": "3 km northeast of",
+          "lon": 4.389,
+          "lat": 49.527,
+          "note": ""
+        },
+        {
+          "place": "Rethel",
+          "where": "15 km east of",
+          "lon": 4.566,
+          "lat": 49.474,
+          "note": ""
+        },
+        {
+          "place": "Stonne",
+          "where": "6 km west of",
+          "lon": 4.849,
+          "lat": 49.535,
+          "note": ""
+        },
+        {
+          "place": "Carignan",
+          "where": "10 km south of",
+          "lon": 5.172,
+          "lat": 49.545,
+          "note": ""
+        },
+        {
+          "place": "Montmedy",
+          "where": "4 km northwest of",
+          "lon": 5.323,
+          "lat": 49.535,
+          "note": ""
+        },
+        {
+          "place": "Montmedy",
+          "where": "at",
+          "lon": 5.369,
+          "lat": 49.509,
+          "note": "Joins the Maginot hatch band at Montmedy (a short unlabelled gap of about 10 km on the map)."
+        }
+      ],
+      "notes": "northFront: from the Scheldt at Terneuzen south along the Scheldt (just west of Ghent, Audenarde), through Maulde and Douai to Arras, around the \"British counterattack\" bulge (partly hidden under its caption box), then west to the coast north of the Somme. southFront: from the Baie de Somme along the Somme to Peronne, then the Oise/Aisne past La Fere, Soissons, Reims, Rethel and the Ardennes canal to Montmedy. The pink area east edge (dashed) is the 16 May line, not read here."
+    },
+    {
+      "date": "1940-05-24",
+      "map": "ellis-map-14.jpg",
+      "lineOnMap": "thick dark line east of the Belgian/British area plus the dashed canal line on the south-west (grayscale scan, colours lost)",
+      "confidence": "low",
+      "front": null,
+      "northFront": [
+        {
+          "place": "Zeebrugge",
+          "where": "4 km south of",
+          "lon": 3.192,
+          "lat": 51.299,
+          "note": "North end: coast at the Dutch-Belgian border (Zeebrugge/Knokke area). Only 4 control points; calibration uncertainty about 3 km."
+        },
+        {
+          "place": "Brugge",
+          "where": "4 km east of",
+          "lon": 3.279,
+          "lat": 51.23,
+          "note": ""
+        },
+        {
+          "place": "Maldegem",
+          "where": "3 km southeast of",
+          "lon": 3.468,
+          "lat": 51.184,
+          "note": ""
+        },
+        {
+          "place": "Nevele",
+          "where": "5 km north of",
+          "lon": 3.549,
+          "lat": 51.078,
+          "note": ""
+        },
+        {
+          "place": "Deinze",
+          "where": "4 km southwest of",
+          "lon": 3.493,
+          "lat": 50.953,
+          "note": ""
+        },
+        {
+          "place": "Harelbeke",
+          "where": "at",
+          "lon": 3.292,
+          "lat": 50.859,
+          "note": "interpolated on a straight run"
+        },
+        {
+          "place": "Halluin",
+          "where": "3 km southwest of",
+          "lon": 3.092,
+          "lat": 50.765,
+          "note": ""
+        },
+        {
+          "place": "Dottignies",
+          "where": "5 km southeast of",
+          "lon": 3.261,
+          "lat": 50.696,
+          "note": ""
+        },
+        {
+          "place": "Roubaix",
+          "where": "4 km southeast of",
+          "lon": 3.206,
+          "lat": 50.661,
+          "note": ""
+        },
+        {
+          "place": "Annappes",
+          "where": "7 km east of",
+          "lon": 3.25,
+          "lat": 50.629,
+          "note": ""
+        },
+        {
+          "place": "Douai",
+          "where": "6 km northeast of",
+          "lon": 3.15,
+          "lat": 50.398,
+          "note": ""
+        },
+        {
+          "place": "Douai",
+          "where": "6 km northwest of",
+          "lon": 3.033,
+          "lat": 50.42,
+          "note": ""
+        },
+        {
+          "place": "La Bassee",
+          "where": "5 km east of",
+          "lon": 2.881,
+          "lat": 50.528,
+          "note": ""
+        },
+        {
+          "place": "La Bassee",
+          "where": "at",
+          "lon": 2.794,
+          "lat": 50.533,
+          "note": ""
+        },
+        {
+          "place": "Merville",
+          "where": "3 km south of",
+          "lon": 2.628,
+          "lat": 50.62,
+          "note": ""
+        },
+        {
+          "place": "Cassel",
+          "where": "4 km south of",
+          "lon": 2.481,
+          "lat": 50.765,
+          "note": ""
+        },
+        {
+          "place": "Bergues",
+          "where": "at",
+          "lon": 2.413,
+          "lat": 50.977,
+          "note": "West end: coast near Gravelines (point taken from the map coast; calibration puts it a few km inland)."
+        }
+      ],
+      "southFront": null,
+      "notes": "Allied positions are drawn over a German map in red/green/brown, but the scan is gray. I took the thick line from the coast near Zeebrugge down the Belgian front to Menin/Courtrai, along the British Escaut line to near Tournai, then joined (straight, about 15 km) to the dashed canal line La Bassee - Aire - Aa canal to Gravelines. The straight join and the canal section are guesses between symbols. The map has no town labels; calibration uses Calais, Amiens, Lille and Ghent (4 points, about 3 km). The south face of the German corridor is not drawn: southFront null."
+    },
+    {
+      "date": "1940-05-26",
+      "map": "ellis-map-5.jpg",
+      "lineOnMap": "dashed Belgian line (NE) and unit symbols (rest)",
+      "confidence": "low",
+      "front": null,
+      "northFront": [
+        {
+          "place": "Maldegem",
+          "where": "4 km northwest of",
+          "lon": 3.396,
+          "lat": 51.228,
+          "note": "North end at the top edge of the map along the Canal de la Derivation (map is cut off before the coast)."
+        },
+        {
+          "place": "Maldegem",
+          "where": "3 km east of",
+          "lon": 3.482,
+          "lat": 51.207,
+          "note": ""
+        },
+        {
+          "place": "Eeklo",
+          "where": "3 km southwest of",
+          "lon": 3.522,
+          "lat": 51.16,
+          "note": ""
+        },
+        {
+          "place": "Nevele",
+          "where": "at",
+          "lon": 3.545,
+          "lat": 51.039,
+          "note": ""
+        },
+        {
+          "place": "Tielt",
+          "where": "at",
+          "lon": 3.33,
+          "lat": 50.992,
+          "note": ""
+        },
+        {
+          "place": "Ingelmunster",
+          "where": "at",
+          "lon": 3.227,
+          "lat": 50.914,
+          "note": ""
+        },
+        {
+          "place": "Roeselare",
+          "where": "at",
+          "lon": 3.136,
+          "lat": 50.94,
+          "note": ""
+        },
+        {
+          "place": "Zonnebeke",
+          "where": "4 km south of",
+          "lon": 2.974,
+          "lat": 50.83,
+          "note": ""
+        },
+        {
+          "place": "Comines",
+          "where": "at",
+          "lon": 2.995,
+          "lat": 50.757,
+          "note": ""
+        },
+        {
+          "place": "Roubaix",
+          "where": "at",
+          "lon": 3.186,
+          "lat": 50.701,
+          "note": ""
+        },
+        {
+          "place": "Sainghin-en-Melantois",
+          "where": "at",
+          "lon": 3.175,
+          "lat": 50.583,
+          "note": ""
+        },
+        {
+          "place": "Orchies",
+          "where": "5 km northeast of",
+          "lon": 3.284,
+          "lat": 50.515,
+          "note": ""
+        },
+        {
+          "place": "Orchies",
+          "where": "3 km east of",
+          "lon": 3.289,
+          "lat": 50.475,
+          "note": ""
+        },
+        {
+          "place": "Orchies",
+          "where": "5 km southwest of",
+          "lon": 3.191,
+          "lat": 50.453,
+          "note": ""
+        },
+        {
+          "place": "Thumeries",
+          "where": "at",
+          "lon": 3.065,
+          "lat": 50.456,
+          "note": ""
+        },
+        {
+          "place": "Festubert",
+          "where": "3 km northwest of",
+          "lon": 2.702,
+          "lat": 50.555,
+          "note": ""
+        },
+        {
+          "place": "Merville",
+          "where": "at",
+          "lon": 2.655,
+          "lat": 50.647,
+          "note": ""
+        },
+        {
+          "place": "Morbecque",
+          "where": "at",
+          "lon": 2.517,
+          "lat": 50.709,
+          "note": ""
+        },
+        {
+          "place": "Arneke",
+          "where": "at",
+          "lon": 2.417,
+          "lat": 50.824,
+          "note": ""
+        },
+        {
+          "place": "Wormhoudt",
+          "where": "at",
+          "lon": 2.448,
+          "lat": 50.878,
+          "note": ""
+        },
+        {
+          "place": "Bergues",
+          "where": "at",
+          "lon": 2.419,
+          "lat": 50.969,
+          "note": ""
+        },
+        {
+          "place": "Mardyck",
+          "where": "at",
+          "lon": 2.255,
+          "lat": 51.016,
+          "note": "Coast between Gravelines and Dunkirk."
+        }
+      ],
+      "southFront": null,
+      "notes": "Connect-the-symbols reading, not a drawn line, except the dashed Belgian line from the Canal de la Derivation via Nevele, Thielt, Iseghem, Roulers to Zonnebeke (as drawn, including the zigzag at Iseghem/Roulers). From Zonnebeke I followed the inner edge of the German arcs (18, 31, 61 near Ypres/Comines; the arcs east of Roubaix and Annappes), the First Army sector Orchies - Thumeries - Carvin - La Bassee, then the thin Allied crescents at Hazebrouck, Cassel, Arneke, Wormhoudt, Soex, Bergues. Uncertainty about 5 to 10 km in the south and east. Lille is included inside the pocket."
+    },
+    {
+      "date": "1940-05-26",
+      "map": "usma13.jpg",
+      "lineOnMap": "navy dotted line, label \"26 May\" (appears twice)",
+      "confidence": "medium",
+      "front": null,
+      "northFront": [
+        {
+          "place": "Zeebrugge",
+          "where": "at",
+          "lon": 3.195,
+          "lat": 51.337,
+          "note": "NE end near the coast at the Dutch border (Zeebrugge/Knokke)."
+        },
+        {
+          "place": "Brugge",
+          "where": "6 km northeast of",
+          "lon": 3.31,
+          "lat": 51.247,
+          "note": ""
+        },
+        {
+          "place": "Eeklo",
+          "where": "5 km north of",
+          "lon": 3.524,
+          "lat": 51.224,
+          "note": ""
+        },
+        {
+          "place": "Nevele",
+          "where": "9 km northeast of",
+          "lon": 3.618,
+          "lat": 51.099,
+          "note": ""
+        },
+        {
+          "place": "Nevele",
+          "where": "at",
+          "lon": 3.578,
+          "lat": 51.021,
+          "note": ""
+        },
+        {
+          "place": "Waregem",
+          "where": "4 km northwest of",
+          "lon": 3.369,
+          "lat": 50.906,
+          "note": ""
+        },
+        {
+          "place": "Izegem",
+          "where": "3 km south of",
+          "lon": 3.211,
+          "lat": 50.893,
+          "note": ""
+        },
+        {
+          "place": "Halluin",
+          "where": "at",
+          "lon": 3.115,
+          "lat": 50.798,
+          "note": ""
+        },
+        {
+          "place": "Roubaix",
+          "where": "5 km east of",
+          "lon": 3.241,
+          "lat": 50.69,
+          "note": ""
+        },
+        {
+          "place": "Orchies",
+          "where": "8 km north of",
+          "lon": 3.279,
+          "lat": 50.542,
+          "note": ""
+        },
+        {
+          "place": "Conde-sur-l'Escaut",
+          "where": "10 km west of",
+          "lon": 3.459,
+          "lat": 50.476,
+          "note": ""
+        },
+        {
+          "place": "Antoing",
+          "where": "11 km south of",
+          "lon": 3.436,
+          "lat": 50.468,
+          "note": ""
+        },
+        {
+          "place": "Valenciennes",
+          "where": "9 km northwest of",
+          "lon": 3.46,
+          "lat": 50.425,
+          "note": ""
+        },
+        {
+          "place": "Denain",
+          "where": "7 km north of",
+          "lon": 3.411,
+          "lat": 50.395,
+          "note": ""
+        },
+        {
+          "place": "Douai",
+          "where": "4 km east of",
+          "lon": 3.13,
+          "lat": 50.36,
+          "note": ""
+        },
+        {
+          "place": "Douai",
+          "where": "4 km north of",
+          "lon": 3.1,
+          "lat": 50.408,
+          "note": ""
+        },
+        {
+          "place": "Carvin",
+          "where": "3 km west of",
+          "lon": 2.917,
+          "lat": 50.5,
+          "note": ""
+        },
+        {
+          "place": "La Bassee",
+          "where": "6 km east of",
+          "lon": 2.899,
+          "lat": 50.541,
+          "note": ""
+        },
+        {
+          "place": "Festubert",
+          "where": "3 km south of",
+          "lon": 2.721,
+          "lat": 50.518,
+          "note": ""
+        },
+        {
+          "place": "Robecq",
+          "where": "3 km southwest of",
+          "lon": 2.53,
+          "lat": 50.584,
+          "note": ""
+        },
+        {
+          "place": "Saint-Venant",
+          "where": "5 km west of",
+          "lon": 2.473,
+          "lat": 50.629,
+          "note": ""
+        },
+        {
+          "place": "Aire",
+          "where": "3 km southeast of",
+          "lon": 2.417,
+          "lat": 50.619,
+          "note": ""
+        },
+        {
+          "place": "Blaringhem",
+          "where": "at",
+          "lon": 2.404,
+          "lat": 50.696,
+          "note": ""
+        },
+        {
+          "place": "St Omer",
+          "where": "5 km east of",
+          "lon": 2.335,
+          "lat": 50.751,
+          "note": ""
+        },
+        {
+          "place": "St Omer",
+          "where": "at",
+          "lon": 2.267,
+          "lat": 50.761,
+          "note": ""
+        },
+        {
+          "place": "Gravelines",
+          "where": "at",
+          "lon": 2.12,
+          "lat": 50.995,
+          "note": "NW end at Gravelines (coast). The small dotted circle around Calais is separate and not included."
+        }
+      ],
+      "southFront": null,
+      "notes": "Extra reading from the 4 June map. The dotted line closes the pocket: from the Dutch border coast, down the Belgian east side to the Lys at Courtrai/Menin, along the Franco-Belgian border to Maulde, around Douai, then the La Bassee - Aire - Aa canal line to Gravelines. The dotted line is thin and the scan is low resolution, so single vertices are good to about 3 km. The small dotted circle around Calais is a separate Calais perimeter and is not included."
+    },
+    {
+      "date": "1940-05-27",
+      "map": "ellis-map-6.jpg",
+      "lineOnMap": "dashed Belgian line (NE) and unit symbols (rest)",
+      "confidence": "low",
+      "front": null,
+      "northFront": [
+        {
+          "place": "Brugge",
+          "where": "6 km northeast of",
+          "lon": 3.284,
+          "lat": 51.261,
+          "note": "North end at the top edge of the map along the Canal de la Derivation."
+        },
+        {
+          "place": "Maldegem",
+          "where": "4 km northwest of",
+          "lon": 3.409,
+          "lat": 51.233,
+          "note": ""
+        },
+        {
+          "place": "Aalter",
+          "where": "at",
+          "lon": 3.418,
+          "lat": 51.076,
+          "note": ""
+        },
+        {
+          "place": "Tielt",
+          "where": "4 km southwest of",
+          "lon": 3.28,
+          "lat": 50.974,
+          "note": ""
+        },
+        {
+          "place": "Roeselare",
+          "where": "at",
+          "lon": 3.13,
+          "lat": 50.945,
+          "note": ""
+        },
+        {
+          "place": "Ypres",
+          "where": "4 km south of",
+          "lon": 2.879,
+          "lat": 50.816,
+          "note": ""
+        },
+        {
+          "place": "Comines",
+          "where": "at",
+          "lon": 2.982,
+          "lat": 50.765,
+          "note": ""
+        },
+        {
+          "place": "Halluin",
+          "where": "4 km south of",
+          "lon": 3.13,
+          "lat": 50.748,
+          "note": ""
+        },
+        {
+          "place": "Roubaix",
+          "where": "at",
+          "lon": 3.184,
+          "lat": 50.707,
+          "note": ""
+        },
+        {
+          "place": "Sainghin-en-Melantois",
+          "where": "4 km southeast of",
+          "lon": 3.213,
+          "lat": 50.573,
+          "note": ""
+        },
+        {
+          "place": "Pont-a-Marcq",
+          "where": "5 km south of",
+          "lon": 3.138,
+          "lat": 50.482,
+          "note": ""
+        },
+        {
+          "place": "Neuve-Chapelle",
+          "where": "6 km east of",
+          "lon": 2.866,
+          "lat": 50.581,
+          "note": ""
+        },
+        {
+          "place": "Laventie",
+          "where": "3 km east of",
+          "lon": 2.81,
+          "lat": 50.635,
+          "note": ""
+        },
+        {
+          "place": "Merville",
+          "where": "4 km northwest of",
+          "lon": 2.597,
+          "lat": 50.665,
+          "note": ""
+        },
+        {
+          "place": "Arneke",
+          "where": "at",
+          "lon": 2.435,
+          "lat": 50.832,
+          "note": ""
+        },
+        {
+          "place": "Bergues",
+          "where": "at",
+          "lon": 2.418,
+          "lat": 50.972,
+          "note": ""
+        },
+        {
+          "place": "Mardyck",
+          "where": "at",
+          "lon": 2.256,
+          "lat": 51.028,
+          "note": ""
+        }
+      ],
+      "southFront": null,
+      "notes": "Same method as 26 May. The dashed Belgian line is shorter on this map (canal line to Thielt, then separate Roulers - Zonnebeke piece, joined by a straight 20 km segment through the gap where German arcs 255, 30, 19, 14 sit). Then Ypres - Comines canal, the Lys at Halluin, Roubaix (British 3 Div symbol), Seclin (French crescents), Laventie, Estaires, Merville, and the thin Allied crescents Hazebrouck - Cassel - Arneke - Wormhoudt - Soex - Bergues. German arcs at Orchies (217), Carvin (12, 32) and Neuve-Chapelle (7, 5) are left outside."
+    },
+    {
+      "date": "1940-05-28",
+      "map": "ellis-map-8.jpg",
+      "lineOnMap": "unit symbols only (no drawn line); Belgian army gone",
+      "confidence": "low",
+      "front": null,
+      "northFront": [
+        {
+          "place": "Nieuport",
+          "where": "4 km northeast of",
+          "lon": 2.786,
+          "lat": 51.143,
+          "note": "Nieuport (coast)."
+        },
+        {
+          "place": "Merkem",
+          "where": "at",
+          "lon": 2.848,
+          "lat": 50.946,
+          "note": "interpolated on a straight run"
+        },
+        {
+          "place": "Warneton",
+          "where": "3 km west of",
+          "lon": 2.91,
+          "lat": 50.75,
+          "note": ""
+        },
+        {
+          "place": "Armentieres",
+          "where": "3 km west of",
+          "lon": 2.846,
+          "lat": 50.697,
+          "note": ""
+        },
+        {
+          "place": "Vieux-Berquin",
+          "where": "at",
+          "lon": 2.65,
+          "lat": 50.718,
+          "note": ""
+        },
+        {
+          "place": "Poperinge",
+          "where": "8 km west of",
+          "lon": 2.613,
+          "lat": 50.846,
+          "note": ""
+        },
+        {
+          "place": "Wormhoudt",
+          "where": "3 km north of",
+          "lon": 2.483,
+          "lat": 50.908,
+          "note": ""
+        },
+        {
+          "place": "Warhem",
+          "where": "at",
+          "lon": 2.479,
+          "lat": 50.957,
+          "note": ""
+        },
+        {
+          "place": "Mardyck",
+          "where": "3 km northeast of",
+          "lon": 2.279,
+          "lat": 51.034,
+          "note": ""
+        }
+      ],
+      "southFront": null,
+      "notes": "Connect-the-symbols reading. East side follows the west edge of the German arcs 56/216/255/30/19/14/254 on the Yser and the Ypres canal (Nieuport - Dixmude - Noordschote - Ypres - Wytschaete - Ploegsteert - Armentieres). Lille (French First Army, ringed by German arcs 253, 217, 267, 11) is left out as cut off. South-west side is east of the thick German arcs (20 Mot, 6, 8, 29 Mot, SSV): Strazeele - Caestre - Godewaersvelde, then around the small Allied crescents at Bambecque, Wylder, West Cappel, Vyfweg and Bergues. The circle symbols at Cassel and Ledringhem are isolated posts and are not included."
+    },
+    {
+      "date": "1940-05-28",
+      "map": "usma13.jpg",
+      "lineOnMap": "thick blue dashed arc around Dunkirk, caption \"Defensive perimeter established 28 May\"",
+      "confidence": "low",
+      "front": null,
+      "northFront": [
+        {
+          "place": "Nieuport",
+          "where": "at",
+          "lon": 2.732,
+          "lat": 51.131,
+          "note": "Nieuport (coast)."
+        },
+        {
+          "place": "Veurne",
+          "where": "at",
+          "lon": 2.657,
+          "lat": 51.07,
+          "note": "interpolated on a straight run"
+        },
+        {
+          "place": "Les Moeres",
+          "where": "3 km south of",
+          "lon": 2.582,
+          "lat": 51.009,
+          "note": ""
+        },
+        {
+          "place": "Hoymille",
+          "where": "at",
+          "lon": 2.47,
+          "lat": 50.996,
+          "note": "interpolated on a straight run"
+        },
+        {
+          "place": "Spycker",
+          "where": "3 km northeast of",
+          "lon": 2.359,
+          "lat": 50.983,
+          "note": ""
+        },
+        {
+          "place": "Mardyck",
+          "where": "at",
+          "lon": 2.227,
+          "lat": 51.018,
+          "note": "West of Dunkirk (coast)."
+        }
+      ],
+      "southFront": null,
+      "notes": "Extra reading from the 4 June map. Only a short arc is drawn, from the coast at Nieuport inland past Furnes and Bergues to the coast west of Dunkirk. It is a perimeter, not the evening front of 28 May, and it is much smaller than the 28 May symbols on ellis-map-8."
+    },
+    {
+      "date": "1940-05-29",
+      "map": "ellis-map-9.jpg",
+      "lineOnMap": "unit symbols and a thick dashed canal line near Furnes",
+      "confidence": "low",
+      "front": null,
+      "northFront": [
+        {
+          "place": "Nieuport",
+          "where": "4 km northeast of",
+          "lon": 2.781,
+          "lat": 51.145,
+          "note": "Nieuport (coast)."
+        },
+        {
+          "place": "Veurne",
+          "where": "at",
+          "lon": 2.685,
+          "lat": 51.07,
+          "note": ""
+        },
+        {
+          "place": "Noordschote",
+          "where": "5 km south of",
+          "lon": 2.806,
+          "lat": 50.906,
+          "note": ""
+        },
+        {
+          "place": "Poperinge",
+          "where": "3 km northwest of",
+          "lon": 2.709,
+          "lat": 50.874,
+          "note": ""
+        },
+        {
+          "place": "Bergues",
+          "where": "3 km southeast of",
+          "lon": 2.468,
+          "lat": 50.953,
+          "note": "interpolated on a straight run"
+        },
+        {
+          "place": "Mardyck",
+          "where": "at",
+          "lon": 2.226,
+          "lat": 51.032,
+          "note": ""
+        }
+      ],
+      "southFront": null,
+      "notes": "Connect-the-symbols reading. Nieuport - Furnes (thick dashed line along the canal) - east of the Loo canal (Allied 5 and 3 Div symbols) - Lizerne - 50 Div near Poperinge - Oost Cappel - Rexpoede - Bergues - west of Dunkirk. German arcs 56, 216 (Furnes), 255, 30, 19, 14, 254 (Yser/Ypres) and 6, 18 (Poperinge) lie outside. Few vertices: points are read from the symbol positions, spacing is coarse. The title of the map is partly hidden by the gutter, I assumed 29 May as given."
+    },
+    {
+      "date": "1940-05-30",
+      "map": "ellis-map-10.jpg",
+      "lineOnMap": "unit labels (no drawn line)",
+      "confidence": "medium",
+      "front": null,
+      "northFront": [
+        {
+          "place": "Nieuport",
+          "where": "at",
+          "lon": 2.751,
+          "lat": 51.126,
+          "note": "Yser mouth at Nieuport (coast)."
+        },
+        {
+          "place": "Koksijde",
+          "where": "at",
+          "lon": 2.672,
+          "lat": 51.093,
+          "note": ""
+        },
+        {
+          "place": "Wulveringem",
+          "where": "at",
+          "lon": 2.633,
+          "lat": 51.025,
+          "note": ""
+        },
+        {
+          "place": "Hondschoote",
+          "where": "3 km north of",
+          "lon": 2.578,
+          "lat": 51.005,
+          "note": ""
+        },
+        {
+          "place": "Hondschoote",
+          "where": "at",
+          "lon": 2.576,
+          "lat": 50.979,
+          "note": ""
+        },
+        {
+          "place": "Hoymille",
+          "where": "at",
+          "lon": 2.466,
+          "lat": 50.971,
+          "note": "interpolated on a straight run"
+        },
+        {
+          "place": "Spycker",
+          "where": "at",
+          "lon": 2.356,
+          "lat": 50.962,
+          "note": ""
+        },
+        {
+          "place": "Spycker",
+          "where": "at",
+          "lon": 2.292,
+          "lat": 50.973,
+          "note": ""
+        },
+        {
+          "place": "Mardyck",
+          "where": "at",
+          "lon": 2.238,
+          "lat": 51.026,
+          "note": ""
+        }
+      ],
+      "southFront": null,
+      "notes": "Large-scale map (1 px about 40 m), unit labels are readable. Line passes just outside the outermost Allied units: Nieuport (2 RF, 1/6 Surreys) - along the Nieuport-Furnes canal (2 DCLI, 2 Bedfs Herts, 2 E Yorks, 1 Suffolk, 4 R Berks, Gren Gds) - Furnes - Bulscamp (9 DLI) - Houthem (4 Green Howards) - Hondschoote (14 Div) - Warhem/Hoymille - Bergues (1 Loyals, 270 RI) - Spycker (341 RI) - Les Bas Broucks (225 RI) - Mardick (208 RI). Place names are from the nearest gazetteer town. Roads and canals (thick lines) are not the front."
+    },
+    {
+      "date": "1940-06-01",
+      "map": "ellis-map-11.jpg",
+      "lineOnMap": "unit labels (no drawn line)",
+      "confidence": "medium",
+      "front": null,
+      "northFront": [
+        {
+          "place": "Zuydcoote",
+          "where": "at",
+          "lon": 2.506,
+          "lat": 51.07,
+          "note": "Coast at Bray-Dunes side (Zuydcoote)."
+        },
+        {
+          "place": "Ghyvelde",
+          "where": "at",
+          "lon": 2.554,
+          "lat": 51.059,
+          "note": ""
+        },
+        {
+          "place": "Hondschoote",
+          "where": "at",
+          "lon": 2.58,
+          "lat": 50.983,
+          "note": ""
+        },
+        {
+          "place": "Hoymille",
+          "where": "at",
+          "lon": 2.471,
+          "lat": 50.973,
+          "note": "interpolated on a straight run"
+        },
+        {
+          "place": "Spycker",
+          "where": "3 km east of",
+          "lon": 2.363,
+          "lat": 50.963,
+          "note": ""
+        },
+        {
+          "place": "Spycker",
+          "where": "3 km west of",
+          "lon": 2.289,
+          "lat": 50.977,
+          "note": ""
+        },
+        {
+          "place": "Mardyck",
+          "where": "at",
+          "lon": 2.247,
+          "lat": 51.022,
+          "note": ""
+        }
+      ],
+      "southFront": null,
+      "notes": "Same method as 30 May. East side has shrunk: the German 12 DI, 56 DIV (Adinkerke) and 216 DIV (Moeres) are east of the line; Allied 150/151 Bde at Bray-Dunes, 1 KSLI at Ghyvelde, 3 Bde / 88 A Fd Regt at Les Moeres, 14 Div at Hondschoote. West side is unchanged from 30 May (Warhem/Hoymille - Bergues - Spycker - Les Bas Broucks - Mardick)."
+    },
+    {
+      "date": "1940-06-04",
+      "map": "usma13.jpg",
+      "lineOnMap": "thick solid blue line along the Somme, Oise and Aisne, label \"4 June\"",
+      "confidence": "high",
+      "front": null,
+      "northFront": null,
+      "southFront": [
+        {
+          "place": "St Valery",
+          "where": "at",
+          "lon": 1.624,
+          "lat": 50.181,
+          "note": "Start at the coast, north side of the Baie de Somme."
+        },
+        {
+          "place": "St Valery",
+          "where": "7 km southeast of",
+          "lon": 1.672,
+          "lat": 50.134,
+          "note": ""
+        },
+        {
+          "place": "Abbeville",
+          "where": "6 km west of",
+          "lon": 1.746,
+          "lat": 50.116,
+          "note": ""
+        },
+        {
+          "place": "Abbeville",
+          "where": "6 km southwest of",
+          "lon": 1.76,
+          "lat": 50.076,
+          "note": ""
+        },
+        {
+          "place": "Abbeville",
+          "where": "4 km south of",
+          "lon": 1.841,
+          "lat": 50.07,
+          "note": ""
+        },
+        {
+          "place": "Abbeville",
+          "where": "13 km southeast of",
+          "lon": 1.934,
+          "lat": 50.012,
+          "note": ""
+        },
+        {
+          "place": "Amiens",
+          "where": "18 km northwest of",
+          "lon": 2.069,
+          "lat": 49.972,
+          "note": ""
+        },
+        {
+          "place": "Amiens",
+          "where": "15 km west of",
+          "lon": 2.102,
+          "lat": 49.941,
+          "note": ""
+        },
+        {
+          "place": "Amiens",
+          "where": "10 km northwest of",
+          "lon": 2.178,
+          "lat": 49.935,
+          "note": ""
+        },
+        {
+          "place": "Amiens",
+          "where": "5 km southwest of",
+          "lon": 2.268,
+          "lat": 49.862,
+          "note": ""
+        },
+        {
+          "place": "Amiens",
+          "where": "7 km southeast of",
+          "lon": 2.38,
+          "lat": 49.862,
+          "note": ""
+        },
+        {
+          "place": "Corbie",
+          "where": "4 km east of",
+          "lon": 2.56,
+          "lat": 49.898,
+          "note": ""
+        },
+        {
+          "place": "Corbie",
+          "where": "12 km east of",
+          "lon": 2.669,
+          "lat": 49.896,
+          "note": ""
+        },
+        {
+          "place": "Peronne",
+          "where": "5 km west of",
+          "lon": 2.869,
+          "lat": 49.94,
+          "note": ""
+        },
+        {
+          "place": "Peronne",
+          "where": "6 km south of",
+          "lon": 2.948,
+          "lat": 49.878,
+          "note": ""
+        },
+        {
+          "place": "Ham",
+          "where": "11 km northwest of",
+          "lon": 2.959,
+          "lat": 49.813,
+          "note": ""
+        },
+        {
+          "place": "Ham",
+          "where": "3 km west of",
+          "lon": 3.029,
+          "lat": 49.742,
+          "note": ""
+        },
+        {
+          "place": "Ham",
+          "where": "4 km south of",
+          "lon": 3.089,
+          "lat": 49.712,
+          "note": ""
+        },
+        {
+          "place": "La Fere",
+          "where": "5 km northwest of",
+          "lon": 3.316,
+          "lat": 49.699,
+          "note": ""
+        },
+        {
+          "place": "La Fere",
+          "where": "3 km southwest of",
+          "lon": 3.344,
+          "lat": 49.641,
+          "note": ""
+        },
+        {
+          "place": "Chauny",
+          "where": "4 km south of",
+          "lon": 3.226,
+          "lat": 49.579,
+          "note": ""
+        },
+        {
+          "place": "Chauny",
+          "where": "11 km south of",
+          "lon": 3.274,
+          "lat": 49.525,
+          "note": ""
+        },
+        {
+          "place": "Soissons",
+          "where": "10 km north of",
+          "lon": 3.363,
+          "lat": 49.474,
+          "note": ""
+        },
+        {
+          "place": "Soissons",
+          "where": "13 km northeast of",
+          "lon": 3.431,
+          "lat": 49.476,
+          "note": ""
+        },
+        {
+          "place": "Laon",
+          "where": "15 km south of",
+          "lon": 3.583,
+          "lat": 49.431,
+          "note": ""
+        },
+        {
+          "place": "Laon",
+          "where": "19 km south of",
+          "lon": 3.622,
+          "lat": 49.39,
+          "note": ""
+        },
+        {
+          "place": "Reims",
+          "where": "24 km northwest of",
+          "lon": 3.735,
+          "lat": 49.343,
+          "note": ""
+        },
+        {
+          "place": "Reims",
+          "where": "21 km northwest of",
+          "lon": 3.781,
+          "lat": 49.341,
+          "note": ""
+        },
+        {
+          "place": "Reims",
+          "where": "18 km northwest of",
+          "lon": 3.915,
+          "lat": 49.392,
+          "note": ""
+        },
+        {
+          "place": "Reims",
+          "where": "15 km north of",
+          "lon": 4.001,
+          "lat": 49.388,
+          "note": ""
+        },
+        {
+          "place": "Rethel",
+          "where": "18 km west of",
+          "lon": 4.134,
+          "lat": 49.452,
+          "note": ""
+        },
+        {
+          "place": "Rethel",
+          "where": "6 km west of",
+          "lon": 4.292,
+          "lat": 49.494,
+          "note": ""
+        },
+        {
+          "place": "Stonne",
+          "where": "21 km southwest of",
+          "lon": 4.657,
+          "lat": 49.47,
+          "note": ""
+        },
+        {
+          "place": "Stonne",
+          "where": "6 km southwest of",
+          "lon": 4.861,
+          "lat": 49.522,
+          "note": ""
+        },
+        {
+          "place": "Stonne",
+          "where": "12 km east of",
+          "lon": 5.096,
+          "lat": 49.528,
+          "note": "interpolated on a straight run"
+        },
+        {
+          "place": "Montmedy",
+          "where": "3 km northwest of",
+          "lon": 5.33,
+          "lat": 49.534,
+          "note": ""
+        },
+        {
+          "place": "Montmedy",
+          "where": "5 km southeast of",
+          "lon": 5.421,
+          "lat": 49.491,
+          "note": "Joins the Maginot hatch band at Montmedy."
+        }
+      ],
+      "notes": "The northern pocket is gone on this map (pink area covers it; caption: evacuation completed night of 4-5 June), so northFront is null. southFront: Baie de Somme - Amiens - Peronne - Ham - La Fere - Soissons - Reims (north side) - Aisne at Rethel - Ardennes canal - Montmedy, joined to the Maginot band. It is almost the same as the 21 May south line. The 21 May dashed line on this map is not read again."
+    }
+  ]
+}

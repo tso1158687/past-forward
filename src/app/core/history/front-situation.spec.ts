@@ -25,6 +25,17 @@ describe('situationOn', () => {
     expect(situationOn(situations, 1)).toBeUndefined();
     expect(situationOn(situations, 3)).toBeUndefined();
   });
+
+  it('when asked to hold, shows the latest earlier situation on a day without one', () => {
+    expect(situationOn(situations, 0, true)).toBe(situations[0]);
+    expect(situationOn(situations, 1, true)).toBe(situations[0]);
+    expect(situationOn(situations, 2, true)).toBe(situations[1]);
+    expect(situationOn(situations, 9, true)).toBe(situations[1]);
+  });
+
+  it('has nothing to hold before the first situation', () => {
+    expect(situationOn([situation(3)], 2, true)).toBeUndefined();
+  });
 });
 
 describe('reachedLine', () => {

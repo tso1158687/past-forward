@@ -2,7 +2,11 @@ import { FrontSituation } from '../../core/history/front-situation';
 import { LocalizedText } from '../../core/i18n/localized-text';
 import { toSituationView } from './situation-view';
 
-const LABELS = { front: 'front (estimate)', pocket: 'cut off (estimate)' };
+const LABELS = {
+  front: 'front (estimate)',
+  pocket: 'cut off (estimate)',
+  asOf: (name: string, date: string) => `${name}, evening of ${date}`,
+};
 const text = (localized: LocalizedText) => localized['zh-TW'];
 
 const SITUATION: FrontSituation = {
@@ -46,6 +50,7 @@ describe('toSituationView', () => {
     expect(toSituationView(SITUATION, reach, LABELS, text)).toEqual({
       front: SITUATION.germanFront,
       reach,
+      reachAreas: [],
       arrows: SITUATION.arrows,
       frontLabel: 'front (estimate)',
       pockets: [
@@ -56,5 +61,21 @@ describe('toSituationView', () => {
         },
       ],
     });
+  });
+
+  it('hands the map the areas a situation outlines directly', () => {
+    const area = [
+      { lon: 4, lat: 50 },
+      { lon: 6, lat: 50 },
+      { lon: 6, lat: 51 },
+    ];
+    const view = toSituationView({ ...SITUATION, reached: [area] }, [], LABELS, text);
+    expect(view?.reachAreas).toEqual([area]);
+  });
+
+  it('says which evening the estimate is of when it is held over from an earlier one', () => {
+    const view = toSituationView(SITUATION, [], LABELS, text, '16 May');
+    expect(view?.frontLabel).toBe('front (estimate), evening of 16 May');
+    expect(view?.pockets[0].label).toBe('cut off (estimate), evening of 16 May');
   });
 });

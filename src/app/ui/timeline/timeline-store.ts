@@ -1,4 +1,4 @@
-import { computed, Injectable, signal } from '@angular/core';
+import { computed, inject, Injectable, signal } from '@angular/core';
 import { HistoricalEvent, neighbouringEvent } from '../../core/history/historical-event';
 import { MilitaryUnit } from '../../core/history/scenario';
 import { deriveWorldState, UnitState } from '../../core/history/world-state';
@@ -12,7 +12,7 @@ import {
   seek,
   setSpeed,
 } from '../../core/timeline/timeline-state';
-import { MINSK_SCENARIO } from '../../data/scenarios/minsk-1941/scenario';
+import { CURRENT_CHAPTER } from '../chapters/current-chapter';
 
 /**
  * A long gap between frames (a background tab, a debugger pause) must not make the timeline leap
@@ -35,8 +35,8 @@ export type PlaybackDirection = 'forward' | 'backward';
  */
 @Injectable({ providedIn: 'root' })
 export class TimelineStore {
-  /** What is being played. */
-  readonly scenario = MINSK_SCENARIO;
+  /** What is being played: the scenario of the chapter on screen. */
+  readonly scenario = inject(CURRENT_CHAPTER).scenario;
 
   private readonly state = signal(createTimelineState(this.scenario.timeRange));
   readonly timeline = this.state.asReadonly();

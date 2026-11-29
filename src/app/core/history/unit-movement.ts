@@ -2,11 +2,17 @@ import { GeographicLocation } from '../geo/geo-types';
 import { MilitaryUnit, UnitPosition } from './scenario';
 
 /**
- * Whether the unit moved from `previous` to `position`. It did not if a day without a stated
- * position lies between them, or if `position` re-places the marker rather than moving it.
+ * Whether the unit moved from `previous` to `position`. It did not if `position` re-places the
+ * marker rather than moving it, or if a day without a stated position lies between them, unless
+ * the unit `interpolatesGaps`: such a unit is taken to have moved across the days in between.
  */
-export function movedFrom(previous: UnitPosition, position: UnitPosition): boolean {
-  return position.day === previous.day + 1 && !position.breaksMovement;
+export function movedFrom(
+  previous: UnitPosition,
+  position: UnitPosition,
+  interpolatesGaps = false,
+): boolean {
+  if (position.breaksMovement) return false;
+  return interpolatesGaps || position.day === previous.day + 1;
 }
 
 /**
@@ -17,8 +23,9 @@ export function movementRuns(unit: MilitaryUnit): UnitPosition[][] {
   const runs: UnitPosition[][] = [];
   let previous: UnitPosition | undefined;
   for (const position of unit.positions) {
-    if (previous && movedFrom(previous, position)) runs[runs.length - 1].push(position);
-    else runs.push([position]);
+    if (previous && movedFrom(previous, position, unit.interpolatesGaps)) {
+      runs[runs.length - 1].push(position);
+    } else runs.push([position]);
     previous = position;
   }
   return runs;

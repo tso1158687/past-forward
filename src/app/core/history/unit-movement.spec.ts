@@ -40,6 +40,34 @@ describe('movedFrom', () => {
   });
 });
 
+describe('a unit that interpolates gaps', () => {
+  const moving: MilitaryUnit = {
+    ...unitWith([at(0, 20), at(3, 23), at(4, 24), at(6, 19, true), at(9, 22)]),
+    interpolatesGaps: true,
+  };
+
+  it('counts as having moved across days without a stated position', () => {
+    expect(movedFrom(at(0, 20), at(3, 23), true)).toBe(true);
+    expect(movedFrom(at(0, 20), at(3, 23, true), true)).toBe(false);
+  });
+
+  it('breaks its movement only where the marker is re-placed', () => {
+    expect(movementRuns(moving).map((run) => run.map((p) => p.day))).toEqual([
+      [0, 3, 4],
+      [6, 9],
+    ]);
+  });
+
+  it('has a trail through its stated positions, joined across the gaps', () => {
+    expect(lons(unitTrail(moving, 2))).toEqual([[20]]);
+    expect(lons(unitTrail(moving, 5))).toEqual([[20, 23, 24]]);
+    expect(lons(unitTrail(moving, 9))).toEqual([
+      [20, 23, 24],
+      [19, 22],
+    ]);
+  });
+});
+
 describe('movementRuns', () => {
   it('splits the positions where the unit did not move from one to the next', () => {
     expect(movementRuns(UNIT).map((run) => run.map((p) => p.day))).toEqual([

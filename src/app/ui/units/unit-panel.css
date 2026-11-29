@@ -48,8 +48,21 @@ ul {
   color: #8fb4dc;
 }
 
-.faction[data-faction='soviet'] {
+.faction[data-faction='soviet'],
+.faction[data-faction='french'] {
   color: #ef8a7e;
+}
+
+.faction[data-faction='british'] {
+  color: #d6c577;
+}
+
+.faction[data-faction='belgian'] {
+  color: #e9bf5a;
+}
+
+.faction[data-faction='dutch'] {
+  color: #f3a467;
 }
 
 h2 {

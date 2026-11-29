@@ -79,6 +79,29 @@ dd {
   color: var(--text-muted);
 }
 
+.chapter-menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  margin-top: 6px;
+  font-size: 12.5px;
+}
+
+.chapter-menu-heading {
+  color: var(--text-muted);
+}
+
+.chapter-menu a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.chapter-menu a:hover {
+  color: var(--text);
+}
+
 .story-entry {
   display: flex;
   align-items: center;

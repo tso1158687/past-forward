@@ -1,11 +1,9 @@
-import type { Messages } from './messages';
+import type { ChapterMessages, Messages } from './messages';
 
-export const MESSAGES_ZH_TW: Messages = {
-  brandName: '歷史進行式',
-  chapterTitle: '巴巴羅薩行動',
-  chapterScope: '1941 年 6–7 月 · 中央集團軍群 · 明斯克方向',
-  prototypeBadge: '開發中',
-  dataNoticeTitle: '這張地圖目前的內容',
+const MINSK: ChapterMessages = {
+  title: '巴巴羅薩行動',
+  scope: '1941 年 6–7 月 · 中央集團軍群 · 明斯克方向',
+  menuLabel: '巴巴羅薩行動：明斯克（1941）',
   dataNotice: [
     '地形：AWS 上的 Terrain Tiles 真實高程資料（低解析度），高度經大幅誇張以便閱讀。歐洲地形資料以歐盟資助的 Copernicus 資料製作（EU-DEM）；SRTM 與 GMTED2010 由美國地質調查局（USGS）提供；ETOPO1 來自美國國家海洋暨大氣總署（NOAA）。',
     '河流：Natural Earth 公開資料。',
@@ -21,6 +19,66 @@ export const MESSAGES_ZH_TW: Messages = {
     '德軍箭頭：深藍色箭頭照圖集上每晚畫的藍色箭頭描下，多半是個別部隊當天的動向，不是整個戰役的路線。圖集沒有說明實線與虛線的差別，這裡照畫。箭尾畫著火車或車輛、表示部隊正運往前方的箭頭沒有畫。',
     '前緣後方的蘇軍（估計）：紅色斜線區是圖集畫在那條線以西的紅色封閉圈，也就是德軍判斷還留在前緣後方的蘇軍集團。6 月底在比亞維斯托克與沃爾科維斯克之間、7 月初在明斯克以西的，就是這場戰役的兩個包圍圈。圖集沒有畫圈的晚上（例如 7 月 1 日、2 日）就沒有紅色區塊，不代表那裡沒有蘇軍。游標移到標籤上可以看圖集替這些圈標的字，照德文原樣（Versprengte 是潰散的部隊，Reste 是殘部，Tle. 是一部，Pz. 是坦克，K.D. 是騎兵師，Br. 是旅）。',
   ],
+  layers: {
+    front: '德軍前緣、推進範圍與包圍圈',
+    arrows: '德軍箭頭',
+  },
+  situation: {
+    front: '德軍前緣（估計）',
+    pocket: '前緣後方的蘇軍（估計）',
+    asOf: (name, date) => `${name}，${date}晚`,
+  },
+  cityPanel: {
+    heldBy: '1941 年 6 月 22 日屬於',
+    officialNames: '當時的正式名稱',
+    atlasSpelling: '1942 年德軍圖集上的寫法',
+    note: '說明',
+  },
+};
+
+const FRANCE: ChapterMessages = {
+  title: '法國戰役',
+  scope: '1940 年 5–6 月 · 黃色方案 · 從阿登到敦克爾克',
+  menuLabel: '法國戰役：黃色方案（1940）',
+  dataNotice: [
+    '地形：AWS 上的 Terrain Tiles 真實高程資料（低解析度），高度經大幅誇張以便閱讀。歐洲地形資料以歐盟資助的 Copernicus 資料製作（EU-DEM）；SRTM 與 GMTED2010 由美國地質調查局（USGS）提供；ETOPO1 來自美國國家海洋暨大氣總署（NOAA）。荷蘭低於海平面的陸地照陸地畫；1940 年 5 月還是水面的東北圩田與弗萊福蘭畫成水面。',
+    '河流：Natural Earth 公開資料。埃納河、瓦茲河、桑布爾河、代爾河、利斯河、伊瑟河與艾伯特運河等較小的河與運河，取自 OpenStreetMap（© OpenStreetMap 貢獻者，ODbL 授權），是今日的河道。',
+    '城市：地圖上是今日常見的中文譯名與現代座標。點開城市可以看 1940 年 5 月 10 日它屬於哪個國家的哪個省、當時的正式名稱；德國以外各城的依據多半只有維基百科，查不到法令原文的照實寫明。',
+    '國界：深色虛線是 1940 年 5 月的國界，用的是今日國界的走向（Natural Earth）。查過條約與之後的變動：在這張圖的比例尺下，當時的國界與今日相同。奧伊彭與馬爾梅迪一帶當時屬比利時，德國在 5 月 18 日才宣布併入。',
+    '馬其諾防線：紅褐色的粗短線，把 Wikidata 上有座標的 15 個主要工事由西到東連起來，只是示意，不是每一段工事的位置。薩爾河對面工事較疏的一段沒有畫，沿法比邊界往北延伸的輕型工事也沒有畫。',
+    '鐵路：深色線加淺色短虛線是 1940 年 5 月已經通車的主要鐵路幹線，每條都查過通車年份。線形是今日的鐵路（© OpenStreetMap 貢獻者，ODbL 授權），和當年可能有些出入；這一帶鐵路很密，沒有畫的不代表當年不存在。',
+    '事件：每一項都對照過史料，附來源。綠色是主要內容已核對原文，黃色是只有後人的著作或百科記載、尚未核對原書；尚未確認的細節，以及和參考影片說法不同的地方，寫在各事件的說明裡。',
+    '事件地點標的是今日城鎮的中心，不是橋或戰場的確切位置。',
+    '部隊：這場戰役沒有找到可以取得的逐日德軍圖集，所以棋子只有在來源寫到的晚上才有確定的位置。德軍摩托化軍（棋面「甲」）的位置來自哈爾德日記、英國官方戰史引用的德軍戰爭日誌與它的幾張態勢圖，放在當晚最前面的師所在。德軍集團軍（棋面「步」）與法軍各集團軍，來源沒有逐日記司令部，放在態勢圖上印番號的地方，一律是約略位置。英國遠征軍放在總司令的指揮所；比利時軍與荷蘭軍放在主防線的中央。盟軍的棋面是國別：法、英、比、荷。點棋子可以看它代表什麼、依據哪個來源。',
+    '棋子外圈是實線表示來源指明的位置，虛線表示約略位置，或是兩個有記載的晚上之間的直線推算；推算的位置不是史實。棋子換日期時的滑行只是畫面轉場；棋子後面的線連的是它有記載的位置。一支部隊在第一筆記載之前與最後一筆記載之後不顯示棋子，只留下走過的線；這表示來源沒有再寫到它，不表示它離開了戰場。德軍各摩托化軍的記載到 5 月 29 日為止，所以最後幾天圖上的棋子很少。',
+    '德軍戰線與戰線後方（估計）：藍色虛線是當晚的戰線，淡藍色是戰線到德國邊界之間的範圍。讀自美國陸軍軍官學校戰史系的戰役圖與英國官方戰史的態勢圖，共 12 個晚上；兩位讀圖者各自獨立讀，平均相差多半在 1 到 3 公里，最多的一晚（5 月 28 日）約 6 公里。5 月 24 日以後英國官方戰史的圖多半沒有畫線，是把盟軍最外圍的部隊符號連起來。沒有圖的晚上沿用前一張，標籤上寫明是哪一晚的；5 月 14 日以前沒有可讀的線，所以前四天沒有色塊。5 月 24 日以後南面的索姆河戰線沒有圖，沿用 5 月 21 日的。',
+    '被切斷的盟軍（估計）：紅色斜線區是德軍到達海峽之後，北邊盟軍還守著的範圍，從同一批圖讀出。5 月 28 日起里爾另有一個小圈，是依圖上圍著里爾的德軍符號估的。游標移到標籤上可以看當晚圈裡是哪些部隊。',
+    '德軍箭頭：這一章的箭頭不是照圖描的。每支箭頭把一個摩托化軍前後兩個有記載的位置連起來，只表示它這幾天從哪裡到了哪裡，不是實際走的路線；任一端是約略位置時畫成虛線。',
+  ],
+  layers: {
+    front: '德軍戰線、戰線後方與被切斷的盟軍',
+    arrows: '德軍箭頭',
+  },
+  situation: {
+    front: '德軍戰線（估計）',
+    pocket: '被切斷的盟軍（估計）',
+    asOf: (name, date) => `${name.replace('（估計）', '')}（${date}晚的估計）`,
+  },
+  cityPanel: {
+    heldBy: '1940 年 5 月 10 日屬於',
+    officialNames: '當時的正式名稱',
+    atlasSpelling: '當時地圖上的寫法',
+    note: '說明',
+  },
+};
+
+export const MESSAGES_ZH_TW: Messages = {
+  brandName: '歷史進行式',
+  chapters: { 'minsk-1941': MINSK, 'france-1940': FRANCE },
+  chapterMenu: '章節',
+  documentTitle: (chapterTitle) => `歷史進行式：${chapterTitle}｜Past Forward`,
+  prototypeBadge: '開發中',
+  dataNoticeTitle: '這張地圖目前的內容',
   controlsHint: '拖曳：平移　右鍵拖曳：旋轉與傾斜　滾輪：縮放　點選城市：聚焦　點選部隊：看來源',
   controlsHintTouch: '單指拖曳：平移　雙指：縮放與旋轉　點選城市：聚焦　點選部隊：看來源',
   resetView: '回到全圖',
@@ -36,8 +94,6 @@ export const MESSAGES_ZH_TW: Messages = {
   ],
   layers: {
     title: '圖層',
-    front: '德軍前緣、推進範圍與包圍圈',
-    arrows: '德軍箭頭',
     trails: '部隊軌跡',
     trailsNote: '關掉時仍顯示選取部隊的軌跡',
   },
@@ -72,6 +128,7 @@ export const MESSAGES_ZH_TW: Messages = {
       scholarly: '學術著作',
       memoir: '當事人著作',
       statistical: '統計彙編',
+      secondary: '後人的記述',
       reference: '百科全書',
     },
   },
@@ -85,13 +142,17 @@ export const MESSAGES_ZH_TW: Messages = {
     leave: '離開導覽',
     finish: '結束導覽',
   },
-  situation: {
-    front: '德軍前緣（估計）',
-    pocket: '前緣後方的蘇軍（估計）',
-  },
   units: {
-    faction: { german: '德軍', soviet: '蘇軍' },
+    faction: {
+      german: '德軍',
+      soviet: '蘇軍',
+      french: '法軍',
+      british: '英軍',
+      belgian: '比利時軍',
+      dutch: '荷蘭軍',
+    },
     typeCharacter: { 'motorized-corps': '甲', army: '步' },
+    factionCharacter: { french: '法', british: '英', belgian: '比', dutch: '荷' },
     basis: {
       stated: '來源指明的位置',
       estimated: '約略位置（估計）',
@@ -110,11 +171,7 @@ export const MESSAGES_ZH_TW: Messages = {
   cityPanel: {
     coordinates: '座標',
     coordinatesNote: '現代地理位置',
-    heldBy1941: '1941 年 6 月 22 日屬於',
-    officialNames1941: '當時的正式名稱',
     noOfficialName: '查不到法令上的名稱',
-    atlasSpelling: '1942 年德軍圖集上的寫法',
-    note1941: '說明',
     close: '關閉',
   },
 };

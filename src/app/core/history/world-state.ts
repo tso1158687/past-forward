@@ -30,27 +30,28 @@ export interface UnitState {
 export interface WorldState {
   readonly day: number;
   readonly units: readonly UnitState[];
-  /** The front as estimated for the evening of the calendar day that contains `day`, if stated. */
+  /**
+   * The estimated front to show for the calendar day that contains `day`: that evening's, or an
+   * earlier evening's where the scenario holds situations (its own `day` says which).
+   */
   readonly situation?: FrontSituation;
   /** Events taking place on the calendar day that contains `day`, in chronological order. */
   readonly events: readonly HistoricalEvent[];
 }
-
-const DAY_LENGTH = 1;
 
 export function deriveWorldState(scenario: Scenario, day: number): WorldState {
   const calendarDay = displayedDay({ range: scenario.timeRange, currentDay: day });
   const units: UnitState[] = [];
   for (const unit of scenario.units) {
     const state = unit.interpolatesGaps
-      ? movingStateAt(unit, day)
+      ? eveningStateOn(unit, calendarDay)
       : statedStateOn(unit, calendarDay);
     if (state) units.push(state);
   }
   return {
     day,
     units,
-    situation: situationOn(scenario.situations, calendarDay),
+    situation: situationOn(scenario.situations, calendarDay, scenario.situationsHold),
     events: eventsOnDay(scenario.events, calendarDay),
   };
 }
@@ -67,37 +68,39 @@ function statedStateOn(unit: MilitaryUnit, calendarDay: number): UnitState | und
 }
 
 /**
- * For a unit that interpolates gaps: a stated position holds for its whole day, and between the
- * end of one stated day and the start of the next the unit moves in a straight line. Outside its
- * first and last stated days its whereabouts are unknown, so it is not in the world state. Such
- * a unit is always on the move, so all of it counts as one run.
+ * For a unit that interpolates gaps. Like every position, the result is that of an evening: on a
+ * day with a stated position the unit stands there; on a day between two stated ones it is placed
+ * on the straight line between them, as far along as the days that have passed, and marked as
+ * interpolated. Where the later position re-places the marker rather than moving it, the unit
+ * waits at the earlier one instead. Before its first and after its last stated day its
+ * whereabouts are unknown, so it is not in the world state.
  */
-function movingStateAt(unit: MilitaryUnit, day: number): UnitState | undefined {
+function eveningStateOn(unit: MilitaryUnit, calendarDay: number): UnitState | undefined {
   const { positions } = unit;
-  if (positions.length === 0) return undefined;
   const first = positions[0];
   const last = positions[positions.length - 1];
-  if (day < first.day || day > last.day + DAY_LENGTH) return undefined;
+  if (!first || calendarDay < first.day || calendarDay > last.day) return undefined;
 
-  const previous = lastPositionStartingBy(positions, day);
-  const departure = previous.day + DAY_LENGTH;
-  const next = positions[positions.indexOf(previous) + 1];
-  if (day <= departure || !next) {
+  const previous = lastPositionStartingBy(positions, calendarDay);
+  const run = movementRunOn(unit, previous.day) ?? 0;
+  if (previous.day === calendarDay) {
     return {
       unitId: unit.id,
       location: previous.location,
       basis: 'anchor',
       stated: previous,
-      run: 0,
+      run,
     };
   }
-
-  const progress = (day - departure) / (next.day - departure);
+  const next = positions[positions.indexOf(previous) + 1];
+  const progress = next.breaksMovement
+    ? 0
+    : (calendarDay - previous.day) / (next.day - previous.day);
   return {
     unitId: unit.id,
     location: interpolateLocation(previous.location, next.location, progress),
     basis: 'interpolated',
-    run: 0,
+    run,
   };
 }
 

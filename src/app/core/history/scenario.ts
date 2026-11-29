@@ -33,7 +33,8 @@ export interface UnitPosition {
   readonly sourceIds: readonly string[];
 }
 
-export type Faction = 'german' | 'soviet';
+/** Whose unit it is. Each chapter uses the sides that fought in it. */
+export type Faction = 'german' | 'soviet' | 'french' | 'british' | 'belgian' | 'dutch';
 
 /** What kind of formation a unit is; decides the symbol on its piece. */
 export type UnitType = 'motorized-corps' | 'army';
@@ -43,17 +44,21 @@ export interface MilitaryUnit {
   readonly name: LocalizedText;
   readonly faction: Faction;
   readonly type: UnitType;
-  /** The number in the unit's designation: 47 for XXXXVII Motorized Corps, 4 for 4th Army. */
-  readonly ordinal: number;
+  /**
+   * The number in the unit's designation: 47 for XXXXVII Motorized Corps, 4 for 4th Army. Absent
+   * for a formation known by a name rather than a number, such as the British Expeditionary Force.
+   */
+  readonly ordinal?: number;
   /**
    * What the marker's location stands for. A corps or an army covers far more ground than one
    * point, so every unit has to say which point of it is being shown.
    */
   readonly placement: LocalizedText;
   /**
-   * What happens between two stated positions that are more than a day apart: `true` moves the
-   * unit in a straight line and marks it as interpolated; `false` leaves it off the map, for
-   * units whose whereabouts on the days in between are simply not known.
+   * What happens on the evenings between two stated positions that are more than a day apart:
+   * `true` places the unit on the straight line between them and marks it as interpolated, for a
+   * chapter whose sources give only some evenings; `false` leaves it off the map, for units whose
+   * whereabouts on the days in between are simply not known.
    */
   readonly interpolatesGaps: boolean;
   /** Known positions in ascending order of `day`, at most one per day. */
@@ -62,12 +67,13 @@ export interface MilitaryUnit {
 
 /**
  * `in-force` is a border that held during the scenario; `former` is one that had been abolished
- * by then and is drawn only to help read the map.
+ * by then and is drawn only to help read the map; `defence-line` is not a border at all but a
+ * fortified line, drawn with the borders because it too is a line whose course is a map asset.
  */
-export type BorderKind = 'in-force' | 'former';
+export type BorderKind = 'in-force' | 'former' | 'defence-line';
 
 /**
- * A border drawn on the map. Its course is not stored here: it is a map asset with the same `id`,
+ * A border, or a fortified line, drawn on the map. Its course is not stored here: it is a map asset with the same `id`,
  * because it is thousands of points traced from a map rather than a fact stated by a source.
  */
 export interface HistoricalBorder {
@@ -107,6 +113,13 @@ export interface Scenario {
   readonly units: readonly MilitaryUnit[];
   /** At most one per calendar day, in order of `day`. */
   readonly situations: readonly FrontSituation[];
+  /**
+   * What a day without a situation of its own shows: `false` shows none, for a chapter whose
+   * source draws every evening, so that a missing evening is not papered over; `true` keeps
+   * showing the latest earlier one, for a chapter whose sources describe only some evenings. The
+   * map then says which evening the estimate is of.
+   */
+  readonly situationsHold: boolean;
   /** The guided story, in the order it is told. */
   readonly story: readonly StoryStop[];
   /** Borders that hold for the whole of `timeRange`. */

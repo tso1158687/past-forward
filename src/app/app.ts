@@ -14,7 +14,10 @@ import {
 import { GeographicLocation } from './core/geo/geo-types';
 import { reachedLine } from './core/history/front-situation';
 import { HistoricalEvent } from './core/history/historical-event';
-import { CITIES, City } from './data/map/cities';
+import { Title } from '@angular/platform-browser';
+import { City } from './data/map/city';
+import { CHAPTERS } from './data/chapters/chapters';
+import { chapterLink, CURRENT_CHAPTER } from './ui/chapters/current-chapter';
 import { EventPanel } from './ui/events/event-panel';
 import { LayerMenu } from './ui/layers/layer-menu';
 import { StoryPanel } from './ui/story/story-panel';
@@ -56,7 +59,12 @@ export class App {
   protected readonly timeline = inject(TimelineStore);
   protected readonly story = inject(StoryStore);
 
-  protected readonly cities = CITIES;
+  protected readonly chapter = inject(CURRENT_CHAPTER);
+  protected readonly cities = this.chapter.cities;
+  /** The other chapters of the book, each with the address that opens it. */
+  protected readonly otherChapters = CHAPTERS.filter(
+    (chapter) => chapter.id !== this.chapter.id,
+  ).map((chapter) => ({ id: chapter.id, link: chapterLink(chapter.id) }));
   /**
    * Below desktop width the data notice starts collapsed so that it does not cover the map; on a
    * wide screen it closes by itself once the reader starts the story or moves the timeline.
@@ -78,6 +86,7 @@ export class App {
         {
           text: (text) => this.i18n.text(text),
           typeCharacter: this.i18n.messages().units.typeCharacter,
+          factionCharacter: this.i18n.messages().units.factionCharacter,
         },
       ),
     // Within a day the pieces stay the same; only hand the map a new list when they change.
@@ -106,9 +115,22 @@ export class App {
   private readonly reach = computed(() =>
     reachedLine(this.timeline.scenario.situations, this.timeline.calendarDay()),
   );
+  /**
+   * The evening the situation on screen is of, written out, when the chapter holds an earlier
+   * evening's estimate over a day that has none of its own.
+   */
+  private readonly situationHeldFrom = computed(() => {
+    const situation = this.situation();
+    if (!situation || situation.day === this.timeline.calendarDay()) return undefined;
+    return this.i18n.formatMonthDay(this.timeline.dateOfDay(situation.day));
+  });
   private readonly fullSituationView = computed(() =>
-    toSituationView(this.situation(), this.reach(), this.i18n.messages().situation, (text) =>
-      this.i18n.text(text),
+    toSituationView(
+      this.situation(),
+      this.reach(),
+      this.i18n.chapterMessages().situation,
+      (text) => this.i18n.text(text),
+      this.situationHeldFrom(),
     ),
   );
   protected readonly situationView = computed(() =>
@@ -130,6 +152,7 @@ export class App {
   private readonly injector = inject(Injector);
 
   constructor() {
+    inject(Title).setTitle(this.i18n.messages().documentTitle(this.i18n.chapterMessages().title));
     // Only a notice that opened by itself closes by itself; one the reader opened stays open.
     if (this.noticeOpen()) this.closeNoticeOnceTheReaderStarts();
     // Each stop of the story turns the camera to where it happens, or back to the whole map.

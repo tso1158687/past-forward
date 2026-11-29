@@ -16,7 +16,15 @@ export type SourceKind =
   | 'scholarly'
   | 'memoir'
   | 'statistical'
-  /** An encyclopedia, including Wikipedia; cited only for plain dates such as a railway's opening. */
+  /**
+   * A later account that is not a scholarly work checked first-hand: a website or magazine article
+   * retelling the events. What rests on it alone is never marked `confirmed`.
+   */
+  | 'secondary'
+  /**
+   * An encyclopedia, including Wikipedia; cited for plain dates such as a railway's opening, and
+   * for details that are marked as not yet checked against the works it cites.
+   */
   | 'reference';
 
 export interface HistoricalSource {

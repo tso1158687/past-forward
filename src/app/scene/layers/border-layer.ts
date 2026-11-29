@@ -7,8 +7,11 @@ import { TerrainSurface } from '../terrain/terrain-surface';
 import { createLabel } from './label';
 
 export interface SceneBorder {
-  /** `former` borders had been abolished and are drawn fainter than those `in-force`. */
-  readonly kind: 'in-force' | 'former';
+  /**
+   * `former` borders had been abolished and are drawn fainter than those `in-force`; a
+   * `defence-line` is a fortified line and is drawn as a row of short, heavy dashes.
+   */
+  readonly kind: 'in-force' | 'former' | 'defence-line';
   readonly lines: readonly (readonly GeographicLocation[])[];
   /** Shown once, beside the border's longest line. */
   readonly label: string;
@@ -48,6 +51,15 @@ const STYLES: Readonly<Record<SceneBorder['kind'], BorderStyle>> = {
     casingWidthPixels: 4.5,
     casingOpacity: 0.3,
     labelFraction: 0.3,
+  },
+  'defence-line': {
+    color: '#6a1d12',
+    widthPixels: 4.5,
+    dashKm: 2.2,
+    gapKm: 2.2,
+    casingWidthPixels: 7.5,
+    casingOpacity: 0.4,
+    labelFraction: 0.55,
   },
 };
 const CASING_COLOR = '#fff6dc';

@@ -20,6 +20,8 @@ export const MINSK_SCENARIO: Scenario = {
   timeRange: { startDay: 0, endDay: 18 },
   units: MINSK_UNITS,
   situations: MINSK_SITUATIONS,
+  // The atlas draws every evening, so an evening without a situation shows none.
+  situationsHold: false,
   story: MINSK_STORY,
   borders: MINSK_BORDERS,
   railways: MINSK_RAILWAYS,

@@ -2,10 +2,12 @@ import { Component, input, output } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { App } from './app';
 import { HistoricalBorder } from './core/history/scenario';
-import { City } from './data/map/cities';
+import { City } from './data/map/city';
+import { FRANCE_CHAPTER } from './data/scenarios/france-1940/chapter';
 import type { PlaceMarker } from './scene/layers/place-layer';
 import type { SituationView } from './scene/layers/situation-layer';
 import type { UnitMarker, UnitTrail, UnitTransition } from './scene/layers/unit-layer';
+import { CURRENT_CHAPTER } from './ui/chapters/current-chapter';
 import { MapView } from './ui/map-view/map-view';
 import { TimelineStore } from './ui/timeline/timeline-store';
 
@@ -318,5 +320,93 @@ describe('App', () => {
     store.seek(4.5);
     await fixture.whenStable();
     expect(map.places()).toEqual([]);
+  });
+  it('offers the other chapter, with an address that opens it', async () => {
+    const { element } = await render();
+    const link = element.querySelector<HTMLAnchorElement>('.chapter-menu a')!;
+    expect(link.textContent).toContain('法國戰役');
+    expect(link.getAttribute('href')).toBe('?chapter=france-1940');
+  });
+});
+
+describe('App on the France chapter', () => {
+  async function render() {
+    TestBed.overrideProvider(CURRENT_CHAPTER, { useValue: FRANCE_CHAPTER });
+    TestBed.overrideComponent(App, {
+      remove: { imports: [MapView] },
+      add: { imports: [MapViewStub] },
+    });
+    const fixture = TestBed.createComponent(App);
+    await fixture.whenStable();
+    const element = fixture.nativeElement as HTMLElement;
+    const map = fixture.debugElement.children
+      .map((child) => child.componentInstance as unknown)
+      .find((instance): instance is MapViewStub => instance instanceof MapViewStub)!;
+    return { fixture, element, map, store: TestBed.inject(TimelineStore) };
+  }
+
+  it('shows the chapter, its own notice and a way back to the first chapter', async () => {
+    const { element } = await render();
+    expect(element.querySelector('h1')?.textContent).toContain('法國戰役');
+    const notice = element.querySelector('.data-notice')?.textContent;
+    expect(notice).toContain('沒有找到可以取得的逐日德軍圖集');
+    expect(notice).not.toContain('1942 年德軍參謀本部圖集');
+    const link = element.querySelector<HTMLAnchorElement>('.chapter-menu a')!;
+    expect(link.textContent).toContain('明斯克');
+    expect(link.getAttribute('href')).toBe('?chapter=minsk-1941');
+  });
+
+  it('plays the 26 days from 10 May 1940 with the cities and borders of this chapter', async () => {
+    const { element, map, store } = await render();
+    expect(store.scenario).toBe(FRANCE_CHAPTER.scenario);
+    expect(element.querySelector('app-timeline-bar')?.textContent).toContain('1940年5月10日');
+    expect(map.cities().map((city) => city.id)).toContain('dunkirk');
+    expect(map.borders().map((border) => border.id)).toEqual([
+      'german-western-1940',
+      'western-neighbours-1940',
+      'maginot-line',
+    ]);
+  });
+
+  it('puts the country on the Allied pieces and the type of formation on the German ones', async () => {
+    const { map } = await render();
+    const symbolOf = (id: string) => map.units().find((unit) => unit.id === id)?.symbol;
+    expect(symbolOf('bef')).toEqual({ kind: 'character', character: '英' });
+    expect(symbolOf('french-9th-army')).toEqual({ kind: 'character', character: '法' });
+    expect(symbolOf('belgian-army')).toEqual({ kind: 'character', character: '比' });
+    expect(symbolOf('dutch-army')).toEqual({ kind: 'character', character: '荷' });
+    expect(symbolOf('xix-motorized-corps')).toEqual({ kind: 'character', character: '甲' });
+    expect(map.units().find((unit) => unit.id === 'bef')?.number).toBe('');
+  });
+
+  it('marks a unit between two stated evenings as interpolated', async () => {
+    const { fixture, map, store } = await render();
+    // The XIX corps is stated on 14 and 18 May; the 16th lies between.
+    store.seek(6.5);
+    await fixture.whenStable();
+    expect(map.units().find((unit) => unit.id === 'xix-motorized-corps')?.basis).toBe(
+      'interpolated',
+    );
+  });
+
+  it('says which evening the estimate is of when it is held over a day without a map', async () => {
+    const { fixture, map, store } = await render();
+    store.seek(4.5);
+    await fixture.whenStable();
+    expect(map.situation()?.frontLabel).toBe('德軍戰線（估計）');
+    store.seek(5.5);
+    await fixture.whenStable();
+    expect(map.situation()?.frontLabel).toBe('德軍戰線（5月14日晚的估計）');
+    store.seek(11.5);
+    await fixture.whenStable();
+    expect(map.situation()?.pockets[0].label).toBe('被切斷的盟軍（估計）');
+  });
+
+  it('shows nothing shaded on the first four days, for which no situation map could be read', async () => {
+    const { fixture, map, store } = await render();
+    expect(map.situation()).toBeUndefined();
+    store.seek(3.5);
+    await fixture.whenStable();
+    expect(map.situation()).toBeUndefined();
   });
 });

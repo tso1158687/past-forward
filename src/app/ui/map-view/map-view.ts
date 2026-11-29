@@ -14,13 +14,14 @@ import {
 } from '@angular/core';
 import { GeographicLocation } from '../../core/geo/geo-types';
 import { HistoricalBorder, HistoricalRailway } from '../../core/history/scenario';
-import { City } from '../../data/map/cities';
+import { mapAssetsPath } from '../../data/chapters/chapter';
+import { City } from '../../data/map/city';
 import { loadMapAssets, MapAssets } from '../../data/map/map-assets';
-import { RIVER_NAMES } from '../../data/map/river-names';
 import type { PlaceMarker } from '../../scene/layers/place-layer';
 import type { SituationView } from '../../scene/layers/situation-layer';
 import type { UnitMarker, UnitTrail, UnitTransition } from '../../scene/layers/unit-layer';
 import type { MapScene, MapSceneContent } from '../../scene/map-scene';
+import { CURRENT_CHAPTER } from '../chapters/current-chapter';
 import { LocaleService } from '../i18n/locale-service';
 
 type MapStatus = 'loading' | 'ready' | 'failed';
@@ -55,6 +56,7 @@ export class MapView {
   readonly unitSelected = output<string>();
 
   protected readonly i18n = inject(LocaleService);
+  private readonly chapter = inject(CURRENT_CHAPTER);
   protected readonly status = signal<MapStatus>('loading');
 
   private readonly host = viewChild.required<ElementRef<HTMLElement>>('host');
@@ -114,7 +116,7 @@ export class MapView {
     try {
       // three.js is loaded on demand so it stays out of the initial bundle.
       const [assets, { MapScene }] = await Promise.all([
-        loadMapAssets(),
+        loadMapAssets(mapAssetsPath(this.chapter.id)),
         import('../../scene/map-scene'),
       ]);
       if (this.destroyed) return;
@@ -137,7 +139,7 @@ export class MapView {
     return {
       elevation: assets.elevation,
       rivers: assets.rivers.map((river) => {
-        const name = RIVER_NAMES[river.name];
+        const name = this.chapter.riverNames[river.name];
         return { ...river, label: name ? this.i18n.text(name) : undefined };
       }),
       borders: this.borders().map((border) => {

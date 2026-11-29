@@ -1,10 +1,10 @@
-import { LocalizedText } from '../../core/i18n/localized-text';
+import { LocalizedText } from '../../../core/i18n/localized-text';
 
 /**
  * Display names for the rivers that get a label, keyed by their Natural Earth name in
- * public/map/rivers.json. Rivers not listed here are drawn without a label.
+ * public/map/minsk-1941/rivers.json. Rivers not listed here are drawn without a label.
  */
-export const RIVER_NAMES: Readonly<Record<string, LocalizedText>> = {
+export const MINSK_RIVER_NAMES: Readonly<Record<string, LocalizedText>> = {
   Dnieper: { 'zh-TW': '聶伯河', en: 'Dnieper' },
   Vistula: { 'zh-TW': '維斯瓦河', en: 'Vistula' },
   'Zapadnaya Dvina': { 'zh-TW': '西德維納河', en: 'Western Dvina' },

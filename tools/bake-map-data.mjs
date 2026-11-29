@@ -1,12 +1,15 @@
-// Bakes the static map assets used by the 3D scene from open data:
-//   - public/map/terrain.bin / terrain.json : elevation grid (AWS Terrain Tiles, "terrarium" encoding),
-//     whole metres, stored as gzipped planar residuals (see `TERRAIN_ENCODING`)
-//   - public/map/rivers.json                : river centre lines (Natural Earth 1:10m, public domain)
-//   - public/map/borders.json               : historical borders (OpenHistoricalMap, CC0)
-//   - public/map/railways.json              : railways open in 1941, today's track (OpenStreetMap, ODbL)
+// Bakes one chapter's static map assets from open data into public/map/<chapter>/:
+//   - terrain.bin / terrain.json : elevation grid (AWS Terrain Tiles, "terrarium" encoding), whole
+//     metres, stored as gzipped planar residuals (see `TERRAIN_ENCODING`)
+//   - rivers.json                : river centre lines (Natural Earth 1:10m, public domain), plus
+//     any waterways the chapter adds from OpenStreetMap (ODbL)
+//   - borders.json               : the chapter's borders (OpenHistoricalMap, CC0, or Natural
+//     Earth, public domain)
+//   - railways.json              : railways open at the time, today's track (OpenStreetMap, ODbL)
 //
-// Run with `pnpm bake:map`, or `pnpm bake:map railways` (or terrain, rivers, borders) for one
-// asset. Downloads are cached in tools/.cache so re-runs are offline.
+// Run with `pnpm bake:map <chapter>`, or `pnpm bake:map <chapter> railways` (or terrain, rivers,
+// borders) for one asset. What each chapter bakes is in tools/map-chapters.mjs. Downloads are
+// cached in tools/.cache so re-runs are offline.
 
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { spawnSync } from 'node:child_process';
@@ -15,13 +18,23 @@ import { dirname, join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { PNG } from 'pngjs';
+import { MAP_CHAPTERS } from './map-chapters.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CACHE_DIR = join(ROOT, 'tools', '.cache');
-const OUTPUT_DIR = join(ROOT, 'public', 'map');
 
-/** MVP region: eastern Poland to the upper Dnieper. Degrees, WGS84. */
-const BOUNDS = { west: 19.5, east: 31.5, south: 50.5, north: 56.0 };
+const [CHAPTER_ID, ONLY] = process.argv.slice(2);
+const CHAPTER = MAP_CHAPTERS[CHAPTER_ID];
+if (!CHAPTER) {
+  console.error(
+    `Usage: pnpm bake:map <chapter> [terrain|rivers|borders|railways]\n` +
+      `Chapters: ${Object.keys(MAP_CHAPTERS).join(', ')}`,
+  );
+  process.exit(1);
+}
+const OUTPUT_DIR = join(ROOT, 'public', 'map', CHAPTER_ID);
+/** The chapter's region. Degrees, WGS84. */
+const BOUNDS = CHAPTER.bounds;
 const GRID_WIDTH = 2048;
 const TILE_ZOOM = 8;
 const TILE_SIZE = 256;
@@ -40,23 +53,6 @@ const NATURAL_EARTH_URL = (name) =>
 const RIVER_DATASETS = ['ne_10m_rivers_lake_centerlines', 'ne_10m_rivers_europe'];
 
 const OHM_OVERPASS_URL = 'https://overpass-api.openhistoricalmap.org/api/interpreter';
-/**
- * A border is the set of boundary ways that two OpenHistoricalMap relations have in common. Each
- * relation is one state's outline during the period in its name. Which lines these are, and how
- * they were checked, is recorded in docs/research/minsk-borders.md.
- */
-const BORDERS = [
-  {
-    id: 'german-soviet-1941',
-    // Soviet Union 1940-08-06..1941-07-17 and Deutsches Reich 1941-04-14..1941-08-01
-    relations: [2848812, 2704717],
-  },
-  {
-    id: 'polish-soviet-1939',
-    // Polska 1938-11-01..1939-10-06 and Soviet Union 1926..1939-10-06
-    relations: [2741574, 2851157],
-  },
-];
 /** Points closer than this to the simplified line are dropped; the relief grid is about 0.4 km. */
 const BORDER_TOLERANCE_KM = 0.15;
 
@@ -205,6 +201,9 @@ async function bakeTerrain() {
     }
   }
   const spikes = removeSpikes(elevations, width, height);
+  const landMask = CHAPTER.landMask
+    ? await applyLandMask(elevations, width, height, CHAPTER.landMask)
+    : undefined;
 
   const samples = new Int16Array(width * height);
   let min = Infinity;
@@ -231,8 +230,105 @@ async function bakeTerrain() {
   await writeFile(join(OUTPUT_DIR, 'terrain.bin'), encoded);
   await writeFile(join(OUTPUT_DIR, 'terrain.json'), JSON.stringify(meta, null, 2) + '\n');
   console.log(
-    `terrain: ${width}x${height}, ${meta.minElevationMeters}..${meta.maxElevationMeters} m, ${spikes} spikes removed`,
+    `terrain: ${width}x${height}, ${meta.minElevationMeters}..${meta.maxElevationMeters} m, ${spikes} spikes removed` +
+      (landMask ? `, land mask raised ${landMask.raised} and sank ${landMask.sunk} samples` : ''),
   );
+}
+
+// ---------- Land mask ----------
+
+/** Lowest height given to land that lies below sea level, and to water above it. */
+const MASKED_LAND_METERS = 1;
+const MASKED_WATER_METERS = -1;
+
+/** Outer rings and holes of every polygon of a GeoJSON geometry, as flat list of rings. */
+function polygonRings(geometry) {
+  if (!geometry) return [];
+  const polygons = geometry.type === 'MultiPolygon' ? geometry.coordinates : [geometry.coordinates];
+  return polygons.flat();
+}
+
+/**
+ * Marks the grid samples inside a set of rings (even-odd rule, so holes and islands in lakes come
+ * out right). Works one grid row at a time on the edges that cross that row.
+ */
+function rasterizeRings(rings, width, height) {
+  const inside = new Uint8Array(width * height);
+  const lonSpan = BOUNDS.east - BOUNDS.west;
+  const latSpan = BOUNDS.north - BOUNDS.south;
+  const edges = [];
+  for (const ring of rings) {
+    for (let i = 1; i < ring.length; i++) {
+      const [ax, ay] = ring[i - 1];
+      const [bx, by] = ring[i];
+      if (ay === by) continue;
+      if (Math.max(ay, by) < BOUNDS.south || Math.min(ay, by) > BOUNDS.north) continue;
+      edges.push(ay < by ? [ax, ay, bx, by] : [bx, by, ax, ay]);
+    }
+  }
+  for (let row = 0; row < height; row++) {
+    const lat = BOUNDS.north - (row / (height - 1)) * latSpan;
+    const crossings = [];
+    for (const [ax, ay, bx, by] of edges) {
+      if (lat < ay || lat >= by) continue;
+      crossings.push(ax + ((lat - ay) / (by - ay)) * (bx - ax));
+    }
+    crossings.sort((a, b) => a - b);
+    for (let i = 0; i + 1 < crossings.length; i += 2) {
+      const first = Math.max(0, Math.ceil(((crossings[i] - BOUNDS.west) / lonSpan) * (width - 1)));
+      const last = Math.min(
+        width - 1,
+        Math.floor(((crossings[i + 1] - BOUNDS.west) / lonSpan) * (width - 1)),
+      );
+      for (let col = first; col <= last; col++) inside[row * width + col] = 1;
+    }
+  }
+  return inside;
+}
+
+/**
+ * Makes "at or below zero" mean water and "above zero" mean land, for a region where land lies
+ * below sea level. A sample counts as land where Natural Earth has land, unless it is in one of
+ * the chapter's open lakes or in an area that was still water at the time.
+ */
+async function applyLandMask(elevations, width, height, { lakes, waterIn1940 }) {
+  const land = JSON.parse(
+    await fetchCached(NATURAL_EARTH_URL('ne_10m_land'), 'ne_10m_land.geojson'),
+  );
+  const lakeData = JSON.parse(
+    await fetchCached(NATURAL_EARTH_URL('ne_10m_lakes'), 'ne_10m_lakes.geojson'),
+  );
+  const isLand = rasterizeRings(
+    land.features.flatMap((feature) => polygonRings(feature.geometry)),
+    width,
+    height,
+  );
+  const isLake = rasterizeRings(
+    lakeData.features
+      .filter((feature) => lakes.includes(feature.properties.name))
+      .flatMap((feature) => polygonRings(feature.geometry)),
+    width,
+    height,
+  );
+  const wasWater = rasterizeRings(
+    waterIn1940.map((ring) => [...ring, ring[0]]),
+    width,
+    height,
+  );
+  let raised = 0;
+  let sunk = 0;
+  for (let i = 0; i < elevations.length; i++) {
+    const dry = isLand[i] === 1 && isLake[i] === 0 && wasWater[i] === 0;
+    if (dry && elevations[i] < MASKED_LAND_METERS) {
+      elevations[i] = MASKED_LAND_METERS;
+      raised++;
+    } else if (!dry && isLand[i] === 1 && elevations[i] > MASKED_WATER_METERS) {
+      // A lake or a later polder that the elevation data shows as dry ground.
+      elevations[i] = MASKED_WATER_METERS;
+      sunk++;
+    }
+  }
+  return { raised, sunk };
 }
 
 // ---------- Rivers ----------
@@ -261,6 +357,17 @@ function featureLines(geometry) {
   return geometry.type === 'MultiLineString' ? geometry.coordinates : [geometry.coordinates];
 }
 
+/** Added waterways rank below every Natural Earth river, so they are drawn as minor ones. */
+const WATERWAY_SCALE_RANK = 12;
+const WATERWAY_TOLERANCE_KM = 0.2;
+
+/** The member ways of an OpenStreetMap waterway relation, joined into lines. */
+async function loadWaterway(relationId) {
+  const query = `[out:json][timeout:180];relation(${relationId});way(r);out geom;`;
+  const { elements } = await queryOsm(query, `osm/waterway-${relationId}.json`);
+  return chainWays(elements);
+}
+
 async function bakeRivers() {
   const riversByName = new Map();
   for (const dataset of RIVER_DATASETS) {
@@ -276,8 +383,22 @@ async function bakeRivers() {
       riversByName.set(key, river);
     }
   }
+  for (const { name, relation } of CHAPTER.waterways ?? []) {
+    const lines = (await loadWaterway(relation))
+      .flatMap(clipLineToBounds)
+      .map((line) => simplifyLine(line, WATERWAY_TOLERANCE_KM));
+    if (lines.length === 0) throw new Error(`Waterway ${name} has no line inside the region`);
+    const river = riversByName.get(name) ?? { name, scaleRank: WATERWAY_SCALE_RANK, lines: [] };
+    river.lines.push(...lines);
+    riversByName.set(name, river);
+  }
   const rivers = [...riversByName.values()].sort((a, b) => a.scaleRank - b.scaleRank);
-  const output = { source: 'Natural Earth 1:10m rivers (public domain)', rivers };
+  const output = {
+    source:
+      'Natural Earth 1:10m rivers (public domain)' +
+      (CHAPTER.waterways ? '; added waterways © OpenStreetMap contributors (ODbL)' : ''),
+    rivers,
+  };
   await writeFile(join(OUTPUT_DIR, 'rivers.json'), JSON.stringify(output) + '\n');
   console.log(
     `rivers: ${rivers.length} (${rivers.map((r) => `${r.name}:${r.scaleRank}`).join(', ')})`,
@@ -378,9 +499,40 @@ function simplifyLine(line, toleranceKm) {
   return line.filter((_, i) => keep[i]);
 }
 
+/** Borders taken from Natural Earth: every boundary line between the listed pairs of countries. */
+async function bakeNaturalEarthBorders(lines) {
+  const dataset = 'ne_10m_admin_0_boundary_lines_land';
+  const geojson = JSON.parse(await fetchCached(NATURAL_EARTH_URL(dataset), `${dataset}.geojson`));
+  const borders = lines.map(({ id, pairs }) => {
+    const separates = ({ ADM0_A3_L: left, ADM0_A3_R: right }) =>
+      pairs.some(([a, b]) => (a === left && b === right) || (a === right && b === left));
+    const parts = geojson.features
+      .filter((feature) => separates(feature.properties))
+      .flatMap((feature) => featureLines(feature.geometry))
+      .flatMap(clipLineToBounds)
+      .sort((a, b) => b.length - a.length);
+    if (parts.length === 0) throw new Error(`Border ${id} has no line inside the region`);
+    return { id, pairs, lines: parts };
+  });
+  // Lines whose course the chapter states outright, such as a fortified line traced through the
+  // positions of its forts.
+  for (const { id, lines: courses, source } of CHAPTER.borders.drawn ?? []) {
+    borders.push({ id, source, lines: courses.flatMap(clipLineToBounds) });
+  }
+  const output = { source: 'Natural Earth 1:10m boundary lines (public domain)', borders };
+  await writeFile(join(OUTPUT_DIR, 'borders.json'), JSON.stringify(output) + '\n');
+  console.log(
+    `borders: ${borders.map((b) => `${b.id}: ${b.lines.length} lines, ${b.lines.flat().length} points`).join('; ')}`,
+  );
+}
+
 async function bakeBorders() {
+  if (CHAPTER.borders.source === 'natural-earth') {
+    await bakeNaturalEarthBorders(CHAPTER.borders.lines);
+    return;
+  }
   const borders = [];
-  for (const { id, relations } of BORDERS) {
+  for (const { id, relations } of CHAPTER.borders.lines) {
     const loaded = [];
     // One request at a time: this is a small volunteer-run server.
     for (const relationId of relations) loaded.push(await loadBoundaryWays(relationId));
@@ -413,76 +565,7 @@ const OSM_OVERPASS_URLS = [
   'https://overpass-api.de/api/interpreter',
   'https://maps.mail.ru/osm/tools/overpass/api/interpreter',
 ];
-/**
- * Main railways open in June 1941, each as the OpenStreetMap station nodes it runs through in
- * order. Which lines these are and when each opened is recorded in docs/research/minsk-railways.md;
- * the line between two stations is today's shortest track, so the course is today's alignment.
- */
-const RAILWAYS = [
-  {
-    id: 'st-petersburg-warsaw',
-    // Warszawa Wschodnia, Małkinia, Białystok, Гродна, Lentvaris, Vilnius, Daugavpils
-    stations: [33210583, 3275141671, 3298971170, 11005642028, 31451531, 6624987344, 7800844381],
-    // Between Grodno and Lentvaris the old line crosses today's Belarus–Lithuania border on
-    // track that is now disused or lifted; OpenStreetMap still maps its bed.
-    formerTrackAfter: [11005642028],
-  },
-  {
-    id: 'lentvaris-kybartai',
-    // Lentvaris, Kaunas, Kybartai
-    stations: [31451531, 6629286841, 3161707936],
-  },
-  {
-    id: 'warsaw-brest-smolensk',
-    // Warszawa Wschodnia, Siedlce, Terespol, Брэст-Цэнтральны, Баранавічы Цэнтральныя,
-    // Мінск-Пасажырскі, Барысаў, Орша-Цэнтральная, Смоленск-Центральный
-    stations: [
-      33210583, 359467337, 3456263616, 1034170744, 5844409159, 27184541, 11030311018, 11438875116,
-      2011389433,
-    ],
-  },
-  {
-    id: 'libau-romny',
-    // Naujoji Vilnia, Маладзечна, Мінск-Пасажырскі, Асіповічы 1, Бабруйск, Гомель Пасажырскі
-    stations: [4568215628, 9825809815, 27184541, 306066747, 11027468523, 452534425],
-  },
-  {
-    id: 'riga-oryol',
-    // Daugavpils, Полацк, Віцебск, Смоленск-Центральный
-    stations: [7800844381, 10702924390, 10637312516, 2011389433],
-  },
-  {
-    id: 'vitebsk-zhlobin',
-    // Віцебск, Орша-Цэнтральная, Магілёў 1, Жлобін Паўночны
-    stations: [10637312516, 11438875116, 11453777381, 8917662541],
-  },
-  {
-    id: 'brest-gomel',
-    // Брэст-Цэнтральны, Жабінка, Кобрын, Пінск, Лунінец, Гомель Пасажырскі
-    stations: [1034170744, 5843905344, 476416018, 460411021, 12484334093, 452534425],
-  },
-  {
-    id: 'vilnius-rivne',
-    // Vilnius, Ліда, Баранавічы Палескія, Лунінец, Сарни, Рівне
-    stations: [6624987344, 306067705, 2737375271, 12484334093, 1459071429, 1216887890],
-    // Between Luninets and Sarny the line crosses today's Belarus–Ukraine border on track that
-    // OpenStreetMap maps as disused.
-    formerTrackAfter: [12484334093],
-  },
-  {
-    id: 'bialystok-baranovichi',
-    // Białystok, Ваўкавыск-Цэнтральны, Баранавічы Палескія
-    stations: [3298971170, 12922627532, 2737375271],
-    // Between Białystok and Vawkavysk the line crosses today's Poland–Belarus border on track that
-    // is now disused or lifted.
-    formerTrackAfter: [3298971170],
-  },
-  {
-    id: 'grodno-mosty',
-    // Гродна, Масты
-    stations: [11005642028, 12920637565],
-  },
-];
+const RAILWAYS = CHAPTER.railways.lines;
 /** Track between two stations is looked for within their bounding box widened by this much. */
 const RAIL_CORRIDOR_DEGREES = 0.3;
 /** A route this much longer than the straight line has probably strayed onto another line. */
@@ -593,7 +676,7 @@ function shortestPath(neighbours, from, to) {
  * Today's track from one station to the next; with `formerTrack`, also disused and lifted track
  * as OpenStreetMap maps it.
  */
-async function routeBetween(from, to, formerTrack) {
+async function routeBetween(from, to, formerTrack, trackFilter = '') {
   const west = Math.min(from.lon, to.lon) - RAIL_CORRIDOR_DEGREES;
   const east = Math.max(from.lon, to.lon) + RAIL_CORRIDOR_DEGREES;
   const south = Math.min(from.lat, to.lat) - RAIL_CORRIDOR_DEGREES;
@@ -602,8 +685,8 @@ async function routeBetween(from, to, formerTrack) {
   // Sidings are left out of today's network; a former line's bed is taken whatever its tags (the
   // disused crossing into Belarus east of Białystok is mapped as a spur).
   const former = formerTrack ? `way["railway"~"^(disused|abandoned)$"](${bbox});` : '';
-  const query = `[out:json][timeout:180];(way["railway"="rail"][!"service"](${bbox});${former});out geom;`;
-  const suffix = formerTrack ? '-former' : '';
+  const query = `[out:json][timeout:180];(way["railway"="rail"][!"service"]${trackFilter}(${bbox});${former});out geom;`;
+  const suffix = (formerTrack ? '-former' : '') + (trackFilter ? '-filtered' : '');
   const { elements } = await queryOsm(query, `osm/rail-${from.id}-${to.id}${suffix}.json`);
 
   const position = new Map();
@@ -647,7 +730,29 @@ async function routeBetween(from, to, formerTrack) {
   return { points, label: `${label} ${Math.round(length)} km` };
 }
 
+/**
+ * The route between two stations, looked for first on the tracks the chapter's filter keeps (for
+ * instance main lines that are not high-speed lines, which did not exist at the time), and on
+ * every track only where that finds nothing: not every stretch of old line carries the tags.
+ */
+async function routeOnMainLines(from, to, formerTrack) {
+  const { trackFilter } = CHAPTER.railways;
+  if (!trackFilter) return routeBetween(from, to, formerTrack);
+  try {
+    return await routeBetween(from, to, formerTrack, trackFilter);
+  } catch (error) {
+    console.warn(`${error.message}; trying every track`);
+    const leg = await routeBetween(from, to, formerTrack);
+    return { ...leg, label: `${leg.label} (all tracks)` };
+  }
+}
+
 async function bakeRailways() {
+  if (RAILWAYS.length === 0) {
+    await writeFile(join(OUTPUT_DIR, 'railways.json'), JSON.stringify({ railways: [] }) + '\n');
+    console.log('railways: none listed for this chapter');
+    return;
+  }
   const stationIds = [...new Set(RAILWAYS.flatMap((railway) => railway.stations))];
   const stationsResponse = await queryOsm(
     `[out:json][timeout:60];node(id:${stationIds.join(',')});out;`,
@@ -667,7 +772,7 @@ async function bakeRailways() {
       const [from, to] = [stations.get(stops[i - 1]), stations.get(stops[i])];
       if (!from || !to)
         throw new Error(`Railway ${id}: station ${stops[i - 1]} or ${stops[i]} not found`);
-      const leg = await routeBetween(from, to, formerTrackAfter.includes(from.id));
+      const leg = await routeOnMainLines(from, to, formerTrackAfter.includes(from.id));
       legs.push(leg.label);
       line = [...line, ...(line.length > 0 ? leg.points.slice(1) : leg.points)];
     }
@@ -675,8 +780,7 @@ async function bakeRailways() {
     railways.push({ id, stations: stops.map((stop) => stations.get(stop).name), lines });
   }
   const output = {
-    source:
-      'OpenStreetMap contributors (ODbL), today’s track; which lines existed in 1941 is in docs/research/minsk-railways.md',
+    source: `OpenStreetMap contributors (ODbL), today’s track; which lines existed then is in ${CHAPTER.railways.researchDocument}`,
     dataTimestamp: stationsResponse.osm3s?.timestamp_osm_base,
     railways,
   };
@@ -685,8 +789,7 @@ async function bakeRailways() {
 }
 
 await mkdir(OUTPUT_DIR, { recursive: true });
-const only = process.argv[2];
-if (!only || only === 'terrain') await bakeTerrain();
-if (!only || only === 'rivers') await bakeRivers();
-if (!only || only === 'borders') await bakeBorders();
-if (!only || only === 'railways') await bakeRailways();
+if (!ONLY || ONLY === 'terrain') await bakeTerrain();
+if (!ONLY || ONLY === 'rivers') await bakeRivers();
+if (!ONLY || ONLY === 'borders') await bakeBorders();
+if (!ONLY || ONLY === 'railways') await bakeRailways();

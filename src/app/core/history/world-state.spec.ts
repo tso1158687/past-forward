@@ -1,3 +1,4 @@
+import { FrontSituation } from './front-situation';
 import { HistoricalEvent } from './historical-event';
 import { MilitaryUnit, Scenario, UnitPosition } from './scenario';
 import { deriveWorldState } from './world-state';
@@ -64,6 +65,7 @@ const SCENARIO: Scenario = {
   timeRange: { startDay: 0, endDay: 10 },
   units: [MOVER, STATIONARY, SIGHTED],
   situations: [],
+  situationsHold: false,
   story: [],
   borders: [],
   railways: [],
@@ -94,16 +96,35 @@ describe('deriveWorldState', () => {
   it('keeps a unit at its stated position for that whole day', () => {
     expect(moverAt(2)).toEqual(anchoredAt(AT_WEST));
     expect(moverAt(2.7)).toEqual(anchoredAt(AT_WEST));
-    expect(moverAt(3)).toEqual(anchoredAt(AT_WEST));
+    expect(moverAt(2.99)).toEqual(anchoredAt(AT_WEST));
   });
 
-  it('interpolates in a straight line between two stated days and marks it as such', () => {
-    // Movement runs from the end of day 2 (t = 3) to the start of day 6 (t = 6).
+  it('places it between two stated days in proportion to the days passed, marked as interpolated', () => {
+    // Stated on days 2 and 6: day 4 is half-way, day 3 a quarter of the way.
     const midway = moverAt(4.5);
     expect(midway?.basis).toBe('interpolated');
     expect(midway?.location.lon).toBeCloseTo(23);
     expect(midway?.location.lat).toBeCloseTo(53);
     expect(midway?.stated).toBeUndefined();
+    expect(moverAt(3)?.location.lon).toBeCloseTo(21.5);
+  });
+
+  it('keeps an interpolated unit in the same place for the whole of a day', () => {
+    expect(moverAt(4)?.location).toEqual(moverAt(4.99)?.location);
+    expect(moverAt(5)?.location).not.toEqual(moverAt(4.99)?.location);
+  });
+
+  it('waits at the earlier position when the later one re-places the marker', () => {
+    const replaced: MilitaryUnit = {
+      ...MOVER,
+      id: 'replaced',
+      positions: [AT_WEST, { ...AT_EAST, breaksMovement: true }],
+    };
+    const at = (day: number) => deriveWorldState({ ...SCENARIO, units: [replaced] }, day).units[0];
+    expect(at(4)?.basis).toBe('interpolated');
+    expect(at(4)?.location).toEqual(WEST);
+    expect(at(4)?.run).toBe(0);
+    expect(at(6)?.run).toBe(1);
   });
 
   it('leaves a unit that does not interpolate off the map between two stated days', () => {
@@ -139,16 +160,16 @@ describe('deriveWorldState', () => {
   });
 
   it('leaves out a unit once its last stated day is over', () => {
-    expect(moverAt(8)).toEqual(anchoredAt(AT_FAR_EAST));
-    expect(moverAt(8.01)).toBeUndefined();
+    expect(moverAt(7.99)).toEqual(anchoredAt(AT_FAR_EAST));
+    expect(moverAt(8)).toBeUndefined();
   });
 
   it('handles a unit with a single stated position', () => {
     const at = (day: number) =>
       deriveWorldState(SCENARIO, day).units.some((unit) => unit.unitId === 'stationary');
     expect(at(0)).toBe(true);
-    expect(at(1)).toBe(true);
-    expect(at(1.5)).toBe(false);
+    expect(at(0.99)).toBe(true);
+    expect(at(1)).toBe(false);
   });
 
   it('lists the events of the calendar day that contains the current time', () => {
@@ -178,6 +199,22 @@ describe('deriveWorldState', () => {
     expect(deriveWorldState(scenario, 9.4).situation).toBe(evening);
     // The very end of the range still belongs to the last calendar day.
     expect(deriveWorldState(scenario, 10).situation).toBe(evening);
+  });
+
+  it('keeps showing the latest earlier situation when the scenario holds situations', () => {
+    const evening: FrontSituation = {
+      day: 4,
+      germanFront: [],
+      pockets: [],
+      arrows: [],
+      sourceIds: ['source'],
+    };
+    const held: Scenario = { ...SCENARIO, situations: [evening], situationsHold: true };
+    expect(deriveWorldState(held, 3.9).situation).toBeUndefined();
+    expect(deriveWorldState(held, 4.5).situation).toBe(evening);
+    expect(deriveWorldState(held, 7.2).situation).toBe(evening);
+    const notHeld: Scenario = { ...held, situationsHold: false };
+    expect(deriveWorldState(notHeld, 7.2).situation).toBeUndefined();
   });
 
   it('gives the same result going forwards or backwards in time', () => {

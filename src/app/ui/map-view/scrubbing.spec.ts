@@ -34,7 +34,11 @@ const surface = createTerrainSurface(
   1,
 );
 const text = (value: LocalizedText) => value['zh-TW'];
-const markerText = { text, typeCharacter: MESSAGES_ZH_TW.units.typeCharacter };
+const markerText = {
+  text,
+  typeCharacter: MESSAGES_ZH_TW.units.typeCharacter,
+  factionCharacter: MESSAGES_ZH_TW.units.factionCharacter,
+};
 
 interface Playback {
   readonly playing: boolean;
@@ -65,7 +69,12 @@ class TimedLayers {
     }
     if (!this.started || world.situation !== this.frontSituation) {
       const reach = reachedLine(scenario.situations, calendarDay);
-      const view = toSituationView(world.situation, reach, MESSAGES_ZH_TW.situation, text);
+      const view = toSituationView(
+        world.situation,
+        reach,
+        MESSAGES_ZH_TW.chapters['minsk-1941'].situation,
+        text,
+      );
       this.situation.update(view, transition.seconds);
     }
     this.markers = markers;
@@ -149,6 +158,9 @@ function recordingContext(canvas: HTMLCanvasElement): object {
         if (property === 'clearRect') log.length = 0;
         log.push(`${String(property)}(${args.map(format).join(',')})`);
         if (property === 'createPattern') return {};
+        if (property === 'createImageData') {
+          return { data: new Uint8ClampedArray(Number(args[0]) * Number(args[1]) * 4) };
+        }
         if (property === 'measureText') return { width: 0 };
         return undefined;
       };

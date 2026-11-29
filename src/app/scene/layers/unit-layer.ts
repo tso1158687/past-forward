@@ -65,7 +65,14 @@ export interface UnitLayerView {
 /** Radius of a piece as a fraction of the camera distance, so it keeps its size on screen. */
 const RADIUS_PER_CAMERA_DISTANCE = 0.019;
 const FADE_SECONDS = 0.35;
-const TRAIL_COLORS: Readonly<Record<Faction, string>> = { german: '#2f6fc4', soviet: '#d8432f' };
+const TRAIL_COLORS: Readonly<Record<Faction, string>> = {
+  german: '#2f6fc4',
+  soviet: '#d8432f',
+  french: '#d8432f',
+  british: '#a48f3d',
+  belgian: '#c9951f',
+  dutch: '#e0762b',
+};
 const TRAIL_WIDTH_PIXELS = 3.5;
 const TRAIL_LIFT = 0.4;
 /** A trail follows the relief by being sampled at least this often along each leg. */
@@ -110,7 +117,8 @@ export class UnitLayer {
   private readonly pieces = new Map<string, Piece>();
   private readonly faces = new Map<string, CanvasTexture>();
   private readonly trailLines = new Map<string, LineSegments2>();
-  private readonly trailMaterials: Record<Faction, LineMaterial>;
+  /** One material per side that has drawn a trail; made on first use. */
+  private readonly trailMaterials = new Map<Faction, LineMaterial>();
   private trails: readonly UnitTrail[] = [];
   /** Lines from pieces moved apart back to the units' real locations. */
   private readonly leaders = new LineSegments2(
@@ -128,10 +136,6 @@ export class UnitLayer {
   private hoveredUnitId: string | undefined;
 
   constructor(private readonly surface: TerrainSurface) {
-    this.trailMaterials = {
-      german: trailMaterial('german'),
-      soviet: trailMaterial('soviet'),
-    };
     this.leaders.renderOrder = TRAIL_RENDER_ORDER;
     this.leaders.visible = false;
     this.object.add(this.leaders);
@@ -211,8 +215,16 @@ export class UnitLayer {
     for (const line of this.trailLines.values()) line.geometry.dispose();
     this.leaders.geometry.dispose();
     this.leaders.material.dispose();
-    this.trailMaterials.german.dispose();
-    this.trailMaterials.soviet.dispose();
+    for (const material of this.trailMaterials.values()) material.dispose();
+  }
+
+  private trailMaterialFor(faction: Faction): LineMaterial {
+    let material = this.trailMaterials.get(faction);
+    if (!material) {
+      material = trailMaterial(faction);
+      this.trailMaterials.set(faction, material);
+    }
+    return material;
   }
 
   private addPiece(key: string, marker: UnitMarker): Piece {
@@ -365,7 +377,10 @@ export class UnitLayer {
       const positions = this.trailPositions(lines);
       let object = this.trailLines.get(trail.unitId);
       if (!object) {
-        object = new LineSegments2(new LineSegmentsGeometry(), this.trailMaterials[trail.faction]);
+        object = new LineSegments2(
+          new LineSegmentsGeometry(),
+          this.trailMaterialFor(trail.faction),
+        );
         object.renderOrder = TRAIL_RENDER_ORDER;
         this.trailLines.set(trail.unitId, object);
         this.object.add(object);

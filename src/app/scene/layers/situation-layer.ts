@@ -8,8 +8,10 @@ import {
   SRGBColorSpace,
 } from 'three';
 import { CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+import { ElevationGrid } from '../../core/geo/elevation-grid';
 import { GeographicLocation } from '../../core/geo/geo-types';
 import { advanceArea } from '../../core/history/front-situation';
+import { isSea } from '../terrain/terrain-palette';
 import { TerrainSurface } from '../terrain/terrain-surface';
 import { arrowShape } from './arrow-shape';
 import { createLabel } from './label';
@@ -20,6 +22,8 @@ export interface SituationView {
   readonly front: readonly GeographicLocation[];
   /** Everything the foremost units had reached by that evening lies west of this; it is shaded. */
   readonly reach: readonly GeographicLocation[];
+  /** Further areas reached by that evening, each a closed outline; shaded the same way. */
+  readonly reachAreas: readonly (readonly GeographicLocation[])[];
   /** The German arrows of the evening, as drawn on the source: tail to tip. */
   readonly arrows: readonly SituationArrowView[];
   readonly frontLabel: string;
@@ -70,7 +74,7 @@ interface Sheet {
 }
 
 /**
- * Shades the estimated German advance and the encircled Soviet forces onto the relief. The
+ * Shades the estimated German advance and the forces cut off behind it onto the relief. The
  * shading is painted on a texture laid over the terrain, so it follows hills and is hidden behind
  * them like the ground itself. A new evening fades in over the previous one; no in-between shape
  * is ever drawn.
@@ -174,9 +178,21 @@ export class SituationLayer {
         if (close) context.closePath();
       };
 
-      trace(advanceArea(view.reach, this.surface.grid.bounds), true);
+      // One path for every reached area, so that where two of them overlap the shading is no
+      // darker than elsewhere. All outlines are traced the same way round: overlapping outlines
+      // traced in opposite directions would cancel each other out.
+      context.beginPath();
+      for (const area of [advanceArea(view.reach, this.surface.grid.bounds), ...view.reachAreas]) {
+        const points = area.map((location) => this.canvasPoint(canvas, location));
+        if (signedArea(points) < 0) points.reverse();
+        points.forEach(({ x, y }, i) => (i === 0 ? context.moveTo(x, y) : context.lineTo(x, y)));
+        context.closePath();
+      }
+      context.save();
+      context.clip();
       context.fillStyle = ADVANCE_FILL;
-      context.fill();
+      context.fillRect(0, 0, canvas.width, canvas.height);
+      context.restore();
 
       context.lineJoin = 'round';
       context.setLineDash(DASH_PIXELS);
@@ -199,6 +215,15 @@ export class SituationLayer {
         context.stroke();
       }
       context.setLineDash([]);
+      // Armies advance and are cut off on land: an outline may run out to sea, but neither the
+      // shading nor its edge is drawn there.
+      const seaMask = seaMaskFor(this.surface.grid, canvas);
+      if (seaMask) {
+        context.save();
+        context.globalCompositeOperation = 'destination-out';
+        context.drawImage(seaMask, 0, 0);
+        context.restore();
+      }
       for (const arrow of view.arrows) this.paintArrow(context, canvas, arrow);
     }
     sheet.texture.needsUpdate = true;
@@ -294,6 +319,48 @@ export class SituationLayer {
       if (label instanceof CSS2DObject) label.element.remove();
     }
   }
+}
+
+const seaMasks = new WeakMap<ElevationGrid, HTMLCanvasElement | null>();
+
+/**
+ * A picture the size of a sheet that is opaque over water and clear over land; the shading is cut
+ * out along it. Made once per map, the first time something is shaded. Undefined where the page
+ * cannot draw on a canvas.
+ */
+function seaMaskFor(grid: ElevationGrid, sheet: HTMLCanvasElement): HTMLCanvasElement | undefined {
+  const made = seaMasks.get(grid);
+  if (made !== undefined) return made ?? undefined;
+  const mask = document.createElement('canvas');
+  mask.width = sheet.width;
+  mask.height = sheet.height;
+  const context = mask.getContext('2d');
+  const image = context?.createImageData(mask.width, mask.height);
+  if (!context || !image) {
+    seaMasks.set(grid, null);
+    return undefined;
+  }
+  const { samples, metersPerUnit, width, height } = grid;
+  for (let y = 0; y < mask.height; y++) {
+    const row = Math.min(height - 1, Math.floor((y / mask.height) * height));
+    for (let x = 0; x < mask.width; x++) {
+      const column = Math.min(width - 1, Math.floor((x / mask.width) * width));
+      if (isSea(samples[row * width + column] * metersPerUnit)) {
+        image.data[(y * mask.width + x) * 4 + 3] = 255;
+      }
+    }
+  }
+  context.putImageData(image, 0, 0);
+  seaMasks.set(grid, mask);
+  return mask;
+}
+
+/** Twice the area of a closed outline; its sign tells which way round the outline runs. */
+function signedArea(points: readonly { readonly x: number; readonly y: number }[]): number {
+  return points.reduce((sum, point, i) => {
+    const next = points[(i + 1) % points.length];
+    return sum + point.x * next.y - next.x * point.y;
+  }, 0);
 }
 
 /** A small tile of diagonal lines; repeated, it hatches an area. */

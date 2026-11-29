@@ -8,11 +8,19 @@
 | 英文品牌 | Past Forward |
 | 中文品牌 | 歷史進行式 |
 | 第一個歷史章節 | Past Forward: Operation Barbarossa／歷史進行式：巴巴羅薩行動 |
+| 第二個歷史章節 | Past Forward: The Fall of France／歷史進行式：法國戰役 |
 | 長期方向 | 歷史探索、架空歷史、AI 戰略模擬 |
 
-第一個章節的 MVP 範圍是 1941 年 6 月 22 日至 7 月上旬中央集團軍群在明斯克方向的攻勢。
+目前有兩章，在標題下方的「章節」切換：
 
-目前進度：**Milestone 1 至 6 完成**：MVP 的五個里程碑做完後，Milestone 6 打磨了第一章（圖層開關、面板不擋地圖、棋子避讓、載入更快、倒轉播放）。時間軸上有 12 個對照過史料的事件，地圖上有 11 支部隊的棋子（德軍 5 個摩托化軍與 2 個集團軍、蘇軍 4 個集團軍），每一筆位置都附來源與核對程度；換日期時棋子會滑行，後面留下軌跡線。另有每晚的德軍前緣與推進範圍、前緣後方的蘇軍（兩個包圍圈），以及圖集上每晚的德軍藍色箭頭；前兩者標為估計。底圖上另有 1941 年已通車的 10 條主要鐵路。按標題下的「開始導覽」可以照 14 站的旁白走完這一章。
+| 章節 | 範圍 | 網址 |
+| --- | --- | --- |
+| 巴巴羅薩行動：明斯克 | 1941 年 6 月 22 日至 7 月 9 日，中央集團軍群在明斯克方向的攻勢 | 預設，或 `?chapter=minsk-1941` |
+| 法國戰役：黃色方案 | 1940 年 5 月 10 日至 6 月 4 日，從入侵荷比盧到敦克爾克撤退結束 | `?chapter=france-1940` |
+
+兩章的功能相同，史料的條件不同：第一章有逐日的德軍圖集，第二章沒有，所以第二章有比較多標示為推算或估計的內容，見下面「第二章：法國戰役」。
+
+第一章的進度：**Milestone 1 至 6 完成**：MVP 的五個里程碑做完後，Milestone 6 打磨了第一章（圖層開關、面板不擋地圖、棋子避讓、載入更快、倒轉播放）。時間軸上有 12 個對照過史料的事件，地圖上有 11 支部隊的棋子（德軍 5 個摩托化軍與 2 個集團軍、蘇軍 4 個集團軍），每一筆位置都附來源與核對程度；換日期時棋子會滑行，後面留下軌跡線。另有每晚的德軍前緣與推進範圍、前緣後方的蘇軍（兩個包圍圈），以及圖集上每晚的德軍藍色箭頭；前兩者標為估計。底圖上另有 1941 年已通車的 10 條主要鐵路。按標題下的「開始導覽」可以照 14 站的旁白走完這一章。
 
 ## 啟動
 
@@ -31,7 +39,7 @@ pnpm start        # 開發伺服器，http://localhost:4200
 | `pnpm test:watch` | 單元測試（監看模式） |
 | `pnpm lint` | ESLint |
 | `pnpm format` / `pnpm format:check` | Prettier |
-| `pnpm bake:map` | 從開放資料重新產生 `public/map/` 的地形、河流與國界 |
+| `pnpm bake:map <章節>` | 從開放資料重新產生 `public/map/<章節>/` 的地形、河流、國界與鐵路；章節是 `minsk-1941` 或 `france-1940`，設定在 `tools/map-chapters.mjs` |
 
 ### 線上版
 
@@ -44,7 +52,8 @@ pnpm start        # 開發伺服器，http://localhost:4200
 - 拖曳：平移
 - 右鍵拖曳（觸控為雙指）：旋轉與傾斜
 - 滾輪（觸控為雙指縮放）：縮放
-- 點選城市：鏡頭聚焦，並顯示 1941 年當時的名稱與歸屬
+- 「章節」：換到另一章（整頁重新載入）
+- 點選城市：鏡頭聚焦，並顯示當時的名稱與歸屬
 - 開始導覽：照 14 站的旁白走完這一章；按「下一站」前進，站與站之間的日子會逐日播過。動到時間軸就離開導覽，之後可以從同一站繼續
 - 「回到全圖」：回到初始視角
 - 時間軸：播放／暫停、倒轉播放（播放鈕左邊的小鈕）、拖曳滑桿切換日期、調整播放速度
@@ -54,6 +63,8 @@ pnpm start        # 開發伺服器，http://localhost:4200
 - 棋子擠在一起時會在畫面上錯開，資料裡的位置不變
 
 ## 畫面上的內容從哪裡來
+
+以下到「資料授權與署名」之前講的是第一章；第二章不同的地方在後面的「第二章：法國戰役」。
 
 | 內容 | 來源 | 說明 |
 | --- | --- | --- |
@@ -105,16 +116,38 @@ pnpm start        # 開發伺服器，http://localhost:4200
 
 時間軸的起訖是 1941 年 6 月 22 日至 7 月 9 日，共 18 天，依蘇方官方對這場戰役的分期。
 
+### 第二章：法國戰役
+
+地圖範圍是荷蘭到巴黎、英吉利海峽到萊茵河。和第一章不同的地方：
+
+| 內容 | 第二章的做法 | 依據 |
+| --- | --- | --- |
+| 地形 | 荷蘭低於海平面的陸地照陸地畫；1940 年 5 月還是水面的東北圩田與弗萊福蘭畫成水面 | [docs/research/france-borders.md](docs/research/france-borders.md) B 部分 |
+| 河流 | Natural Earth 之外，埃納河、瓦茲河、桑布爾河、代爾河、利斯河、伊瑟河、艾伯特運河等 14 條取自 OpenStreetMap | `tools/map-chapters.mjs` |
+| 國界與馬其諾防線 | 國界用今日的走向（查過在這個比例尺下與 1940 年 5 月相同）；馬其諾防線是連 15 個主要工事的示意線 | [docs/research/france-borders.md](docs/research/france-borders.md) |
+| 城市 | 52 個；資訊卡列 1940 年 5 月 10 日的歸屬與當時的正式名稱，德國以外多半只有維基百科的依據 | [docs/research/france-place-names.md](docs/research/france-place-names.md) |
+| 事件 | 16 個，13 個的主要內容有一手史料或官方戰史的原文 | [docs/research/france-events-verified.md](docs/research/france-events-verified.md) |
+| 部隊 | 16 支：德軍 4 個摩托化軍與 5 個集團軍，法軍 4 個集團軍，英國遠征軍、比利時軍、荷蘭軍。盟軍的棋面是國別（法、英、比、荷） | [docs/research/france-unit-positions.md](docs/research/france-unit-positions.md) |
+| 部隊的位置 | 沒有逐日圖集。只有來源寫到的晚上才有位置（每支平均 6 筆），其餘的晚上是前後兩筆之間的直線推算，棋子外圈畫成虛線 | 同上 |
+| 每晚的態勢 | 12 個晚上，讀自美國陸軍軍官學校的戰役圖與英國官方戰史的附圖；沒有圖的晚上沿用前一張並標明日期。開戰頭四天沒有 | [docs/research/france-front-situation.md](docs/research/france-front-situation.md) |
+| 箭頭 | 不是照圖描的：把每個摩托化軍前後兩個有記載的位置連起來 | 同上 |
+| 鐵路 | 12 條 1940 年已通車的幹線 | [docs/research/france-railways.md](docs/research/france-railways.md) |
+| 導覽 | 14 站 | [docs/research/france-story.md](docs/research/france-story.md) |
+
+讀圖的讀數、裁決與產生資料的程式在 [tools/front-reading/france-1940/](tools/front-reading/france-1940/README.md)。
+時間軸的起訖是 1940 年 5 月 10 日至 6 月 4 日，共 26 天；6 月 5 日以後德軍向南的第二階段沒有做。
+
 ### 資料授權與署名
 
 地圖右下角常駐一行署名，依各資料的授權要求：
 
-- 鐵路與部分城市座標：© OpenStreetMap 貢獻者，[ODbL](https://www.openstreetmap.org/copyright)。
+- 鐵路、第二章補的河流與運河、部分城市座標：© OpenStreetMap 貢獻者，[ODbL](https://www.openstreetmap.org/copyright)。
 - 地形：[Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)。適用於這張地圖範圍的署名原文：
   - Europe terrain data produced using Copernicus data and information funded by the European Union - EU-DEM layers
   - Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration
   - United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey
-- 國界：OpenHistoricalMap（CC0）；河流：Natural Earth（公有領域）；部隊位置與態勢讀自 1942 年德軍圖集，掃描檔在維基共享資源標為公有領域。
+- 國界：第一章取自 OpenHistoricalMap（CC0），第二章取自 Natural Earth（公有領域）；河流：Natural Earth。第二章的馬其諾防線工事座標取自 Wikidata（CC0）。
+- 第一章的部隊位置與態勢讀自 1942 年德軍圖集，掃描檔在維基共享資源標為公有領域。第二章的態勢讀自美國陸軍軍官學校戰史系的戰役圖與英國官方戰史的附圖；我們只讀圖上的線，沒有重製圖。
 
 ## 專案結構
 
@@ -127,20 +160,25 @@ src/app/
     timeline/ 日曆換算、時間軸狀態（播放、暫停、跳轉、推進）
     history/  劇本、事件、來源與部隊的型別；由日期推導世界狀態
     i18n/     多語系文字型別
-  data/     靜態資料：城市、河流名稱、地圖資產載入、劇本（scenarios/minsk-1941：事件、部隊、國界與來源）
+  data/     靜態資料：章節清單（chapters/）、地圖資產載入（map/），以及每一章自己的資料
+            （scenarios/minsk-1941、scenarios/france-1940：城市、河流名稱、事件、部隊、態勢、國界、鐵路、導覽與來源）
   scene/    three.js 呈現層：地形、河流、國界、標籤、單位與事件地點標記、鏡頭。不含歷史邏輯，也不依賴 Angular
-  ui/       Angular 元件（地圖、時間軸、事件面板）、時間軸狀態管理與介面文字
-tools/      離線資料烘焙腳本；atlas-reading/ 是讀圖集的工具、原始讀數與裁決
-public/map/ 烘焙產生的地形、河流與國界資產
+  ui/       Angular 元件（地圖、時間軸、事件面板）、目前章節（chapters/）、時間軸狀態管理與介面文字
+tools/      離線資料烘焙腳本（bake-map-data.mjs，各章的設定在 map-chapters.mjs）；
+            atlas-reading/ 是第一章讀圖集的工具、讀數與裁決；front-reading/france-1940/ 是第二章讀戰線的
+public/map/ 烘焙產生的地圖資產，每章一個資料夾
 docs/       專案概要、路線、決策紀錄、開發日誌、史料研究
 ```
 
 - 所有資料一律以經緯度儲存，只有 `core/geo/map-projection.ts` 知道經緯度如何對應到場景座標。
 - `scene/map-scene.ts` 是 3D 層唯一對外的入口，介面只有 `focusOn`、`resetView`、`setUnits`、`setPlaces`、`dispose` 與事件回呼。
 - 時間以「戰役日」表示：距章節起始日的天數，可帶小數。某一刻地圖上有什麼，完全由 `core/history/world-state.ts` 的純函式從劇本與日期算出來。
-- 介面文字集中在 `ui/i18n/messages.zh-TW.ts`；新增語系時補一份同樣形狀的物件即可。
+- 介面文字集中在 `ui/i18n/messages.zh-TW.ts`，章節專屬的文字在其中的 `chapters`；新增語系時補一份同樣形狀的物件即可。
+- 畫面上是哪一章，由網址的 `chapter` 參數在載入時決定（`ui/chapters/current-chapter.ts`）。加新章節的流程見 [docs/chapter-playbook.md](docs/chapter-playbook.md)。
 
 ## 已知限制
+
+第二章特有的限制（沒有逐日圖集、部隊位置稀疏、戰線只有 12 個晚上等）列在 [docs/roadmap.md](docs/roadmap.md) 的 Milestone 7。以下是共通的與第一章的：
 
 - 地形解析度約 0.4 公里，拉到最近時會看得出模糊。
 - 投影是簡單的等距圓柱投影，區域南北邊緣的東西向比例誤差約 6%。
@@ -158,6 +196,7 @@ docs/       專案概要、路線、決策紀錄、開發日誌、史料研究
 | 做到哪裡、下一步是什麼 | [docs/roadmap.md](docs/roadmap.md) |
 | 為什麼這樣選（技術與設計決策） | [docs/decisions.md](docs/decisions.md) |
 | 每次做了什麼、留下什麼沒做完 | [docs/devlog.md](docs/devlog.md) |
-| 史料研究：影片說了什麼、查證到哪裡 | [docs/research/](docs/research/) |
+| 史料研究：影片說了什麼、查證到哪裡 | [docs/research/](docs/research/)（`minsk-` 開頭是第一章，`france-` 開頭是第二章） |
+| 要再加一章，照什麼順序做 | [docs/chapter-playbook.md](docs/chapter-playbook.md) |
 
 `CLAUDE.md` 是給 AI 協作工具看的專案規則，內容包含「每次工作結束前要更新上面哪些文件」。

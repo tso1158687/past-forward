@@ -62,10 +62,12 @@ interface RailwaysFile {
   }[];
 }
 
-const ASSET_BASE = 'map/';
-
-/** Loads the static map assets produced by `pnpm bake:map`. */
-export async function loadMapAssets(): Promise<MapAssets> {
+/**
+ * Loads the static map assets that `pnpm bake:map` produced for one chapter. `basePath` is the
+ * chapter's asset folder, ending in a slash.
+ */
+export async function loadMapAssets(basePath: string): Promise<MapAssets> {
+  const fetchAsset = (fileName: string) => fetchFrom(basePath, fileName);
   const [metadata, terrainFile, riversFile, bordersFile, railwaysFile] = await Promise.all([
     fetchAsset('terrain.json').then((response) => response.json() as Promise<TerrainMetadata>),
     fetchAsset('terrain.bin').then((response) => response.arrayBuffer()),
@@ -107,8 +109,8 @@ function toLocations(line: LineCoordinates): GeographicLocation[] {
   return line.map(([lon, lat]) => ({ lon, lat }));
 }
 
-async function fetchAsset(fileName: string): Promise<Response> {
-  const response = await fetch(ASSET_BASE + fileName);
+async function fetchFrom(basePath: string, fileName: string): Promise<Response> {
+  const response = await fetch(basePath + fileName);
   if (!response.ok) throw new Error(`Failed to load ${fileName} (HTTP ${response.status})`);
   return response;
 }

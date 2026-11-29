@@ -11,6 +11,13 @@ const VIEW: SituationView = {
     { lon: 26, lat: 55 },
     { lon: 26, lat: 52 },
   ],
+  reachAreas: [
+    [
+      { lon: 20, lat: 55 },
+      { lon: 22, lat: 55 },
+      { lon: 22, lat: 53 },
+    ],
+  ],
   arrows: [
     {
       points: [
@@ -36,7 +43,7 @@ describe('situationWithLayers', () => {
 
   it('leaves out the front, the reached area and the pockets but keeps the arrows', () => {
     const view = situationWithLayers(VIEW, { ...ALL_MAP_LAYERS, front: false });
-    expect(view).toEqual({ ...VIEW, front: [], reach: [], pockets: [] });
+    expect(view).toEqual({ ...VIEW, front: [], reach: [], reachAreas: [], pockets: [] });
   });
 
   it('leaves out only the arrows', () => {

@@ -1,0 +1,27 @@
+import { Scenario } from '../../core/history/scenario';
+import { LocalizedText } from '../../core/i18n/localized-text';
+import { City } from '../map/city';
+
+/** The chapters of the book. A chapter's id also names its folder of map assets in public/map/. */
+export type ChapterId = 'minsk-1941' | 'france-1940';
+
+/**
+ * One chapter: a scenario and the map it plays on. Each chapter has its own region, so its
+ * cities, river labels and baked map assets belong to it and not to the application.
+ */
+export interface Chapter {
+  readonly id: ChapterId;
+  readonly scenario: Scenario;
+  /** Reference places labelled on the chapter's map. */
+  readonly cities: readonly City[];
+  /**
+   * Display names for the rivers that get a label, keyed by their Natural Earth name in the
+   * chapter's rivers.json. Rivers not listed are drawn without a label.
+   */
+  readonly riverNames: Readonly<Record<string, LocalizedText>>;
+}
+
+/** Where the chapter's baked map assets are served from, relative to the page. */
+export function mapAssetsPath(chapterId: ChapterId): string {
+  return `map/${chapterId}/`;
+}

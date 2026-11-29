@@ -1,7 +1,7 @@
 import { GeoBounds, GeographicLocation } from '../geo/geo-types';
 import { LocalizedText } from '../i18n/localized-text';
 
-/** Soviet forces that the source shows cut off behind the German front on one evening. */
+/** Forces that the source shows cut off behind the German front on one evening. */
 export interface Pocket {
   readonly outline: readonly GeographicLocation[];
   /** What the source writes about the forces inside. */
@@ -17,29 +17,44 @@ export interface SituationArrow {
 
 /**
  * One evening's picture of the front: how far the foremost German units had come and which
- * Soviet forces were cut off behind them. It is always an estimate. The line joins the foremost
- * units a source places, so the land west of it was reached by spearheads, not held throughout.
+ * enemy forces were cut off behind them. It is always an estimate.
+ *
+ * How far the Germans had come is stated in one of two ways. Where the advance runs east as one
+ * front (Minsk), `germanFront` is a line from north to south and everything west of it counts as
+ * reached. Where it does not (France, with its corridor to the sea), `reached` outlines the area
+ * directly and `germanFront` is only the line drawn along its leading edge.
  */
 export interface FrontSituation {
   /** The calendar day (an integer campaign day) whose evening this is. */
   readonly day: number;
   /**
-   * A line through the foremost German units, from north to south. It starts at or beyond the
-   * northern edge of the map and ends at or beyond the southern edge.
+   * A line through the foremost German units. Without `reached` it runs from north to south,
+   * starting at or beyond the northern edge of the map and ending at or beyond the southern edge.
    */
   readonly germanFront: readonly GeographicLocation[];
+  /**
+   * Outlines of the area behind the German front that evening, each a closed ring. Given by
+   * chapters whose advance cannot be described as "everything west of one line". Unlike the line
+   * of the other kind these are not added up over the evenings: each evening shows its own.
+   */
+  readonly reached?: readonly (readonly GeographicLocation[])[];
   readonly pockets: readonly Pocket[];
   /** The German arrows drawn on the source for that evening. */
   readonly arrows: readonly SituationArrow[];
   readonly sourceIds: readonly string[];
 }
 
-/** The situation stated for a calendar day. A day without one has none: nothing is carried over. */
+/**
+ * The situation to show on a calendar day: the one stated for it, or, when `hold` is set and the
+ * day has none of its own, the latest one stated for an earlier day.
+ */
 export function situationOn(
   situations: readonly FrontSituation[],
   calendarDay: number,
+  hold = false,
 ): FrontSituation | undefined {
-  return situations.find((situation) => situation.day === calendarDay);
+  if (!hold) return situations.find((situation) => situation.day === calendarDay);
+  return situations.filter((situation) => situation.day <= calendarDay).at(-1);
 }
 
 /**
@@ -50,13 +65,18 @@ export function situationOn(
  * no evening up to that day has a front.
  *
  * Every front must run from north to south without turning back (see `FrontSituation`).
+ * Situations that outline the reached area directly are left out: their own outlines already
+ * hold everything reached so far.
  */
 export function reachedLine(
   situations: readonly FrontSituation[],
   calendarDay: number,
 ): GeographicLocation[] {
   const fronts = situations
-    .filter((situation) => situation.day <= calendarDay && situation.germanFront.length >= 2)
+    .filter(
+      (situation) =>
+        situation.day <= calendarDay && !situation.reached && situation.germanFront.length >= 2,
+    )
     .map((situation) => situation.germanFront);
   if (fronts.length <= 1) return [...(fronts[0] ?? [])];
 
