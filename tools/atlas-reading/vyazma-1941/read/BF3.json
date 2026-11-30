@@ -1,0 +1,858 @@
+{
+ "1013": {
+  "front": [
+   {
+    "unit": "32.",
+    "lon": 33.0,
+    "lat": 57.68,
+    "conf": "rough",
+    "note": "above the stated 57.4N range; seen only in zoom -t"
+   },
+   {
+    "unit": "1/3 123.",
+    "lon": 33.0,
+    "lat": 57.5,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "1/3 12.",
+    "lon": 32.95,
+    "lat": 57.11,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "2/3 123.",
+    "lon": 32.93,
+    "lat": 57.02,
+    "conf": "clear",
+    "note": "0.11 deg south of 1/3 12 which reaches slightly further east; strictly not front"
+   },
+   {
+    "unit": "102.",
+    "lon": 33.31,
+    "lat": 56.5,
+    "conf": "clear",
+    "note": "a '?' beside the arc"
+   },
+   {
+    "unit": "251.",
+    "lon": 33.75,
+    "lat": 56.46,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "206.",
+    "lon": 33.97,
+    "lat": 56.28,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "V.A. (next to Tle.292 label)",
+    "lon": 34.2,
+    "lat": 56.4,
+    "conf": "rough",
+    "note": "small unlabeled arcs east of Tle.220/242 red labels at about 34.1-34.2E, 56.2-56.4N; unit text only 'V.A.', unsure"
+   },
+   {
+    "unit": "Ma. 36.m.",
+    "lon": 35.54,
+    "lat": 56.38,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 1.Pz. (+Br.900) at Kalinin",
+    "lon": 35.9,
+    "lat": 56.83,
+    "conf": "clear",
+    "note": "next to Kalinin; there are also Tle.1.Pz and Br.900 labels along the arrow to the SW"
+   },
+   {
+    "unit": "6.Pz. (M. 6.Pz + Tle 14.m)",
+    "lon": 35.15,
+    "lat": 56.04,
+    "conf": "clear",
+    "note": "arch tall; label 'Tle.6' seen to the east of it, its arc not visible in my zooms"
+   },
+   {
+    "unit": "129.",
+    "lon": 35.19,
+    "lat": 55.7,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 10.Pz.",
+    "lon": 35.33,
+    "lat": 55.48,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "SS R. / Tle 10.Pz.",
+    "lon": 35.8,
+    "lat": 55.46,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "19.Pz. (with Tle 20.Pz)",
+    "lon": 35.78,
+    "lat": 54.92,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 3.m.",
+    "lon": 36.18,
+    "lat": 55.0,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "258. (with Tle 3.m + Tle 20.Pz)",
+    "lon": 36.4,
+    "lat": 55.2,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "34.",
+    "lon": 36.75,
+    "lat": 54.72,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "1/3 260 / 17. / 1/3 (Kaluga)",
+    "lon": 36.5,
+    "lat": 54.47,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 52.",
+    "lon": 36.2,
+    "lat": 54.25,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "2/3 52. (Kozelsk)",
+    "lon": 35.84,
+    "lat": 54.09,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "(unlabeled arc near Sikejewo)",
+    "lon": 35.28,
+    "lat": 53.72,
+    "conf": "unsure",
+    "note": "arc with no readable number inside the red 50. box area edge"
+   },
+   {
+    "unit": "(unlabeled arc near Bolchow)",
+    "lon": 36.1,
+    "lat": 53.46,
+    "conf": "unsure",
+    "note": "arc without number"
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 36.66,
+    "lat": 53.28,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Ma. 3.Pz. (Orel)",
+    "lon": 36.25,
+    "lat": 52.97,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 10.m. (Kromy)",
+    "lon": 35.86,
+    "lat": 52.66,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 10.m. (Dmitrowsk)",
+    "lon": 35.29,
+    "lat": 52.5,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "M.G.B. 5",
+    "lon": 34.68,
+    "lat": 52.55,
+    "conf": "rough",
+    "note": "blue bracket east of Trubtschewsk pocket"
+   },
+   {
+    "unit": "9.Pz.",
+    "lon": 35.8,
+    "lat": 52.04,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "134.",
+    "lon": 34.7,
+    "lat": 51.82,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "45.",
+    "lon": 34.84,
+    "lat": 51.65,
+    "conf": "clear",
+    "note": ""
+   }
+  ],
+  "red": [
+   {
+    "text": "(no text inside)",
+    "outline": [
+     [
+      34.26,
+      52.75
+     ],
+     [
+      34.43,
+      52.71
+     ],
+     [
+      34.54,
+      52.62
+     ],
+     [
+      34.48,
+      52.53
+     ],
+     [
+      34.29,
+      52.42
+     ],
+     [
+      34.15,
+      52.45
+     ],
+     [
+      33.97,
+      52.5
+     ],
+     [
+      33.88,
+      52.58
+     ],
+     [
+      33.95,
+      52.68
+     ],
+     [
+      34.09,
+      52.74
+     ]
+    ],
+    "closed": "yes",
+    "north": "1.K.D. dashed oval (~5 km)",
+    "east": "29.m. / M.G.B.5 (~8 km)",
+    "south": "262./293. (~8 km)",
+    "west": "296. (~10 km)",
+    "conf": "rough",
+    "note": "Trubtschewsk; a red arrow points in from the west"
+   },
+   {
+    "text": "(no text; small red arrows inside)",
+    "outline": [
+     [
+      34.95,
+      53.43
+     ],
+     [
+      34.98,
+      53.4
+     ],
+     [
+      34.96,
+      53.3
+     ],
+     [
+      34.91,
+      53.22
+     ],
+     [
+      34.82,
+      53.19
+     ],
+     [
+      34.76,
+      53.22
+     ],
+     [
+      34.74,
+      53.3
+     ],
+     [
+      34.79,
+      53.37
+     ]
+    ],
+    "closed": "yes",
+    "north": "112./37./52. (~10 km)",
+    "east": "v.A. blue line (~3 km)",
+    "south": "Tle.17.R (~10 km)",
+    "west": "167. (~8 km)",
+    "conf": "rough",
+    "note": "Brjansk-Ordshonikidsegrad; only ~0.25 deg wide and no text so it does not strictly meet the criteria; a thick black boundary line runs along its east side"
+   }
+  ],
+  "notes": "1013: a big red rectangle '...20.,24.u.30. mit: ... Sch.D., Tle.v.15 Sch.D., ... Tle.v.7 Pz.Div.' (about 33.3-34.0E, 54.45-54.75N, SE of Wjasma) and a red rectangle '50. mit: 4 Sch.Div, Tle v.8 Sch.Div, Rst v.1 Pz.Div' (about 35.3-35.7E, 53.75-54.2N) are boxes not closed circles, so not listed under red. A small red oval (no text, ~0.18 deg wide) near Wosnessenje about 34.1-34.3E, 54.72-54.83N. Dense overlapping blue symbols at Wjasma-Gshatsk (34-35E, 55-55.5N). North of 57N the front seemed to be 1/3 123, 1/3 12 and '32.' only; I did not zoom the NW/NE tiles carefully north of 57.3. No blue unit symbols seen south of 51.6N. Several 'front' entries are strictly not front by the 0.15 deg rule (listed anyway with notes)."
+ },
+ "1016": {
+  "front": [
+   {
+    "unit": "(dashed unlabeled arcs)",
+    "lon": 33.05,
+    "lat": 57.38,
+    "conf": "unsure",
+    "note": "dashed fragments north of 123"
+   },
+   {
+    "unit": "2/3 123.",
+    "lon": 33.0,
+    "lat": 57.0,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "V.P. arcs",
+    "lon": 33.2,
+    "lat": 56.75,
+    "conf": "rough",
+    "note": "small arcs labeled V.P."
+   },
+   {
+    "unit": "206.",
+    "lon": 34.17,
+    "lat": 56.41,
+    "conf": "rough",
+    "note": "not strictly front"
+   },
+   {
+    "unit": "28.",
+    "lon": 34.58,
+    "lat": 56.43,
+    "conf": "rough",
+    "note": "not strictly front"
+   },
+   {
+    "unit": "Tle. 6.Pz. (Romanowo)",
+    "lon": 35.7,
+    "lat": 56.4,
+    "conf": "clear",
+    "note": "question marks beside arc"
+   },
+   {
+    "unit": "Tle. 1.Pz. (+Br.900) at Kalinin",
+    "lon": 36.03,
+    "lat": 56.82,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 6.Pz. (Redkino)",
+    "lon": 36.02,
+    "lat": 56.7,
+    "conf": "clear",
+    "note": "tied with Tle 1.Pz at Kalinin"
+   },
+   {
+    "unit": "(Tle 36.m broken arcs)",
+    "lon": 35.67,
+    "lat": 56.71,
+    "conf": "unsure",
+    "note": "thick broken arcs west of Kalinin"
+   },
+   {
+    "unit": "161.",
+    "lon": 34.62,
+    "lat": 56.18,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "162.",
+    "lon": 34.58,
+    "lat": 56.0,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "V.A. arc",
+    "lon": 35.08,
+    "lat": 55.77,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "11.Pz.",
+    "lon": 35.83,
+    "lat": 55.72,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "2/3 10.Pz.",
+    "lon": 35.89,
+    "lat": 55.51,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "258. (with Tle 3.m + 20.Pz)",
+    "lon": 36.62,
+    "lat": 55.3,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 3.",
+    "lon": 36.4,
+    "lat": 55.12,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "19.Pz.",
+    "lon": 36.34,
+    "lat": 55.02,
+    "conf": "clear",
+    "note": "not strictly front"
+   },
+   {
+    "unit": "34.",
+    "lon": 36.73,
+    "lat": 54.74,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "17.",
+    "lon": 36.85,
+    "lat": 54.62,
+    "conf": "clear",
+    "note": "not strictly front"
+   },
+   {
+    "unit": "260.",
+    "lon": 36.95,
+    "lat": 54.52,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 52.",
+    "lon": 36.2,
+    "lat": 54.3,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "2/3 + 1/3 131. (Kozelsk)",
+    "lon": 35.84,
+    "lat": 54.05,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Ma. 31. / Tle.",
+    "lon": 35.45,
+    "lat": 53.7,
+    "conf": "rough",
+    "note": "from full tile only"
+   },
+   {
+    "unit": "(Tle. arc below Ma 31.)",
+    "lon": 35.3,
+    "lat": 53.5,
+    "conf": "rough",
+    "note": "from full tile only"
+   },
+   {
+    "unit": "(unlabeled arc at Bolchow)",
+    "lon": 36.09,
+    "lat": 53.44,
+    "conf": "unsure",
+    "note": ""
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 36.69,
+    "lat": 53.32,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Ma. 3.Pz. (Orel)",
+    "lon": 36.26,
+    "lat": 52.97,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 10.m. (Kromy)",
+    "lon": 35.82,
+    "lat": 52.71,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "9.Pz.",
+    "lon": 35.83,
+    "lat": 52.09,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Ma. 16.m.",
+    "lon": 35.0,
+    "lat": 51.9,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "45.",
+    "lon": 34.97,
+    "lat": 51.76,
+    "conf": "clear",
+    "note": ""
+   }
+  ],
+  "red": [
+   {
+    "text": "(no text; small red arrows inside)",
+    "outline": [
+     [
+      34.51,
+      52.72
+     ],
+     [
+      34.55,
+      52.68
+     ],
+     [
+      34.57,
+      52.62
+     ],
+     [
+      34.55,
+      52.55
+     ],
+     [
+      34.47,
+      52.52
+     ],
+     [
+      34.32,
+      52.53
+     ],
+     [
+      34.13,
+      52.57
+     ],
+     [
+      34.05,
+      52.6
+     ],
+     [
+      34.07,
+      52.63
+     ],
+     [
+      34.21,
+      52.64
+     ],
+     [
+      34.37,
+      52.62
+     ],
+     [
+      34.41,
+      52.67
+     ],
+     [
+      34.44,
+      52.7
+     ]
+    ],
+    "closed": "yes",
+    "north": "17.Pz./1.K.D. (~8 km)",
+    "east": "M.G.B.5 (~10 km)",
+    "south": "293./262. (~6 km)",
+    "west": "296. (~10 km)",
+    "conf": "rough",
+    "note": "Trubtschewsk; boot shaped; long red arrow enters from west"
+   },
+   {
+    "text": "(no text)",
+    "outline": [
+     [
+      34.71,
+      53.38
+     ],
+     [
+      34.8,
+      53.36
+     ],
+     [
+      34.82,
+      53.3
+     ],
+     [
+      34.75,
+      53.28
+     ],
+     [
+      34.71,
+      53.32
+     ]
+    ],
+    "closed": "yes",
+    "north": "1/3 52. (~12 km)",
+    "east": "J.R.Gr.D (~5 km)",
+    "south": "2/3 167. (~5 km)",
+    "west": "Tle 56 / M.56 (~10 km)",
+    "conf": "rough",
+    "note": "Brjansk-Ordshonikidsegrad small oval, ~0.1 deg wide; crossed by a thick black line from NW"
+   }
+  ],
+  "notes": "1016: red rectangles (not circles): '29. Tle.: 134,174,178,... 119.,1.m.Sch.Br.' (about 33.9-34.5E, 56.5-56.7N), '3.u.13. mit: 5 Sch.Div, Tle v.12 Sch.Div, ...' (32.3-32.9E, 52.1-52.5N, joined by a line to the Trubtschewsk pocket), '293.Sch.Div ... Verbleib fraglich' (SE corner). 'Vermischte Feindreste' red text near Bolchow. Blue box 'SS-Br.1 in Zufuehrung' near 33.0E 51.4N. Vyazma area appears closed up: no red pocket there. Several front entries are strictly not front by the 0.15 deg rule."
+ },
+ "1009": {
+  "front": [
+   {
+    "unit": "12.",
+    "lon": 32.85,
+    "lat": 57.22,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "(arc south of 12., no number)",
+    "lon": 32.82,
+    "lat": 57.11,
+    "conf": "unsure",
+    "note": "small arc beside 2/3 123"
+   },
+   {
+    "unit": "2/3 123.",
+    "lon": 32.65,
+    "lat": 57.08,
+    "conf": "clear",
+    "note": "not strictly front (arc just east of it)"
+   },
+   {
+    "unit": "(small arc with '?')",
+    "lon": 32.68,
+    "lat": 56.95,
+    "conf": "unsure",
+    "note": "unlabeled, '?' beside it"
+   },
+   {
+    "unit": "(small arc with '?')",
+    "lon": 32.65,
+    "lat": 56.81,
+    "conf": "unsure",
+    "note": "unlabeled, '?' beside it; next to the '253.' label"
+   },
+   {
+    "unit": "251.",
+    "lon": 32.69,
+    "lat": 56.63,
+    "conf": "clear",
+    "note": "has a small '1/2' mark"
+   },
+   {
+    "unit": "206.",
+    "lon": 32.85,
+    "lat": 56.38,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "(small unlabeled arc)",
+    "lon": 32.88,
+    "lat": 56.05,
+    "conf": "unsure",
+    "note": ""
+   },
+   {
+    "unit": "110.",
+    "lon": 33.04,
+    "lat": 55.94,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "26.",
+    "lon": 33.72,
+    "lat": 55.9,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "6.",
+    "lon": 33.98,
+    "lat": 55.77,
+    "conf": "rough",
+    "note": "not strictly front"
+   },
+   {
+    "unit": "1.Pz.",
+    "lon": 34.48,
+    "lat": 55.74,
+    "conf": "clear",
+    "note": "two arcs, east one at 34.48E"
+   },
+   {
+    "unit": "36.m.",
+    "lon": 34.52,
+    "lat": 55.64,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "SS 'R.' (SS regiment, at Gshatsk)",
+    "lon": 35.1,
+    "lat": 55.46,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "10.Pz.",
+    "lon": 34.34,
+    "lat": 55.24,
+    "conf": "clear",
+    "note": "dense overlap of 10.Pz / 2.Pz / 11.Pz / 5.Pz arcs at Wjasma-Juchnoff; text partly overlapped"
+   },
+   {
+    "unit": "252.",
+    "lon": 34.51,
+    "lat": 54.9,
+    "conf": "clear",
+    "note": "not strictly front"
+   },
+   {
+    "unit": "Tle. 3.m.",
+    "lon": 35.58,
+    "lat": 54.98,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "98.",
+    "lon": 35.65,
+    "lat": 54.57,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "V.A. (at Kaluga)",
+    "lon": 36.13,
+    "lat": 54.5,
+    "conf": "clear",
+    "note": "V.A. arc east of 17. and 34."
+   },
+   {
+    "unit": "260.",
+    "lon": 35.76,
+    "lat": 54.35,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "V.A. (at Peremyschl)",
+    "lon": 36.0,
+    "lat": 54.21,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "2/3 52.",
+    "lon": 35.82,
+    "lat": 54.08,
+    "conf": "clear",
+    "note": "not strictly front"
+   },
+   {
+    "unit": "V.A. (near Sikejewo)",
+    "lon": 35.3,
+    "lat": 53.67,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "A.A. 3.Pz.",
+    "lon": 36.05,
+    "lat": 53.47,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 4.Pz.",
+    "lon": 36.5,
+    "lat": 53.19,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "3.Pz./4.Pz. (Orel ellipse)",
+    "lon": 36.24,
+    "lat": 52.97,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "1/2 10.m. (Dmitrowsk)",
+    "lon": 35.23,
+    "lat": 52.4,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "V.A. 293.",
+    "lon": 34.7,
+    "lat": 52.7,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "9.Pz.",
+    "lon": 35.25,
+    "lat": 52.04,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "45.",
+    "lon": 34.78,
+    "lat": 51.55,
+    "conf": "clear",
+    "note": ""
+   }
+  ],
+  "red": [],
+  "notes": "1009: no red closed circle, red box, red number or red arrow seen anywhere on the six tiles (red looked absent on this evening's map). Blue dashed arcs around 29.m / V.A. 293 / 1.K.D. (about 33.9-34.7E, 52.4-53.2N) and dashed lines west of Orel are not unit symbols. Dense overlapping symbols at Wjasma (34-34.5E, 54.9-55.3N) and Gshatsk region; Vyazma area has no red. Several entries are not strictly front by the 0.15 deg rule. North of 57.25N nothing seen. No blue unit symbols seen south of 51.5N. The tilted gridlines make the lat estimates about +-0.1 deg."
+ }
+}

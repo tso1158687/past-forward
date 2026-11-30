@@ -1,13 +1,28 @@
-import { FRANCE_CHAPTER } from '../scenarios/france-1940/chapter';
-import { MINSK_CHAPTER } from '../scenarios/minsk-1941/chapter';
-import { Chapter } from './chapter';
+import { Chapter, ChapterId } from './chapter';
 
 /** Every chapter, in the order the chapter menu lists them. */
-export const CHAPTERS: readonly Chapter[] = [MINSK_CHAPTER, FRANCE_CHAPTER];
+export const CHAPTER_IDS: readonly ChapterId[] = ['minsk-1941', 'france-1940', 'vyazma-1941'];
 
 /** The chapter shown when the address names none, or one that does not exist. */
-export const DEFAULT_CHAPTER: Chapter = MINSK_CHAPTER;
+export const DEFAULT_CHAPTER_ID: ChapterId = 'minsk-1941';
 
-export function chapterById(id: string | null | undefined): Chapter {
-  return CHAPTERS.find((chapter) => chapter.id === id) ?? DEFAULT_CHAPTER;
+/**
+ * Where each chapter's data comes from. A chapter is fetched only when it is opened, so that the
+ * reader of one chapter does not download the events, units and fronts of all the others.
+ */
+const LOADERS: Readonly<Record<ChapterId, () => Promise<Chapter>>> = {
+  'minsk-1941': () => import('../scenarios/minsk-1941/chapter').then((file) => file.MINSK_CHAPTER),
+  'france-1940': () =>
+    import('../scenarios/france-1940/chapter').then((file) => file.FRANCE_CHAPTER),
+  'vyazma-1941': () =>
+    import('../scenarios/vyazma-1941/chapter').then((file) => file.VYAZMA_CHAPTER),
+};
+
+/** The chapter a name stands for; the default one when the name is missing or unknown. */
+export function chapterIdOf(name: string | null | undefined): ChapterId {
+  return CHAPTER_IDS.find((id) => id === name) ?? DEFAULT_CHAPTER_ID;
+}
+
+export function loadChapter(id: ChapterId): Promise<Chapter> {
+  return LOADERS[id]();
 }

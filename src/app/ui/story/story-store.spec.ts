@@ -13,7 +13,13 @@ describe('StoryStore', () => {
   afterEach(() => vi.unstubAllGlobals());
 
   function setUp() {
-    return { story: TestBed.inject(StoryStore), timeline: TestBed.inject(TimelineStore) };
+    const story = TestBed.inject(StoryStore);
+    const indexOf = (id: string) => story.stops.findIndex((stop) => stop.id === id);
+    /** Steps forwards to `id`, passing every question and decision on the way. */
+    const stepTo = (id: string) => {
+      while (story.currentIndex() !== indexOf(id) || story.question()) story.next();
+    };
+    return { story, timeline: TestBed.inject(TimelineStore), indexOf, stepTo };
   }
 
   it('is not running until started', () => {
@@ -38,13 +44,14 @@ describe('StoryStore', () => {
   });
 
   it('jumps back when going to an earlier stop', () => {
-    const { story, timeline } = setUp();
+    const { story, timeline, indexOf, stepTo } = setUp();
     story.start();
-    const minsk = story.stops.findIndex((stop) => stop.id === 'minsk-falls');
-    for (let i = 0; i < minsk; i++) story.next();
+    stepTo('minsk-falls');
     timeline.travelTo(6);
     story.previous();
-    expect(timeline.timeline()).toMatchObject({ currentDay: story.stops[minsk - 1].day });
+    expect(timeline.timeline()).toMatchObject({
+      currentDay: story.stops[indexOf('minsk-falls') - 1].day,
+    });
   });
 
   it('steps aside when the user moves the timeline, and resumes from the same stop', () => {
@@ -65,17 +72,20 @@ describe('StoryStore', () => {
   it('does not go past the last stop, and can be left', () => {
     const { story } = setUp();
     story.start();
-    for (let i = 0; i < story.stops.length + 2; i++) story.next();
+    // More than enough presses to get past every stop, question and decision.
+    for (let i = 0; i < story.stops.length * 3; i++) story.next();
     expect(story.currentIndex()).toBe(story.stops.length - 1);
     story.leave();
     expect(story.active()).toBe(false);
   });
 
   it('stops the timeline where it is when the story is left on the way to a stop', () => {
-    const { story, timeline } = setUp();
+    const { story, timeline, stepTo } = setUp();
     story.start();
-    const ring = story.stops.findIndex((stop) => stop.id === 'bialystok-ring');
-    for (let i = 0; i < ring; i++) story.next();
+    stepTo('neman-bridges');
+    story.next();
+    story.passQuestion();
+    // On the way from the evening of 22 June to that of the 23rd.
     expect(timeline.timeline().playing).toBe(true);
     story.leave();
     expect(timeline.timeline().playing).toBe(false);
@@ -143,6 +153,7 @@ describe('StoryStore on a chapter that asks questions', () => {
     expect(story.currentResult()).toBeUndefined();
 
     goTo('breakthrough');
+    story.passDecision();
     story.next();
     expect(story.question()?.stop.id).toBe('channel');
     story.next();
@@ -208,5 +219,90 @@ describe('StoryStore on a chapter that asks questions', () => {
       ['halt-order', false],
       ['belgium', false],
     ]);
+  });
+
+  describe('decisions', () => {
+    it('puts the decision of a stop to the reader once the story is on it', () => {
+      const { story, goTo } = setUp();
+      goTo('holland');
+      expect(story.openDecision()).toBeUndefined();
+      story.next();
+      expect(story.currentStop()?.id).toBe('breakthrough');
+      expect(story.openDecision()?.options.map((option) => option.id)).toEqual([
+        'press-on',
+        'halt',
+        'southwest',
+      ]);
+      expect(story.currentOutcome()).toBeUndefined();
+    });
+
+    it('keeps what the reader picked and stays on the stop', () => {
+      const { story, timeline, indexOf, goTo } = setUp();
+      goTo('breakthrough');
+      story.choose('press-on');
+      expect(story.openDecision()).toBeUndefined();
+      expect(story.currentOutcome()?.chosen?.id).toBe('press-on');
+      expect(story.currentIndex()).toBe(indexOf('breakthrough'));
+      expect(timeline.userActions()).toBe(0);
+    });
+
+    it('ignores a pick that is not one of the courses offered', () => {
+      const { story, goTo } = setUp();
+      goTo('breakthrough');
+      story.choose('surrender');
+      expect(story.openDecision()).toBeDefined();
+    });
+
+    it('closes the decision without a pick when passed, by the button or by the next arrow', () => {
+      const { story, indexOf, goTo } = setUp();
+      goTo('breakthrough');
+      story.passDecision();
+      expect(story.currentOutcome()).toMatchObject({ chosen: undefined });
+
+      goTo('breakthrough');
+      story.next();
+      expect(story.currentIndex()).toBe(indexOf('breakthrough'));
+      expect(story.openDecision()).toBeUndefined();
+      expect(story.currentOutcome()).toMatchObject({ chosen: undefined });
+    });
+
+    it('does not put the decision again on coming back to the stop, until the story starts over', () => {
+      const { story, goTo } = setUp();
+      goTo('breakthrough');
+      story.choose('halt');
+      story.previous();
+      story.next();
+      expect(story.openDecision()).toBeUndefined();
+      expect(story.currentOutcome()?.chosen?.id).toBe('halt');
+
+      goTo('breakthrough');
+      expect(story.openDecision()).toBeDefined();
+      expect(story.outcomes()).toEqual([]);
+    });
+
+    it('waits for the guess before it puts the decision of the same stop', () => {
+      const { story, goTo } = setUp();
+      goTo('arras');
+      story.next();
+      expect(story.question()?.stop.id).toBe('halt-order');
+      expect(story.openDecision()).toBeUndefined();
+      story.answer({ lon: 2.1, lat: 51 });
+      expect(story.currentStop()?.id).toBe('halt-order');
+      expect(story.openDecision()).toBeDefined();
+    });
+
+    it('lists the decisions dealt with in this run, in the order of the stops', () => {
+      const { story, goTo } = setUp();
+      goTo('breakthrough');
+      story.choose('press-on');
+      while (story.currentStop()?.id !== 'halt-order' || story.question()) story.next();
+      story.passDecision();
+      expect(
+        story.outcomes().map((outcome) => [outcome.stop.id, outcome.chosen?.id ?? null]),
+      ).toEqual([
+        ['breakthrough', 'press-on'],
+        ['halt-order', null],
+      ]);
+    });
   });
 });

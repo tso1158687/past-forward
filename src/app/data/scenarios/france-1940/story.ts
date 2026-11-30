@@ -6,6 +6,7 @@ import { june, may } from './unit-positions';
  * The guided story of the France 1940 chapter. Every sentence is listed, with what it rests on,
  * in docs/research/france-story.md; change that document first. So is every question a stop asks
  * (`guess`): its answer is the unit's own stated position for that evening, never a second copy.
+ * And so is every course of a `decision`, with what the sources say about it.
  */
 
 /** The camera of an event, so that a stop about it looks where the event panel does. */
@@ -38,7 +39,7 @@ export const FRANCE_STORY: readonly StoryStop[] = [
           '這場戰役沒有找到逐日的德軍圖集：外圈是虛線的棋子，位置是推算的；淡藍色與紅色斜線的範圍是估計。',
       },
       {
-        'zh-TW': '途中有四處會請你先猜再看，也可以跳過。',
+        'zh-TW': '途中有幾處會請你先猜或先選再看，都可以跳過。',
       },
     ],
     eventIds: [],
@@ -208,6 +209,41 @@ export const FRANCE_STORY: readonly StoryStop[] = [
           '18 日裝甲部隊恢復西進。這幾天戴高樂的裝甲部隊從南面向蒙科爾內一帶反擊，沒有擋住德軍。',
       },
     ],
+    decision: {
+      afterParagraphs: 1,
+      prompt: {
+        'zh-TW':
+          '5 月 16 日。裝甲師已經衝出默茲河的橋頭堡；A 集團軍群的戰爭日誌卻寫著，拉費爾到勒泰勒之間拉長的南翼太敏感，簡直是在請敵人來打。接下來怎麼辦？',
+      },
+      options: [
+        {
+          id: 'press-on',
+          label: { 'zh-TW': '不要停，繼續向西推進' },
+          standing: 'urged',
+          note: {
+            'zh-TW': '陸軍參謀總長哈爾德 17 日上午告訴 A 集團軍群：不要在瓦茲河停下，繼續推進。',
+          },
+        },
+        {
+          id: 'halt',
+          label: { 'zh-TW': '先停在桑布爾河與瓦茲河，等集團軍群司令許可再過' },
+          standing: 'taken',
+          note: {
+            'zh-TW':
+              'A 集團軍群司令倫德施泰特 16 日這樣下令，陸軍總司令布勞希奇當天到他的司令部，表示同意。17 日他才下令克萊斯特隔天派強力的先頭部隊繼續向西。',
+          },
+        },
+        {
+          id: 'southwest',
+          label: { 'zh-TW': '把主攻轉向西南，朝貢比涅去' },
+          standing: 'urged',
+          note: {
+            'zh-TW':
+              '哈爾德 17 日在日記裡寫，局勢已經可以考慮把作戰轉向西南，主攻指向貢比涅，之後還可以繞過巴黎。裝甲部隊後來是向西到了海邊。',
+          },
+        },
+      ],
+    },
     camera: cameraOf('first-halt'),
     eventIds: ['montherme', 'first-halt'],
     sourceIds: ['halder', 'ellis', 'warhistory-meuse', 'usma-atlas', 'wiki-montcornet'],
@@ -289,6 +325,42 @@ export const FRANCE_STORY: readonly StoryStop[] = [
       answerPlace: { 'zh-TW': '格拉沃利訥' },
       camera: { target: { lon: 2.3, lat: 50.55 }, distanceKm: 400 },
     },
+    decision: {
+      afterParagraphs: 1,
+      prompt: {
+        'zh-TW':
+          '5 月 23 日傍晚。裝甲師已到運河線，離敦克爾克不到 20 公里；布洛涅與加來還沒有拿下，南邊索姆河的側翼也還沒有穩住。接下來幾天，德軍高層有三種主張。你會選哪一個？',
+      },
+      options: [
+        {
+          id: 'halt',
+          label: { 'zh-TW': '守住運河線，先不渡過，讓部隊靠攏' },
+          standing: 'taken',
+          note: {
+            'zh-TW':
+              'A 集團軍群司令倫德施泰特 23 日傍晚這樣決定；希特勒 24 日到他的司令部後認可。英國官方戰史的結論是，這原本是倫德施泰特的決定。',
+          },
+        },
+        {
+          id: 'cross',
+          label: { 'zh-TW': '渡過運河線，繼續向敦克爾克推進' },
+          standing: 'urged',
+          note: {
+            'zh-TW':
+              '陸軍總司令部 25 日一早下令准許裝甲部隊渡過運河線，倫德施泰特沒有照辦；停頓到 26 日才由希特勒解除。',
+          },
+        },
+        {
+          id: 'one-command',
+          label: { 'zh-TW': '把第 4 集團軍交給北邊的 B 集團軍群，由一個司令部指揮整個合圍' },
+          standing: 'urged',
+          note: {
+            'zh-TW':
+              '陸軍總司令布勞希奇下了這道命令，要第 4 集團軍 24 日晚上 8 時起改歸 B 集團軍群指揮；希特勒 24 日撤銷了它。',
+          },
+        },
+      ],
+    },
     camera: cameraOf('halt-order'),
     eventIds: ['halt-order', 'channel-ports'],
     sourceIds: ['ellis', 'halder'],
@@ -351,7 +423,10 @@ export const FRANCE_STORY: readonly StoryStop[] = [
     narration: [
       {
         'zh-TW':
-          '6 月 2 日夜裡到 3 日凌晨，最後的英軍上船。4 日凌晨最後一批船離開，上午 9 時留下的法軍投降，估計約 40,000 人。',
+          '6 月 2 日夜裡到 3 日凌晨，最後的英軍上船。3 日夜裡撤退繼續，4 日凌晨又有 26,175 人上船；最後一批船離開時，岸上還有法軍。',
+      },
+      {
+        'zh-TW': '上午 9 時，留下的法軍投降，估計約 40,000 人。',
       },
       {
         'zh-TW':
@@ -362,6 +437,36 @@ export const FRANCE_STORY: readonly StoryStop[] = [
           '德軍的幾個集團軍這時已經調往南邊。6 月 5 日，德軍向南的攻勢開始，那是這一章以外的事了。',
       },
     ],
+    decision: {
+      afterParagraphs: 1,
+      prompt: {
+        'zh-TW':
+          '最後一夜過後，在多佛。九天下來，人和船都已經很吃力。你是剛從敦克爾克渡海過來的法國海軍上將阿布里亞爾，英方的拉姆齊問你還要不要再撤。',
+      },
+      options: [
+        {
+          id: 'one-more-night',
+          label: { 'zh-TW': '再撤一夜' },
+          standing: 'urged',
+          note: { 'zh-TW': '指揮撤退艦船的拉姆齊在多佛和他討論再撤一夜的可能。' },
+        },
+        {
+          id: 'by-day',
+          label: { 'zh-TW': '不等天黑，白天就繼續撤' },
+          standing: 'unrecorded',
+          note: {
+            'zh-TW':
+              '英國官方戰史寫的是，天一亮當晚的行動就結束了；拉姆齊 6 月 2 日就停掉了白天的撤離，以免再受前一天那樣的損失。',
+          },
+        },
+        {
+          id: 'end',
+          label: { 'zh-TW': '到此為止' },
+          standing: 'taken',
+          note: { 'zh-TW': '阿布里亞爾認為不可能再撤，因為敵軍正從四面逼近。' },
+        },
+      ],
+    },
     camera: cameraOf('dunkirk-falls'),
     eventIds: ['dunkirk-falls'],
     sourceIds: ['ellis', 'halder', 'ramsay'],

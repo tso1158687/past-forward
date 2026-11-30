@@ -1,0 +1,881 @@
+{
+ "0930": {
+  "front": [
+   {
+    "unit": "1/3 123",
+    "lon": 32.92,
+    "lat": 57.35,
+    "conf": "rough",
+    "note": "arc with fraction label at top of NW tile; a second arc '1/3 12?' sits ~0.1 deg south-west of it (not listed, further west)"
+   },
+   {
+    "unit": "253.",
+    "lon": 32.15,
+    "lat": 56.8,
+    "conf": "rough",
+    "note": "arc east end"
+   },
+   {
+    "unit": "251.",
+    "lon": 32.32,
+    "lat": 56.67,
+    "conf": "rough",
+    "note": "arc next to numeral, front line"
+   },
+   {
+    "unit": "102.",
+    "lon": 32.3,
+    "lat": 56.58,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "206.",
+    "lon": 31.98,
+    "lat": 56.15,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc; text sits just west of the line"
+   },
+   {
+    "unit": "110.",
+    "lon": 31.98,
+    "lat": 55.84,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "26.",
+    "lon": 32.52,
+    "lat": 55.62,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "6.",
+    "lon": 32.67,
+    "lat": 55.55,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "129.",
+    "lon": 32.71,
+    "lat": 55.5,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "35.",
+    "lon": 32.71,
+    "lat": 55.42,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "106.",
+    "lon": 32.71,
+    "lat": 55.36,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "28.",
+    "lon": 32.71,
+    "lat": 55.29,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "8.",
+    "lon": 32.7,
+    "lat": 55.24,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "87.",
+    "lon": 32.7,
+    "lat": 55.19,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "255.",
+    "lon": 32.75,
+    "lat": 55.14,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc; just north of the Mitte HQ block"
+   },
+   {
+    "unit": "162.",
+    "lon": 32.65,
+    "lat": 54.98,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "86.",
+    "lon": 32.57,
+    "lat": 54.84,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc; blue line doubles back here around Smolensk"
+   },
+   {
+    "unit": "137.",
+    "lon": 32.79,
+    "lat": 54.69,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "263.",
+    "lon": 32.93,
+    "lat": 54.64,
+    "conf": "rough",
+    "note": "small arc east of the numeral"
+   },
+   {
+    "unit": "183.",
+    "lon": 32.94,
+    "lat": 54.58,
+    "conf": "rough",
+    "note": "small arc east of the numeral"
+   },
+   {
+    "unit": "292.",
+    "lon": 32.99,
+    "lat": 54.49,
+    "conf": "rough",
+    "note": "small arc east of the numeral"
+   },
+   {
+    "unit": "15.",
+    "lon": 33.03,
+    "lat": 54.34,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "78.",
+    "lon": 33.18,
+    "lat": 54.24,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "Tle. 23.",
+    "lon": 33.29,
+    "lat": 54.18,
+    "conf": "rough",
+    "note": "small 'Tle' prefix then 23; on the front line"
+   },
+   {
+    "unit": "197.",
+    "lon": 33.35,
+    "lat": 54.12,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "252.",
+    "lon": 33.46,
+    "lat": 54.04,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "258.",
+    "lon": 33.5,
+    "lat": 53.96,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "34.",
+    "lon": 33.58,
+    "lat": 53.91,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "17.",
+    "lon": 33.67,
+    "lat": 53.84,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "260.",
+    "lon": 33.72,
+    "lat": 53.78,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "52.",
+    "lon": 33.64,
+    "lat": 53.69,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "2/3 131.",
+    "lon": 33.55,
+    "lat": 53.6,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc; fraction prefix"
+   },
+   {
+    "unit": "Sp.V.",
+    "lon": 33.63,
+    "lat": 53.5,
+    "conf": "rough",
+    "note": "Sp.V. text on the front line; not a number I can expand"
+   },
+   {
+    "unit": "31.",
+    "lon": 33.63,
+    "lat": 53.29,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "167.",
+    "lon": 33.49,
+    "lat": 53.03,
+    "conf": "rough",
+    "note": "numeral at the line, SW tile top edge"
+   },
+   {
+    "unit": "1. K.D.",
+    "lon": 33.32,
+    "lat": 52.57,
+    "conf": "unsure",
+    "note": "text beside a long dashed blue boundary with a small ')' arc next to it; unclear whether the arc belongs to 1.K.D."
+   },
+   {
+    "unit": "Tle. 29.m.",
+    "lon": 33.36,
+    "lat": 52.31,
+    "conf": "rough",
+    "note": "text plus small ')' arcs beside the dashed boundary"
+   },
+   {
+    "unit": "Tle",
+    "lon": 34.01,
+    "lat": 51.97,
+    "conf": "unsure",
+    "note": "oval labelled only 'Tle' (number not readable), east of the 17.Pz./18.Pz. arcs"
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 34.14,
+    "lat": 51.78,
+    "conf": "rough",
+    "note": "arc label reads 'u. Pz' / 4.Pz, hard to read"
+   },
+   {
+    "unit": "V.A. 25.m. u. 9.Pz.",
+    "lon": 33.96,
+    "lat": 51.3,
+    "conf": "rough",
+    "note": "one long arc enclosing both labels; could be two units"
+   },
+   {
+    "unit": "J.R. Gr.D.",
+    "lon": 34.12,
+    "lat": 51.21,
+    "conf": "clear",
+    "note": "quotation marks around Gr.D. on the map"
+   }
+  ],
+  "red": [],
+  "notes": "No big red closed ring on this evening; only a small red circle near Brjansk (single number, not recorded). 9/30 front is mostly a thick solid blue line with division numerals along it; I listed those numerals at the line. 1/3 123 at 57.35N is at the very top of the covered area. Arcs 29.m., 17.Pz., Ma.18Pz., 10.m., 3.Pz. are just west of the Tle/4.Pz. arcs (within 0.15 deg lat) so not listed as front. 293, 262 (lat ~51.3-51.4) are west of 25.m/9.Pz and not listed; 296 and 95 lie just south of 51N. Dashed blue long lines (army-group boundaries) ignored."
+ },
+ "1001": {
+  "front": [
+   {
+    "unit": "1/3 123",
+    "lon": 32.98,
+    "lat": 57.42,
+    "conf": "rough",
+    "note": "arc at top edge of covered area; dashed boundary runs beside it"
+   },
+   {
+    "unit": "1/3 12",
+    "lon": 32.71,
+    "lat": 57.24,
+    "conf": "rough",
+    "note": "arc east end; 2/3 12 box lies just SW"
+   },
+   {
+    "unit": "253.",
+    "lon": 32.15,
+    "lat": 56.76,
+    "conf": "rough",
+    "note": "arc east end"
+   },
+   {
+    "unit": "251.",
+    "lon": 32.26,
+    "lat": 56.59,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "102.",
+    "lon": 32.13,
+    "lat": 56.52,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "256.",
+    "lon": 32.1,
+    "lat": 56.3,
+    "conf": "unsure",
+    "note": "printed doubled and cut by the book fold; position only approximate, 'in der Naehe of the fold'"
+   },
+   {
+    "unit": "206.",
+    "lon": 31.92,
+    "lat": 56.1,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc; line passes just east of the text"
+   },
+   {
+    "unit": "110.",
+    "lon": 32.14,
+    "lat": 55.84,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "26.",
+    "lon": 32.52,
+    "lat": 55.6,
+    "conf": "rough",
+    "note": "arc east end beside numeral"
+   },
+   {
+    "unit": "6.",
+    "lon": 32.65,
+    "lat": 55.54,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "129.",
+    "lon": 32.67,
+    "lat": 55.5,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "35.",
+    "lon": 32.67,
+    "lat": 55.45,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "5.",
+    "lon": 32.68,
+    "lat": 55.41,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "106.",
+    "lon": 32.68,
+    "lat": 55.38,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "28.",
+    "lon": 32.69,
+    "lat": 55.33,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "8.",
+    "lon": 32.69,
+    "lat": 55.26,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "87.",
+    "lon": 32.7,
+    "lat": 55.21,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "255.",
+    "lon": 32.69,
+    "lat": 55.14,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "162.",
+    "lon": 32.71,
+    "lat": 54.98,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "86.",
+    "lon": 32.62,
+    "lat": 54.87,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc; line doubles back near Smolensk"
+   },
+   {
+    "unit": "137.",
+    "lon": 32.83,
+    "lat": 54.72,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "263.",
+    "lon": 32.95,
+    "lat": 54.66,
+    "conf": "rough",
+    "note": "small arc east of numeral"
+   },
+   {
+    "unit": "183.",
+    "lon": 32.97,
+    "lat": 54.6,
+    "conf": "rough",
+    "note": "small arc east of numeral"
+   },
+   {
+    "unit": "292.",
+    "lon": 33.0,
+    "lat": 54.52,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "15.",
+    "lon": 33.07,
+    "lat": 54.36,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "78.",
+    "lon": 33.21,
+    "lat": 54.27,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "Tle. 23.",
+    "lon": 33.29,
+    "lat": 54.2,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "197.",
+    "lon": 33.36,
+    "lat": 54.13,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "252.",
+    "lon": 33.44,
+    "lat": 54.04,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "258.",
+    "lon": 33.57,
+    "lat": 53.96,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "34.",
+    "lon": 33.64,
+    "lat": 53.91,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "17.",
+    "lon": 33.67,
+    "lat": 53.85,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "260.",
+    "lon": 33.74,
+    "lat": 53.8,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "52.",
+    "lon": 33.65,
+    "lat": 53.66,
+    "conf": "rough",
+    "note": "small arc east of numeral"
+   },
+   {
+    "unit": "131.",
+    "lon": 33.65,
+    "lat": 53.57,
+    "conf": "rough",
+    "note": "small arc east of numeral"
+   },
+   {
+    "unit": "Sp.V.",
+    "lon": 33.63,
+    "lat": 53.49,
+    "conf": "rough",
+    "note": "text, small arc"
+   },
+   {
+    "unit": "31.",
+    "lon": 33.63,
+    "lat": 53.43,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "167.",
+    "lon": 33.63,
+    "lat": 53.34,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "1. K.D.",
+    "lon": 33.32,
+    "lat": 52.56,
+    "conf": "unsure",
+    "note": "text beside long dashed boundary; no clear arc"
+   },
+   {
+    "unit": "Tle. 29.m.",
+    "lon": 33.41,
+    "lat": 52.32,
+    "conf": "rough",
+    "note": "text and small ')' arcs beside dashed boundary"
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 34.49,
+    "lat": 52.12,
+    "conf": "clear",
+    "note": "long arc stretching SW; east end"
+   },
+   {
+    "unit": "3.Pz.",
+    "lon": 34.36,
+    "lat": 51.74,
+    "conf": "clear",
+    "note": "arc east end; label 3.Pz"
+   },
+   {
+    "unit": "V.A. 25.m. u. 9.Pz.",
+    "lon": 34.0,
+    "lat": 51.3,
+    "conf": "rough",
+    "note": "one long arc enclosing both labels; could be two units"
+   },
+   {
+    "unit": "J.R. Gr.D.",
+    "lon": 34.14,
+    "lat": 51.23,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "296.",
+    "lon": 31.95,
+    "lat": 51.12,
+    "conf": "unsure",
+    "note": "far west arc with arrow; only listed because no other German symbol is within 0.15 deg lat to its east, lies right at the 51N edge; likely a stray detached unit"
+   }
+  ],
+  "red": [],
+  "notes": "No red closed ring meeting the criteria this evening (only open red arcs/arrows and single-number small circles). 29.m., 17.Pz., 18.Pz. arcs lie within 0.15 deg lat west of the 4.Pz. arc and are not listed as front; 10.m. and the arc fragments near 51.5N lie west of 3.Pz./V.A.25.m. and are not listed. 293 and 262 arcs far west of 25.m, not front. Red text '250 Kfz 14:30 / 200 Fhrzg' with arrows east of 4.Pz. is an observed Soviet movement. South of 51N symbols exist but are out of range."
+ },
+ "1002": {
+  "front": [
+   {
+    "unit": "1/3 123",
+    "lon": 32.96,
+    "lat": 57.4,
+    "conf": "rough",
+    "note": "arc at top edge of covered area; dashed boundary beside it"
+   },
+   {
+    "unit": "1/3 12",
+    "lon": 32.72,
+    "lat": 57.22,
+    "conf": "rough",
+    "note": "arc with red arrow pointing at it from the east"
+   },
+   {
+    "unit": "253.",
+    "lon": 32.16,
+    "lat": 56.72,
+    "conf": "rough",
+    "note": "arc east end"
+   },
+   {
+    "unit": "251.",
+    "lon": 32.25,
+    "lat": 56.6,
+    "conf": "clear",
+    "note": "arc east end"
+   },
+   {
+    "unit": "102.",
+    "lon": 32.22,
+    "lat": 56.52,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "256.",
+    "lon": 32.1,
+    "lat": 56.3,
+    "conf": "unsure",
+    "note": "doubled print at the book fold, position approximate"
+   },
+   {
+    "unit": "A.A. 206",
+    "lon": 32.17,
+    "lat": 55.97,
+    "conf": "clear",
+    "note": "small arc labelled A.A.206 east of the 206 numeral"
+   },
+   {
+    "unit": "110.",
+    "lon": 32.13,
+    "lat": 55.85,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc; borderline against A.A.206 (0.12 deg north, 0.04 deg east)"
+   },
+   {
+    "unit": "26.",
+    "lon": 32.43,
+    "lat": 55.69,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "6.P. u. Tle.",
+    "lon": 33.12,
+    "lat": 55.51,
+    "conf": "rough",
+    "note": "easternmost of the stacked arcs (36.m., 1.Pz., M.7.Pz., 6.P.); the Tle number is partly hidden"
+   },
+   {
+    "unit": "5.",
+    "lon": 32.8,
+    "lat": 55.38,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc; borderline against 6.P. arc"
+   },
+   {
+    "unit": "106.",
+    "lon": 32.81,
+    "lat": 55.34,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "28.",
+    "lon": 32.81,
+    "lat": 55.29,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "8.",
+    "lon": 32.8,
+    "lat": 55.25,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "87.",
+    "lon": 32.8,
+    "lat": 55.2,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "255.",
+    "lon": 32.72,
+    "lat": 55.13,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "162.",
+    "lon": 32.69,
+    "lat": 54.98,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "86.",
+    "lon": 32.67,
+    "lat": 54.86,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "137.",
+    "lon": 32.83,
+    "lat": 54.69,
+    "conf": "rough",
+    "note": "arc east of numeral"
+   },
+   {
+    "unit": "263.",
+    "lon": 32.96,
+    "lat": 54.64,
+    "conf": "rough",
+    "note": "small arc east of numeral"
+   },
+   {
+    "unit": "183.",
+    "lon": 32.98,
+    "lat": 54.59,
+    "conf": "rough",
+    "note": "small arc east of numeral"
+   },
+   {
+    "unit": "292.",
+    "lon": 33.01,
+    "lat": 54.48,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "15.",
+    "lon": 33.05,
+    "lat": 54.4,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "197.",
+    "lon": 33.67,
+    "lat": 54.25,
+    "conf": "clear",
+    "note": "long arc, east end"
+   },
+   {
+    "unit": "10.Pz.",
+    "lon": 34.11,
+    "lat": 54.09,
+    "conf": "clear",
+    "note": "arc east end"
+   },
+   {
+    "unit": "34.",
+    "lon": 34.11,
+    "lat": 53.98,
+    "conf": "rough",
+    "note": "arc east end; essentially same longitude as 10.Pz. 0.11 deg south"
+   },
+   {
+    "unit": "52.",
+    "lon": 33.83,
+    "lat": 53.72,
+    "conf": "clear",
+    "note": "oval"
+   },
+   {
+    "unit": "Sp.V.",
+    "lon": 33.63,
+    "lat": 53.5,
+    "conf": "rough",
+    "note": "text beside line"
+   },
+   {
+    "unit": "31.",
+    "lon": 33.68,
+    "lat": 53.32,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc"
+   },
+   {
+    "unit": "167.",
+    "lon": 33.72,
+    "lat": 53.16,
+    "conf": "rough",
+    "note": "numeral on the continuous solid front line, no separate arc; moved south compared with 1001"
+   },
+   {
+    "unit": "1. K.D.",
+    "lon": 33.33,
+    "lat": 52.56,
+    "conf": "unsure",
+    "note": "text beside dashed boundary; no clear arc"
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 35.24,
+    "lat": 52.51,
+    "conf": "clear",
+    "note": "large arc ending at Dmitrowsk; label 4.Pz."
+   },
+   {
+    "unit": "V.A. 4.Pz.",
+    "lon": 35.87,
+    "lat": 52.74,
+    "conf": "clear",
+    "note": "small arc with arrow pointing north towards Orel"
+   },
+   {
+    "unit": "Ma. 3.Pz.",
+    "lon": 34.45,
+    "lat": 52.04,
+    "conf": "clear",
+    "note": "arc east end"
+   },
+   {
+    "unit": "Tle. 3.Pz.",
+    "lon": 34.4,
+    "lat": 51.8,
+    "conf": "rough",
+    "note": "hook-shaped arc east end"
+   },
+   {
+    "unit": "V.A. 25.m. u. 9.Pz.",
+    "lon": 33.97,
+    "lat": 51.41,
+    "conf": "rough",
+    "note": "arc enclosing both labels"
+   },
+   {
+    "unit": "J.R. Gr.D.",
+    "lon": 34.13,
+    "lat": 51.22,
+    "conf": "clear",
+    "note": ""
+   }
+  ],
+  "red": [],
+  "notes": "No red closed ring meeting the criteria. 4.Pz. and V.A.4.Pz. have advanced far east beyond the rest of the front towards Orel (35.2-35.9E); 17.Pz./18.Pz./29.m. arcs sit west of 4.Pz. and are not listed. Symbols V.A.134, V.A.75, Tle 25.m lie just south of 51N, out of range. 296, 95, 134, 262, 293 arcs in the south-west are west of J.R./25.m. and not listed. Red text 'Brjansker Front' with arrows towards Orel and a long red arrow from Kursk are Soviet movement marks, not rings."
+ }
+}

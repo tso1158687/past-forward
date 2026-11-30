@@ -91,6 +91,11 @@
     0 0 5px #fff6dc;
 }
 
+.border-label-east {
+  padding-right: 0;
+  padding-left: 10px;
+}
+
 .border-label-defence-line {
   color: #5a160d;
 }

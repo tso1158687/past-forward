@@ -1,0 +1,607 @@
+{
+ "1004": {
+  "front": [
+   {
+    "unit": "1/3 (ring at tile top edge, number unreadable)",
+    "lon": 32.92,
+    "lat": 57.35,
+    "conf": "unsure",
+    "note": "ring cut off by the top edge of the sheet; number not seen"
+   },
+   {
+    "unit": "1/3 (12.?)",
+    "lon": 32.69,
+    "lat": 57.11,
+    "conf": "rough",
+    "note": "fraction ring next to '12. 2/3'; number of the ring itself not fully legible"
+   },
+   {
+    "unit": "251.",
+    "lon": 32.3,
+    "lat": 56.65,
+    "conf": "rough",
+    "note": "east end of the 251./102. salient; 102. ring ends ~0.07 deg further west at ~56.59"
+   },
+   {
+    "unit": "206.",
+    "lon": 32.19,
+    "lat": 55.97,
+    "conf": "rough",
+    "note": "drawn as a heavy line with number; chain-front (110. is slightly further east but 0.08 deg south)"
+   },
+   {
+    "unit": "26.",
+    "lon": 33.0,
+    "lat": 55.82,
+    "conf": "rough",
+    "note": "east end of 26. hairpin; Tle.36.m ring just SE of it"
+   },
+   {
+    "unit": "Tle. 7.Pz.",
+    "lon": 33.29,
+    "lat": 55.67,
+    "conf": "rough",
+    "note": "borderline: Tle. 7.Pz./6.Pz. ring is 0.15 deg south and further east"
+   },
+   {
+    "unit": "Tle. 7.Pz. / 6.Pz.",
+    "lon": 33.63,
+    "lat": 55.52,
+    "conf": "rough",
+    "note": "two labels share this ring/chevron"
+   },
+   {
+    "unit": "1/3 86.",
+    "lon": 32.65,
+    "lat": 54.9,
+    "conf": "rough",
+    "note": "small ring with 1/3 and 86.; chain-front, nothing blue further east at 54.8-55.3 except the 137./263. line"
+   },
+   {
+    "unit": "137.",
+    "lon": 32.89,
+    "lat": 54.75,
+    "conf": "rough",
+    "note": "chain-front: heavy line labelled 137./263./183./292. runs N-S at about 32.9-33.0; 183. at ~33.01,54.59 and 15. at ~33.37,54.55 are further east"
+   },
+   {
+    "unit": "10.Pz.",
+    "lon": 35.07,
+    "lat": 54.48,
+    "conf": "clear",
+    "note": "long ring east of Mossalsk; east of all other symbols at this latitude"
+   },
+   {
+    "unit": "34.",
+    "lon": 34.47,
+    "lat": 54.08,
+    "conf": "rough",
+    "note": "17. ring 0.11 deg south reaches about the same longitude"
+   },
+   {
+    "unit": "17.",
+    "lon": 34.5,
+    "lat": 53.97,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "V.A. 260.",
+    "lon": 34.56,
+    "lat": 53.93,
+    "conf": "rough",
+    "note": "small arc with V.A. 260 next to 17.; arc right of 17. may belong to V.A. 260"
+   },
+   {
+    "unit": "V.A. (number not legible)",
+    "lon": 34.32,
+    "lat": 53.78,
+    "conf": "unsure",
+    "note": "small crescent with 'V.A.', number hidden; blue arrow beside it is a movement arrow, not recorded"
+   },
+   {
+    "unit": "Sperr-Verb.",
+    "lon": 33.62,
+    "lat": 53.48,
+    "conf": "unsure",
+    "note": "a heavy N-S line labelled Sperr-Verb.; line symbol rather than an arch"
+   },
+   {
+    "unit": "167.",
+    "lon": 33.78,
+    "lat": 53.12,
+    "conf": "rough",
+    "note": "N-S heavy line with 31. and 167. west of Brjansk"
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 36.17,
+    "lat": 52.9,
+    "conf": "clear",
+    "note": "big ring at Orel, east tip at the Orel marker"
+   },
+   {
+    "unit": "3.Pz.",
+    "lon": 35.29,
+    "lat": 52.67,
+    "conf": "rough",
+    "note": "elongated ring; 18.Pz. ring is ~0.3 deg west"
+   },
+   {
+    "unit": "Ma. Tle. 17.Pz.",
+    "lon": 34.73,
+    "lat": 52.49,
+    "conf": "rough",
+    "note": "ring partly cut by tile edge in the first tile; read from SE tile at lower accuracy"
+   },
+   {
+    "unit": "29.m.",
+    "lon": 34.43,
+    "lat": 52.35,
+    "conf": "rough",
+    "note": "ring with dashed arcs to its west (293. line)"
+   },
+   {
+    "unit": "10.m.",
+    "lon": 34.52,
+    "lat": 52.1,
+    "conf": "rough",
+    "note": "elongated ring; dashed line continues south from its right leg (see notes)"
+   },
+   {
+    "unit": "Tle. 9.Pz. / Tle. 25.m.",
+    "lon": 34.11,
+    "lat": 51.5,
+    "conf": "rough",
+    "note": "one ring with two labels"
+   },
+   {
+    "unit": "Tle. 16.m.",
+    "lon": 34.21,
+    "lat": 51.22,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "V.A. 45",
+    "lon": 34.09,
+    "lat": 51.08,
+    "conf": "rough",
+    "note": "0.14 deg south of Tle.16.m; chain-front, V.A.134 below it is further SW"
+   }
+  ],
+  "red": [],
+  "notes": "1004: no closed red ring found anywhere; the pocket line is not drawn yet. Red 'Starke Belegung' / 'Stark mot. Verk.' arcs near 35.2,54.0-54.3 are traffic marks, not enclosures. Two large closed blue rings (19.Pz 'bis 5.10.' at ~32.2,54.6 and 20.Pz at ~32.5,54.0, plus 3.m. and SS R. rings near Roslavl) are well behind the front. Front gaps: nothing blue east of ~33.7 between 55.4 and 54.6 except 10.Pz at 35.07,54.48 (the 2./5./11.Pz rings are 34.0-34.5). North of 57.3 the sheet ends. A dashed blue line with an arc runs south from the 10.m. ring (about 34.45,51.95 to 34.4,51.75) - recorded only here, unsure whether it is a unit or a line. Lat/lon of everything is read from tile/zoom grid lines and may be off by 0.1-0.15 deg."
+ },
+ "1006": {
+  "front": [
+   {
+    "unit": "1/3 123.",
+    "lon": 32.95,
+    "lat": 57.31,
+    "conf": "rough",
+    "note": "ring at the northern edge of the sheet; ring with 1/3 [12.?] 0.12 deg SW at 32.74,57.18"
+   },
+   {
+    "unit": "251.",
+    "lon": 32.26,
+    "lat": 56.68,
+    "conf": "rough",
+    "note": "102. ring ends at ~32.27,56.62 (same longitude)"
+   },
+   {
+    "unit": "206.",
+    "lon": 32.18,
+    "lat": 55.95,
+    "conf": "rough",
+    "note": "heavy line with number; chain-front"
+   },
+   {
+    "unit": "6.",
+    "lon": 33.7,
+    "lat": 55.77,
+    "conf": "rough",
+    "note": "A.A.6 ring at 33.57; M.1.Pz and 36.m rings 0.1-0.2 deg south at ~33.7"
+   },
+   {
+    "unit": "Tle. 7.Pz. / 6.-Pz.",
+    "lon": 33.81,
+    "lat": 55.42,
+    "conf": "rough",
+    "note": "double-labelled ring; 35./5./106. rings west of it"
+   },
+   {
+    "unit": "Ma. 7.Pz.",
+    "lon": 34.33,
+    "lat": 55.26,
+    "conf": "rough",
+    "note": "long diagonal arc, east tip at bottom near Wjasma crossroads"
+   },
+   {
+    "unit": "Tle. SS R.",
+    "lon": 35.27,
+    "lat": 55.07,
+    "conf": "rough",
+    "note": "ring with SS runes and 'Tle. R.'"
+   },
+   {
+    "unit": "Ma. SS R.",
+    "lon": 35.39,
+    "lat": 54.82,
+    "conf": "rough",
+    "note": "large ring with SS runes; two '1/3 258' rings partly overlap it"
+   },
+   {
+    "unit": "34.",
+    "lon": 34.95,
+    "lat": 54.4,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "V.A.",
+    "lon": 35.14,
+    "lat": 54.14,
+    "conf": "rough",
+    "note": "small ring with 'V.A.' only (number not legible); 17. and 260. rings are 0.1-0.2 deg west"
+   },
+   {
+    "unit": "V.A. 52",
+    "lon": 34.8,
+    "lat": 53.78,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "17.Pz.",
+    "lon": 34.65,
+    "lat": 53.16,
+    "conf": "rough",
+    "note": "ring at Brjansk; east end of its right leg. 18.Pz. is 0.16 deg further east and 0.1 deg north"
+   },
+   {
+    "unit": "18.Pz.",
+    "lon": 35.26,
+    "lat": 53.0,
+    "conf": "rough",
+    "note": "ring at Karatschew, east end of arc; 4.Pz. 0.9 deg further east"
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 36.17,
+    "lat": 52.89,
+    "conf": "clear",
+    "note": "ring at Orel"
+   },
+   {
+    "unit": "V.A. 4.Pz.",
+    "lon": 36.45,
+    "lat": 53.13,
+    "conf": "rough",
+    "note": "small ring seen only at the edge of the NE tile; Tle.3.Pz. rings near 35.8,52.9 / 35.96,52.74"
+   },
+   {
+    "unit": "10.m.",
+    "lon": 35.22,
+    "lat": 52.52,
+    "conf": "rough",
+    "note": "ring at Dmitrowsk"
+   },
+   {
+    "unit": "29.m.",
+    "lon": 34.38,
+    "lat": 52.31,
+    "conf": "rough",
+    "note": "small ring with dashed arcs (293.) just NW of Sjewsk; 293. dashed front line reaches 34.57,52.50"
+   },
+   {
+    "unit": "16.m.",
+    "lon": 35.13,
+    "lat": 51.93,
+    "conf": "rough",
+    "note": "9.Pz. ring at 35.02,52.06 is nearly as far east"
+   },
+   {
+    "unit": "Tle. 25.m. (dashed arcs)",
+    "lon": 34.43,
+    "lat": 51.38,
+    "conf": "unsure",
+    "note": "dashed arcs next to the text 'Tle. 25.m.' east of the 45. ring; furthest dashed arc at ~34.62,51.47"
+   },
+   {
+    "unit": "V.A. 45",
+    "lon": 34.18,
+    "lat": 51.22,
+    "conf": "rough",
+    "note": "134. ring at 34.16,51.17"
+   }
+  ],
+  "red": [
+   {
+    "text": "101.Pz., 18.Pz., 1.Prol.m., 152., 166., 251., 244., 91., 62., 89., 214., 38., 108., 112., 73., 129., 303., Tle.102.Pz., Tle.: 242., 50., 144., 229., 19., 120., 309., 103.m., 17.Res. (rectangular text box; beside it 43. Front-Mitte 24.)",
+    "outline": [
+     [
+      33.2,
+      55.31
+     ],
+     [
+      32.82,
+      55.18
+     ],
+     [
+      32.78,
+      55.04
+     ],
+     [
+      32.72,
+      54.83
+     ],
+     [
+      32.88,
+      54.78
+     ],
+     [
+      33.08,
+      54.75
+     ],
+     [
+      33.22,
+      54.71
+     ],
+     [
+      33.31,
+      54.71
+     ],
+     [
+      33.4,
+      54.72
+     ],
+     [
+      33.5,
+      54.82
+     ]
+    ],
+    "closed": "gap",
+    "north": "8. (~5 km)",
+    "east": "Ma. 7.Pz. (~55 km)",
+    "south": "263./183. (~5 km)",
+    "west": "255. / 87. (~10 km)",
+    "conf": "rough",
+    "note": "This is a red LINE that starts near the top (about 33.2,55.3 next to the 19. army HQ), runs down the west side, along the south side and ends free at about 33.5,54.82; it is open on the east side. Inside it is a separate rectangular red text box (about 32.9-33.63 E, 54.85-55.2 N) listing the units. The text box is drawn with a dark blue boundary line crossing through its lower part. I did not find a second red ring on this night."
+   }
+  ],
+  "notes": "1006: the red line described above is the only candidate encirclement. Front lines are not continuous symbols: from 57.0 to 56.0 only 251./102./206. (heavy lines) stand east of the Toropez/Pol.Verb. ring; between 55.0 and 55.4 only the arcs of 28./8./87. lie west of the red text box. 110./67. ring (33.22,55.88), A.A.6 and Tle.1.Pz rings are in the same chain north of 6. but not listed (further west within 0.15 deg lat). Dashed blue lines (112./1.K.D./Sperr-Verb./the 293. line) appear to be boundaries or front lines, not unit symbols; the 293. dashed front reaches about 34.57,52.50. Coordinates are read from grid lines and may be off 0.1-0.15 deg."
+ },
+ "1007": {
+  "front": [
+   {
+    "unit": "1/3 123.",
+    "lon": 32.96,
+    "lat": 57.32,
+    "conf": "rough",
+    "note": "a heavy line continues north from this ring beyond the top of the sheet (32.99,57.39)"
+   },
+   {
+    "unit": "251.",
+    "lon": 32.28,
+    "lat": 56.68,
+    "conf": "rough",
+    "note": "102. label not visible this night"
+   },
+   {
+    "unit": "256.",
+    "lon": 32.24,
+    "lat": 56.3,
+    "conf": "unsure",
+    "note": "heavy line labelled 256. right at the page fold; position uncertain"
+   },
+   {
+    "unit": "206.",
+    "lon": 32.22,
+    "lat": 56.1,
+    "conf": "rough",
+    "note": "heavy line labelled 206."
+   },
+   {
+    "unit": "26.",
+    "lon": 33.5,
+    "lat": 55.92,
+    "conf": "rough",
+    "note": "110. ring ends at 33.08,55.93"
+   },
+   {
+    "unit": "Tle. 36.m.",
+    "lon": 33.98,
+    "lat": 55.69,
+    "conf": "rough",
+    "note": "1.Pz. ring at 33.83,55.66 and 6. ring at 33.67,55.75 are slightly west"
+   },
+   {
+    "unit": "Tle. 14.m. (dashed arcs)",
+    "lon": 34.0,
+    "lat": 55.5,
+    "conf": "rough",
+    "note": "dashed arcs next to the text 'Tle. 14.m.'"
+   },
+   {
+    "unit": "7.Pz.",
+    "lon": 34.34,
+    "lat": 55.32,
+    "conf": "rough",
+    "note": "heavy lines of 6.Pz. and 7.Pz. converge here; 10.Pz. and 2.Pz. lines run N-S at ~34.35 below it"
+   },
+   {
+    "unit": "Tle. SS R.",
+    "lon": 35.22,
+    "lat": 55.21,
+    "conf": "rough",
+    "note": "ring with SS runes at Dubna; Ma. SS R. ring east end at ~35.07,55.07"
+   },
+   {
+    "unit": "1/3 258.",
+    "lon": 35.4,
+    "lat": 54.82,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "34.",
+    "lon": 35.29,
+    "lat": 54.54,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "17.",
+    "lon": 35.3,
+    "lat": 54.36,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 260.",
+    "lon": 35.48,
+    "lat": 54.12,
+    "conf": "clear",
+    "note": "elongated ring with + sign and 2/3 52; Ma. 260 ring west of it"
+   },
+   {
+    "unit": "1/3 52.",
+    "lon": 34.79,
+    "lat": 53.77,
+    "conf": "rough",
+    "note": "dashed arcs link it to 112. to the west"
+   },
+   {
+    "unit": "V.A. 18.Pz.",
+    "lon": 35.23,
+    "lat": 53.57,
+    "conf": "clear",
+    "note": "small ring"
+   },
+   {
+    "unit": "17.Pz.",
+    "lon": 34.66,
+    "lat": 53.17,
+    "conf": "rough",
+    "note": "chain-front; 18.Pz. ring (35.18,53.09) is further east"
+   },
+   {
+    "unit": "Tle. 4.Pz.",
+    "lon": 36.48,
+    "lat": 53.14,
+    "conf": "rough",
+    "note": "ring NE of Orel, east edge"
+   },
+   {
+    "unit": "3.Pz. + 4.Pz.",
+    "lon": 36.28,
+    "lat": 52.93,
+    "conf": "clear",
+    "note": "big ring at Orel"
+   },
+   {
+    "unit": "10.m.",
+    "lon": 35.31,
+    "lat": 52.51,
+    "conf": "clear",
+    "note": "elongated ring at Dmitrowsk"
+   },
+   {
+    "unit": "9.Pz.",
+    "lon": 34.99,
+    "lat": 52.1,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "16.m.",
+    "lon": 35.07,
+    "lat": 51.92,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "45.",
+    "lon": 34.4,
+    "lat": 51.39,
+    "conf": "clear",
+    "note": "dashed arcs east of it reach ~34.57,51.43 (unsure whether unit or line)"
+   },
+   {
+    "unit": "134.",
+    "lon": 34.16,
+    "lat": 51.22,
+    "conf": "rough",
+    "note": ""
+   }
+  ],
+  "red": [
+   {
+    "text": "Front-Mitte / Tle. 24. u. 43. Armee mit 8 Sch. Div., Tle. v. 4. Sch. Div. / Tle. 1. Pz. Div. (with '19.' army-number sitting on the top edge)",
+    "outline": [
+     [
+      33.7,
+      55.17
+     ],
+     [
+      33.93,
+      55.18
+     ],
+     [
+      34.12,
+      55.15
+     ],
+     [
+      34.2,
+      55.09
+     ],
+     [
+      34.17,
+      55.04
+     ],
+     [
+      34.07,
+      55.0
+     ],
+     [
+      33.94,
+      54.98
+     ],
+     [
+      33.62,
+      54.96
+     ],
+     [
+      33.39,
+      54.97
+     ],
+     [
+      33.28,
+      55.01
+     ],
+     [
+      33.28,
+      55.05
+     ],
+     [
+      33.32,
+      55.1
+     ],
+     [
+      33.48,
+      55.14
+     ]
+    ],
+    "closed": "yes",
+    "north": "28./8. (~25 km)",
+    "east": "10.Pz. (~10 km)",
+    "south": "263./183./292. and 78./267. (~3 km)",
+    "west": "87./8. (~20 km)",
+    "conf": "clear",
+    "note": "Oval red line; the top is overlaid by the army number '19.' so the line looks interrupted there (a gap of ~0.1 deg at the top); the rest is continuous. A small red oval at about 33.5,56.7 (Sselisharowo, width ~0.17 deg, with arrows) is smaller than 0.3 deg and lies east of the front, so not recorded."
+   }
+  ],
+  "notes": "1007: one closed red oval only. Front north of 55.5 is very ragged: 123./251./256./206. are heavy line symbols near the fold. Several symbols are dashed arcs rather than arches (14.m., 52., 45., 25.m.). Where dashed arcs continue a unit east I listed the unit only. Long straight blue lines (boundaries) crossing 54.5-53.5 and 52-51.5 were not recorded. Coordinates read from grid lines, accuracy about 0.1-0.15 deg."
+ }
+}

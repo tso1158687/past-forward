@@ -137,13 +137,6 @@ dd {
   color: var(--accent);
 }
 
-app-story-panel {
-  flex: 0 1 420px;
-  min-width: 0;
-  max-height: 56vh;
-  overflow-y: auto;
-}
-
 .data-notice {
   width: min(340px, 100%);
   padding: 12px 16px;

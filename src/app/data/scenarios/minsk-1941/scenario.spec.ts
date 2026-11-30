@@ -1,5 +1,9 @@
 import { reachedLine } from '../../../core/history/front-situation';
 import { eventLastDay } from '../../../core/history/historical-event';
+import { distanceKm } from '../../../core/history/movement-arrows';
+import { decisionFaults } from '../../../core/history/story-decision';
+import { guessAnswer, isFirmAnswer } from '../../../core/history/story-guess';
+import { deriveWorldState } from '../../../core/history/world-state';
 import { totalDays } from '../../../core/timeline/timeline-state';
 import { MINSK_SCENARIO } from './scenario';
 
@@ -117,7 +121,7 @@ describe('Minsk 1941 scenario', () => {
   });
 
   describe('story', () => {
-    const { story } = MINSK_SCENARIO;
+    const { story, units } = MINSK_SCENARIO;
 
     it('has fourteen stops with unique ids, in order of day, inside the time range', () => {
       expect(story.length).toBe(14);
@@ -162,6 +166,97 @@ describe('Minsk 1941 scenario', () => {
     it('keeps every camera target on the map', () => {
       for (const stop of story)
         if (stop.camera) expect(isOnMap(stop.camera.target), stop.id).toBe(true);
+    });
+
+    describe('questions', () => {
+      const asking = story.filter((stop) => stop.guess);
+      const stopBefore = (stopId: string) =>
+        story[story.findIndex((stop) => stop.id === stopId) - 1];
+      /** Where the piece stands on the map while the question is open. */
+      const pieceOn = (day: number, unitId: string) =>
+        deriveWorldState(MINSK_SCENARIO, day).units.find((state) => state.unitId === unitId);
+
+      it('are asked before four stops', () => {
+        expect(asking.map((stop) => stop.id)).toEqual([
+          'grodno-counterattack',
+          'vilnius-and-slonim',
+          'bialystok-ring',
+          'lepel-counterstroke',
+        ]);
+      });
+
+      it('each have as their answer a position read first-hand and pinned to a place', () => {
+        for (const stop of asking) {
+          const answer = guessAnswer(units, stop);
+          expect(answer, stop.id).toBeDefined();
+          expect(isFirmAnswer(answer!.position), stop.id).toBe(true);
+        }
+      });
+
+      it('are each asked from an earlier evening, on which the unit is on the map', () => {
+        for (const stop of asking) {
+          const before = stopBefore(stop.id);
+          expect(before.day, stop.id).toBeLessThan(stop.day);
+          expect(pieceOn(before.day, stop.guess!.unitId), stop.id).toBeDefined();
+        }
+      });
+
+      it('do not give the answer away: neither the piece nor the middle of the view is on it', () => {
+        for (const stop of asking) {
+          const answer = guessAnswer(units, stop)!.position.location;
+          const piece = pieceOn(stopBefore(stop.id).day, stop.guess!.unitId)!;
+          expect(distanceKm(piece.location, answer), stop.id).toBeGreaterThan(40);
+          expect(stop.guess!.camera, stop.id).toBeDefined();
+          expect(isOnMap(stop.guess!.camera!.target), stop.id).toBe(true);
+          expect(distanceKm(stop.guess!.camera!.target, answer), stop.id).toBeGreaterThan(25);
+        }
+      });
+
+      it('each have a question and name the place of the answer', () => {
+        for (const stop of asking) {
+          expect(stop.guess!.question['zh-TW'], stop.id).toBeTruthy();
+          expect(stop.guess!.answerPlace['zh-TW'], stop.id).toBeTruthy();
+          const said = guessAnswer(units, stop)!.position.description['zh-TW'];
+          expect(said, stop.id).toContain(stop.guess!.answerPlace['zh-TW']);
+        }
+      });
+
+      it('are each on a stop that cites the source of the answer', () => {
+        for (const stop of asking) {
+          for (const id of guessAnswer(units, stop)!.position.sourceIds)
+            expect(stop.sourceIds, `${stop.id}: ${id}`).toContain(id);
+        }
+      });
+    });
+
+    describe('decisions', () => {
+      const deciding = story.filter((stop) => stop.decision);
+
+      it('are put on the stops listed in the research notes', () => {
+        expect(deciding.map((stop) => stop.id)).toEqual(['advance-resumes']);
+      });
+
+      it('each have a scene before them, an answer after them and exactly one course taken', () => {
+        for (const stop of deciding) expect(decisionFaults(stop), stop.id).toEqual([]);
+      });
+
+      it('each offer three courses, every one with a label and what the sources say of it', () => {
+        for (const stop of deciding) {
+          expect(stop.decision!.prompt['zh-TW'], stop.id).toBeTruthy();
+          expect(stop.decision!.options.length, stop.id).toBe(3);
+          for (const option of stop.decision!.options) {
+            expect(option.label['zh-TW'], `${stop.id}: ${option.id}`).toBeTruthy();
+            expect(option.note['zh-TW'], `${stop.id}: ${option.id}`).toBeTruthy();
+          }
+        }
+      });
+
+      it('offer at least one course besides the one taken that a source records', () => {
+        for (const stop of deciding) {
+          const urged = stop.decision!.options.filter((option) => option.standing === 'urged');
+          expect(urged.length, stop.id).toBeGreaterThan(0);
+        }
+      });
     });
   });
 

@@ -1,0 +1,979 @@
+{
+ "0930": {
+  "front": [
+   {
+    "unit": "SS \"T.\"",
+    "lon": 32.7,
+    "lat": 57.57,
+    "conf": "unsure",
+    "note": "Above tile top edge (north of 57.4), seen only in a zoom; arcs near 30./32. labels, SS Totenkopf reading uncertain"
+   },
+   {
+    "unit": "32.",
+    "lon": 32.93,
+    "lat": 57.47,
+    "conf": "rough",
+    "note": "North of 57.4 (zoom only); label 32. beside arcs"
+   },
+   {
+    "unit": "1/3 123",
+    "lon": 32.9,
+    "lat": 57.34,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "1/3 12",
+    "lon": 32.73,
+    "lat": 57.25,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "2/3 12",
+    "lon": 32.63,
+    "lat": 57.09,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "251.",
+    "lon": 32.32,
+    "lat": 56.7,
+    "conf": "rough",
+    "note": "Number sits on the front line; east edge of line used"
+   },
+   {
+    "unit": "102.",
+    "lon": 32.23,
+    "lat": 56.55,
+    "conf": "rough",
+    "note": "Number on front line; within 0.15 deg of 251 (borderline)"
+   },
+   {
+    "unit": "206.",
+    "lon": 31.92,
+    "lat": 56.15,
+    "conf": "rough",
+    "note": "Number on front line; line near the booklet fold"
+   },
+   {
+    "unit": "110.",
+    "lon": 31.95,
+    "lat": 55.82,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "26.",
+    "lon": 32.58,
+    "lat": 55.6,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "6.",
+    "lon": 32.67,
+    "lat": 55.54,
+    "conf": "rough",
+    "note": "Number on line, bulging arcs"
+   },
+   {
+    "unit": "129.",
+    "lon": 32.72,
+    "lat": 55.48,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "35.",
+    "lon": 32.73,
+    "lat": 55.41,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "106.",
+    "lon": 32.74,
+    "lat": 55.34,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "28.",
+    "lon": 32.75,
+    "lat": 55.28,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "8.",
+    "lon": 32.74,
+    "lat": 55.22,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "87.",
+    "lon": 32.74,
+    "lat": 55.175,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "255.",
+    "lon": 32.66,
+    "lat": 55.08,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "162.",
+    "lon": 32.71,
+    "lat": 54.96,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "263.",
+    "lon": 32.98,
+    "lat": 54.65,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "183.",
+    "lon": 33.0,
+    "lat": 54.57,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "292.",
+    "lon": 33.03,
+    "lat": 54.48,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "78.",
+    "lon": 33.22,
+    "lat": 54.23,
+    "conf": "rough",
+    "note": "On the diagonal NW-SE front line"
+   },
+   {
+    "unit": "23.",
+    "lon": 33.3,
+    "lat": 54.175,
+    "conf": "rough",
+    "note": "Printed with small Tle prefix; on front line"
+   },
+   {
+    "unit": "197.",
+    "lon": 33.37,
+    "lat": 54.11,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "252.",
+    "lon": 33.49,
+    "lat": 54.01,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "258.",
+    "lon": 33.57,
+    "lat": 53.96,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "34.",
+    "lon": 33.64,
+    "lat": 53.91,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "17.",
+    "lon": 33.74,
+    "lat": 53.84,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "260.",
+    "lon": 33.77,
+    "lat": 53.77,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "52.",
+    "lon": 33.65,
+    "lat": 53.7,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Sp.V.",
+    "lon": 33.61,
+    "lat": 53.49,
+    "conf": "rough",
+    "note": "Spahverband, arc symbol beside the line"
+   },
+   {
+    "unit": "31.",
+    "lon": 33.64,
+    "lat": 53.31,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "167.",
+    "lon": 33.53,
+    "lat": 53.01,
+    "conf": "rough",
+    "note": "Line continues south as a dashed boundary with no symbols"
+   },
+   {
+    "unit": "1. K.D.",
+    "lon": 33.25,
+    "lat": 52.67,
+    "conf": "unsure",
+    "note": "Text label beside dashed boundary line, no clear arc; may be a screen along the boundary"
+   },
+   {
+    "unit": "Tle. 29.m.",
+    "lon": 33.31,
+    "lat": 52.32,
+    "conf": "unsure",
+    "note": "Text label beside dashed boundary line, no clear arc"
+   },
+   {
+    "unit": "29.m.",
+    "lon": 33.75,
+    "lat": 52.1,
+    "conf": "rough",
+    "note": "Long arc pointing east"
+   },
+   {
+    "unit": "17.Pz.",
+    "lon": 33.88,
+    "lat": 52.05,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle (17.Pz.?)",
+    "lon": 33.98,
+    "lat": 51.97,
+    "conf": "unsure",
+    "note": "Small oval printed Tle, number not read"
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 34.14,
+    "lat": 51.8,
+    "conf": "unsure",
+    "note": "Printed fragment reads like 4.Pz; arc overlaps black overprint"
+   },
+   {
+    "unit": "3.Pz.",
+    "lon": 34.04,
+    "lat": 51.66,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "V.A. 25.m. / 9.Pz.",
+    "lon": 33.96,
+    "lat": 51.32,
+    "conf": "unsure",
+    "note": "Arc encloses text V.A. 25.m. u. 9.Pz."
+   },
+   {
+    "unit": "J.R. Gr.D.",
+    "lon": 34.12,
+    "lat": 51.21,
+    "conf": "clear",
+    "note": ""
+   }
+  ],
+  "red": [],
+  "notes": "No red closed ring with several unit numbers or 0.3 deg width is behind the German line this night. Only closed red ring seen: small empty ring near Brjanskaja Rudnik (about 34.1E 52.15N), east of the German symbols, no text. Red open arcs (Kavallerie 4 Verb., 45.K.D./209) are not closed. The line between about 56.0 and 51.0 N consists of numbered infantry divisions printed on a continuous line; I recorded each number at the line's east edge, so several are within 0.15 deg of a more eastern neighbour. North of 57.4 (beyond tile) more German symbols exist (30., SS T., 32., II.). Rest. 19.Pz. (31.22E 57.08N) and Glsk.Tle 19.Pz. (about 30.5E 56.87N) are far west of the front and were not listed. Below 51N (Tle. 25.m. at about 51.0N) not listed. Lat values in the north half (above fold, 56.5-57.5) are less reliable because the fold shifts the grid."
+ },
+ "1001": {
+  "front": [
+   {
+    "unit": "1/3 123",
+    "lon": 32.96,
+    "lat": 57.42,
+    "conf": "rough",
+    "note": "At edge of tile; a dashed boundary runs north from it"
+   },
+   {
+    "unit": "1/3 12",
+    "lon": 32.7,
+    "lat": 57.24,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "2/3 12",
+    "lon": 32.58,
+    "lat": 57.08,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "251.",
+    "lon": 32.24,
+    "lat": 56.68,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "102.",
+    "lon": 32.21,
+    "lat": 56.54,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "206.",
+    "lon": 31.9,
+    "lat": 56.11,
+    "conf": "rough",
+    "note": "Near fold"
+   },
+   {
+    "unit": "110.",
+    "lon": 31.95,
+    "lat": 55.84,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "26.",
+    "lon": 32.51,
+    "lat": 55.58,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "6.",
+    "lon": 32.64,
+    "lat": 55.55,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "129.",
+    "lon": 32.66,
+    "lat": 55.5,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "35.",
+    "lon": 32.66,
+    "lat": 55.45,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "5.",
+    "lon": 32.64,
+    "lat": 55.4,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "106.",
+    "lon": 32.66,
+    "lat": 55.36,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "28.",
+    "lon": 32.66,
+    "lat": 55.31,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "8.",
+    "lon": 32.65,
+    "lat": 55.27,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "87.",
+    "lon": 32.66,
+    "lat": 55.2,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "255.",
+    "lon": 32.61,
+    "lat": 55.13,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "162.",
+    "lon": 32.63,
+    "lat": 54.98,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "263.",
+    "lon": 32.96,
+    "lat": 54.65,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "183.",
+    "lon": 32.98,
+    "lat": 54.59,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "292.",
+    "lon": 32.98,
+    "lat": 54.5,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "78.",
+    "lon": 33.22,
+    "lat": 54.26,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "23.",
+    "lon": 33.32,
+    "lat": 54.19,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "197.",
+    "lon": 33.36,
+    "lat": 54.12,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "252.",
+    "lon": 33.45,
+    "lat": 54.06,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "258.",
+    "lon": 33.55,
+    "lat": 53.985,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "34.",
+    "lon": 33.66,
+    "lat": 53.91,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "17.",
+    "lon": 33.74,
+    "lat": 53.84,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "260.",
+    "lon": 33.76,
+    "lat": 53.8,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "131.",
+    "lon": 33.65,
+    "lat": 53.59,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Sp.V.",
+    "lon": 33.62,
+    "lat": 53.5,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "31.",
+    "lon": 33.62,
+    "lat": 53.42,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "167.",
+    "lon": 33.62,
+    "lat": 53.33,
+    "conf": "rough",
+    "note": "Dashed line continues south without symbols"
+   },
+   {
+    "unit": "1. K.D.",
+    "lon": 33.29,
+    "lat": 52.6,
+    "conf": "unsure",
+    "note": "Text label next to dashed boundary, no arc"
+   },
+   {
+    "unit": "Tle. 29.m.",
+    "lon": 33.3,
+    "lat": 52.28,
+    "conf": "unsure",
+    "note": "Text label next to dashed boundary, no arc"
+   },
+   {
+    "unit": "29.m.",
+    "lon": 33.91,
+    "lat": 52.16,
+    "conf": "unsure",
+    "note": "East tip hidden under 17.Pz arcs"
+   },
+   {
+    "unit": "17.Pz.",
+    "lon": 34.05,
+    "lat": 52.17,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "18.Pz.",
+    "lon": 34.2,
+    "lat": 52.13,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 34.47,
+    "lat": 52.1,
+    "conf": "clear",
+    "note": "Easternmost arc in this sector, long tongue running SW"
+   },
+   {
+    "unit": "3.Pz.",
+    "lon": 34.34,
+    "lat": 51.73,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "V.A. 25.m. / 9.Pz.",
+    "lon": 33.95,
+    "lat": 51.37,
+    "conf": "unsure",
+    "note": "Arc encloses V.A. 25.m. u. 9.Pz."
+   },
+   {
+    "unit": "J.R. Gr.D.",
+    "lon": 34.13,
+    "lat": 51.24,
+    "conf": "clear",
+    "note": ""
+   }
+  ],
+  "red": [],
+  "notes": "No red closed ring with several numbers or 0.3 deg width behind the German line. Front geometry almost identical to 0930 for the infantry line; the main change is the armour sector near Brjansk where 17./18./4.Pz arcs point north-east, and a new 5. between 35 and 106. The north tile top (57.4 N) cuts off the line; a dashed boundary continues north beyond 1/3 123. 1.K.D. and Tle 29.m. are text labels beside a dashed boundary with no drawn arc. Latitudes above the fold (56.5 N and north) less reliable. 28.Pz./1.K.D.? red labels near 57.5 N are Soviet. Below 51N Tle. 25.m. not listed."
+ },
+ "1002": {
+  "front": [
+   {
+    "unit": "1/3 123",
+    "lon": 32.96,
+    "lat": 57.37,
+    "conf": "rough",
+    "note": "Dashed boundary continues north from it"
+   },
+   {
+    "unit": "1/3 12",
+    "lon": 32.71,
+    "lat": 57.2,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "2/3 12",
+    "lon": 32.6,
+    "lat": 57.07,
+    "conf": "rough",
+    "note": "Red arrow overlaps the arc"
+   },
+   {
+    "unit": "251.",
+    "lon": 32.25,
+    "lat": 56.65,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "102.",
+    "lon": 32.17,
+    "lat": 56.5,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "206.",
+    "lon": 31.93,
+    "lat": 56.05,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "A.R. 206",
+    "lon": 32.15,
+    "lat": 55.97,
+    "conf": "rough",
+    "note": "Oval east of 206, artillery regiment"
+   },
+   {
+    "unit": "110.",
+    "lon": 32.12,
+    "lat": 55.84,
+    "conf": "rough",
+    "note": "Line moved east of its 1001 position"
+   },
+   {
+    "unit": "26.",
+    "lon": 32.43,
+    "lat": 55.68,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "1.Pz.",
+    "lon": 32.7,
+    "lat": 55.59,
+    "conf": "rough",
+    "note": "Arc pointing east"
+   },
+   {
+    "unit": "M. 7.Pz.",
+    "lon": 32.9,
+    "lat": 55.54,
+    "conf": "rough",
+    "note": "Printed Ma. 7.Pz., main body"
+   },
+   {
+    "unit": "6.Pz. u. Tle 7.Pz.",
+    "lon": 33.11,
+    "lat": 55.51,
+    "conf": "unsure",
+    "note": "Label partly overprinted, reads 6.P.u. Tle 7.Pz."
+   },
+   {
+    "unit": "35.",
+    "lon": 32.82,
+    "lat": 55.43,
+    "conf": "rough",
+    "note": "Infantry numbers 35.-87. printed inside stacked bulging arcs"
+   },
+   {
+    "unit": "5.",
+    "lon": 32.82,
+    "lat": 55.39,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "106.",
+    "lon": 32.8,
+    "lat": 55.34,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "28.",
+    "lon": 32.8,
+    "lat": 55.3,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "8.",
+    "lon": 32.79,
+    "lat": 55.25,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "87.",
+    "lon": 32.8,
+    "lat": 55.21,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "255.",
+    "lon": 32.69,
+    "lat": 55.15,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "162.",
+    "lon": 32.64,
+    "lat": 55.0,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "137.",
+    "lon": 32.84,
+    "lat": 54.68,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "263.",
+    "lon": 32.96,
+    "lat": 54.625,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "183.",
+    "lon": 32.97,
+    "lat": 54.57,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "292.",
+    "lon": 33.0,
+    "lat": 54.5,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "15.",
+    "lon": 33.15,
+    "lat": 54.38,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "268.",
+    "lon": 33.16,
+    "lat": 54.33,
+    "conf": "rough",
+    "note": "Printed 268. at arc edge"
+   },
+   {
+    "unit": "78.",
+    "lon": 33.37,
+    "lat": 54.35,
+    "conf": "rough",
+    "note": "Arc points east"
+   },
+   {
+    "unit": "267.",
+    "lon": 33.36,
+    "lat": 54.275,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "197.",
+    "lon": 33.67,
+    "lat": 54.24,
+    "conf": "clear",
+    "note": "Long arc tip"
+   },
+   {
+    "unit": "11.Pz.",
+    "lon": 33.78,
+    "lat": 54.16,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "2.Pz.",
+    "lon": 33.89,
+    "lat": 54.07,
+    "conf": "rough",
+    "note": "Printed 2.Pz. + Tle.258"
+   },
+   {
+    "unit": "10.Pz.",
+    "lon": 34.11,
+    "lat": 54.08,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "34.",
+    "lon": 34.1,
+    "lat": 53.98,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "17.",
+    "lon": 33.8,
+    "lat": 53.84,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "260.",
+    "lon": 33.77,
+    "lat": 53.755,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "52.",
+    "lon": 33.83,
+    "lat": 53.695,
+    "conf": "rough",
+    "note": "Oval"
+   },
+   {
+    "unit": "131.",
+    "lon": 33.65,
+    "lat": 53.62,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Sp.V.",
+    "lon": 33.64,
+    "lat": 53.485,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "31.",
+    "lon": 33.68,
+    "lat": 53.3,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "167.",
+    "lon": 33.74,
+    "lat": 53.15,
+    "conf": "rough",
+    "note": "Dashed boundary continues south"
+   },
+   {
+    "unit": "1. K.D.",
+    "lon": 33.31,
+    "lat": 52.55,
+    "conf": "unsure",
+    "note": "Text label next to dashed boundary"
+   },
+   {
+    "unit": "V.A. 293.",
+    "lon": 33.36,
+    "lat": 52.29,
+    "conf": "unsure",
+    "note": "Text label next to dashed boundary; red arrows nearby"
+   },
+   {
+    "unit": "29.m.",
+    "lon": 34.1,
+    "lat": 52.25,
+    "conf": "unsure",
+    "note": "Long arc, east end merges with 17.Pz arcs"
+   },
+   {
+    "unit": "17.Pz.",
+    "lon": 34.31,
+    "lat": 52.37,
+    "conf": "unsure",
+    "note": "Arc head partly off zoom; narrow tongue runs NE"
+   },
+   {
+    "unit": "18.Pz.",
+    "lon": 34.63,
+    "lat": 52.4,
+    "conf": "unsure",
+    "note": "Arc head; narrow tongue"
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 35.23,
+    "lat": 52.5,
+    "conf": "clear",
+    "note": "Long arc ending at Dmitrowsk-Orlowskij"
+   },
+   {
+    "unit": "V.A. 4.Pz.",
+    "lon": 35.86,
+    "lat": 52.77,
+    "conf": "clear",
+    "note": "Small arc with arrow pointing north toward Orel"
+   },
+   {
+    "unit": "Ma. 3.Pz.",
+    "lon": 34.44,
+    "lat": 51.99,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle 3.Pz. (arc)",
+    "lon": 34.42,
+    "lat": 51.8,
+    "conf": "unsure",
+    "note": "Unlabelled ) arc below Ma. 3.Pz.; Tle 3.Pz. label is further SW"
+   },
+   {
+    "unit": "(unlabelled arcs)",
+    "lon": 33.98,
+    "lat": 51.55,
+    "conf": "unsure",
+    "note": "Two small ) ( arcs with red circle beside them, west of Krupez"
+   },
+   {
+    "unit": "V.A. 25.m. / 9.Pz.",
+    "lon": 33.97,
+    "lat": 51.41,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "J.R. Gr.D.",
+    "lon": 34.13,
+    "lat": 51.23,
+    "conf": "clear",
+    "note": ""
+   }
+  ],
+  "red": [],
+  "notes": "Big change from 1001: armour has pushed out. 4.Pz. reaches about 35.2E 52.5N and a V.A. 4.Pz. spearhead sits near 35.9E 52.8N, about 0.4 deg from Orel (Orjol). Panzer arcs 1.Pz, M.7.Pz, 6.Pz/7.Pz, 197, 11.Pz, 2.Pz, 10.Pz stick out east of the infantry line. No red closed ring with several numbers or 0.3 deg width was found behind the German line; red items are open arcs, arrows and a few tiny rings (about 34.0E 51.6N). Red lines Kursk to Orel are open. Latitude above the fold less reliable. Symbols near 4.Pz/17.Pz/18.Pz heads are long narrow tongues; reading of which head belongs to which number is uncertain."
+ }
+}

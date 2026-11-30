@@ -77,8 +77,64 @@
       </aside>
     }
 
-    @for (paragraph of stop.narration; track $index) {
+    @for (paragraph of scene(); track $index) {
       <p class="narration">{{ i18n.text(paragraph) }}</p>
+    }
+
+    @if (story.openDecision(); as decision) {
+      <section class="decision" aria-live="polite">
+        <p class="decision-heading">{{ messages.decision.heading }}</p>
+        <p class="decision-prompt">{{ i18n.text(decision.prompt) }}</p>
+        <div class="courses">
+          @for (option of decision.options; track option.id) {
+            <button type="button" class="course" (click)="story.choose(option.id)">
+              {{ i18n.text(option.label) }}
+            </button>
+          }
+        </div>
+      </section>
+    } @else if (story.currentOutcome(); as outcome) {
+      <section class="decision revealed" aria-live="polite">
+        <p class="decision-heading">{{ messages.decision.revealed }}</p>
+        <ul class="courses">
+          @for (option of outcome.decision.options; track option.id) {
+            <li class="course" [attr.data-standing]="option.standing">
+              <p class="course-label">{{ i18n.text(option.label) }}</p>
+              <p class="course-tags">
+                <span class="standing">{{ messages.decision.standing[option.standing] }}</span>
+                @if (option.id === outcome.chosen?.id) {
+                  <span class="yours">{{ messages.decision.yours }}</span>
+                }
+              </p>
+              <p class="course-note">{{ i18n.text(option.note) }}</p>
+            </li>
+          }
+        </ul>
+      </section>
+    }
+
+    @for (paragraph of sequel(); track $index) {
+      <p class="narration">{{ i18n.text(paragraph) }}</p>
+    }
+
+    @if (decisionSummary().length > 0) {
+      <section class="guess-summary">
+        <h3>{{ messages.decision.summaryHeading }}</h3>
+        <ul class="decision-list">
+          @for (entry of decisionSummary(); track entry.stopId) {
+            <li>
+              <span class="date">{{ entry.date }}</span>
+              <span class="place">
+                {{ entry.picked }}
+                @if (entry.taken; as taken) {
+                  <br />
+                  <span class="taken">{{ taken }}</span>
+                }
+              </span>
+            </li>
+          }
+        </ul>
+      </section>
     }
 
     @if (summary().length > 0) {
@@ -114,9 +170,15 @@
   </article>
 
   <footer class="actions">
-    @if (isLast()) {
+    @if (story.openDecision()) {
+      <!-- The courses above are the way forward; here the reader can only pass or leave. -->
+      <button type="button" class="secondary" (click)="story.passDecision()">
+        {{ messages.decision.pass }}
+      </button>
+      <button type="button" class="secondary" (click)="story.leave()">{{ messages.leave }}</button>
+    } @else if (isLast()) {
       <button type="button" class="primary" (click)="story.leave()">{{ messages.finish }}</button>
-      @if (summary().length > 0) {
+      @if (summary().length > 0 || decisionSummary().length > 0) {
         <button type="button" class="secondary" (click)="story.start()">
           {{ messages.again }}
         </button>

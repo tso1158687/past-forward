@@ -5,6 +5,7 @@ import { GeographicLocation } from './core/geo/geo-types';
 import { HistoricalBorder } from './core/history/scenario';
 import { City } from './data/map/city';
 import { FRANCE_CHAPTER } from './data/scenarios/france-1940/chapter';
+import { VYAZMA_CHAPTER } from './data/scenarios/vyazma-1941/chapter';
 import type { GuessView } from './scene/layers/guess-layer';
 import type { PlaceMarker } from './scene/layers/place-layer';
 import type { SituationView } from './scene/layers/situation-layer';
@@ -153,6 +154,28 @@ describe('App', () => {
       await fixture.whenStable();
       expect(element.querySelector('app-story-panel h2')?.textContent).toContain('尼曼河上的橋');
       expect(map.cameraRequests.at(-1)).toMatchObject({ distanceKm: 260 });
+    });
+
+    it('asks where a corps got to before the fourth stop, and shows the guess beside the atlas', async () => {
+      const { fixture, element, map, store } = await render();
+      button(element, '開始導覽')!.click();
+      await fixture.whenStable();
+      for (let i = 0; i < 3; i++) {
+        button(element, '下一站')!.click();
+        await fixture.whenStable();
+      }
+      const panel = () => element.querySelector('app-story-panel')?.textContent ?? '';
+      expect(panel()).toContain('先猜猜看');
+      expect(panel()).toContain('第 39 摩托化軍');
+      expect(map.picking()).toBe(true);
+
+      map.mapPicked.emit({ lon: 25.03, lat: 54.19 });
+      await fixture.whenStable();
+      store.travelTo(1);
+      await fixture.whenStable();
+      expect(panel()).toContain('格羅德諾的反擊');
+      expect(panel()).toContain('幾乎就是這裡。');
+      expect(map.guess()?.actual?.label).toBe('來源記載：沃羅諾沃以西');
     });
 
     it('steps aside when the user moves the timeline, and offers to resume', async () => {
@@ -326,11 +349,15 @@ describe('App', () => {
     await fixture.whenStable();
     expect(map.places()).toEqual([]);
   });
-  it('offers the other chapter, with an address that opens it', async () => {
+  it('offers the other chapters, each with an address that opens it', async () => {
     const { element } = await render();
-    const link = element.querySelector<HTMLAnchorElement>('.chapter-menu a')!;
-    expect(link.textContent).toContain('法國戰役');
-    expect(link.getAttribute('href')).toBe('?chapter=france-1940');
+    const links = [...element.querySelectorAll<HTMLAnchorElement>('.chapter-menu a')];
+    expect(links.map((link) => link.getAttribute('href'))).toEqual([
+      '?chapter=france-1940',
+      '?chapter=vyazma-1941',
+    ]);
+    expect(links[0].textContent).toContain('法國戰役');
+    expect(links[1].textContent).toContain('颱風行動');
   });
 });
 
@@ -504,5 +531,163 @@ describe('App on the France chapter', () => {
       expect(panelText(element)).toContain('艾伯特運河');
       expect(map.picking()).toBe(false);
     });
+  });
+
+  describe('deciding on a stop', () => {
+    beforeEach(() => vi.stubGlobal('requestAnimationFrame', () => 0));
+    afterEach(() => vi.unstubAllGlobals());
+
+    const button = (element: HTMLElement, text: string) =>
+      [...element.querySelectorAll<HTMLButtonElement>('button')].find((candidate) =>
+        candidate.textContent?.includes(text),
+      );
+    const panelText = (element: HTMLElement) =>
+      element.querySelector('app-story-panel')?.textContent ?? '';
+
+    /** Starts the story and steps to the eighth stop, passing the question on the way. */
+    async function reachFirstDecision() {
+      const rendered = await render();
+      const { fixture, element } = rendered;
+      button(element, '開始導覽')!.click();
+      await fixture.whenStable();
+      while (!panelText(element).includes('導覽 8／14')) {
+        (button(element, '不猜，直接看') ?? button(element, '下一站'))!.click();
+        await fixture.whenStable();
+      }
+      return rendered;
+    }
+
+    it('stops after the scene and offers three courses instead of the way on', async () => {
+      const { element } = await reachFirstDecision();
+      expect(panelText(element)).toContain('換你決定');
+      expect(panelText(element)).toContain('法第 9 集團軍的防線瓦解');
+      // What was decided is held back.
+      expect(panelText(element)).not.toContain('德軍的高層反而緊張起來');
+      expect(element.querySelectorAll('app-story-panel button.course')).toHaveLength(3);
+      expect(button(element, '下一站')).toBeUndefined();
+      expect(button(element, '離開導覽')).toBeDefined();
+    });
+
+    it('says what was decided, how each course stands in the sources and which one the reader picked', async () => {
+      const { fixture, element } = await reachFirstDecision();
+      button(element, '不要停，繼續向西推進')!.click();
+      await fixture.whenStable();
+
+      const courses = [...element.querySelectorAll('app-story-panel li.course')].map((course) =>
+        course.textContent?.replace(/\s+/g, ' ').trim(),
+      );
+      expect(courses).toHaveLength(3);
+      expect(courses[0]).toContain('有人提出，不是當時的決定');
+      expect(courses[0]).toContain('你選的');
+      expect(courses[0]).toContain('哈爾德 17 日上午');
+      expect(courses[1]).toContain('當時的決定');
+      expect(courses[1]).not.toContain('你選的');
+      expect(courses[2]).toContain('有人提出，不是當時的決定');
+      expect(courses[2]).toContain('貢比涅');
+      expect(panelText(element)).toContain('德軍的高層反而緊張起來');
+      expect(button(element, '下一站')).toBeDefined();
+    });
+
+    it('says what was decided all the same when the reader passes', async () => {
+      const { fixture, element } = await reachFirstDecision();
+      button(element, '不選，直接看')!.click();
+      await fixture.whenStable();
+      expect(panelText(element)).toContain('當時的決定');
+      expect(panelText(element)).not.toContain('你選的');
+      expect(panelText(element)).toContain('德軍的高層反而緊張起來');
+    });
+
+    it('lists the guesses and the decisions of the run on the last stop, once its own decision is dealt with', async () => {
+      const { fixture, element } = await reachFirstDecision();
+      button(element, '先停在桑布爾河與瓦茲河')!.click();
+      await fixture.whenStable();
+      while (!panelText(element).includes('導覽 14／14')) {
+        (button(element, '不猜，直接看') ??
+          button(element, '不選，直接看') ??
+          button(element, '下一站'))!.click();
+        await fixture.whenStable();
+      }
+      expect(panelText(element)).toContain('換你決定');
+      expect(panelText(element)).not.toContain('這一趟你的選擇');
+
+      button(element, '到此為止')!.click();
+      await fixture.whenStable();
+      expect(panelText(element)).toContain('這一趟你的選擇');
+      expect(panelText(element)).toContain('你選的和當時的決定一樣：先停在桑布爾河與瓦茲河');
+      expect(panelText(element)).toContain('沒有選');
+      expect(panelText(element)).toContain('當時：守住運河線，先不渡過，讓部隊靠攏');
+      expect(panelText(element)).toContain('你選的和當時的決定一樣：到此為止');
+      expect(panelText(element)).toContain('這一趟你的猜測');
+      expect(button(element, '從頭再走一次')).toBeDefined();
+    });
+  });
+});
+
+describe('App on the Vyazma chapter', () => {
+  async function render() {
+    TestBed.overrideProvider(CURRENT_CHAPTER, { useValue: VYAZMA_CHAPTER });
+    TestBed.overrideComponent(App, {
+      remove: { imports: [MapView] },
+      add: { imports: [MapViewStub] },
+    });
+    const fixture = TestBed.createComponent(App);
+    await fixture.whenStable();
+    const element = fixture.nativeElement as HTMLElement;
+    const map = fixture.debugElement.children
+      .map((child) => child.componentInstance as unknown)
+      .find((instance): instance is MapViewStub => instance instanceof MapViewStub)!;
+    return { fixture, element, map, store: TestBed.inject(TimelineStore) };
+  }
+
+  it('shows the chapter, its own notice and the way to the two other chapters', async () => {
+    const { element } = await render();
+    expect(element.querySelector('h1')?.textContent).toContain('颱風行動');
+    const notice = element.querySelector('.data-notice')?.textContent;
+    expect(notice).toContain('圖集只有 9 個晚上有圖');
+    expect(notice).not.toContain('沒有找到可以取得的逐日德軍圖集');
+    const links = [...element.querySelectorAll<HTMLAnchorElement>('.chapter-menu a')];
+    expect(links.map((link) => link.getAttribute('href'))).toEqual([
+      '?chapter=minsk-1941',
+      '?chapter=france-1940',
+    ]);
+  });
+
+  it('plays the 17 days from 30 September 1941 with the cities and the defence line of this chapter', async () => {
+    const { element, map, store } = await render();
+    expect(store.scenario).toBe(VYAZMA_CHAPTER.scenario);
+    expect(element.querySelector('app-timeline-bar')?.textContent).toContain('1941年9月30日');
+    expect(map.cities().map((city) => city.id)).toContain('vyazma');
+    expect(map.borders().map((border) => border.id)).toEqual(['mozhaisk-line']);
+  });
+
+  it('puts the eleven German formations on the map from the first evening', async () => {
+    const { map } = await render();
+    expect(map.units().length).toBe(11);
+    expect(map.units().find((unit) => unit.id === 'xxiv-motorized-corps')?.symbol).toEqual({
+      kind: 'character',
+      character: '甲',
+    });
+  });
+
+  it('marks a corps between two sheets of the atlas as interpolated', async () => {
+    const { fixture, map, store } = await render();
+    // The atlas has sheets for 9 and 13 October; the 11th lies between.
+    store.seek(11.5);
+    await fixture.whenStable();
+    expect(map.units().find((unit) => unit.id === 'xli-motorized-corps')?.basis).toBe(
+      'interpolated',
+    );
+  });
+
+  it('says which evening the front is of when it is held over a day without a sheet', async () => {
+    const { fixture, map, store } = await render();
+    expect(map.situation()?.frontLabel).toBe('德軍前緣（估計）');
+    store.seek(3.5);
+    await fixture.whenStable();
+    expect(map.situation()?.frontLabel).toBe('德軍前緣（估計），10月2日晚的圖');
+    store.seek(7.5);
+    await fixture.whenStable();
+    expect(map.situation()?.pockets.length).toBe(1);
+    expect(map.situation()?.pockets[0].label).toBe('前緣後方的蘇軍（估計）');
   });
 });

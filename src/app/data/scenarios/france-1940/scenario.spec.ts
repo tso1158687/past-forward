@@ -1,6 +1,7 @@
 import { situationOn } from '../../../core/history/front-situation';
 import { eventLastDay } from '../../../core/history/historical-event';
 import { distanceKm } from '../../../core/history/movement-arrows';
+import { decisionFaults } from '../../../core/history/story-decision';
 import { guessAnswer, isFirmAnswer } from '../../../core/history/story-guess';
 import { deriveWorldState } from '../../../core/history/world-state';
 import { totalDays } from '../../../core/timeline/timeline-state';
@@ -264,6 +265,43 @@ describe('France 1940 scenario', () => {
           expect(stop.guess!.answerPlace['zh-TW'], stop.id).toBeTruthy();
           const said = guessAnswer(units, stop)!.position.description['zh-TW'];
           expect(said, stop.id).toContain(stop.guess!.answerPlace['zh-TW']);
+        }
+      });
+
+      it('are each on a stop that cites the source of the answer', () => {
+        for (const stop of asking) {
+          for (const id of guessAnswer(units, stop)!.position.sourceIds)
+            expect(stop.sourceIds, `${stop.id}: ${id}`).toContain(id);
+        }
+      });
+    });
+
+    describe('decisions', () => {
+      const deciding = story.filter((stop) => stop.decision);
+
+      it('are put on the stops listed in the research notes', () => {
+        expect(deciding.map((stop) => stop.id)).toEqual(['breakthrough', 'halt-order', 'end']);
+      });
+
+      it('each have a scene before them, an answer after them and exactly one course taken', () => {
+        for (const stop of deciding) expect(decisionFaults(stop), stop.id).toEqual([]);
+      });
+
+      it('each offer three courses, every one with a label and what the sources say of it', () => {
+        for (const stop of deciding) {
+          expect(stop.decision!.prompt['zh-TW'], stop.id).toBeTruthy();
+          expect(stop.decision!.options.length, stop.id).toBe(3);
+          for (const option of stop.decision!.options) {
+            expect(option.label['zh-TW'], `${stop.id}: ${option.id}`).toBeTruthy();
+            expect(option.note['zh-TW'], `${stop.id}: ${option.id}`).toBeTruthy();
+          }
+        }
+      });
+
+      it('offer at least one course besides the one taken that a source records', () => {
+        for (const stop of deciding) {
+          const urged = stop.decision!.options.filter((option) => option.standing === 'urged');
+          expect(urged.length, stop.id).toBeGreaterThan(0);
         }
       });
     });

@@ -1,6 +1,6 @@
 # Past Forward（歷史進行式）
 
-3D 互動式歷史故事書，一章一場戰役。目前兩章：巴巴羅薩行動的明斯克（`minsk-1941`）與法國戰役（`france-1940`）。Angular 22＋原生 three.js，純前端、無後端。
+3D 互動式歷史故事書，一章一場戰役。目前三章：巴巴羅薩行動的明斯克（`minsk-1941`）、法國戰役（`france-1940`）與颱風行動的維亞濟馬—布良斯克（`vyazma-1941`）。Angular 22＋原生 three.js，純前端、無後端。
 
 ## 動手前先讀
 
@@ -11,7 +11,7 @@
 | 為什麼這樣選（技術與設計決策） | `docs/decisions.md` |
 | 之前每次做了什麼、留下什麼沒做完 | `docs/devlog.md` |
 | 史料研究：影片說了什麼、查證到哪裡 | `docs/research/` |
-| 圖集是怎麼讀的、讀數與裁決在哪裡 | 第一章 `tools/atlas-reading/README.md`；第二章 `tools/front-reading/france-1940/README.md` |
+| 圖集是怎麼讀的、讀數與裁決在哪裡 | 第一章 `tools/atlas-reading/README.md`；第二章 `tools/front-reading/france-1940/README.md`；第三章 `tools/atlas-reading/vyazma-1941/README.md` |
 | 要再加一章，照什麼順序做 | `docs/chapter-playbook.md` |
 
 ## 文件要跟著更新
@@ -31,7 +31,7 @@ pnpm build          正式建置
 pnpm test           單元測試（Vitest，跑一次）
 pnpm lint           ESLint
 pnpm format         Prettier
-pnpm bake:map <章節>  從開放資料重新產生 public/map/<章節>/（需要網路；章節是 minsk-1941 或 france-1940）
+pnpm bake:map <章節>  從開放資料重新產生 public/map/<章節>/（需要網路；章節是 minsk-1941、france-1940 或 vyazma-1941）
 ```
 
 宣告完成前要跑過 `pnpm build`、`pnpm test`、`pnpm lint`、`pnpm format:check`；
@@ -50,7 +50,7 @@ pnpm bake:map <章節>  從開放資料重新產生 public/map/<章節>/（需�
 - `src/app/ui/`：Angular 元件與介面文字。
 - 所有位置一律存經緯度，只有 `core/geo/map-projection.ts` 知道如何轉成場景座標。
 - 介面文字放 `ui/i18n/messages.zh-TW.ts`，不要寫死在模板裡；資料裡的名稱用 `LocalizedText`。只屬於某一章的文字放在 `chapters` 底下，不要放進共用的部分。
-- 畫面上是哪一章由網址的 `chapter` 參數決定，元件從 `CURRENT_CHAPTER`（`ui/chapters/current-chapter.ts`）取得，不要直接 import 某一章的資料。
+- 畫面上是哪一章由網址的 `chapter` 參數決定，元件從 `CURRENT_CHAPTER`（`ui/chapters/current-chapter.ts`）取得，不要直接 import 某一章的資料。每一章的資料用到才載入：`main.ts` 先呼叫 `loadChapter`（`data/chapters/chapters.ts`）再啟動畫面；加新章節要同時加進 `ChapterId`、`CHAPTER_IDS` 與 `LOADERS`。測試透過 `src/test-providers.ts` 拿到明斯克一章。
 - 不使用 `any`。
 
 ## 史料規則
@@ -60,13 +60,14 @@ pnpm bake:map <章節>  從開放資料重新產生 public/map/<章節>/（需�
 - 插值產生的位置要和史料確認的位置區分。
 - 座標、日期、番號等事實要查證，不憑記憶填寫。
 - 不複製參考影片的素材或旁白文字。
-- 事件與部隊資料（`src/app/data/scenarios/`）裡的每個事實都要對得上 `docs/research/` 的查證文件。要改事實，先改查證文件，再改資料。部隊位置與文件表格的對應規則：第一章寫在 `docs/research/minsk-unit-positions-daily.md` 的「寫進資料時的對應」，第二章寫在 `docs/research/france-unit-positions.md` 的「寫進資料時的規則」。
-- 每晚的態勢由程式產生，不手改。第一章（`scenarios/minsk-1941/situations.ts`）由 `tools/atlas-reading/gen_situations.py` 產生，要改就先改 `docs/research/minsk-front-situation.md` 與 `tools/atlas-reading/overrides.json`；第二章（`scenarios/france-1940/situations.ts`）由 `tools/front-reading/france-1940/make-situations.mjs` 產生，要改就先改 `docs/research/france-front-situation.md` 與同資料夾的 `overrides.json`。
+- 事件與部隊資料（`src/app/data/scenarios/`）裡的每個事實都要對得上 `docs/research/` 的查證文件。要改事實，先改查證文件，再改資料。部隊位置與文件表格的對應規則：第一章寫在 `docs/research/minsk-unit-positions-daily.md` 的「寫進資料時的對應」，第二章寫在 `docs/research/france-unit-positions.md` 的「寫進資料時的規則」，第三章寫在 `docs/research/vyazma-unit-positions.md` 的「寫進資料時的規則」。說明文字裡的方位與公里數用座標算，不用眼睛估（decisions D103）。
+- 每晚的態勢由程式產生，不手改。第一章（`scenarios/minsk-1941/situations.ts`）由 `tools/atlas-reading/gen_situations.py` 產生，要改就先改 `docs/research/minsk-front-situation.md` 與 `tools/atlas-reading/overrides.json`；第二章（`scenarios/france-1940/situations.ts`）由 `tools/front-reading/france-1940/make-situations.mjs` 產生，要改就先改 `docs/research/france-front-situation.md` 與同資料夾的 `overrides.json`；第三章（`scenarios/vyazma-1941/situations.ts`）由 `tools/atlas-reading/vyazma-1941/merge.py` 與 `gen_situations.py` 產生，要改就先改 `docs/research/vyazma-front-situation.md` 與同資料夾的 `overrides.json`。
+- 導覽裡的猜測題與決策點也是資料：猜測題的答案由程式取部隊資料裡那一晚的位置，只能問「親自看過、不是約略位置」的那幾筆；決策點的每個做法與說明，都要先列進該章 `docs/research/<章>-story.md` 的「決策點」並附原文出處，來源沒有記載的做法要照實標成「讀過的來源裡沒有人這樣提出」，下這個判斷之前要把來源裡那幾天的段落整段讀過。
 - 每一章的 `scenario.spec.ts` 會檢查事件、態勢與部隊位置有沒有互相矛盾；改了其中一樣，三樣都要對得上。
 - 查證時不下載、不保留受版權保護的書籍檔案；派助手上網查資料時要明講這一點。可以保留來搜尋的只有公有領域或作者公開的文本。
 - 助手回報的引文要抽查過才算數；自己沒在原文看到的，最多標為 B 級（分級見 `docs/research/minsk-events-verified.md`）。
 
 ## 範圍
 
-目前做 V1：一章一場戰役。已有明斯克（1941 年 6 月 22 日至 7 月 9 日）與法國戰役（1940 年 5 月 10 日至 6 月 4 日）兩章；要不要加下一章由使用者決定。
+目前做 V1：一章一場戰役。已有明斯克（1941 年 6 月 22 日至 7 月 9 日）、法國戰役（1940 年 5 月 10 日至 6 月 4 日）與維亞濟馬—布良斯克（1941 年 9 月 30 日至 10 月 16 日）三章；要不要加下一章由使用者決定。
 不做遊戲、AI、後端，也不為 V2、V3 預先建立抽象層。

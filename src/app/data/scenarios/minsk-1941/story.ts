@@ -3,7 +3,9 @@ import { MINSK_EVENTS } from './events';
 
 /*
  * The guided story of the Białystok–Minsk chapter. Every sentence is listed, with what it rests
- * on, in docs/research/minsk-story.md; change that document first.
+ * on, in docs/research/minsk-story.md; change that document first. So is every question a stop
+ * asks (`guess`), whose answer is the unit's own stated position for that evening, and every
+ * course of the `decision`, with what the sources say about it.
  */
 
 /** The camera of an event, so that a stop about it looks where the event panel does. */
@@ -27,6 +29,7 @@ export const MINSK_STORY: readonly StoryStop[] = [
         'zh-TW':
           '深色虛線是開戰時的德蘇邊界；明斯克以西較淡的一條，是 1939 年以前的波蘭與蘇聯邊界。藍色的棋子是德軍，紅星是蘇軍；畫面上的每一天，都是那天晚上的情況。淡藍色是德軍最前面的部隊到過的範圍，紅色斜線是德軍圖集畫在它後方的蘇軍，兩者都是估計。',
       },
+      { 'zh-TW': '途中有幾處會請你先猜或先選再看，都可以跳過。' },
     ],
     eventIds: [],
     sourceIds: ['krivosheev', 'okh-atlas'],
@@ -72,9 +75,18 @@ export const MINSK_STORY: readonly StoryStop[] = [
           '6 月 23 日起，蘇軍西方面軍在格羅德諾一帶發動反擊。反擊從 25 日起減弱，沒有擋住德軍。哈爾德在 25 日的日記裡說，這些攻擊到處都失敗了。',
       },
     ],
+    guess: {
+      unitId: 'xxxix-motorized-corps',
+      question: {
+        'zh-TW':
+          '依德軍圖集，開戰當晚第 39 摩托化軍的第 7 裝甲師在阿利圖斯。6 月 23 日晚上，這個軍（藍色棋子「甲」，番號 39）最前面的師到了哪裡？',
+      },
+      answerPlace: { 'zh-TW': '沃羅諾沃以西' },
+      camera: { target: { lon: 24.3, lat: 53.9 }, distanceKm: 420 },
+    },
     camera: cameraOf('grodno-counterattack'),
     eventIds: ['grodno-counterattack'],
-    sourceIds: ['anfilov', 'halder', 'isaev'],
+    sourceIds: ['anfilov', 'halder', 'isaev', 'okh-atlas'],
   },
   {
     id: 'vilnius-and-slonim',
@@ -86,9 +98,18 @@ export const MINSK_STORY: readonly StoryStop[] = [
           '6 月 24 日清晨，第 3 裝甲集群佔領維爾紐斯。同一天，南路第 2 裝甲集群的第 47 裝甲軍抵達斯洛寧，擋在蘇軍向東的退路上。',
       },
     ],
+    guess: {
+      unitId: 'soviet-4th-army',
+      question: {
+        'zh-TW':
+          '依集團軍參謀長的回憶錄，蘇軍第 4 集團軍的司令部（紅星棋子，番號 4）6 月 23 日在別廖扎一帶。6 月 24 日凌晨，它在哪裡展開？',
+      },
+      answerPlace: { 'zh-TW': '米洛維迪' },
+      camera: { target: { lon: 25.2, lat: 52.9 }, distanceKm: 400 },
+    },
     camera: { target: { lon: 25.2, lat: 53.9 }, distanceKm: 480 },
     eventIds: ['vilnius', 'slonim-withdrawal'],
-    sourceIds: ['hoth', 'halder', 'guderian-fms', 'anfilov'],
+    sourceIds: ['hoth', 'halder', 'guderian-fms', 'anfilov', 'sandalov'],
   },
   {
     id: 'withdrawal-ordered',
@@ -114,6 +135,15 @@ export const MINSK_STORY: readonly StoryStop[] = [
           '6 月 27 日晚，德軍圖集把比亞維斯托克到沃爾科維斯克之間的蘇軍畫成一個大的封閉紅圈。圈裡寫著兩個集團軍司令部、兩到三個軍部、十個步兵師（其中一個是摩托化師），還有騎兵與坦克部隊。這是德軍當時的判斷，不是蘇方的記錄。',
       },
     ],
+    guess: {
+      unitId: 'lvii-motorized-corps',
+      question: {
+        'zh-TW':
+          '依德軍圖集，6 月 25 日晚第 57 摩托化軍的第 12 裝甲師在沃洛任一帶。到 6 月 27 日晚上，這個軍（藍色棋子「甲」，番號 57）最前面的師到了哪裡？',
+      },
+      answerPlace: { 'zh-TW': '明斯克以西' },
+      camera: { target: { lon: 26.8, lat: 53.7 }, distanceKm: 420 },
+    },
     camera: { target: { lon: 24.1, lat: 53.25 }, distanceKm: 380 },
     eventIds: [],
     sourceIds: ['okh-atlas'],
@@ -182,6 +212,10 @@ export const MINSK_STORY: readonly StoryStop[] = [
     narration: [
       {
         'zh-TW':
+          '外圈在 6 月 29 日合攏之後，圈裡的蘇軍還在向外突圍，守著外圈的是裝甲師。古德里安的右翼 28 日已到博布魯伊斯克；哈爾德在日記裡寫，他或許還有機會迅速渡過聶伯河。',
+      },
+      {
+        'zh-TW':
           '7 月 3 日，兩個裝甲集群恢復東進。北路的左翼 4 日強渡西德維納河，渡河地點有德里薩與季斯納兩種說法。',
       },
       {
@@ -189,6 +223,42 @@ export const MINSK_STORY: readonly StoryStop[] = [
           '這天晚上，德軍圖集在明斯克以西畫出一個大紅圈，寫著「潰散的殘部，10 到 12 個師」。接下來幾天，這個圈越縮越小。',
       },
     ],
+    decision: {
+      afterParagraphs: 1,
+      prompt: {
+        'zh-TW':
+          '6 月 29 日到 7 月 2 日，德軍高層為裝甲部隊的下一步爭論；希特勒擔心它們在包圍圈肅清之前就衝得太遠。你會選哪一個？',
+      },
+      options: [
+        {
+          id: 'cross-now',
+          label: { 'zh-TW': '不要等，讓古德里安立刻渡過聶伯河' },
+          standing: 'urged',
+          note: {
+            'zh-TW':
+              '陸軍參謀總長哈爾德 6 月 29 日在日記裡希望古德里安當天就拿下聶伯河上的橋，還寫不這樣做會是嚴重的錯誤；但他也寫，因為元首給陸軍總司令的指示，這樣的命令不准下。他 7 月 4 日的日記記著，古德里安的右翼已在羅加喬夫渡過聶伯河，還只有一個橋頭堡。',
+          },
+        },
+        {
+          id: 'tighten',
+          label: { 'zh-TW': '從準備出發的部隊裡抽兩個師，先去壓縮包圍圈' },
+          standing: 'urged',
+          note: {
+            'zh-TW':
+              '7 月 2 日希特勒認為包圍圈要收緊，還要用預備隊加強；陸軍總司令布勞希奇想動用排在出發梯隊裡的第 18 摩托化師與第 10 裝甲師，哈爾德反對。依德軍圖集，第 10 裝甲師 7 月 3 日晚已在切爾文以東，往東去了；第 18 摩托化師的去向沒有查到。',
+          },
+        },
+        {
+          id: 'set-a-day',
+          label: { 'zh-TW': '等兩個裝甲集群都能出發，再定出發的日子' },
+          standing: 'taken',
+          note: {
+            'zh-TW':
+              '6 月 30 日哈爾德記著，霍特 7 月 2 日就能繼續前進，古德里安的部隊還在明斯克以南參加合圍，要晚幾天。7 月 1 日晚上的報告說兩個裝甲集群 3 日可以出發，他批准了這個日期；3 日兩個集群出發。',
+          },
+        },
+      ],
+    },
     camera: { target: { lon: 27.5, lat: 54.3 }, distanceKm: 600 },
     eventIds: ['advance-resumes'],
     sourceIds: ['halder', 'glantz', 'okh-atlas'],
@@ -203,9 +273,18 @@ export const MINSK_STORY: readonly StoryStop[] = [
           '7 月 6 日至 9 日，蘇軍第 5、第 7 機械化軍向列佩利方向反擊。據 Glantz 的研究，它們在先諾一帶被德軍的裝甲師擊敗，共損失坦克 832 輛。',
       },
     ],
+    guess: {
+      unitId: 'xxiv-motorized-corps',
+      question: {
+        'zh-TW':
+          '依德軍圖集，7 月 3 日晚第 24 摩托化軍的主力還在博布魯伊斯克。到 7 月 6 日晚上，這個軍（藍色棋子「甲」，番號 24）最前面的師到了哪裡？',
+      },
+      answerPlace: { 'zh-TW': '貝霍夫' },
+      camera: { target: { lon: 29.6, lat: 53.6 }, distanceKm: 430 },
+    },
     camera: cameraOf('lepel-counterstroke'),
     eventIds: ['lepel-counterstroke'],
-    sourceIds: ['krivosheev', 'glantz'],
+    sourceIds: ['krivosheev', 'glantz', 'okh-atlas'],
   },
   {
     id: 'battle-ends',

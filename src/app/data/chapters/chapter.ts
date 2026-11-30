@@ -3,7 +3,7 @@ import { LocalizedText } from '../../core/i18n/localized-text';
 import { City } from '../map/city';
 
 /** The chapters of the book. A chapter's id also names its folder of map assets in public/map/. */
-export type ChapterId = 'minsk-1941' | 'france-1940';
+export type ChapterId = 'minsk-1941' | 'france-1940' | 'vyazma-1941';
 
 /**
  * One chapter: a scenario and the map it plays on. Each chapter has its own region, so its

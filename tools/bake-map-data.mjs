@@ -519,7 +519,14 @@ async function bakeNaturalEarthBorders(lines) {
   for (const { id, lines: courses, source } of CHAPTER.borders.drawn ?? []) {
     borders.push({ id, source, lines: courses.flatMap(clipLineToBounds) });
   }
-  const output = { source: 'Natural Earth 1:10m boundary lines (public domain)', borders };
+  // A chapter may have no state border at all, only lines it states itself.
+  const fromNaturalEarth = borders.some((border) => border.pairs);
+  const output = {
+    source: fromNaturalEarth
+      ? 'Natural Earth 1:10m boundary lines (public domain)'
+      : 'Lines stated by the chapter; each names its own source',
+    borders,
+  };
   await writeFile(join(OUTPUT_DIR, 'borders.json'), JSON.stringify(output) + '\n');
   console.log(
     `borders: ${borders.map((b) => `${b.id}: ${b.lines.length} lines, ${b.lines.flat().length} points`).join('; ')}`,

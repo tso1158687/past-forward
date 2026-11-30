@@ -80,6 +80,16 @@ export interface HistoricalBorder {
   readonly id: string;
   readonly name: LocalizedText;
   readonly kind: BorderKind;
+  /** Stated only where the usual place would put the name on top of the chapter's city names. */
+  readonly namePlacement?: BorderNamePlacement;
+}
+
+/** Where a border's name is written. */
+export interface BorderNamePlacement {
+  /** How far along the line, from 0 at its first point to 1 at its last. */
+  readonly along: number;
+  /** The side of the line the name is written on. */
+  readonly side: 'west' | 'east';
 }
 
 /**

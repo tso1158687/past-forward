@@ -15,6 +15,11 @@ export interface SceneBorder {
   readonly lines: readonly (readonly GeographicLocation[])[];
   /** Shown once, beside the border's longest line. */
   readonly label: string;
+  /**
+   * Where the label goes: how far along the line (0 to 1) and on which side of it. Left out, it
+   * goes where the border's kind usually has it, on the west side.
+   */
+  readonly labelPlacement?: { readonly along: number; readonly side: 'west' | 'east' };
 }
 
 interface BorderStyle {
@@ -111,10 +116,16 @@ export function createBorderLayer(borders: readonly SceneBorder[], surface: Terr
     dashes.computeLineDistances();
     dashes.renderOrder = DASH_RENDER_ORDER;
 
-    const label = createLabel(`border-label border-label-${border.kind}`, border.label);
-    label.position.copy(pointAlong(longest(lines), style.labelFraction));
-    // The label ends at the line instead of sitting on top of it.
-    label.center.set(1, 0.5);
+    const side = border.labelPlacement?.side ?? 'west';
+    const label = createLabel(
+      `border-label border-label-${border.kind} border-label-${side}`,
+      border.label,
+    );
+    label.position.copy(
+      pointAlong(longest(lines), border.labelPlacement?.along ?? style.labelFraction),
+    );
+    // The label ends, or starts, at the line instead of sitting on top of it.
+    label.center.set(side === 'west' ? 1 : 0, 0.5);
     group.add(casing, dashes, label);
   }
   return group;

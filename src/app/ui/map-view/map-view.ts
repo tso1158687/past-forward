@@ -165,7 +165,12 @@ export class MapView {
       borders: this.borders().map((border) => {
         const course = assets.borders.find((line) => line.id === border.id);
         if (!course) throw new Error(`The map assets have no border "${border.id}"`);
-        return { kind: border.kind, lines: course.lines, label: this.i18n.text(border.name) };
+        return {
+          kind: border.kind,
+          lines: course.lines,
+          label: this.i18n.text(border.name),
+          labelPlacement: border.namePlacement,
+        };
       }),
       railways: this.railways().map((railway) => {
         const course = assets.railways.find((line) => line.id === railway.id);

@@ -1,0 +1,1586 @@
+{
+ "1004": {
+  "mobile": [
+   {
+    "unit": "Br.900",
+    "lon": 32.1,
+    "lat": 55.48,
+    "faces": "oval",
+    "near": "Beresnewo S",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "14.m.",
+    "lon": 32.08,
+    "lat": 55.39,
+    "faces": "oval",
+    "near": "Beresnewo S",
+    "conf": "rough",
+    "note": "oval just south of the Br.900 oval"
+   },
+   {
+    "unit": "Ma. 36.m.",
+    "lon": 32.73,
+    "lat": 55.71,
+    "faces": "NE",
+    "near": "Staro-N.. (partly covered) W",
+    "conf": "rough",
+    "note": "long arc, centre a guess"
+   },
+   {
+    "unit": "1.Pz.",
+    "lon": 32.84,
+    "lat": 55.67,
+    "faces": "NE",
+    "near": "Staro-N.. W",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 36.m.",
+    "lon": 32.99,
+    "lat": 55.73,
+    "faces": "E",
+    "near": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 7.Pz.",
+    "lon": 33.17,
+    "lat": 55.61,
+    "faces": "NE",
+    "near": "Staro-Nikitinka (name under symbol)",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 7.Pz.",
+    "lon": 33.53,
+    "lat": 55.53,
+    "faces": "E",
+    "near": "Staro-Nikitinka E",
+    "conf": "rough",
+    "note": "second 'Tle. 7.Pz.' arc"
+   },
+   {
+    "unit": "6.Pz.",
+    "lon": 33.47,
+    "lat": 55.47,
+    "faces": "E",
+    "near": "",
+    "conf": "unsure",
+    "note": "only '6.P' readable, partly covered by a red mark"
+   },
+   {
+    "unit": "20.Pz.",
+    "lon": 32.56,
+    "lat": 54.06,
+    "faces": "oval",
+    "near": "Rosslawl W (oval encloses Petrowitschi)",
+    "conf": "rough",
+    "note": "large oval; label cut by crop in one zoom"
+   },
+   {
+    "unit": "3.m.",
+    "lon": 33.23,
+    "lat": 53.98,
+    "faces": "oval",
+    "near": "Rosslawl E",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "SS R.",
+    "lon": 33.13,
+    "lat": 53.84,
+    "faces": "oval",
+    "near": "Dubrowka N (name partly covered)",
+    "conf": "clear",
+    "note": "oval also contains a 'XXXX.m' corps label"
+   },
+   {
+    "unit": "V.A. 11.Pz.",
+    "lon": 33.95,
+    "lat": 54.51,
+    "faces": "N",
+    "near": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "5.Pz.",
+    "lon": 33.95,
+    "lat": 54.41,
+    "faces": "N",
+    "near": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "11.Pz.",
+    "lon": 34.1,
+    "lat": 54.41,
+    "faces": "N",
+    "near": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "2.Pz.",
+    "lon": 34.35,
+    "lat": 54.42,
+    "faces": "N",
+    "near": "Mossalsk SW",
+    "conf": "rough",
+    "note": "long arch, centre a guess"
+   },
+   {
+    "unit": "10.Pz.",
+    "lon": 34.83,
+    "lat": 54.43,
+    "faces": "E",
+    "near": "Mossalsk (circle at its east tip)",
+    "conf": "rough",
+    "note": "long arc closed end at Mossalsk"
+   },
+   {
+    "unit": "19.Pz.",
+    "lon": 32.26,
+    "lat": 54.6,
+    "faces": "oval",
+    "near": "Ssmolensk SSE",
+    "conf": "clear",
+    "note": "long oval with tick marks, caption 'bis 5.10.'"
+   },
+   {
+    "unit": "29.m.",
+    "lon": 34.26,
+    "lat": 52.31,
+    "faces": "NE",
+    "near": "...dina-Buda (left part cut) N",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "10.m.",
+    "lon": 34.37,
+    "lat": 52.1,
+    "faces": "N",
+    "near": "Sjewsk (symbol sits on name)",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Ma. 17.Pz.",
+    "lon": 34.51,
+    "lat": 52.47,
+    "faces": "N",
+    "near": "Komaritschi W",
+    "conf": "rough",
+    "note": "'Ma.' and 'Tle.' arcs side by side"
+   },
+   {
+    "unit": "Tle. 17.Pz.",
+    "lon": 34.7,
+    "lat": 52.49,
+    "faces": "N",
+    "near": "Komaritschi W",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "18.Pz.",
+    "lon": 34.9,
+    "lat": 52.73,
+    "faces": "N",
+    "near": "Wawlja E",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "3.Pz.",
+    "lon": 35.2,
+    "lat": 52.61,
+    "faces": "N",
+    "near": "Dmitrowsk-Orlowskij N",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 35.97,
+    "lat": 52.85,
+    "faces": "NE",
+    "near": "Orel SW (apex on Orel)",
+    "conf": "rough",
+    "note": "long arch pointing NE, apex at Orel"
+   },
+   {
+    "unit": "Tle. 9.Pz.",
+    "lon": 34.03,
+    "lat": 51.42,
+    "faces": "E",
+    "near": "Krolewez SE",
+    "conf": "rough",
+    "note": "shares one arc with Tle. 25.m."
+   },
+   {
+    "unit": "Tle. 25.m.",
+    "lon": 34.03,
+    "lat": 51.42,
+    "faces": "E",
+    "near": "Krolewez SE",
+    "conf": "rough",
+    "note": "same arc as Tle. 9.Pz."
+   },
+   {
+    "unit": "Tle. 16.m.",
+    "lon": 34.04,
+    "lat": 51.18,
+    "faces": "NE",
+    "near": "Wor... (cut) E",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "J.R. Gr.D.",
+    "lon": 33.6,
+    "lat": 51.2,
+    "faces": "W",
+    "near": "Bachmatsch E",
+    "conf": "rough",
+    "note": "arrow pointing west"
+   },
+   {
+    "unit": "1.K.D.",
+    "lon": 33.09,
+    "lat": 52.49,
+    "faces": "",
+    "near": "Starodub S",
+    "conf": "unsure",
+    "note": "only blue text beside dashed line; a small dashed ')' at 33.39E 52.23N may be its symbol"
+   }
+  ],
+  "corps": [
+   {
+    "label": "XXXXI.m.",
+    "lon": 32.5,
+    "lat": 55.55,
+    "divisions": [
+     "Br.900",
+     "1.Pz.",
+     "Ma. 36.m."
+    ],
+    "conf": "unsure",
+    "note": ""
+   },
+   {
+    "label": "LVI.m.",
+    "lon": 33.21,
+    "lat": 55.52,
+    "divisions": [
+     "Tle. 7.Pz.",
+     "6.Pz."
+    ],
+    "conf": "unsure",
+    "note": ""
+   },
+   {
+    "label": "LVII.m.",
+    "lon": 33.19,
+    "lat": 54.12,
+    "divisions": [
+     "20.Pz.",
+     "3.m."
+    ],
+    "conf": "unsure",
+    "note": ""
+   },
+   {
+    "label": "XXXX.m.",
+    "lon": 34.3,
+    "lat": 54.14,
+    "divisions": [
+     "2.Pz.",
+     "10.Pz."
+    ],
+    "conf": "rough",
+    "note": "another 'XXXX.m' label sits inside the SS R. oval at 33.1E 53.85N"
+   },
+   {
+    "label": "XXXXVI.m.",
+    "lon": 34.05,
+    "lat": 54.3,
+    "divisions": [
+     "5.Pz.",
+     "11.Pz."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXXXVII.m.",
+    "lon": 34.75,
+    "lat": 52.32,
+    "divisions": [
+     "17.Pz.",
+     "18.Pz.",
+     "3.Pz.",
+     "29.m."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXIV.m.",
+    "lon": 35.55,
+    "lat": 52.52,
+    "divisions": [
+     "3.Pz.",
+     "4.Pz."
+    ],
+    "conf": "unsure",
+    "note": ""
+   },
+   {
+    "label": "XXXXVIII.m.",
+    "lon": 33.48,
+    "lat": 51.32,
+    "divisions": [
+     "Tle. 9.Pz.",
+     "Tle. 25.m.",
+     "Tle. 16.m."
+    ],
+    "conf": "unsure",
+    "note": ""
+   }
+  ],
+  "hq": [
+   {
+    "label": "Mitte",
+    "lon": 32.02,
+    "lat": 54.8,
+    "place": "Ssmolensk",
+    "conf": "clear",
+    "note": "flag with X symbol; line to town circle"
+   },
+   {
+    "label": "3",
+    "lon": 32.77,
+    "lat": 55.46,
+    "place": "Karytnja",
+    "conf": "rough",
+    "note": "flag with X symbol"
+   },
+   {
+    "label": "9.",
+    "lon": 32.3,
+    "lat": 55.25,
+    "place": "Tjapolowo",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "4.",
+    "lon": 32.79,
+    "lat": 53.95,
+    "place": "Rosslawl",
+    "conf": "rough",
+    "note": "army flag"
+   },
+   {
+    "label": "4",
+    "lon": 33.72,
+    "lat": 54.11,
+    "place": "",
+    "conf": "rough",
+    "note": "flag with X symbol (Pz.Gr. type); no town named"
+   },
+   {
+    "label": "2.",
+    "lon": 33.3,
+    "lat": 53.67,
+    "place": "Dubrowka",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "2",
+    "lon": 33.84,
+    "lat": 51.66,
+    "place": "Gluchoff",
+    "conf": "rough",
+    "note": "flag with X symbol; underline runs to Gluchoff circle"
+   }
+  ],
+  "soviet_hq": [
+   {
+    "label": "22.",
+    "lon": 32.55,
+    "lat": 56.8,
+    "place": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "19.",
+    "lon": 33.1,
+    "lat": 55.21,
+    "place": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "46.",
+    "lon": 34.07,
+    "lat": 56.13,
+    "place": "",
+    "conf": "rough",
+    "note": "inside dashed rectangle"
+   },
+   {
+    "label": "West",
+    "lon": 34.15,
+    "lat": 55.42,
+    "place": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "(cut off, next to West)",
+    "lon": 34.54,
+    "lat": 55.35,
+    "place": "",
+    "conf": "rough",
+    "note": "flag beside 'West' flag; label probably Ob.Kdo. West, only flag seen in the zoom"
+   },
+   {
+    "label": "Ob.Kdo. West",
+    "lon": 34.53,
+    "lat": 55.36,
+    "place": "",
+    "conf": "rough",
+    "note": "in NE tile"
+   },
+   {
+    "label": "Res.-Armeen",
+    "lon": 35.0,
+    "lat": 55.54,
+    "place": "Gshatsk",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "49.(Res.)",
+    "lon": 34.44,
+    "lat": 55.12,
+    "place": "Wjasma",
+    "conf": "rough",
+    "note": "dashed rectangle"
+   },
+   {
+    "label": "32.(Res.)",
+    "lon": 35.75,
+    "lat": 55.17,
+    "place": "",
+    "conf": "rough",
+    "note": "dashed rectangle"
+   },
+   {
+    "label": "33.(Res.)",
+    "lon": 35.09,
+    "lat": 54.47,
+    "place": "",
+    "conf": "rough",
+    "note": "dashed rectangle, 'Starke Belegung' text and red loop below"
+   },
+   {
+    "label": "24.",
+    "lon": 33.69,
+    "lat": 54.79,
+    "place": "Dorogobush",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "3.",
+    "lon": 34.4,
+    "lat": 52.85,
+    "place": "Wawlja",
+    "conf": "rough",
+    "note": "beside 'Brjansker Front'"
+   },
+   {
+    "label": "40.",
+    "lon": 34.93,
+    "lat": 51.39,
+    "place": "Korenewo",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "(no number)",
+    "lon": 37.62,
+    "lat": 55.75,
+    "place": "Moskau",
+    "conf": "rough",
+    "note": "flag at Moscow without readable number"
+   }
+  ],
+  "notes": "Dense areas read from zooms: Br.900/36.m./1.Pz./7.Pz. group NW of Korytnja, the 5.Pz./11.Pz./2.Pz. group north of Spass Demensk. 29. (Semzy) shows only text with an arrow, no flag seen. Not found: no 'L.SS A.H.', no 'SS' symbol other than the SS R. oval at Rosslawl, no 'Ma. 7.Pz' on this night. Long arches (2.Pz., 4.Pz., 10.Pz.) have a guessed centre. After a context loss part of the first pass was redone from the tiles; coordinates are rough (about 0.1-0.2 deg)."
+ },
+ "1006": {
+  "mobile": [
+   {
+    "unit": "Tle. Br. 900",
+    "lon": 32.85,
+    "lat": 55.65,
+    "faces": "N",
+    "near": "Beresnewo E",
+    "conf": "rough",
+    "note": "arc with 'Tle. Br. 900'"
+   },
+   {
+    "unit": "M. Br. 900",
+    "lon": 32.34,
+    "lat": 55.53,
+    "faces": "NE",
+    "near": "Beresnewo S",
+    "conf": "rough",
+    "note": "'M. Br. 900' text, may be Ma. Br. 900"
+   },
+   {
+    "unit": "14.m.",
+    "lon": 32.55,
+    "lat": 55.45,
+    "faces": "E",
+    "near": "Beresnewo SE",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 1.Pz.",
+    "lon": 33.22,
+    "lat": 55.76,
+    "faces": "E",
+    "near": "Staro-N.. (partly covered) N",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "1.Pz.",
+    "lon": 33.62,
+    "lat": 55.65,
+    "faces": "E",
+    "near": "Staro-N.. E",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 36.m.",
+    "lon": 33.62,
+    "lat": 55.56,
+    "faces": "E",
+    "near": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 7.Pz.",
+    "lon": 33.6,
+    "lat": 55.5,
+    "faces": "",
+    "near": "",
+    "conf": "unsure",
+    "note": "label overlaps the 129. arc"
+   },
+   {
+    "unit": "6.Pz.",
+    "lon": 33.72,
+    "lat": 55.43,
+    "faces": "SE",
+    "near": "",
+    "conf": "rough",
+    "note": "tilted oval"
+   },
+   {
+    "unit": "Ma. 7.Pz.",
+    "lon": 34.1,
+    "lat": 55.28,
+    "faces": "SE",
+    "near": "Wjasma (faint) NW",
+    "conf": "rough",
+    "note": "long arc, tip near 34.3E 55.2N, centre a guess"
+   },
+   {
+    "unit": "10.Pz.",
+    "lon": 34.55,
+    "lat": 55.07,
+    "faces": "",
+    "near": "Wjasma",
+    "conf": "unsure",
+    "note": "arc at the road junction below the Ma. 7.Pz. tip"
+   },
+   {
+    "unit": "2.Pz.",
+    "lon": 34.7,
+    "lat": 54.92,
+    "faces": "W",
+    "near": "Mjatlewo SW",
+    "conf": "rough",
+    "note": "drawn like a C opening east"
+   },
+   {
+    "unit": "Ma. SS R.",
+    "lon": 35.29,
+    "lat": 54.78,
+    "faces": "E",
+    "near": "Mjatlewo SW",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. SS R.",
+    "lon": 35.2,
+    "lat": 55.05,
+    "faces": "N",
+    "near": "",
+    "conf": "rough",
+    "note": "top edge of zoom"
+   },
+   {
+    "unit": "5.Pz.",
+    "lon": 34.11,
+    "lat": 54.81,
+    "faces": "N",
+    "near": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "11.Pz.",
+    "lon": 34.22,
+    "lat": 54.77,
+    "faces": "N",
+    "near": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "3.m.",
+    "lon": 33.3,
+    "lat": 54.16,
+    "faces": "NE",
+    "near": "Spass Demensk SW",
+    "conf": "rough",
+    "note": "long oval, closed end NE"
+   },
+   {
+    "unit": "20.Pz.",
+    "lon": 33.62,
+    "lat": 54.1,
+    "faces": "E",
+    "near": "Petrowskoje W",
+    "conf": "rough",
+    "note": "thin long arc ending at the flag"
+   },
+   {
+    "unit": "19.Pz.",
+    "lon": 32.27,
+    "lat": 54.57,
+    "faces": "oval",
+    "near": "Ssmolensk SSE",
+    "conf": "clear",
+    "note": "same oval as the night before"
+   },
+   {
+    "unit": "J.R. Gr.D.",
+    "lon": 30.56,
+    "lat": 53.22,
+    "faces": "oval",
+    "near": "Nowo-Bychoff N",
+    "conf": "clear",
+    "note": "circle"
+   },
+   {
+    "unit": "17.Pz.",
+    "lon": 34.4,
+    "lat": 53.14,
+    "faces": "SE",
+    "near": "Brjansk NE",
+    "conf": "rough",
+    "note": "long arc"
+   },
+   {
+    "unit": "18.Pz.",
+    "lon": 35.02,
+    "lat": 53.04,
+    "faces": "N",
+    "near": "Karatschew",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "V.A. 29.m.",
+    "lon": 34.46,
+    "lat": 52.8,
+    "faces": "N",
+    "near": "Nawlja",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Ma. 29.m.",
+    "lon": 34.6,
+    "lat": 52.65,
+    "faces": "N",
+    "near": "Nawlja S",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "10.m.",
+    "lon": 35.1,
+    "lat": 52.46,
+    "faces": "E",
+    "near": "Dmitrowsk-Orlowskij W",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 3.Pz.",
+    "lon": 35.73,
+    "lat": 52.9,
+    "faces": "N",
+    "near": "Chotynez SE",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 3.Pz.",
+    "lon": 35.82,
+    "lat": 52.75,
+    "faces": "N",
+    "near": "Kromy",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 36.05,
+    "lat": 52.92,
+    "faces": "N",
+    "near": "Orel",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "V.A. 4.Pz.",
+    "lon": 36.38,
+    "lat": 53.13,
+    "faces": "N",
+    "near": "Orel NE",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "9.Pz.",
+    "lon": 34.82,
+    "lat": 52.01,
+    "faces": "NE",
+    "near": "Sjewsk E",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "16.m.",
+    "lon": 34.97,
+    "lat": 51.87,
+    "faces": "N",
+    "near": "Dmitrijew-Logowskij S",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 25.m.",
+    "lon": 34.24,
+    "lat": 51.39,
+    "faces": "",
+    "near": "Krolewez SE",
+    "conf": "unsure",
+    "note": "dashed arc with arrows"
+   },
+   {
+    "unit": "Tle. 25.m.",
+    "lon": 33.79,
+    "lat": 51.13,
+    "faces": "N",
+    "near": "Konotop E",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "1.K.D.",
+    "lon": 33.15,
+    "lat": 52.47,
+    "faces": "",
+    "near": "Starodub S",
+    "conf": "unsure",
+    "note": "blue text only"
+   }
+  ],
+  "corps": [
+   {
+    "label": "XXXXI.m.",
+    "lon": 33.25,
+    "lat": 55.62,
+    "divisions": [
+     "Tle. Br. 900",
+     "1.Pz.",
+     "Tle. 1.Pz."
+    ],
+    "conf": "unsure",
+    "note": ""
+   },
+   {
+    "label": "LVI.m.",
+    "lon": 33.32,
+    "lat": 55.48,
+    "divisions": [
+     "6.Pz.",
+     "Tle. 7.Pz."
+    ],
+    "conf": "unsure",
+    "note": ""
+   },
+   {
+    "label": "LVII.m.",
+    "lon": 33.37,
+    "lat": 54.0,
+    "divisions": [
+     "3.m.",
+     "20.Pz."
+    ],
+    "conf": "unsure",
+    "note": ""
+   },
+   {
+    "label": "XXXX.m.",
+    "lon": 35.01,
+    "lat": 54.87,
+    "divisions": [
+     "2.Pz.",
+     "Ma. SS R."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXXXVI.m.",
+    "lon": 34.33,
+    "lat": 54.6,
+    "divisions": [
+     "5.Pz.",
+     "11.Pz."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXIV.m.",
+    "lon": 35.52,
+    "lat": 52.66,
+    "divisions": [
+     "Tle. 3.Pz."
+    ],
+    "conf": "unsure",
+    "note": ""
+   },
+   {
+    "label": "XXXXVII.m.",
+    "lon": 34.66,
+    "lat": 53.02,
+    "divisions": [
+     "17.Pz.",
+     "18.Pz.",
+     "Ma. 29.m."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXXXVIII.m.",
+    "lon": 34.51,
+    "lat": 51.79,
+    "divisions": [
+     "9.Pz.",
+     "16.m."
+    ],
+    "conf": "rough",
+    "note": ""
+   }
+  ],
+  "hq": [
+   {
+    "label": "Mitte",
+    "lon": 32.0,
+    "lat": 54.8,
+    "place": "Ssmolensk",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "3",
+    "lon": 33.06,
+    "lat": 55.5,
+    "place": "Korytnja",
+    "conf": "rough",
+    "note": "flag with X symbol"
+   },
+   {
+    "label": "9.",
+    "lon": 31.95,
+    "lat": 55.27,
+    "place": "Tjapolowo",
+    "conf": "rough",
+    "note": "number printed left of the flag"
+   },
+   {
+    "label": "4.",
+    "lon": 33.97,
+    "lat": 54.4,
+    "place": "Spass Demensk",
+    "conf": "clear",
+    "note": "army flag"
+   },
+   {
+    "label": "4",
+    "lon": 34.01,
+    "lat": 54.23,
+    "place": "",
+    "conf": "rough",
+    "note": "flag with X symbol, caption 'ab 7.10. mitt.'"
+   },
+   {
+    "label": "4",
+    "lon": 33.75,
+    "lat": 54.1,
+    "place": "Petrowskoje",
+    "conf": "rough",
+    "note": "flag with X symbol; a '7.' arc is joined to its top"
+   },
+   {
+    "label": "2.",
+    "lon": 33.4,
+    "lat": 53.77,
+    "place": "Dubrowka",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "2.",
+    "lon": 34.35,
+    "lat": 52.04,
+    "place": "Sjewsk",
+    "conf": "clear",
+    "note": ""
+   }
+  ],
+  "soviet_hq": [
+   {
+    "label": "22.",
+    "lon": 32.63,
+    "lat": 56.79,
+    "place": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "29.",
+    "lon": 32.42,
+    "lat": 56.21,
+    "place": "Semzy",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "19.",
+    "lon": 33.12,
+    "lat": 55.22,
+    "place": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "46.",
+    "lon": 34.15,
+    "lat": 56.1,
+    "place": "",
+    "conf": "rough",
+    "note": "dashed rectangle"
+   },
+   {
+    "label": "West",
+    "lon": 34.14,
+    "lat": 55.45,
+    "place": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "Ob.Kdo. West",
+    "lon": 34.6,
+    "lat": 55.36,
+    "place": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "Res.-Armeen",
+    "lon": 35.0,
+    "lat": 55.51,
+    "place": "Gshatsk",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "32.(Res.)",
+    "lon": 35.7,
+    "lat": 55.1,
+    "place": "",
+    "conf": "rough",
+    "note": "dashed rectangle"
+   },
+   {
+    "label": "33.(Res.)",
+    "lon": 35.6,
+    "lat": 54.58,
+    "place": "",
+    "conf": "rough",
+    "note": "dashed rectangle"
+   },
+   {
+    "label": "40.",
+    "lon": 34.91,
+    "lat": 51.41,
+    "place": "Korenewo",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "(no number)",
+    "lon": 37.62,
+    "lat": 55.74,
+    "place": "Moskau",
+    "conf": "rough",
+    "note": "flag at Moscow without readable number"
+   }
+  ],
+  "notes": "1.K.D. and the 20.Pz. arc are the weakest. The Tle. 7.Pz./6.Pz./129. cluster at 33.6E 55.45N overlaps heavily. Not found: no 'L.SS A.H.'. 19.Pz. oval still drawn at Smolensk without the 'bis 5.10.' caption. The 'Ob.Kdo. West' and 'West' flags are close together, labels read from the NE tile."
+ },
+ "1007": {
+  "mobile": [
+   {
+    "unit": "Br.900",
+    "lon": 33.0,
+    "lat": 55.7,
+    "faces": "oval",
+    "near": "Staro-N.. (name partly covered) W",
+    "conf": "rough",
+    "note": "circled number with arrow pointing east; 'Lehr-Brig. 900' per task text"
+   },
+   {
+    "unit": "1.Pz.",
+    "lon": 33.7,
+    "lat": 55.65,
+    "faces": "E",
+    "near": "Staro-N.. (name partly covered) E",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 36.m.",
+    "lon": 33.95,
+    "lat": 55.65,
+    "faces": "E",
+    "near": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. (36.m.?)",
+    "lon": 33.9,
+    "lat": 55.57,
+    "faces": "E",
+    "near": "",
+    "conf": "unsure",
+    "note": "second small arc labelled 'Tle.' under the Tle. 36.m. arc; number not separately readable"
+   },
+   {
+    "unit": "1/2 14.m.",
+    "lon": 33.65,
+    "lat": 55.5,
+    "faces": "E",
+    "near": "Staro-N.. S",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 14.m.",
+    "lon": 33.9,
+    "lat": 55.47,
+    "faces": "SE",
+    "near": "",
+    "conf": "unsure",
+    "note": "thick dashed band, outline not closed"
+   },
+   {
+    "unit": "1/2 14.m.",
+    "lon": 32.6,
+    "lat": 55.45,
+    "faces": "E",
+    "near": "Beresnewo SE",
+    "conf": "rough",
+    "note": "separate arc west of the main group"
+   },
+   {
+    "unit": "6.Pz.",
+    "lon": 34.0,
+    "lat": 55.28,
+    "faces": "SE",
+    "near": "Wjasma (faint, under symbols) NW",
+    "conf": "rough",
+    "note": "long solid-outlined arc, closed end to the SE; centre is a guess along its body"
+   },
+   {
+    "unit": "7.Pz.",
+    "lon": 34.15,
+    "lat": 55.2,
+    "faces": "SE",
+    "near": "Wjasma (faint) NW",
+    "conf": "rough",
+    "note": "long dashed-outlined arc beside 6.Pz., tips of both meet near 34.3E 55.1N"
+   },
+   {
+    "unit": "10.Pz.",
+    "lon": 34.45,
+    "lat": 55.14,
+    "faces": "unsure",
+    "near": "Wjasma (faint)",
+    "conf": "rough",
+    "note": "drawn as vertical bracket/line with label on east side"
+   },
+   {
+    "unit": "2.Pz.",
+    "lon": 34.45,
+    "lat": 55.05,
+    "faces": "unsure",
+    "near": "",
+    "conf": "rough",
+    "note": "same drawing style as 10.Pz."
+   },
+   {
+    "unit": "11.Pz.",
+    "lon": 34.42,
+    "lat": 54.96,
+    "faces": "unsure",
+    "near": "",
+    "conf": "rough",
+    "note": "bracket with label to the east"
+   },
+   {
+    "unit": "5.Pz.",
+    "lon": 34.3,
+    "lat": 54.92,
+    "faces": "unsure",
+    "near": "",
+    "conf": "rough",
+    "note": "label sits between 23. and 11.Pz. arcs"
+   },
+   {
+    "unit": "Ma. SS R.",
+    "lon": 34.9,
+    "lat": 55.12,
+    "faces": "NE",
+    "near": "...bna (name partly covered) W",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. SS R.",
+    "lon": 35.1,
+    "lat": 55.22,
+    "faces": "N",
+    "near": "...bna (partial) N",
+    "conf": "rough",
+    "note": "red arrow touches it"
+   },
+   {
+    "unit": "3.m.",
+    "lon": 34.9,
+    "lat": 54.67,
+    "faces": "NE",
+    "near": "Mossalsk NNE",
+    "conf": "rough",
+    "note": "long arc with arrow toward 1/3 258"
+   },
+   {
+    "unit": "20.Pz.",
+    "lon": 34.7,
+    "lat": 54.43,
+    "faces": "E",
+    "near": "Ssulo.. (Ssuloki?) NE",
+    "conf": "rough",
+    "note": "dashed double outline"
+   },
+   {
+    "unit": "V.A. 18.Pz.",
+    "lon": 35.12,
+    "lat": 53.54,
+    "faces": "N",
+    "near": "Stekljanaja E",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "18.Pz.",
+    "lon": 34.97,
+    "lat": 53.12,
+    "faces": "oval",
+    "near": "Karatschew (circle on symbol)",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "17.Pz.",
+    "lon": 34.4,
+    "lat": 53.15,
+    "faces": "SE",
+    "near": "Ordshonikidsegrad NE",
+    "conf": "rough",
+    "note": "long arc, closed end SE; opening NW at Brjansk"
+   },
+   {
+    "unit": "29.m.",
+    "lon": 34.35,
+    "lat": 52.85,
+    "faces": "unsure",
+    "near": "Nawlja E",
+    "conf": "rough",
+    "note": "label inside a dashed partial ring open to the east"
+   },
+   {
+    "unit": "3.Pz. + 4.Pz.",
+    "lon": 36.13,
+    "lat": 52.9,
+    "faces": "E",
+    "near": "Orel",
+    "conf": "rough",
+    "note": "one oval labelled with both"
+   },
+   {
+    "unit": "V.A. 3.Pz.",
+    "lon": 36.12,
+    "lat": 53.07,
+    "faces": "N",
+    "near": "Orel NE",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 4.Pz.",
+    "lon": 36.54,
+    "lat": 53.12,
+    "faces": "N",
+    "near": "",
+    "conf": "unsure",
+    "note": "cut at tile edge"
+   },
+   {
+    "unit": "10.m.",
+    "lon": 35.1,
+    "lat": 52.46,
+    "faces": "E",
+    "near": "Dmitrowsk-Orlowskij W",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "9.Pz. + Tle. 25.m.",
+    "lon": 34.79,
+    "lat": 52.02,
+    "faces": "NE",
+    "near": "Sjewsk E, Dmitrijew-Logowskij SW",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "16.m.",
+    "lon": 34.94,
+    "lat": 51.87,
+    "faces": "N",
+    "near": "Dmitrijew-Logowskij S",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 25.m.",
+    "lon": 33.8,
+    "lat": 51.33,
+    "faces": "N",
+    "near": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "J.R. Gr.D.",
+    "lon": 31.6,
+    "lat": 53.7,
+    "faces": "",
+    "near": "Kritschew",
+    "conf": "unsure",
+    "note": "arc with arrow at the end of a dashed front line, may be a different symbol from the 1006 circle at 30.56E 53.22N"
+   },
+   {
+    "unit": "1.K.D.",
+    "lon": 33.1,
+    "lat": 52.47,
+    "faces": "",
+    "near": "Starodub S",
+    "conf": "unsure",
+    "note": "blue text only"
+   }
+  ],
+  "corps": [
+   {
+    "label": "XXXXI.m.",
+    "lon": 33.31,
+    "lat": 55.76,
+    "divisions": [
+     "Br.900",
+     "6.",
+     "1.Pz."
+    ],
+    "conf": "rough",
+    "note": "division list unsure"
+   },
+   {
+    "label": "LVI.m.",
+    "lon": 33.34,
+    "lat": 55.45,
+    "divisions": [
+     "14.m.",
+     "129.",
+     "35.",
+     "106."
+    ],
+    "conf": "unsure",
+    "note": ""
+   },
+   {
+    "label": "XXXX.m.",
+    "lon": 34.79,
+    "lat": 54.99,
+    "divisions": [
+     "Ma. SS R.",
+     "2.Pz.",
+     "11.Pz.",
+     "10.Pz."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXXXVI.m.",
+    "lon": 34.54,
+    "lat": 54.87,
+    "divisions": [
+     "5.Pz.",
+     "11.Pz."
+    ],
+    "conf": "unsure",
+    "note": ""
+   },
+   {
+    "label": "LVII.m.",
+    "lon": 34.59,
+    "lat": 54.53,
+    "divisions": [
+     "7.",
+     "20.Pz.",
+     "3.m."
+    ],
+    "conf": "unsure",
+    "note": ""
+   },
+   {
+    "label": "XXIV.m.",
+    "lon": 35.52,
+    "lat": 52.66,
+    "divisions": [
+     "3.Pz. + 4.Pz."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXXXVII.m.",
+    "lon": 34.9,
+    "lat": 52.94,
+    "divisions": [
+     "17.Pz.",
+     "18.Pz.",
+     "29.m."
+    ],
+    "conf": "rough",
+    "note": "label cut by crop; centre approximate"
+   },
+   {
+    "label": "XXXXVIII.m.",
+    "lon": 34.52,
+    "lat": 51.7,
+    "divisions": [
+     "9.Pz.",
+     "16.m."
+    ],
+    "conf": "rough",
+    "note": ""
+   }
+  ],
+  "hq": [
+   {
+    "label": "3",
+    "lon": 33.46,
+    "lat": 55.58,
+    "place": "Rudakowa",
+    "conf": "rough",
+    "note": "flag with X symbol; underline Rudakowa"
+   },
+   {
+    "label": "9.",
+    "lon": 32.2,
+    "lat": 55.26,
+    "place": "Tjapolowo",
+    "conf": "rough",
+    "note": "army flag"
+   },
+   {
+    "label": "4.",
+    "lon": 33.97,
+    "lat": 54.43,
+    "place": "Spass Demensk",
+    "conf": "clear",
+    "note": "army flag, thin line to town"
+   },
+   {
+    "label": "4",
+    "lon": 34.03,
+    "lat": 54.24,
+    "place": "",
+    "conf": "rough",
+    "note": "flag with X symbol (Pz.Gr. type), caption 'ab 7.10. mitt.' on 1006 version; no town named"
+   },
+   {
+    "label": "2.",
+    "lon": 33.43,
+    "lat": 53.75,
+    "place": "Dubrowka",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "2.",
+    "lon": 34.35,
+    "lat": 52.05,
+    "place": "Sjewsk",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "Mitte",
+    "lon": 32.0,
+    "lat": 54.8,
+    "place": "Ssmolensk",
+    "conf": "rough",
+    "note": "flag with X symbol; position taken at Ssmolensk circle (pole base is 0.35 deg further west)"
+   }
+  ],
+  "soviet_hq": [
+   {
+    "label": "22.",
+    "lon": 32.6,
+    "lat": 56.85,
+    "place": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "46.",
+    "lon": 34.15,
+    "lat": 56.1,
+    "place": "",
+    "conf": "rough",
+    "note": "dashed rectangle"
+   },
+   {
+    "label": "West",
+    "lon": 34.17,
+    "lat": 55.44,
+    "place": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "Ob.Kdo. West",
+    "lon": 34.57,
+    "lat": 55.33,
+    "place": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "Res. Armeen",
+    "lon": 35.0,
+    "lat": 55.52,
+    "place": "Gshatsk",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "32.(Res.)",
+    "lon": 35.72,
+    "lat": 55.06,
+    "place": "",
+    "conf": "rough",
+    "note": "dashed rectangle"
+   },
+   {
+    "label": "33.(Res.)",
+    "lon": 35.8,
+    "lat": 54.5,
+    "place": "",
+    "conf": "rough",
+    "note": "dashed rectangle"
+   },
+   {
+    "label": "40.",
+    "lon": 34.88,
+    "lat": 51.41,
+    "place": "Korenewo",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "(no number)",
+    "lon": 37.62,
+    "lat": 55.74,
+    "place": "Moskau",
+    "conf": "rough",
+    "note": "flag at Moscow"
+   }
+  ],
+  "notes": "1007: all 6 tiles read. Not found: no flag seen for 29. (Semzy) or 19. (text only), no L.SS A.H., no Tle. 7.Pz. separately named. J.R. Gr.D. appears near Kritschew on this night (added below). 6.Pz./7.Pz. long arcs and the 10.Pz./2.Pz./11.Pz./5.Pz. vertical brackets are drawn unusually, positions rough."
+ }
+}

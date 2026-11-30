@@ -1,0 +1,714 @@
+{
+ "1006": {
+  "front": [
+   {
+    "unit": "1/3 123.",
+    "lon": 33.0,
+    "lat": 57.3,
+    "conf": "rough",
+    "note": "arc at top edge of map near Sseliger; north-most front symbol"
+   },
+   {
+    "unit": "253.",
+    "lon": 32.13,
+    "lat": 56.82,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "251.",
+    "lon": 32.26,
+    "lat": 56.62,
+    "conf": "rough",
+    "note": "251. and 102. share one thick wavy line; 102. east end about (32.20,56.55)"
+   },
+   {
+    "unit": "206.",
+    "lon": 32.15,
+    "lat": 56.15,
+    "conf": "rough",
+    "note": "thick wavy line (not a clean arc); line tip hooks near (32.21,55.93); near the book fold at lat 56.5"
+   },
+   {
+    "unit": "110.",
+    "lon": 33.04,
+    "lat": 55.84,
+    "conf": "rough",
+    "note": "dashed arcs run from (32.6,55.95) to here"
+   },
+   {
+    "unit": "6.",
+    "lon": 33.7,
+    "lat": 55.77,
+    "conf": "rough",
+    "note": "A.A. 6. arc just west of it"
+   },
+   {
+    "unit": "6.Pz.",
+    "lon": 33.79,
+    "lat": 55.44,
+    "conf": "rough",
+    "note": "arc open to the east; 1.Pz. (33.67,55.67) and 36.m (33.69,55.57) lie just west"
+   },
+   {
+    "unit": "Ma. 7.Pz.",
+    "lon": 34.25,
+    "lat": 55.22,
+    "conf": "rough",
+    "note": "long thin arc pointing at Vyazma; strictly within 0.15 deg of Tle. SS-R which is further east"
+   },
+   {
+    "unit": "Tle. SS R.",
+    "lon": 35.26,
+    "lat": 55.1,
+    "conf": "rough",
+    "note": "SS symbol; red arrow above it; arc under Dubna"
+   },
+   {
+    "unit": "Ma. SS-R",
+    "lon": 35.34,
+    "lat": 54.79,
+    "conf": "rough",
+    "note": "two 1/3 258. arcs just west of it"
+   },
+   {
+    "unit": "1/3 258.",
+    "lon": 34.77,
+    "lat": 54.62,
+    "conf": "rough",
+    "note": "arc below XXXXVI.m"
+   },
+   {
+    "unit": "34.",
+    "lon": 34.93,
+    "lat": 54.39,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "V.A.",
+    "lon": 35.11,
+    "lat": 54.12,
+    "conf": "rough",
+    "note": "number not legible; label reads 'V.A.'"
+   },
+   {
+    "unit": "V.A. 52",
+    "lon": 34.76,
+    "lat": 53.79,
+    "conf": "rough",
+    "note": "A.A. 52 at (34.76,53.95); 260. at (34.90,54.05) just north-west"
+   },
+   {
+    "unit": "167.",
+    "lon": 33.79,
+    "lat": 53.26,
+    "conf": "rough",
+    "note": "wavy line (37./167.) with 'Sperr-Verb.'; line not an arc"
+   },
+   {
+    "unit": "17.Pz.",
+    "lon": 34.61,
+    "lat": 53.17,
+    "conf": "clear",
+    "note": "within 0.15 deg of 18.Pz. which is further east"
+   },
+   {
+    "unit": "18.Pz.",
+    "lon": 35.23,
+    "lat": 52.97,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 36.19,
+    "lat": 52.94,
+    "conf": "clear",
+    "note": "Orel; Tle. 3.Pz. arcs west of it"
+   },
+   {
+    "unit": "V.A. 4.Pz.",
+    "lon": 36.49,
+    "lat": 53.13,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 3.Pz.",
+    "lon": 35.91,
+    "lat": 52.73,
+    "conf": "rough",
+    "note": "lower of two Tle. 3.Pz. arcs"
+   },
+   {
+    "unit": "10.m",
+    "lon": 35.22,
+    "lat": 52.52,
+    "conf": "rough",
+    "note": "Ma. 29.m (34.71,52.60) and V.A. 29.m (34.53,52.84) west of it"
+   },
+   {
+    "unit": "9.Pz.",
+    "lon": 34.99,
+    "lat": 52.07,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "16.m",
+    "lon": 35.09,
+    "lat": 51.92,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "(dashed arc, no unit)",
+    "lon": 34.73,
+    "lat": 51.57,
+    "conf": "unsure",
+    "note": "blue dashed arcs around Rylsk; unit not legible"
+   },
+   {
+    "unit": "Tle. 25.m",
+    "lon": 34.45,
+    "lat": 51.42,
+    "conf": "rough",
+    "note": "dashed arc"
+   },
+   {
+    "unit": "134.",
+    "lon": 34.1,
+    "lat": 51.18,
+    "conf": "rough",
+    "note": "V.A.45 at (34.13,51.21) next to it"
+   }
+  ],
+  "red": [
+   {
+    "text": "Front-Mitte 24. 43.; text box: 101.Pz., 18.Pz., 1.Prol.m., 152., 166., 251., 244., 91., 62., 89., 214., 38., 108., 112., 73., 129., 303., Tle. 102.Pz., Tle.: 242., 50., 144., 229., 19., 120., 309., 103.m., 17.Res.",
+    "outline": [
+     [
+      33.26,
+      55.3
+     ],
+     [
+      33.48,
+      55.3
+     ],
+     [
+      33.55,
+      55.4
+     ],
+     [
+      33.69,
+      55.38
+     ],
+     [
+      33.44,
+      54.83
+     ],
+     [
+      33.2,
+      54.72
+     ],
+     [
+      32.9,
+      54.79
+     ],
+     [
+      32.64,
+      54.88
+     ],
+     [
+      32.67,
+      55.0
+     ],
+     [
+      32.75,
+      55.1
+     ],
+     [
+      32.83,
+      55.19
+     ],
+     [
+      33.02,
+      55.28
+     ]
+    ],
+    "closed": "gap",
+    "north": "106. (~2 km)",
+    "east": "6.Pz. (~10 km)",
+    "south": "263./183. (~3 km)",
+    "west": "87. (~10 km)",
+    "conf": "rough",
+    "note": "Red line runs from HQ '19.' along the north, down the west side, and along the south edge (hugging arcs 137, 263, 183, 292, 15., 268, 78). A red tail ends at about (33.69,55.38) and a short red stub stands at about (33.44,54.80). Between them (east side, roughly lat 54.85 to 55.35) no red line is drawn: gap. The rectangular text box is inside the region."
+   }
+  ],
+  "notes": "Front-Mitte pocket drawn as a red polygon with a gap on its east side. Thick wavy lines in the far north (253/251/102/206) are not clean arcs. Dashed blue arcs (110. area, Rylsk, Brjansker Front pocket west of Seredina-Buda with 1.K.D., 262, 293, V.A. 95/296) are not tabulated as front, except those noted. 7.Pz. and 17.Pz. included although a neighbour within 0.15 deg lat is further east."
+ },
+ "1007": {
+  "front": [
+   {
+    "unit": "1/3 123.",
+    "lon": 33.0,
+    "lat": 57.3,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "253.",
+    "lon": 32.1,
+    "lat": 56.83,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "251.",
+    "lon": 32.26,
+    "lat": 56.62,
+    "conf": "rough",
+    "note": "thick wavy line; shared with 256./206."
+   },
+   {
+    "unit": "256.",
+    "lon": 32.14,
+    "lat": 56.4,
+    "conf": "rough",
+    "note": "at the book fold (fold at 56.5)"
+   },
+   {
+    "unit": "206.",
+    "lon": 32.15,
+    "lat": 56.15,
+    "conf": "rough",
+    "note": "line"
+   },
+   {
+    "unit": "110.",
+    "lon": 33.05,
+    "lat": 55.9,
+    "conf": "rough",
+    "note": "nested S-shaped arcs 110./161./Br.900"
+   },
+   {
+    "unit": "26.",
+    "lon": 33.45,
+    "lat": 55.88,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 36.m",
+    "lon": 33.96,
+    "lat": 55.71,
+    "conf": "rough",
+    "note": "1.Pz. (33.80,55.65) and 6. (33.64,55.74) west of it"
+   },
+   {
+    "unit": "Tle. 14.m",
+    "lon": 33.97,
+    "lat": 55.46,
+    "conf": "rough",
+    "note": "dashed arc"
+   },
+   {
+    "unit": "7.Pz.",
+    "lon": 34.34,
+    "lat": 55.22,
+    "conf": "rough",
+    "note": "6.Pz. and 7.Pz. form one long thin loop with common tip; 10.Pz. line at (34.33,55.15); strictly Tle. SS R is further east within 0.15 deg"
+   },
+   {
+    "unit": "Tle. SS R.",
+    "lon": 35.19,
+    "lat": 55.21,
+    "conf": "rough",
+    "note": "SS symbol, red arrow at its west"
+   },
+   {
+    "unit": "Ma. SS-R",
+    "lon": 35.02,
+    "lat": 55.07,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "1/3 258.",
+    "lon": 35.35,
+    "lat": 54.82,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "V.A.",
+    "lon": 35.6,
+    "lat": 54.58,
+    "conf": "unsure",
+    "note": "label 'V.A.' with a '2' next to 34.; number not legible"
+   },
+   {
+    "unit": "17.",
+    "lon": 35.28,
+    "lat": 54.32,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 260.",
+    "lon": 35.42,
+    "lat": 54.1,
+    "conf": "rough",
+    "note": "Ma. 260 arc at (35.10,54.20)"
+   },
+   {
+    "unit": "1/3 52.",
+    "lon": 34.74,
+    "lat": 53.77,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "V.A. 18.Pz.",
+    "lon": 35.15,
+    "lat": 53.52,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "17.Pz.",
+    "lon": 34.6,
+    "lat": 53.18,
+    "conf": "clear",
+    "note": "within 0.15 deg of 18.Pz."
+   },
+   {
+    "unit": "18.Pz.",
+    "lon": 35.23,
+    "lat": 53.08,
+    "conf": "clear",
+    "note": "ellipse; a separate short blue arc at (35.40,53.00) east of it, unit unknown"
+   },
+   {
+    "unit": "Tle. 4.Pz.",
+    "lon": 36.47,
+    "lat": 53.1,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "3.Pz. + 4.Pz.",
+    "lon": 36.27,
+    "lat": 52.88,
+    "conf": "clear",
+    "note": "large arc over Orel"
+   },
+   {
+    "unit": "10.m",
+    "lon": 35.27,
+    "lat": 52.5,
+    "conf": "rough",
+    "note": "V.A. 293 at (34.62,52.65); 29.m (dashed arc, ~ (34.45,52.85)) west"
+   },
+   {
+    "unit": "9.Pz. + Tle. 25.m",
+    "lon": 34.95,
+    "lat": 52.11,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "16.m",
+    "lon": 35.03,
+    "lat": 51.9,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "(dashed arc, no unit)",
+    "lon": 34.87,
+    "lat": 51.64,
+    "conf": "unsure",
+    "note": "dashed line toward Rylsk; unit not legible"
+   },
+   {
+    "unit": "45.",
+    "lon": 34.36,
+    "lat": 51.4,
+    "conf": "rough",
+    "note": "Tle. 25.m arc west of it at (33.9,51.4)"
+   },
+   {
+    "unit": "134.",
+    "lon": 34.11,
+    "lat": 51.19,
+    "conf": "rough",
+    "note": "dashed line continues SW from here"
+   }
+  ],
+  "red": [
+   {
+    "text": "Front-Mitte Tle. 24. u. 43 Armee mit 8 Sch.Div, Tle. v. 4. Sch.Div, Tle. 1. Pz.Div",
+    "outline": [
+     [
+      33.26,
+      55.02
+     ],
+     [
+      33.38,
+      55.12
+     ],
+     [
+      33.71,
+      55.17
+     ],
+     [
+      34.0,
+      55.17
+     ],
+     [
+      34.2,
+      55.09
+     ],
+     [
+      34.14,
+      55.01
+     ],
+     [
+      33.94,
+      54.97
+     ],
+     [
+      33.43,
+      54.98
+     ]
+    ],
+    "closed": "yes",
+    "north": "106. (~12 km)",
+    "east": "10.Pz. (~8 km)",
+    "south": "292. (~3 km)",
+    "west": "162. (~25 km)",
+    "conf": "rough",
+    "note": "red oval; south side touches the tops of arcs 263/183/292/15./268/78/267/23; the 1006 polygon is replaced by this small oval"
+   }
+  ],
+  "notes": "Vyazma pocket drawn as a compact red oval, about 0.9 deg wide. Dashed blue arcs in the Brjansker Front pocket (around 29.m., 3. etc.) and south Rylsk not listed. 6.Pz./7.Pz. shape is a long thin loop, listed once."
+ },
+ "1004": {
+  "front": [
+   {
+    "unit": "1/3 123.",
+    "lon": 32.97,
+    "lat": 57.4,
+    "conf": "rough",
+    "note": "arc at top edge near Sseliger"
+   },
+   {
+    "unit": "12.",
+    "lon": 32.6,
+    "lat": 57.06,
+    "conf": "rough",
+    "note": "1/3 and 2/3 arcs stacked; 2/3 123.+Tle.281.S further west"
+   },
+   {
+    "unit": "253.",
+    "lon": 32.12,
+    "lat": 56.75,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "251.",
+    "lon": 32.24,
+    "lat": 56.61,
+    "conf": "rough",
+    "note": "251. and 102. share one thick wavy line near the book fold (56.5)"
+   },
+   {
+    "unit": "206.",
+    "lon": 32.19,
+    "lat": 56.0,
+    "conf": "rough",
+    "note": "thick wavy line, not a clean arc"
+   },
+   {
+    "unit": "110.",
+    "lon": 32.45,
+    "lat": 55.89,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "26.",
+    "lon": 32.98,
+    "lat": 55.77,
+    "conf": "clear",
+    "note": "Ma.36.m, 1.Pz, 6. arcs lie just west/south-west"
+   },
+   {
+    "unit": "Tle. 36.m",
+    "lon": 33.05,
+    "lat": 55.71,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 7.Pz.",
+    "lon": 33.58,
+    "lat": 55.52,
+    "conf": "rough",
+    "note": "outer of two Tle.7.Pz arcs"
+   },
+   {
+    "unit": "6.R.",
+    "lon": 33.56,
+    "lat": 55.44,
+    "conf": "rough",
+    "note": "next to a black blob 'a'; number partly illegible"
+   },
+   {
+    "unit": "87.",
+    "lon": 32.6,
+    "lat": 55.1,
+    "conf": "rough",
+    "note": "wavy line with 8./28."
+   },
+   {
+    "unit": "162.",
+    "lon": 32.65,
+    "lat": 54.95,
+    "conf": "rough",
+    "note": "wavy line; 1/3 2/3 86 circle west of it"
+   },
+   {
+    "unit": "137.",
+    "lon": 32.93,
+    "lat": 54.7,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "292.",
+    "lon": 33.0,
+    "lat": 54.53,
+    "conf": "rough",
+    "note": "263., 183. on the same line just north"
+   },
+   {
+    "unit": "15.",
+    "lon": 33.4,
+    "lat": 54.55,
+    "conf": "rough",
+    "note": "first of the northward-pointing arcs 268/78/267/23/197/252"
+   },
+   {
+    "unit": "11.Pz.",
+    "lon": 34.18,
+    "lat": 54.43,
+    "conf": "rough",
+    "note": "arc with V.A. 11.Pz and 5.Pz to its west; 267./23./197./252. arcs between 15 and 11.Pz are not separately listed"
+   },
+   {
+    "unit": "10.Pz.",
+    "lon": 35.05,
+    "lat": 54.45,
+    "conf": "clear",
+    "note": "long thin loop"
+   },
+   {
+    "unit": "34.",
+    "lon": 34.41,
+    "lat": 54.04,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "V.A. 260.",
+    "lon": 34.52,
+    "lat": 53.88,
+    "conf": "rough",
+    "note": "17. arc just north-west at (34.5,53.95)"
+   },
+   {
+    "unit": "V.A. (crescent with arrow)",
+    "lon": 34.35,
+    "lat": 53.78,
+    "conf": "unsure",
+    "note": "crescent plus arrow east; unit not legible"
+   },
+   {
+    "unit": "31.",
+    "lon": 33.7,
+    "lat": 53.27,
+    "conf": "rough",
+    "note": "thick wavy line with Sperr-Verb., not an arc"
+   },
+   {
+    "unit": "167.",
+    "lon": 33.74,
+    "lat": 53.12,
+    "conf": "rough",
+    "note": "same wavy line continued"
+   },
+   {
+    "unit": "(dashed line, no unit)",
+    "lon": 33.45,
+    "lat": 52.95,
+    "conf": "unsure",
+    "note": "blue dashed line along 33.4-33.6 running south-west"
+   },
+   {
+    "unit": "18.Pz.",
+    "lon": 35.02,
+    "lat": 52.93,
+    "conf": "clear",
+    "note": "tall narrow arc"
+   },
+   {
+    "unit": "3.Pz.",
+    "lon": 35.29,
+    "lat": 52.71,
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 36.15,
+    "lat": 52.96,
+    "conf": "clear",
+    "note": "at Orel; red arrows around it"
+   },
+   {
+    "unit": "10.m",
+    "lon": 34.43,
+    "lat": 52.07,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 9.Pz. + Tle. 25.m",
+    "lon": 34.07,
+    "lat": 51.46,
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "V.A. 134 / 45.",
+    "lon": 34.15,
+    "lat": 51.1,
+    "conf": "rough",
+    "note": "several V.A. arcs"
+   },
+   {
+    "unit": "Tle. 16.m",
+    "lon": 34.18,
+    "lat": 51.2,
+    "conf": "rough",
+    "note": ""
+   }
+  ],
+  "red": [],
+  "notes": "No closed red pocket on 1004. Red material seen: text 'Front Mitte' with 43. army arrows, dashed red box '49.(Res)' near Vyazma/Gzhatsk, and 33.(Res) box with a red open loop 'Starke Belegung' near Juchnoff (about 34.95-35.4E, 54.1-54.5N) which is open at the north end and passes the box; a long red open line west of Rylsk (34.1-34.5E, 50.9-51.9N). Blue 19.Pz oval 'bis 5.10.' near Smolensk is a German symbol rear of the line and was not listed. Front for the pocket area (lat 54.4-55.5) is a set of north-pointing arcs; east-most picks listed. 17.Pz arc near Bryansk (about 34.4E, 53.0N) seen only in tile, not zoomed clearly, not listed. A Tle. 9.Pz/25.m arc at about (34.26, 50.85) lies south of the map range. Vyazma area pocket arcs 268/78/267/23/197/252 not individually listed."
+ }
+}

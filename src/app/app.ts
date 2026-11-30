@@ -17,7 +17,7 @@ import { HistoricalEvent } from './core/history/historical-event';
 import { revealCamera } from './core/history/story-guess';
 import { Title } from '@angular/platform-browser';
 import { City } from './data/map/city';
-import { CHAPTERS } from './data/chapters/chapters';
+import { CHAPTER_IDS } from './data/chapters/chapters';
 import { chapterLink, CURRENT_CHAPTER } from './ui/chapters/current-chapter';
 import { EventPanel } from './ui/events/event-panel';
 import { LayerMenu } from './ui/layers/layer-menu';
@@ -69,9 +69,9 @@ export class App {
   protected readonly chapter = inject(CURRENT_CHAPTER);
   protected readonly cities = this.chapter.cities;
   /** The other chapters of the book, each with the address that opens it. */
-  protected readonly otherChapters = CHAPTERS.filter(
-    (chapter) => chapter.id !== this.chapter.id,
-  ).map((chapter) => ({ id: chapter.id, link: chapterLink(chapter.id) }));
+  protected readonly otherChapters = CHAPTER_IDS.filter((id) => id !== this.chapter.id).map(
+    (id) => ({ id, link: chapterLink(id) }),
+  );
   /**
    * Below desktop width the data notice starts collapsed so that it does not cover the map; on a
    * wide screen it closes by itself once the reader starts the story or moves the timeline.

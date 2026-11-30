@@ -1,5 +1,6 @@
 import { Certainty, SourceKind } from '../../core/history/historical-event';
 import { Faction, UnitType } from '../../core/history/scenario';
+import { DecisionStanding } from '../../core/history/story';
 import { GuessCloseness } from '../../core/history/story-guess';
 import { PerLocale } from '../../core/i18n/localized-text';
 import { ChapterId } from '../../data/chapters/chapter';
@@ -136,6 +137,28 @@ export interface Messages {
       readonly summaryHeading: string;
       /** In that list, for a question the reader passed. */
       readonly notGuessed: string;
+    };
+    /** The decisions some stops put to the reader part of the way through. */
+    readonly decision: {
+      /** Shown above an open decision. */
+      readonly heading: string;
+      /** Closes the decision without a pick. */
+      readonly pass: string;
+      /** Shown above the courses once the decision is closed. */
+      readonly revealed: string;
+      /** How each course stands in the sources; shown beside it once the decision is closed. */
+      readonly standing: Readonly<Record<DecisionStanding, string>>;
+      /** Marks the course the reader picked. */
+      readonly yours: string;
+      /** Heading of the list of decisions on the last stop. */
+      readonly summaryHeading: string;
+      /** In that list: what the reader picked and what was decided. */
+      readonly picked: (course: string) => string;
+      readonly taken: (course: string) => string;
+      /** In that list, when the reader picked the course that was taken. */
+      readonly same: (course: string) => string;
+      /** In that list, for a decision the reader passed. */
+      readonly notPicked: string;
     };
   };
   readonly units: {

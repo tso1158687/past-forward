@@ -318,7 +318,157 @@ const FRANCE_1940 = {
   },
 };
 
+const VYAZMA_1941 = {
+  /** The upper Dnieper to beyond Moscow, the Seym to the upper Volga. Degrees, WGS84. */
+  bounds: { west: 30.0, east: 40.0, south: 51.0, north: 57.2 },
+  /**
+   * Rivers the battle was fought along that are too small for Natural Earth, as OpenStreetMap
+   * waterway relations (docs/research/vyazma-place-names.md lists why each is here). The Moskva
+   * is in Natural Earth too, but without a name, so it is added again to carry its label.
+   */
+  waterways: [
+    { name: 'Moskva', relation: 389341 },
+    { name: 'Ugra', relation: 536736 },
+    { name: 'Vyazma', relation: 7937482 },
+    { name: 'Protva', relation: 224248 },
+    { name: 'Nara', relation: 3877883 },
+    { name: 'Ruza', relation: 387416 },
+    { name: 'Lama', relation: 14114472 },
+    { name: 'Zusha', relation: 18718625 },
+    { name: 'Upa', relation: 178331 },
+    { name: 'Bolva', relation: 3250910 },
+    { name: 'Zhizdra', relation: 3243664 },
+    { name: 'Resseta', relation: 3247822 },
+    { name: 'Snopot', relation: 3245852 },
+    { name: 'Sudost', relation: 17887416 },
+  ],
+  /**
+   * No state border crosses this region in October 1941: all of it lay inside the Soviet Union.
+   * The one line drawn is the forward edge of the Mozhaisk defence line, as the five places the
+   * sources name from Volokolamsk to Kaluga joined by straight lines: a sketch, not a survey.
+   * Why it stops at those two ends is recorded in docs/research/vyazma-borders.md.
+   */
+  borders: {
+    source: 'natural-earth',
+    lines: [],
+    drawn: [
+      {
+        id: 'mozhaisk-line',
+        source: 'Places named along the line by the sources in docs/research/vyazma-borders.md',
+        lines: [
+          [
+            [35.95, 56.033],
+            [35.821, 55.527],
+            [36.167, 54.976],
+            [36.308, 54.81],
+            [36.267, 54.533],
+          ],
+        ],
+      },
+    ],
+  },
+  /**
+   * Main railways open in October 1941, each as the OpenStreetMap station nodes it runs through
+   * in order. Which lines these are and when each opened is recorded in
+   * docs/research/vyazma-railways.md. No track filter: about one track in eight here is not
+   * tagged as a main line, among them stretches of the Moscow–Riga line.
+   */
+  railways: {
+    researchDocument: 'docs/research/vyazma-railways.md',
+    lines: [
+      {
+        id: 'moscow-smolensk-orsha',
+        // Москва-Пассажирская-Смоленская, Одинцово, Дорохово, Можайск, Гагарин, Вязьма, Сафоново, Ярцево, Смоленск-Центральный, Орша-Цэнтральная
+        stations: [
+          2687590616, 1932792698, 265811563, 677508035, 678310162, 676656201, 2011389420, 973914725,
+          2011389433, 11438875116,
+        ],
+      },
+      {
+        id: 'moscow-bryansk',
+        // Москва-Пассажирская-Киевская, Нара, Балабаново, Обнинское, Малоярославец, Калуга — Сергиев Скит, Воротынск, Сухиничи-Главные, Думиничи, Судимир, Берёзовский, Брянск-Орловский
+        stations: [
+          2687602339, 2966093424, 2438836843, 3990931494, 2441374899, 3990931493, 2444000077,
+          458698707, 2445636263, 2447471271, 2447471270, 307491584,
+        ],
+      },
+      {
+        id: 'moscow-kursk',
+        // Москва-Пассажирская-Курская, Подольск, Серпухов, Тула-1-Курская, Горбачёво, Чернь, Мценск, Орёл, Малоархангельск, Курск
+        stations: [
+          61088523, 2000351183, 676652914, 2016792703, 676679069, 7410030447, 519991106, 329663958,
+          335105101, 480678283,
+        ],
+      },
+      {
+        id: 'moscow-velikie-luki',
+        // Москва-Рижская, Нахабино, Волоколамск, Шаховская, Зубцов, Ржев-Балтийский, Нелидово, Западная Двина, Великие Луки
+        stations: [
+          146573247, 2001755276, 1994609599, 1232387707, 1838604897, 6524674898, 1161099083,
+          10592603350, 4626440282,
+        ],
+      },
+      {
+        id: 'moscow-tver',
+        // Москва-Пассажирская, Химки, Подсолнечная, Клин, Тверь, Лихославль
+        stations: [26999673, 1994637881, 2000351187, 1994682639, 1987608520, 358162117],
+      },
+      {
+        id: 'likhoslavl-vyazma',
+        // Лихославль, Торжок, Старица, Ржев-Белорусский, Сычёвка, Вязьма-Новоторжская, Вязьма
+        stations: [358162117, 10899206434, 1393478263, 683775607, 807925923, 271790186, 676656201],
+        formerTrackAfter: [358162117],
+      },
+      {
+        id: 'vyazma-tula',
+        // Вязьма, Тёмкино, Износки, Мятлевская, Говардово, Пятовская, Калуга-1, Алексин, Тула-Вяземская
+        stations: [
+          676656201, 11579630144, 276587192, 7444628542, 916354246, 10075293015, 10075273459,
+          2110491779, 305390572,
+        ],
+      },
+      {
+        id: 'smolensk-orel',
+        // Смоленск-Центральный, Починок, Рославль 1, Жуковка, Брянск-Орловский, Карачев, Хотынец, Шахово, Орёл
+        stations: [
+          2011389433, 1604082202, 898110624, 1329784697, 307491584, 1237138881, 2022374267,
+          8425211699, 329663958,
+        ],
+      },
+      {
+        id: 'bryansk-gomel',
+        // Брянск-Орловский, Унеча, Клинцы, Новозыбков, Злынка, Гомель Пасажырскі
+        stations: [307491584, 1839497670, 706425505, 1153156881, 2049298521, 452534425],
+      },
+      {
+        id: 'bryansk-lgov',
+        // Брянск-Орловский, Навля, Комаричи, Дмитриев-Льговский, Льгов-Киевский
+        stations: [307491584, 10980332751, 1674477796, 1456056210, 10980332714],
+      },
+      {
+        id: 'kursk-lgov',
+        // Курск, Дьяконово, Льгов-Киевский
+        stations: [480678283, 6463212078, 10980332714],
+      },
+      {
+        id: 'vyazma-bryansk',
+        // Вязьма-Брянская, Угра, Фаянсовая, Людиново-1, Дятьково, Фокино, Брянск-Орловский
+        stations: [
+          8259059811, 1213567267, 3192347215, 916431297, 3962778763, 2034401101, 307491584,
+        ],
+      },
+      {
+        id: 'smolensk-sukhinichi',
+        // Смоленск-Сортировочный, Ельня, Спас-Деменск, Занозная, Барятинская, Сухиничи-Узловые
+        stations: [1183570665, 11668818506, 11668798408, 915608279, 915608292, 3991044604],
+        formerTrackAfter: [1183570665, 915608292],
+      },
+    ],
+  },
+};
+
 export const MAP_CHAPTERS = {
   'minsk-1941': MINSK_1941,
   'france-1940': FRANCE_1940,
+  'vyazma-1941': VYAZMA_1941,
 };

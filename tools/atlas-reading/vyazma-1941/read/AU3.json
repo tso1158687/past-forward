@@ -1,0 +1,1491 @@
+{
+ "1009": {
+  "mobile": [
+   {
+    "unit": "SS Kav. Brig.",
+    "lon": 31.65,
+    "lat": 56.42,
+    "faces": "oval",
+    "near": "Toropez 東",
+    "conf": "clear",
+    "note": "橢圓內寫「SS Kav. Brig.」"
+   },
+   {
+    "unit": "1.Pz.",
+    "lon": 34.3,
+    "lat": 55.77,
+    "faces": "N",
+    "near": "Sytschewka 南",
+    "conf": "rough",
+    "note": "弧線下寫「1.Pz.」，旁邊是 XXXXI.m 與 36.m"
+   },
+   {
+    "unit": "36.m",
+    "lon": 34.47,
+    "lat": 55.66,
+    "faces": "E",
+    "near": "Sytschewka 南",
+    "conf": "rough",
+    "note": "弧線在右側，文字在 XXXXI.m 右邊"
+   },
+   {
+    "unit": "6",
+    "lon": 33.85,
+    "lat": 55.76,
+    "faces": "N",
+    "near": "Starо-Nikitinka 東",
+    "conf": "unsure",
+    "note": "圖上只寫「6」，沒看到 Pz，可能是 6.Pz 或步兵師，不確定"
+   },
+   {
+    "unit": "Br. 900",
+    "lon": 33.6,
+    "lat": 55.68,
+    "faces": "E",
+    "near": "Starо-Nikitinka 東",
+    "conf": "rough",
+    "note": "弧線旁寫「Br. 900」（Lehr-Brig. 900），文字被「Rudakowa」底線壓住"
+   },
+   {
+    "unit": "14.m",
+    "lon": 34.12,
+    "lat": 55.52,
+    "faces": "E",
+    "near": "Sytschewka 南",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "6.Pz.",
+    "lon": 33.95,
+    "lat": 55.47,
+    "faces": "unsure",
+    "near": "Sytschewka 西南",
+    "conf": "unsure",
+    "note": "只讀到文字「-6.Pz.」，貼在一條長粗線上，符號形狀看不清"
+   },
+   {
+    "unit": "7.Pz.",
+    "lon": 34.05,
+    "lat": 55.36,
+    "faces": "unsure",
+    "near": "Gshatsk 西南",
+    "conf": "unsure",
+    "note": "文字在 LVI.m 下方，符號形狀看不清"
+   },
+   {
+    "unit": "10.Pz.",
+    "lon": 34.32,
+    "lat": 55.22,
+    "faces": "oval",
+    "near": "Wjasma 東北",
+    "conf": "rough",
+    "note": "橢圓，與一條長粗線相連到 Wjasma"
+   },
+   {
+    "unit": "2.Pz.",
+    "lon": 34.38,
+    "lat": 55.15,
+    "faces": "unsure",
+    "near": "Wjasma 東",
+    "conf": "unsure",
+    "note": "只讀到文字，被粗線與 XXXXVI.m 夾住"
+   },
+   {
+    "unit": "11.Pz.",
+    "lon": 34.33,
+    "lat": 55.09,
+    "faces": "unsure",
+    "near": "Wjasma 東南",
+    "conf": "unsure",
+    "note": "只讀到文字，符號互相重疊"
+   },
+   {
+    "unit": "5.Pz.",
+    "lon": 34.28,
+    "lat": 55.03,
+    "faces": "unsure",
+    "near": "Wjasma 東南",
+    "conf": "unsure",
+    "note": "只讀到文字；旁邊另有步兵師「5.」"
+   },
+   {
+    "unit": "SS „R.“",
+    "lon": 35.0,
+    "lat": 55.47,
+    "faces": "SE",
+    "near": "Gshatsk 南",
+    "conf": "clear",
+    "note": "弧線內是 SS 符號與「R.」"
+   },
+   {
+    "unit": "Tle. 3.m",
+    "lon": 35.55,
+    "lat": 55.0,
+    "faces": "E",
+    "near": "Medyn 西",
+    "conf": "clear",
+    "note": "小弧線"
+   },
+   {
+    "unit": "1/3 3.m",
+    "lon": 35.43,
+    "lat": 54.88,
+    "faces": "E",
+    "near": "Mjatlewo 東北",
+    "conf": "rough",
+    "note": "弧線旁寫「1/3 3.m」"
+   },
+   {
+    "unit": "19.Pz.",
+    "lon": 34.45,
+    "lat": 54.62,
+    "faces": "NE",
+    "near": "Mossalsk 北",
+    "conf": "rough",
+    "note": "很長的拱形，東北端在 34.5E 附近；中心難定"
+   },
+   {
+    "unit": "20.Pz.",
+    "lon": 34.99,
+    "lat": 54.66,
+    "faces": "N",
+    "near": "Juchnoff 南",
+    "conf": "clear",
+    "note": "文字旁有「Ma」疑似在別的符號上"
+   },
+   {
+    "unit": "Tle. 18.Pz.",
+    "lon": 35.1,
+    "lat": 53.55,
+    "faces": "N",
+    "near": "Stekljanaja 東",
+    "conf": "rough",
+    "note": "小拱形，文字在拱形下"
+   },
+   {
+    "unit": "A.A. 3.Pz.",
+    "lon": 36.02,
+    "lat": 53.46,
+    "faces": "N",
+    "near": "Bolchoff 南",
+    "conf": "clear",
+    "note": "偵察營（A.A.）的小拱形，文字「A.A. 3.Pz.」"
+   },
+   {
+    "unit": "Tle. 4.Pz.",
+    "lon": 36.44,
+    "lat": 53.18,
+    "faces": "NE",
+    "near": "Mzensk 西南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "3.Pz.",
+    "lon": 36.04,
+    "lat": 52.97,
+    "faces": "oval",
+    "near": "Orel",
+    "conf": "clear",
+    "note": "橢圓內兩行字「3.Pz.」「4.Pz.」"
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 36.04,
+    "lat": 52.96,
+    "faces": "oval",
+    "near": "Orel",
+    "conf": "clear",
+    "note": "與 3.Pz. 在同一個橢圓內"
+   },
+   {
+    "unit": "Ma. 18.Pz.",
+    "lon": 35.0,
+    "lat": 53.11,
+    "faces": "oval",
+    "near": "Karatschew 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "17.Pz.",
+    "lon": 34.2,
+    "lat": 53.2,
+    "faces": "N",
+    "near": "Brjansk 北",
+    "conf": "rough",
+    "note": "「17.Pz.」文字在 167. 的拱形下方"
+   },
+   {
+    "unit": "29.m",
+    "lon": 34.3,
+    "lat": 52.95,
+    "faces": "unsure",
+    "near": "Wygonitschi 東",
+    "conf": "unsure",
+    "note": "只有文字，被虛線輪廓圍住"
+   },
+   {
+    "unit": "1.K.D.",
+    "lon": 33.7,
+    "lat": 52.65,
+    "faces": "unsure",
+    "near": "Trubtschewsk 西北",
+    "conf": "rough",
+    "note": "虛線橢圓，內寫「1.K.D.」"
+   },
+   {
+    "unit": "1/2 10.m",
+    "lon": 35.05,
+    "lat": 52.43,
+    "faces": "SE",
+    "near": "Komaritschi 東北",
+    "conf": "rough",
+    "note": "兩條粗線夾住 Dmitrowsk 一帶"
+   },
+   {
+    "unit": "Tle. 25.m + 1/2 10.m",
+    "lon": 34.55,
+    "lat": 52.2,
+    "faces": "NW",
+    "near": "Ssewsk 東北",
+    "conf": "unsure",
+    "note": "文字沿一條虛線箭頭，箭頭指向西北"
+   },
+   {
+    "unit": "Tle. 9.Pz. + 16.m",
+    "lon": 34.65,
+    "lat": 52.0,
+    "faces": "NW",
+    "near": "Ssewsk 東南",
+    "conf": "unsure",
+    "note": "文字沿虛線箭頭，指向西北"
+   },
+   {
+    "unit": "9.Pz.",
+    "lon": 35.0,
+    "lat": 52.08,
+    "faces": "E",
+    "near": "Dmitrijew-Logowskij 西",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "1/2 16.m",
+    "lon": 34.9,
+    "lat": 51.97,
+    "faces": "E",
+    "near": "Dmitrijew-Logowskij 西南",
+    "conf": "rough",
+    "note": "J 形長拱"
+   },
+   {
+    "unit": "Ma. 25.m",
+    "lon": 33.9,
+    "lat": 51.5,
+    "faces": "N",
+    "near": "Putiwl 東北",
+    "conf": "unsure",
+    "note": "SW 格底部，座標是從整格圖估的，未放大確認"
+   },
+   {
+    "unit": "J.R. Gr.D.",
+    "lon": 32.6,
+    "lat": 54.02,
+    "faces": "oval",
+    "near": "Rosslawl 西",
+    "conf": "clear",
+    "note": "橢圓內寫「J.R. Gr.D.」"
+   }
+  ],
+  "corps": [
+   {
+    "label": "XXXXI.m",
+    "lon": 34.05,
+    "lat": 55.63,
+    "divisions": [
+     "1.Pz.",
+     "36.m",
+     "6"
+    ],
+    "conf": "rough",
+    "note": "緊挨「36.m」"
+   },
+   {
+    "label": "LVI.m",
+    "lon": 34.33,
+    "lat": 55.41,
+    "divisions": [
+     "14.m",
+     "6.Pz.",
+     "7.Pz."
+    ],
+    "conf": "unsure",
+    "note": ""
+   },
+   {
+    "label": "XXXX.m",
+    "lon": 34.8,
+    "lat": 55.2,
+    "divisions": [
+     "10.Pz.",
+     "SS R."
+    ],
+    "conf": "unsure",
+    "note": ""
+   },
+   {
+    "label": "XXXXVI.m",
+    "lon": 34.7,
+    "lat": 55.0,
+    "divisions": [
+     "2.Pz.",
+     "11.Pz.",
+     "5.Pz."
+    ],
+    "conf": "unsure",
+    "note": "字下有「2.」小符號"
+   },
+   {
+    "label": "LVII.m",
+    "lon": 34.8,
+    "lat": 54.74,
+    "divisions": [
+     "20.Pz.",
+     "19.Pz."
+    ],
+    "conf": "rough",
+    "note": "旁邊有 4. 司令部"
+   },
+   {
+    "label": "XXXXVII.m",
+    "lon": 34.97,
+    "lat": 52.97,
+    "divisions": [
+     "Ma. 18.Pz.",
+     "17.Pz."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXIV.m",
+    "lon": 35.75,
+    "lat": 52.75,
+    "divisions": [
+     "3.Pz.",
+     "4.Pz."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXXXVIII.m",
+    "lon": 34.5,
+    "lat": 51.85,
+    "divisions": [
+     "9.Pz.",
+     "1/2 16.m"
+    ],
+    "conf": "rough",
+    "note": ""
+   }
+  ],
+  "hq": [
+   {
+    "label": "9.",
+    "lon": 32.2,
+    "lat": 55.2,
+    "place": "Tjapolowo",
+    "conf": "clear",
+    "note": "格子旗，地名有底線"
+   },
+   {
+    "label": "Mitte",
+    "lon": 31.97,
+    "lat": 54.78,
+    "place": "Ssmolensk",
+    "conf": "clear",
+    "note": "方塊旗，框住 Ssmolensk"
+   },
+   {
+    "label": "3",
+    "lon": 33.1,
+    "lat": 55.63,
+    "place": "Rudakowa",
+    "conf": "rough",
+    "note": "旗面是方塊內有 X，旗桿下是 Rudakowa 的底線"
+   },
+   {
+    "label": "4.",
+    "lon": 35.2,
+    "lat": 54.74,
+    "place": "Juchnoff",
+    "conf": "clear",
+    "note": "格子旗，Juchnoff 有底線"
+   },
+   {
+    "label": "2.",
+    "lon": 33.35,
+    "lat": 53.7,
+    "place": "Dubrowka",
+    "conf": "clear",
+    "note": "格子旗，Dubrowka 有底線；旗子沒有波浪"
+   },
+   {
+    "label": "2.",
+    "lon": 35.12,
+    "lat": 52.49,
+    "place": "Dmitrowsk-Orlowskij",
+    "conf": "clear",
+    "note": "旗上有波浪線；旁邊有虛線箭頭指向東北"
+   }
+  ],
+  "soviet_hq": [],
+  "notes": "1009：整張圖沒有紅色旗子，所以 soviet_hq 空白（只有德軍的藍旗）。Wjasma 一帶符號重疊最密（2.Pz、5.Pz、10.Pz、11.Pz 以及一堆步兵師），位置只有 rough。Mossalsk 附近 19.Pz 的拱形很長；20.Pz 與 Ma. 20.Pz 的區分沒把握（可能只是一個）。Brjansk 西邊沒有裝甲或摩托化部隊；Kalinin 方向沒有德軍符號。1/3、2/3 開頭的符號有幾個，只記了帶 Pz./m. 的。沒找到「L.SS A.H.」「J.R. Gr.D.」「Lehr-Brig. 900」以外的 SS 單位（J.R. Gr.D. 這一天在 Rosslawl 西邊，見下）。"
+ },
+ "1013": {
+  "mobile": [
+   {
+    "unit": "Tle. 1.Pz.",
+    "lon": 35.8,
+    "lat": 56.77,
+    "faces": "NE",
+    "near": "Kalinin 西南",
+    "conf": "rough",
+    "note": "小弧線，緊鄰 Kalinin，旁邊有紅色箭頭"
+   },
+   {
+    "unit": "Tle. 1.Pz. + Br.900",
+    "lon": 35.59,
+    "lat": 56.63,
+    "faces": "NE",
+    "near": "Kalinin 西南",
+    "conf": "rough",
+    "note": "弧線與一條長粗線，文字「+Br.900」"
+   },
+   {
+    "unit": "1.Pz.",
+    "lon": 34.8,
+    "lat": 56.46,
+    "faces": "unsure",
+    "near": "Rshew 東",
+    "conf": "unsure",
+    "note": "在摺縫正下方，只露出文字「T.Pz.」"
+   },
+   {
+    "unit": "A.A. 1.Pz.",
+    "lon": 34.42,
+    "lat": 56.21,
+    "faces": "W",
+    "near": "Subzoff 北",
+    "conf": "unsure",
+    "note": "小拱形，文字「A.A.」「1.Pz.」難以辨認"
+   },
+   {
+    "unit": "6.",
+    "lon": 34.45,
+    "lat": 56.05,
+    "faces": "N",
+    "near": "Subzoff 南",
+    "conf": "unsure",
+    "note": "圖上只有「6.」，沒看到 Pz"
+   },
+   {
+    "unit": "Ma. 36.m",
+    "lon": 35.25,
+    "lat": 56.27,
+    "faces": "E",
+    "near": "Knjashi Gory 北",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "Ma. 6.Pz. + Tle. 14.m",
+    "lon": 34.98,
+    "lat": 56.06,
+    "faces": "N",
+    "near": "Knjashi Gory 南",
+    "conf": "clear",
+    "note": "拱形上寫「M 6.Pz. + Tle. 14.m」（M 疑為 Ma.）"
+   },
+   {
+    "unit": "Tle. 6.Pz.",
+    "lon": 35.3,
+    "lat": 55.96,
+    "faces": "E",
+    "near": "Wolokolamsk 西南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Ma. 14.m",
+    "lon": 34.9,
+    "lat": 55.6,
+    "faces": "NE",
+    "near": "Gshatsk 西",
+    "conf": "rough",
+    "note": "很長的斜拱，中心難定"
+   },
+   {
+    "unit": "Tle. 10.Pz.",
+    "lon": 35.17,
+    "lat": 55.49,
+    "faces": "oval",
+    "near": "Gshatsk 東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "SS „R.“",
+    "lon": 35.6,
+    "lat": 55.5,
+    "faces": "E",
+    "near": "Kolotsch 北",
+    "conf": "rough",
+    "note": "弧線內「SS R.」"
+   },
+   {
+    "unit": "Tle. 10.Pz.",
+    "lon": 35.6,
+    "lat": 55.45,
+    "faces": "E",
+    "near": "Kolotsch 北",
+    "conf": "rough",
+    "note": "與 SS R. 同一弧線，文字在其下"
+   },
+   {
+    "unit": "7.Pz.",
+    "lon": 34.4,
+    "lat": 55.39,
+    "faces": "oval",
+    "near": "Wjasma 北",
+    "conf": "clear",
+    "note": "橢圓"
+   },
+   {
+    "unit": "11.Pz.",
+    "lon": 34.65,
+    "lat": 55.29,
+    "faces": "oval",
+    "near": "Wjasma 東北",
+    "conf": "clear",
+    "note": "圓形"
+   },
+   {
+    "unit": "Tle. 10.Pz.",
+    "lon": 34.35,
+    "lat": 55.25,
+    "faces": "unsure",
+    "near": "Wjasma 東北",
+    "conf": "unsure",
+    "note": "文字沿一條粗線"
+   },
+   {
+    "unit": "2.Pz.",
+    "lon": 34.42,
+    "lat": 55.18,
+    "faces": "unsure",
+    "near": "Wjasma 東",
+    "conf": "unsure",
+    "note": "文字在 Wjasma 的紅點旁"
+   },
+   {
+    "unit": "5.Pz. + 252.",
+    "lon": 34.4,
+    "lat": 55.08,
+    "faces": "unsure",
+    "near": "Wjasma 東南",
+    "conf": "rough",
+    "note": "文字「5.Pz.」「+252.」"
+   },
+   {
+    "unit": "19.Pz.",
+    "lon": 35.66,
+    "lat": 54.93,
+    "faces": "E",
+    "near": "Mjatlewo 東",
+    "conf": "clear",
+    "note": "拱形內寫 19.Pz.，下一行是 Tle 20.Pz."
+   },
+   {
+    "unit": "Tle. 20.Pz.",
+    "lon": 35.6,
+    "lat": 54.9,
+    "faces": "E",
+    "near": "Mjatlewo 東",
+    "conf": "rough",
+    "note": "與 19.Pz. 同一拱形，是否獨立符號不確定"
+   },
+   {
+    "unit": "Tle. 3.m",
+    "lon": 36.05,
+    "lat": 55.0,
+    "faces": "E",
+    "near": "Medyn 東",
+    "conf": "clear",
+    "note": "旁邊有小箭頭"
+   },
+   {
+    "unit": "Tle. 3.m",
+    "lon": 36.25,
+    "lat": 55.17,
+    "faces": "E",
+    "near": "Borowsk 南",
+    "conf": "rough",
+    "note": "與 258. 同一個大拱形，文字「Tle.3.m +Tle.20.Pz.」"
+   },
+   {
+    "unit": "Tle. 20.Pz.",
+    "lon": 36.22,
+    "lat": 55.13,
+    "faces": "E",
+    "near": "Borowsk 南",
+    "conf": "rough",
+    "note": "同上"
+   },
+   {
+    "unit": "Ma. 3.Pz.",
+    "lon": 36.04,
+    "lat": 52.98,
+    "faces": "oval",
+    "near": "Orel",
+    "conf": "clear",
+    "note": "圓圈"
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 36.58,
+    "lat": 53.27,
+    "faces": "NE",
+    "near": "Mzensk 西南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 3.Pz.",
+    "lon": 36.43,
+    "lat": 53.37,
+    "faces": "E",
+    "near": "Mzensk 西",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 17.R.",
+    "lon": 34.94,
+    "lat": 53.09,
+    "faces": "oval",
+    "near": "Karatschew 北",
+    "conf": "rough",
+    "note": "圓圈內「Tle. 17.R.」，R 可能是 Pz，照圖抄"
+   },
+   {
+    "unit": "Tle. 18.Pz.",
+    "lon": 35.25,
+    "lat": 53.47,
+    "faces": "unsure",
+    "near": "Ordshonikidsegrad 東北",
+    "conf": "unsure",
+    "note": "只有文字"
+   },
+   {
+    "unit": "J.R. „Gr.D.“",
+    "lon": 35.2,
+    "lat": 53.38,
+    "faces": "unsure",
+    "near": "Ordshonikidsegrad 東",
+    "conf": "unsure",
+    "note": "只有文字，旁邊有紅色橢圓"
+   },
+   {
+    "unit": "Tle. 18.Pz.",
+    "lon": 34.75,
+    "lat": 53.22,
+    "faces": "unsure",
+    "near": "Ordshonikidsegrad 東南",
+    "conf": "unsure",
+    "note": "虛線拱形旁文字「Tle.56. Tle.18.Pz.」"
+   },
+   {
+    "unit": "Tle. 17.Pz.",
+    "lon": 34.38,
+    "lat": 52.95,
+    "faces": "S",
+    "near": "Wygonitschi 東",
+    "conf": "rough",
+    "note": "小拱形，文字「Tle 17.Pz.」"
+   },
+   {
+    "unit": "1.K.D.",
+    "lon": 34.1,
+    "lat": 52.79,
+    "faces": "oval",
+    "near": "Trubtschewsk 北",
+    "conf": "rough",
+    "note": "虛線橢圓"
+   },
+   {
+    "unit": "29.m",
+    "lon": 34.6,
+    "lat": 52.8,
+    "faces": "E",
+    "near": "Nawlja 北",
+    "conf": "rough",
+    "note": "文字在長弧線左側"
+   },
+   {
+    "unit": "Tle. 18.Pz.",
+    "lon": 34.78,
+    "lat": 52.72,
+    "faces": "unsure",
+    "near": "Nawlja 東南",
+    "conf": "unsure",
+    "note": "文字沿一條長線，旁邊是 M.G.B.5"
+   },
+   {
+    "unit": "Tle. 10.m",
+    "lon": 35.74,
+    "lat": 52.68,
+    "faces": "oval",
+    "near": "Kromy",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 10.m",
+    "lon": 35.09,
+    "lat": 52.56,
+    "faces": "oval",
+    "near": "Dmitrowsk-Orlowskij 北",
+    "conf": "clear",
+    "note": "與 2. 司令部旗子重疊"
+   },
+   {
+    "unit": "Tle. 10.m",
+    "lon": 34.9,
+    "lat": 52.43,
+    "faces": "oval",
+    "near": "Komaritschi",
+    "conf": "clear",
+    "note": "小橢圓，數字像 19 但判為 10"
+   },
+   {
+    "unit": "Tle. 16.m + 1/2 10.m",
+    "lon": 34.65,
+    "lat": 52.45,
+    "faces": "unsure",
+    "near": "Komaritschi 西北",
+    "conf": "unsure",
+    "note": "文字貼在一條長弧線旁"
+   },
+   {
+    "unit": "25.m",
+    "lon": 34.38,
+    "lat": 52.36,
+    "faces": "unsure",
+    "near": "Sserednina-Buda 東",
+    "conf": "rough",
+    "note": "文字在長弧線下"
+   },
+   {
+    "unit": "Tle. 25.m",
+    "lon": 34.36,
+    "lat": 52.07,
+    "faces": "oval",
+    "near": "Ssewsk",
+    "conf": "clear",
+    "note": "直立橢圓"
+   },
+   {
+    "unit": "16.m",
+    "lon": 34.93,
+    "lat": 52.09,
+    "faces": "oval",
+    "near": "Dmitrijew-Logowskij 西",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "9.Pz.",
+    "lon": 35.55,
+    "lat": 52.05,
+    "faces": "E",
+    "near": "Dmitrijew-Logowskij 東",
+    "conf": "clear",
+    "note": ""
+   }
+  ],
+  "corps": [
+   {
+    "label": "XXXXI.m",
+    "lon": 34.8,
+    "lat": 56.25,
+    "divisions": [
+     "Ma. 36.m",
+     "Ma. 6.Pz. + Tle. 14.m"
+    ],
+    "conf": "rough",
+    "note": "在摺縫正下方"
+   },
+   {
+    "label": "LVI.m",
+    "lon": 34.42,
+    "lat": 55.65,
+    "divisions": [
+     "Ma. 14.m"
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXXX.m",
+    "lon": 35.0,
+    "lat": 55.41,
+    "divisions": [
+     "Tle. 10.Pz.",
+     "SS R."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXXXVI.m",
+    "lon": 34.75,
+    "lat": 55.16,
+    "divisions": [
+     "7.Pz.",
+     "11.Pz.",
+     "2.Pz.",
+     "5.Pz."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "LVII.m",
+    "lon": 35.7,
+    "lat": 55.06,
+    "divisions": [
+     "19.Pz.",
+     "Tle. 3.m"
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXIV.m",
+    "lon": 36.26,
+    "lat": 53.18,
+    "divisions": [
+     "4.Pz.",
+     "Ma. 3.Pz.",
+     "Tle. 3.Pz."
+    ],
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "XXXXVII.m",
+    "lon": 35.1,
+    "lat": 52.97,
+    "divisions": [
+     "Tle. 17.R.",
+     "Tle. 17.Pz.",
+     "29.m"
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXXXVIII.m",
+    "lon": 35.2,
+    "lat": 51.9,
+    "divisions": [
+     "16.m",
+     "9.Pz.",
+     "Tle. 25.m"
+    ],
+    "conf": "rough",
+    "note": ""
+   }
+  ],
+  "hq": [
+   {
+    "label": "3",
+    "lon": 34.52,
+    "lat": 56.1,
+    "place": "Subzoff",
+    "conf": "rough",
+    "note": "旗面方塊內有 X"
+   },
+   {
+    "label": "4",
+    "lon": 35.0,
+    "lat": 55.53,
+    "place": "Gshatsk",
+    "conf": "rough",
+    "note": "旗面方塊內有 X，旗桿朝左上"
+   },
+   {
+    "label": "4.",
+    "lon": 35.2,
+    "lat": 54.76,
+    "place": "Juchnoff",
+    "conf": "clear",
+    "note": "格子旗，Juchnoff 有底線"
+   },
+   {
+    "label": "2.",
+    "lon": 33.35,
+    "lat": 53.75,
+    "place": "Dubrowka",
+    "conf": "clear",
+    "note": "格子旗，Dubrowka 有底線"
+   },
+   {
+    "label": "2.",
+    "lon": 35.13,
+    "lat": 52.48,
+    "place": "Dmitrowsk-Orlowskij",
+    "conf": "clear",
+    "note": "旗上有波浪線"
+   },
+   {
+    "label": "9.",
+    "lon": 32.2,
+    "lat": 55.2,
+    "place": "Tjapolowo",
+    "conf": "clear",
+    "note": "格子旗"
+   },
+   {
+    "label": "Mitte",
+    "lon": 31.97,
+    "lat": 54.78,
+    "place": "Ssmolensk",
+    "conf": "clear",
+    "note": ""
+   }
+  ],
+  "soviet_hq": [
+   {
+    "label": "(旗旁無數字)",
+    "lon": 37.5,
+    "lat": 55.75,
+    "place": "Moskau",
+    "conf": "rough",
+    "note": "紅白格子旗，旗桿通到 Moskau 中心，旁邊沒有數字"
+   },
+   {
+    "label": "40.?",
+    "lon": 34.95,
+    "lat": 51.38,
+    "place": "Korenewo",
+    "conf": "rough",
+    "note": "紅白格子旗，數字後有問號；下面有「80.m.?」"
+   }
+  ],
+  "notes": "1013：Wjasma 一帶仍然最密，2.Pz、5.Pz、10.Pz 只有 rough。Kalinin 與 Subzoff 之間有幾個符號被摺縫截斷。Orel 南邊、Kursk 一帶沒有德軍快速部隊。找了「L.SS A.H.」與「Lehr-Brig. 900」沒找到；找到「SS R.」。紅色方框裡的文字（「19, 20, 24 u. 30」「50. mit …」「3. u. 13. mit …」）沒有旗子，沒記進 soviet_hq；「Ob.Kdo. West」「West-Front」也只有字沒有旗。\"7.\" 與 \"258.\" 的拱形在 Borowsk 南，沒有 Pz./m.，沒記。"
+ },
+ "1016": {
+  "mobile": [
+   {
+    "unit": "Tle. 1.Pz.",
+    "lon": 35.88,
+    "lat": 56.87,
+    "faces": "NE",
+    "near": "Kalinin 西",
+    "conf": "rough",
+    "note": "與 Br.900 在同一個弧線內，圖上寫「Tle. 1.Pz. Br.900」"
+   },
+   {
+    "unit": "Br. 900",
+    "lon": 35.9,
+    "lat": 56.84,
+    "faces": "NE",
+    "near": "Kalinin 西",
+    "conf": "rough",
+    "note": "同一弧線，是否獨立符號不確定"
+   },
+   {
+    "unit": "Tle. 6.Pz.",
+    "lon": 35.91,
+    "lat": 56.74,
+    "faces": "N",
+    "near": "Redkino 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 36.m",
+    "lon": 35.65,
+    "lat": 56.72,
+    "faces": "NE",
+    "near": "Redkino 西",
+    "conf": "rough",
+    "note": "一條很長的斜粗線，文字貼在線的上端"
+   },
+   {
+    "unit": "Tle. 1.Pz.",
+    "lon": 34.95,
+    "lat": 56.5,
+    "faces": "unsure",
+    "near": "Rshew 東",
+    "conf": "unsure",
+    "note": "在摺縫旁，被截斷"
+   },
+   {
+    "unit": "6.",
+    "lon": 34.98,
+    "lat": 56.25,
+    "faces": "N",
+    "near": "Rshew 東南",
+    "conf": "unsure",
+    "note": "只寫「6.」，沒看到 Pz"
+   },
+   {
+    "unit": "Tle. 6.Pz.",
+    "lon": 35.58,
+    "lat": 56.29,
+    "faces": "E",
+    "near": "Knjashi Gory 東",
+    "conf": "clear",
+    "note": "旁邊有問號；Romanowo 小旗在其上"
+   },
+   {
+    "unit": "7.Pz. (2)",
+    "lon": 34.37,
+    "lat": 55.35,
+    "faces": "oval",
+    "near": "Wjasma 北",
+    "conf": "clear",
+    "note": "番號下有「(2)」"
+   },
+   {
+    "unit": "5.Pz.",
+    "lon": 34.4,
+    "lat": 55.08,
+    "faces": "oval",
+    "near": "Wjasma 東南",
+    "conf": "clear",
+    "note": "另有步兵師橢圓「5.」"
+   },
+   {
+    "unit": "2.Pz.",
+    "lon": 35.55,
+    "lat": 55.71,
+    "faces": "NE",
+    "near": "Karmanowo 東南",
+    "conf": "clear",
+    "note": "很長的拱形"
+   },
+   {
+    "unit": "11.Pz.",
+    "lon": 35.73,
+    "lat": 55.77,
+    "faces": "NE",
+    "near": "Rusa 西",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "2/3 10.Pz.",
+    "lon": 35.82,
+    "lat": 55.51,
+    "faces": "E",
+    "near": "Kolotsch 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "SS-R.",
+    "lon": 35.75,
+    "lat": 55.44,
+    "faces": "E",
+    "near": "Kolotsch 東北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "1/3 10.Pz.",
+    "lon": 35.7,
+    "lat": 55.38,
+    "faces": "E",
+    "near": "Kolotsch",
+    "conf": "rough",
+    "note": "文字「+1/3 10.Pz.」在 SS-R. 弧線下"
+   },
+   {
+    "unit": "Tle. 3.m",
+    "lon": 36.3,
+    "lat": 55.1,
+    "faces": "E",
+    "near": "Borowsk 東南",
+    "conf": "rough",
+    "note": "字像「Tle. 3.」，m 看不清"
+   },
+   {
+    "unit": "Tle. 3.m",
+    "lon": 36.5,
+    "lat": 55.17,
+    "faces": "E",
+    "near": "Borowsk 東",
+    "conf": "rough",
+    "note": "與 Tle. 20.Pz. 同一拱形"
+   },
+   {
+    "unit": "Tle. 20.Pz.",
+    "lon": 36.47,
+    "lat": 55.15,
+    "faces": "E",
+    "near": "Borowsk 東",
+    "conf": "rough",
+    "note": "同上"
+   },
+   {
+    "unit": "19.Pz.",
+    "lon": 36.22,
+    "lat": 55.0,
+    "faces": "E",
+    "near": "Medyn 東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Ma. 20.Pz.",
+    "lon": 35.8,
+    "lat": 54.95,
+    "faces": "E",
+    "near": "Mjatlewo 東",
+    "conf": "clear",
+    "note": "「Ma」在拱形上緣"
+   },
+   {
+    "unit": "Tle. 18.Pz.",
+    "lon": 35.15,
+    "lat": 53.4,
+    "faces": "N",
+    "near": "Ordshonikidsegrad 東",
+    "conf": "unsure",
+    "note": "符號被紅圈與粗線蓋住一部分"
+   },
+   {
+    "unit": "J.R. „Gr.D.“",
+    "lon": 35.1,
+    "lat": 53.33,
+    "faces": "unsure",
+    "near": "Ordshonikidsegrad 東",
+    "conf": "unsure",
+    "note": "只有文字"
+   },
+   {
+    "unit": "Tle. 18.R.",
+    "lon": 34.95,
+    "lat": 53.1,
+    "faces": "oval",
+    "near": "Karatschew 北",
+    "conf": "rough",
+    "note": "字像「Tle. 18.R.」，R 可能是 Pz，照圖抄"
+   },
+   {
+    "unit": "Tle. 3.Pz.",
+    "lon": 36.37,
+    "lat": 53.36,
+    "faces": "oval",
+    "near": "Mzensk 西",
+    "conf": "clear",
+    "note": "圖上字像「Tle.3.P.」"
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 36.6,
+    "lat": 53.28,
+    "faces": "NE",
+    "near": "Mzensk 西南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Ma. 3.Pz.",
+    "lon": 36.05,
+    "lat": 52.96,
+    "faces": "oval",
+    "near": "Orel",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 10.m",
+    "lon": 35.7,
+    "lat": 52.67,
+    "faces": "oval",
+    "near": "Kromy",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 10.m",
+    "lon": 35.12,
+    "lat": 52.58,
+    "faces": "oval",
+    "near": "Dmitrowsk-Orlowskij 北",
+    "conf": "clear",
+    "note": "直立長橢圓"
+   },
+   {
+    "unit": "Tle. 10.m",
+    "lon": 34.93,
+    "lat": 52.43,
+    "faces": "oval",
+    "near": "Komaritschi",
+    "conf": "clear",
+    "note": "小橢圓"
+   },
+   {
+    "unit": "Tle. 18.m",
+    "lon": 34.77,
+    "lat": 52.78,
+    "faces": "E",
+    "near": "Nawlja 東",
+    "conf": "rough",
+    "note": "只有文字，在長弧線內，旁邊有 29.m 與 M.G.B.5"
+   },
+   {
+    "unit": "29.m",
+    "lon": 34.7,
+    "lat": 52.7,
+    "faces": "E",
+    "near": "Nawlja 東",
+    "conf": "rough",
+    "note": "文字旁有紅色小圓圈與箭頭"
+   },
+   {
+    "unit": "17.Pz.",
+    "lon": 34.35,
+    "lat": 52.79,
+    "faces": "N",
+    "near": "Wygonitschi 東南",
+    "conf": "rough",
+    "note": "弧線內直排「17. Pz.」"
+   },
+   {
+    "unit": "1.K.D.",
+    "lon": 34.2,
+    "lat": 52.69,
+    "faces": "E",
+    "near": "Trubtschewsk 北",
+    "conf": "rough",
+    "note": "實線拱形，旁邊有 296."
+   },
+   {
+    "unit": "25.m",
+    "lon": 34.4,
+    "lat": 52.17,
+    "faces": "oval",
+    "near": "Ssewsk",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle. 16.m",
+    "lon": 35.09,
+    "lat": 52.09,
+    "faces": "oval",
+    "near": "Dmitrijew-Logowskij 西",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Ma. 16.m",
+    "lon": 34.87,
+    "lat": 51.98,
+    "faces": "E",
+    "near": "Dmitrijew-Logowskij 西南",
+    "conf": "rough",
+    "note": "長 J 形弧線"
+   },
+   {
+    "unit": "9.Pz.",
+    "lon": 35.6,
+    "lat": 52.04,
+    "faces": "E",
+    "near": "Dmitrijew-Logowskij 東南",
+    "conf": "clear",
+    "note": ""
+   }
+  ],
+  "corps": [
+   {
+    "label": "XXXXI.m",
+    "lon": 35.5,
+    "lat": 56.52,
+    "divisions": [
+     "Tle. 1.Pz.",
+     "Tle. 36.m"
+    ],
+    "conf": "rough",
+    "note": "字後有問號"
+   },
+   {
+    "label": "LVI.m",
+    "lon": 35.4,
+    "lat": 56.16,
+    "divisions": [
+     "6.",
+     "Tle. 6.Pz."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXXXVI.m",
+    "lon": 35.4,
+    "lat": 55.57,
+    "divisions": [
+     "2.Pz.",
+     "11.Pz."
+    ],
+    "conf": "rough",
+    "note": "字下有「4」小字（旁邊司令部的號碼）"
+   },
+   {
+    "label": "XXXX.m",
+    "lon": 35.19,
+    "lat": 55.41,
+    "divisions": [
+     "2/3 10.Pz.",
+     "SS-R.",
+     "1/3 10.Pz."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "LVII.m",
+    "lon": 36.0,
+    "lat": 55.1,
+    "divisions": [
+     "19.Pz.",
+     "Tle. 3.m"
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXIV.m",
+    "lon": 35.86,
+    "lat": 53.15,
+    "divisions": [
+     "4.Pz.",
+     "Tle. 3.Pz.",
+     "Ma. 3.Pz."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXXXVII.m",
+    "lon": 34.75,
+    "lat": 52.95,
+    "divisions": [
+     "Tle. 18.R.",
+     "17.Pz.",
+     "29.m"
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXXXVIII.m",
+    "lon": 35.14,
+    "lat": 52.2,
+    "divisions": [
+     "Tle. 16.m",
+     "Ma. 16.m",
+     "9.Pz."
+    ],
+    "conf": "rough",
+    "note": ""
+   }
+  ],
+  "hq": [
+   {
+    "label": "4",
+    "lon": 35.0,
+    "lat": 55.52,
+    "place": "Gshatsk",
+    "conf": "rough",
+    "note": "旗面方塊內有 X；字「4」與「XXXXVI m」相鄰"
+   },
+   {
+    "label": "4.",
+    "lon": 35.2,
+    "lat": 54.76,
+    "place": "Juchnoff",
+    "conf": "clear",
+    "note": "格子旗，Juchnoff 有底線"
+   },
+   {
+    "label": "2.",
+    "lon": 34.3,
+    "lat": 53.2,
+    "place": "Brjansk",
+    "conf": "rough",
+    "note": "格子旗，旁邊「Brjansk」有底線"
+   },
+   {
+    "label": "2.",
+    "lon": 36.02,
+    "lat": 52.99,
+    "place": "Orel",
+    "conf": "clear",
+    "note": "旗上有波浪線，蓋在 Orel 圓圈上"
+   },
+   {
+    "label": "9.",
+    "lon": 32.2,
+    "lat": 55.2,
+    "place": "Tjapolowo",
+    "conf": "clear",
+    "note": "格子旗"
+   },
+   {
+    "label": "9.",
+    "lon": 34.17,
+    "lat": 55.9,
+    "place": "",
+    "conf": "unsure",
+    "note": "九宮格圖案的旗（和 Tjapolowo 那面不同），旁邊寫「9.」與「36 17.10.」；可能是預定日期的位置"
+   },
+   {
+    "label": "Mitte",
+    "lon": 31.97,
+    "lat": 54.78,
+    "place": "Ssmolensk",
+    "conf": "clear",
+    "note": ""
+   }
+  ],
+  "soviet_hq": [
+   {
+    "label": "(旗旁無數字)",
+    "lon": 37.5,
+    "lat": 55.75,
+    "place": "Moskau",
+    "conf": "rough",
+    "note": "紅白格子旗，旗桿通到 Moskau 中心，旁邊沒有數字"
+   },
+   {
+    "label": "40.?",
+    "lon": 34.95,
+    "lat": 51.4,
+    "place": "Korenewo",
+    "conf": "rough",
+    "note": "紅白格子旗，數字後有問號"
+   }
+  ],
+  "notes": "1016：Kalinin 一帶（Tle.1.Pz、Br.900、Tle.6.Pz、Tle.36.m）互相擠在一起，位置只有 rough。Brjansk 西邊沒有快速部隊。「Romanowo」小旗沒有番號，沒記。找了 Pz.Gr./Pz.A.O.K. 字樣的旗子沒找到。Gshatsk 的 4 旗、Juchnoff 的 4. 旗兩面都在。"
+ }
+}

@@ -1,0 +1,1639 @@
+{
+ "0930": {
+  "mobile": [
+   {
+    "unit": "Rest. 19.Pz.",
+    "lon": 31.05,
+    "lat": 57.1,
+    "faces": "W",
+    "near": "Cholm 西",
+    "conf": "clear",
+    "note": "C 形弧線開口朝東；最北的快速部隊；位在北邊兩格（NW）上緣"
+   },
+   {
+    "unit": "Glsk.Tle. 19.Pz.",
+    "lon": 30.15,
+    "lat": 56.8,
+    "faces": "oval",
+    "near": "Podberesje 西",
+    "conf": "unsure",
+    "note": "一面小旗加虛線弧與「?」，字樣讀作 Glsk.Tle. 19.Pz.（Glsk. 不確定）；不確定這是部隊符號還是標註"
+   },
+   {
+    "unit": "Rdtle. 36.m.",
+    "lon": 30.85,
+    "lat": 55.65,
+    "faces": "oval",
+    "near": "Welisch 西北西",
+    "conf": "clear",
+    "note": "橢圓；旁邊地名讀作 Welisch（印得不太清楚，1001 圖上較清楚）"
+   },
+   {
+    "unit": "Tle. 6.Pz.",
+    "lon": 31.75,
+    "lat": 55.7,
+    "faces": "oval",
+    "near": "Welisch 東北",
+    "conf": "clear",
+    "note": "橢圓；右側有虛線箭頭連向 Tle. 7.+6.Pz. 標記"
+   },
+   {
+    "unit": "14.m.",
+    "lon": 31.5,
+    "lat": 55.5,
+    "faces": "oval",
+    "near": "Welisch 東南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "1.Pz.",
+    "lon": 31.35,
+    "lat": 55.25,
+    "faces": "oval",
+    "near": "Demidoff 西南",
+    "conf": "clear",
+    "note": "地名讀作 Demidoff（0930 圖上被弧線蓋住，1001 較清楚）"
+   },
+   {
+    "unit": "Tle. 7.Pz.",
+    "lon": 31.95,
+    "lat": 55.4,
+    "faces": "oval",
+    "near": "Duchowschtschina 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Br. 900",
+    "lon": 32.0,
+    "lat": 55.5,
+    "faces": "oval",
+    "near": "Duchowschtschina 北",
+    "conf": "rough",
+    "note": "與旁邊司令部旗「3」同在一個大橢圓內；中心位置有 0.1 度不確定"
+   },
+   {
+    "unit": "Tle. 7.+6.Pz.",
+    "lon": 32.35,
+    "lat": 55.47,
+    "faces": "oval",
+    "near": "Tjapolowo 北",
+    "conf": "unsure",
+    "note": "只有文字與一個小箭頭，沒有明確的拱形；可能是箭頭標註"
+   },
+   {
+    "unit": "20.Pz.",
+    "lon": 32.0,
+    "lat": 54.5,
+    "faces": "oval",
+    "near": "Monastyrschtschino 東",
+    "conf": "clear",
+    "note": "細長橢圓，南北向"
+   },
+   {
+    "unit": "3.m.",
+    "lon": 32.25,
+    "lat": 54.55,
+    "faces": "oval",
+    "near": "Rjabzewo 西南",
+    "conf": "clear",
+    "note": "細長橢圓，與 20.Pz. 的橢圓並排"
+   },
+   {
+    "unit": "5.Pz.",
+    "lon": 32.45,
+    "lat": 54.2,
+    "faces": "oval",
+    "near": "Potschinok 南",
+    "conf": "rough",
+    "note": "橢圓位置由六格圖換算；橢圓東南側連著一個小圈，圈旁有司令部旗「4」"
+   },
+   {
+    "unit": "11.Pz.",
+    "lon": 32.35,
+    "lat": 54.05,
+    "faces": "oval",
+    "near": "Mstislawl 東",
+    "conf": "clear",
+    "note": "與 XXXXVI.m. 字樣同在一個大橢圓內"
+   },
+   {
+    "unit": "2.Pz.",
+    "lon": 32.45,
+    "lat": 53.6,
+    "faces": "oval",
+    "near": "Klimowitschi 北",
+    "conf": "clear",
+    "note": "橢圓；地名從符號底下穿過"
+   },
+   {
+    "unit": "10.Pz.",
+    "lon": 32.85,
+    "lat": 53.6,
+    "faces": "oval",
+    "near": "Klimowitschi 東",
+    "conf": "clear",
+    "note": "橢圓，緊鄰 2.Pz. 橢圓東側"
+   },
+   {
+    "unit": "SS R.",
+    "lon": 31.35,
+    "lat": 53.55,
+    "faces": "oval",
+    "near": "Tscherikow 東南",
+    "conf": "clear",
+    "note": "圖上印作 SS „R.“；橢圓內有 Sosa 河名；西邊是 Propoisk"
+   },
+   {
+    "unit": "1.K.D.",
+    "lon": 33.05,
+    "lat": 52.6,
+    "faces": "E",
+    "near": "Pogar 西",
+    "conf": "rough",
+    "note": "只有字，右側有藍色虛線弧；弧形是否為該師符號不確定"
+   },
+   {
+    "unit": "Tle. 29.m.",
+    "lon": 33.1,
+    "lat": 52.3,
+    "faces": "E",
+    "near": "Starodub 東南",
+    "conf": "rough",
+    "note": "只有字，右側有藍色虛線弧"
+   },
+   {
+    "unit": "29.m.",
+    "lon": 33.55,
+    "lat": 52.1,
+    "faces": "E",
+    "near": "Sjeversk 東北",
+    "conf": "clear",
+    "note": "拱形朝東"
+   },
+   {
+    "unit": "17.Pz.",
+    "lon": 33.8,
+    "lat": 52.0,
+    "faces": "E",
+    "near": "Schosina 東北",
+    "conf": "clear",
+    "note": "地名 Schosina 讀不太清楚"
+   },
+   {
+    "unit": "Ma. 18.Pz.",
+    "lon": 33.8,
+    "lat": 51.9,
+    "faces": "E",
+    "near": "Schosina 東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "Tle",
+    "lon": 34.0,
+    "lat": 51.95,
+    "faces": "E",
+    "near": "Schosina 東",
+    "conf": "unsure",
+    "note": "一個小拱形旁只讀到「Tle」，番號被紅字 Tle.55.K.D. 蓋住，讀不出"
+   },
+   {
+    "unit": "10.m.",
+    "lon": 33.8,
+    "lat": 51.8,
+    "faces": "NE",
+    "near": "Gluchow 北",
+    "conf": "clear",
+    "note": "拱形朝上偏右；緊鄰司令部旗「2」（旗上圖案與集團軍旗不同）"
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 34.05,
+    "lat": 51.75,
+    "faces": "NE",
+    "near": "Gluchow 北東",
+    "conf": "rough",
+    "note": "字斜著寫，讀作「4.Pz.」（4 的字形像 ч），與一條粗黑線重疊"
+   },
+   {
+    "unit": "3.Pz.",
+    "lon": 33.95,
+    "lat": 51.6,
+    "faces": "E",
+    "near": "Krupez 西",
+    "conf": "clear",
+    "note": "旁邊有紅色小記號重疊"
+   },
+   {
+    "unit": "V.A. 25.m.",
+    "lon": 33.85,
+    "lat": 51.35,
+    "faces": "E",
+    "near": "Konotop 東",
+    "conf": "rough",
+    "note": "V.A. 是前綴；其下一行是 9.Pz.，兩者共用右側的弧線，歸屬不清"
+   },
+   {
+    "unit": "9.Pz.",
+    "lon": 33.85,
+    "lat": 51.25,
+    "faces": "E",
+    "near": "Konotop 東",
+    "conf": "unsure",
+    "note": "只有字，緊貼 V.A. 25.m. 下方；弧線歸屬不清。圖上另在更南處（約 34.4E 50.75N）也有一個 9.Pz. 符號"
+   },
+   {
+    "unit": "J.R. Gr.D.",
+    "lon": 33.98,
+    "lat": 51.12,
+    "faces": "E",
+    "near": "Krass.. 東",
+    "conf": "rough",
+    "note": "圖上印作 J.R. „Gr.D.“；弧線朝東；地名只露出 Krass…"
+   },
+   {
+    "unit": "25.m",
+    "lon": 33.77,
+    "lat": 50.77,
+    "faces": "W",
+    "near": "Romny 東北",
+    "conf": "rough",
+    "note": "在六格圖範圍之外（約 51N 以南），只在放大圖看到；C 形弧線開口朝東"
+   },
+   {
+    "unit": "Tle. 25.m.",
+    "lon": 34.15,
+    "lat": 50.78,
+    "faces": "N",
+    "near": "",
+    "conf": "unsure",
+    "note": "在 51N 以南，只在放大圖看到；只有字，上方有藍色虛線"
+   },
+   {
+    "unit": "9.Pz.",
+    "lon": 34.43,
+    "lat": 50.77,
+    "faces": "NE",
+    "near": "",
+    "conf": "unsure",
+    "note": "在 51N 以南，只在放大圖看到；弧線朝東北"
+   },
+   {
+    "unit": "16.m.",
+    "lon": 34.2,
+    "lat": 50.55,
+    "faces": "oval",
+    "near": "",
+    "conf": "unsure",
+    "note": "在 51N 以南，只在放大圖看到；只有字，符號線條不全"
+   }
+  ],
+  "corps": [
+   {
+    "label": "XXXXI.m.",
+    "lon": 31.15,
+    "lat": 55.4,
+    "divisions": [],
+    "conf": "rough",
+    "note": "夾在 Rdtle. 36.m.、14.m.、1.Pz. 之間，分不出屬於哪幾個"
+   },
+   {
+    "label": "LVI.m.",
+    "lon": 31.75,
+    "lat": 55.5,
+    "divisions": [
+     "Tle. 6.Pz.",
+     "14.m.",
+     "Tle. 7.Pz.",
+     "Br. 900"
+    ],
+    "conf": "rough",
+    "note": "字緊挨 14.m. 右側，四周都是這幾個符號"
+   },
+   {
+    "label": "XXXXVI.m.",
+    "lon": 32.45,
+    "lat": 54.15,
+    "divisions": [
+     "11.Pz.",
+     "5.Pz."
+    ],
+    "conf": "rough",
+    "note": "字蓋在 11.Pz. 所在的大橢圓上方"
+   },
+   {
+    "label": "LVII.m.",
+    "lon": 31.95,
+    "lat": 54.05,
+    "divisions": [],
+    "conf": "rough",
+    "note": "字上方是 20.Pz.、3.m.（約 0.45 度外），右邊是 11.Pz.；沒有明確緊挨的符號"
+   },
+   {
+    "label": "XXXX.m.",
+    "lon": 33.0,
+    "lat": 53.78,
+    "divisions": [
+     "10.Pz."
+    ],
+    "conf": "rough",
+    "note": "字在 10.Pz. 橢圓東北側，其西還有 2.Pz.；圖上印作 XXXX.m."
+   },
+   {
+    "label": "XXXXVII.m.",
+    "lon": 33.3,
+    "lat": 52.0,
+    "divisions": [
+     "29.m.",
+     "17.Pz.",
+     "Ma. 18.Pz."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXIV.m.",
+    "lon": 33.5,
+    "lat": 51.6,
+    "divisions": [
+     "10.m.",
+     "3.Pz.",
+     "4.Pz."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXXXVIII.m.",
+    "lon": 33.55,
+    "lat": 50.65,
+    "divisions": [
+     "25.m"
+    ],
+    "conf": "unsure",
+    "note": "在 51N 以南，只在放大圖看到"
+   }
+  ],
+  "hq": [
+   {
+    "label": "Mitte",
+    "lon": 31.95,
+    "lat": 54.85,
+    "place": "Smolensk",
+    "conf": "rough",
+    "note": "棋盤格旗與「4.」旗疊在一起，旗下方有一個框，框內印 Smolensk；座標取框中央，旗面約在 31.75E 55.05N"
+   },
+   {
+    "label": "4.",
+    "lon": 31.95,
+    "lat": 54.85,
+    "place": "Smolensk",
+    "conf": "rough",
+    "note": "棋盤格旗（集團軍旗），與 Mitte 共用 Smolensk 框"
+   },
+   {
+    "label": "9.",
+    "lon": 32.35,
+    "lat": 55.3,
+    "place": "Tjapolowo",
+    "conf": "rough",
+    "note": "棋盤格旗，旗下方框內印 Tjapolowo；座標取框中央，旗面約在 32.3E 55.35N"
+   },
+   {
+    "label": "3",
+    "lon": 32.05,
+    "lat": 55.4,
+    "place": "",
+    "conf": "rough",
+    "note": "沙漏圖案的旗（與集團軍旗不同，是裝甲集群旗），數字後沒有句點；在 Br. 900 的橢圓內，旗桿底端有小菱形"
+   },
+   {
+    "label": "4",
+    "lon": 32.9,
+    "lat": 54.0,
+    "place": "Ros… (名字被虛線箭頭蓋住)",
+    "conf": "rough",
+    "note": "沙漏圖案的旗（裝甲集群旗）；座標取旗面，旗桿底端不明；名字只露出 Ros"
+   },
+   {
+    "label": "2.",
+    "lon": 33.4,
+    "lat": 53.65,
+    "place": "Dubrowka",
+    "conf": "rough",
+    "note": "棋盤格旗（集團軍旗），下方框內印 Dubrowka；座標取框中央"
+   },
+   {
+    "label": "2",
+    "lon": 33.6,
+    "lat": 51.65,
+    "place": "",
+    "conf": "rough",
+    "note": "沙漏圖案的旗（裝甲集群旗），在 10.m. 左下，旗桿底端有小菱形，沒有線連到城鎮"
+   }
+  ],
+  "soviet_hq": [
+   {
+    "label": "22.",
+    "lon": 32.75,
+    "lat": 56.8,
+    "place": "",
+    "conf": "rough",
+    "note": "旗桿底端附近沒有地名"
+   },
+   {
+    "label": "27.",
+    "lon": 33.2,
+    "lat": 57.27,
+    "place": "",
+    "conf": "unsure",
+    "note": "只看到 27. 與上方 K.D.? Res. 字樣，旗面被切在北邊格的上緣"
+   },
+   {
+    "label": "30.",
+    "lon": 32.95,
+    "lat": 55.7,
+    "place": "Nikulinka",
+    "conf": "rough",
+    "note": "旗在 Nikulinka 字樣左上；旗桿底端不清楚"
+   },
+   {
+    "label": "19.",
+    "lon": 33.25,
+    "lat": 54.95,
+    "place": "Dorogobush",
+    "conf": "clear",
+    "note": "旗桿底端連到城鎮圓圈 Dorogobush"
+   },
+   {
+    "label": "24.",
+    "lon": 33.6,
+    "lat": 54.75,
+    "place": "",
+    "conf": "rough",
+    "note": "旗桿底端附近沒有地名"
+   },
+   {
+    "label": "43.",
+    "lon": 33.9,
+    "lat": 54.45,
+    "place": "Spass Demensk",
+    "conf": "rough",
+    "note": "旗在 Spass Demensk 字樣右端"
+   },
+   {
+    "label": "50.",
+    "lon": 34.25,
+    "lat": 53.2,
+    "place": "Brjansk",
+    "conf": "rough",
+    "note": "旗桿底端連一個藍色向下箭頭至 Brjansk 圓圈"
+   },
+   {
+    "label": "Brjansk",
+    "lon": 34.15,
+    "lat": 52.4,
+    "place": "",
+    "conf": "rough",
+    "note": "紅色格子旗，旁印 Brjansk；位置由六格圖換算"
+   },
+   {
+    "label": "13.",
+    "lon": 34.15,
+    "lat": 52.25,
+    "place": "",
+    "conf": "rough",
+    "note": "紅色格子旗，在 Brjansk 旗正下方；其下有紅色圓圈與箭頭 Ans."
+   },
+   {
+    "label": "West",
+    "lon": 34.2,
+    "lat": 55.4,
+    "place": "",
+    "conf": "rough",
+    "note": "旗在 Wjasma 與 Wassjutniki 之間；跨在 NW、NE 兩格邊緣"
+   },
+   {
+    "label": "Ob.Kdo. West",
+    "lon": 34.6,
+    "lat": 55.35,
+    "place": "",
+    "conf": "rough",
+    "note": "旗在 West 旗右側"
+   },
+   {
+    "label": "49.(Res.)",
+    "lon": 34.45,
+    "lat": 55.1,
+    "place": "Wjasma",
+    "conf": "rough",
+    "note": "虛線方框；旗桿底端在 Wjasma 字樣附近；框內另有 (248 u. 1 Div.?)"
+   },
+   {
+    "label": "35.? (Res.)",
+    "lon": 34.6,
+    "lat": 55.85,
+    "place": "",
+    "conf": "unsure",
+    "note": "虛線方框；框內只有文字，沒有看到旗"
+   },
+   {
+    "label": "Res.",
+    "lon": 35.0,
+    "lat": 55.5,
+    "place": "Gshatsk",
+    "conf": "clear",
+    "note": "旗桿底端接到 Gshatsk 圓圈；旗旁寫 Res."
+   },
+   {
+    "label": "32.(Res.)",
+    "lon": 35.85,
+    "lat": 55.15,
+    "place": "",
+    "conf": "rough",
+    "note": "虛線方框；框內另有 (27.8.,13.,18.)；座標取旗桿底端（估計）"
+   },
+   {
+    "label": "33.(Res.)",
+    "lon": 35.0,
+    "lat": 54.55,
+    "place": "Mossalsk",
+    "conf": "rough",
+    "note": "虛線方框；框內另有 (9.,21.?)；在 CE 格"
+   }
+  ],
+  "notes": "near 欄的方向是『符號在該地名的哪一側』。藍色棋盤格旗＝集團軍；沙漏圖案旗＝裝甲集群（圖上印作 3、4、2，無句點）。北邊兩格上半部的緯度比例與南邊格略有差異，北部座標誤差可能到 0.15 度。六格圖範圍南緣約 51N，但原圖再往南仍有符號（25.m、Tle. 25.m.、9.Pz.、16.m.、XXXXVIII.m.），只在放大圖看到，已記為 rough/unsure。NW 格左緣（約 30.0E 55.6N）、CW 格左緣（約 30.3E 54.0N）各有一個藍色小旗符號，沒有可讀的番號，未記。Moscow 旁有一面紅旗無字，未記。1.K.D. 與 Tle. 29.m. 只有字加藍色虛線弧，不確定是否為正式符號。5.、161.、112.、98. 等帶圈步兵師與 XXXIV（H.Kdo.）、XXXV（H.Kdo.）軍號不是快速部隊，未記。 NE 格上緣 Rshew 處有一個虛線方框，內寫 (247.)，旗被摺縫遮住看不到，未記。near 欄中 Welisch 與 Demidoff 的拼法依 1001/1002 圖上較清楚的印刷校正。"
+ },
+ "1001": {
+  "mobile": [
+   {
+    "unit": "Tle. 19.Pz.",
+    "lon": 30.5,
+    "lat": 55.1,
+    "faces": "oval",
+    "near": "Witebsk 南",
+    "conf": "unsure",
+    "note": "一行字被兩條藍線上下夾住（上線從 Witebsk 圓圈拉出，下線末端有小鉤）；不確定這是部隊符號還是標註"
+   },
+   {
+    "unit": "Glsk.Tle. 36.m.",
+    "lon": 31.4,
+    "lat": 55.6,
+    "faces": "NE",
+    "near": "Welisch 東",
+    "conf": "rough",
+    "note": "斜著寫的字加一支朝東北的藍色箭頭；Glsk. 不確定；地名讀作 Welisch（印得不太清楚）"
+   },
+   {
+    "unit": "Tle. 36.m.",
+    "lon": 32.3,
+    "lat": 55.65,
+    "faces": "E",
+    "near": "",
+    "conf": "rough",
+    "note": "幾道疊在一起的弧線，朝東；與 Br.900 的大橢圓東北緣相連，弧線歸屬有 0.1 度不確定"
+   },
+   {
+    "unit": "Br. 900",
+    "lon": 32.0,
+    "lat": 55.55,
+    "faces": "oval",
+    "near": "Duchowschtschina 北",
+    "conf": "rough",
+    "note": "大橢圓，內含司令部旗「3」；橢圓中心估計"
+   },
+   {
+    "unit": "1.Pz.",
+    "lon": 32.4,
+    "lat": 55.55,
+    "faces": "E",
+    "near": "",
+    "conf": "rough",
+    "note": "字與弧線擠在 V. 軍號與 26. 之間"
+   },
+   {
+    "unit": "7.u.6.Pz.",
+    "lon": 32.4,
+    "lat": 55.5,
+    "faces": "E",
+    "near": "",
+    "conf": "rough",
+    "note": "圖上印作 7.u.6.Pz.，一個符號寫兩個師"
+   },
+   {
+    "unit": "14.m.",
+    "lon": 32.1,
+    "lat": 55.4,
+    "faces": "E",
+    "near": "Duchowschtschina 北",
+    "conf": "clear",
+    "note": "半開的橢圓，開口朝西"
+   },
+   {
+    "unit": "20.Pz.",
+    "lon": 32.55,
+    "lat": 54.17,
+    "faces": "oval",
+    "near": "Petowitschi 東北",
+    "conf": "rough",
+    "note": "與 3.m. 共用一個大的傾斜橢圓（字兩行：20.Pz. / 3.m.）；橢圓中心估計"
+   },
+   {
+    "unit": "3.m.",
+    "lon": 32.55,
+    "lat": 54.12,
+    "faces": "oval",
+    "near": "Petowitschi 東北",
+    "conf": "rough",
+    "note": "同上，與 20.Pz. 共用同一個橢圓"
+   },
+   {
+    "unit": "5.u.11.Pz.",
+    "lon": 33.2,
+    "lat": 54.0,
+    "faces": "E",
+    "near": "",
+    "conf": "rough",
+    "note": "圖上印作 5.u.11.Pz.；符號與周圍弧線、軍號重疊，位置只取字的位置"
+   },
+   {
+    "unit": "2.u.10.Pz.",
+    "lon": 33.25,
+    "lat": 53.9,
+    "faces": "E",
+    "near": "Dubrowka 北",
+    "conf": "rough",
+    "note": "圖上印作 2.u.10.Pz.；同上，位置只取字的位置"
+   },
+   {
+    "unit": "SS R.",
+    "lon": 32.2,
+    "lat": 53.85,
+    "faces": "oval",
+    "near": "Kritschew 東",
+    "conf": "clear",
+    "note": "圖上印作 SS „R.“；橢圓，西端接近 Kritschew"
+   },
+   {
+    "unit": "1.K.D.",
+    "lon": 33.1,
+    "lat": 52.55,
+    "faces": "E",
+    "near": "Pogar 西",
+    "conf": "rough",
+    "note": "只有字，右側有藍色虛線；沒有看到獨立的拱形"
+   },
+   {
+    "unit": "Tle. 29.m.",
+    "lon": 33.2,
+    "lat": 52.3,
+    "faces": "E",
+    "near": "Pogar 南",
+    "conf": "rough",
+    "note": "只有字，右側有藍色虛線"
+   },
+   {
+    "unit": "29.m.",
+    "lon": 33.7,
+    "lat": 52.15,
+    "faces": "E",
+    "near": "Sseredina-Buda 西南",
+    "conf": "clear",
+    "note": "細長拱形，朝東"
+   },
+   {
+    "unit": "17.Pz.",
+    "lon": 33.9,
+    "lat": 52.1,
+    "faces": "NE",
+    "near": "Sseredina-Buda 南",
+    "conf": "rough",
+    "note": "細長拱形朝東北，與 29.m.、18.Pz. 的弧線平行貼近；位置取拱形中段"
+   },
+   {
+    "unit": "18.Pz.",
+    "lon": 34.05,
+    "lat": 52.05,
+    "faces": "NE",
+    "near": "Michailowskij 西北",
+    "conf": "rough",
+    "note": "細長拱形朝東北；位置取拱形中段"
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 34.4,
+    "lat": 52.1,
+    "faces": "NE",
+    "near": "Michailowskij 東北",
+    "conf": "rough",
+    "note": "字「4. Pz」在拱形尖端；整個符號是由西南（約 33.95E 51.8N）伸向東北的長舌形，這裡取尖端"
+   },
+   {
+    "unit": "10.m.",
+    "lon": 33.75,
+    "lat": 51.85,
+    "faces": "NE",
+    "near": "Gluchow 北",
+    "conf": "rough",
+    "note": "波浪形弧線；緊鄰司令部旗「2」"
+   },
+   {
+    "unit": "3.Pz.",
+    "lon": 34.2,
+    "lat": 51.7,
+    "faces": "NE",
+    "near": "Gluchow 東",
+    "conf": "rough",
+    "note": "弧線朝東北，旁邊有紅色小記號與紅色箭頭重疊"
+   },
+   {
+    "unit": "V.A. 25.m. u. 9.Pz.",
+    "lon": 33.9,
+    "lat": 51.35,
+    "faces": "E",
+    "near": "Konotop 東",
+    "conf": "rough",
+    "note": "圖上寫成「V.A. 25.m. u. 9.Pz.」，一個弧線；V.A. 是前綴"
+   },
+   {
+    "unit": "J.R. Gr.D.",
+    "lon": 34.0,
+    "lat": 51.2,
+    "faces": "E",
+    "near": "Popowa 東北",
+    "conf": "rough",
+    "note": "圖上印作 J.R. „Gr.D.“；大弧線朝東"
+   },
+   {
+    "unit": "Tle. 25.m.",
+    "lon": 34.1,
+    "lat": 50.85,
+    "faces": "NE",
+    "near": "Krassnyj Koljadin 東",
+    "conf": "unsure",
+    "note": "在六格圖範圍之外（51N 以南），只在放大圖看到；字加藍色虛線弧，旁邊有朝西北的藍色虛線箭頭"
+   }
+  ],
+  "corps": [
+   {
+    "label": "XXXXI.m.",
+    "lon": 31.8,
+    "lat": 55.65,
+    "divisions": [
+     "Glsk.Tle. 36.m.",
+     "Tle. 36.m."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "LVI.m.",
+    "lon": 31.85,
+    "lat": 55.4,
+    "divisions": [
+     "14.m.",
+     "Br. 900"
+    ],
+    "conf": "rough",
+    "note": "字緊挨 14.m. 左側"
+   },
+   {
+    "label": "LVII.m.",
+    "lon": 32.25,
+    "lat": 54.0,
+    "divisions": [
+     "20.Pz.",
+     "3.m."
+    ],
+    "conf": "rough",
+    "note": "字在 20.Pz./3.m. 橢圓的西南側"
+   },
+   {
+    "label": "XXXXVI.m.",
+    "lon": 33.05,
+    "lat": 53.95,
+    "divisions": [
+     "5.u.11.Pz."
+    ],
+    "conf": "rough",
+    "note": "字「XXXXVI.」在 5.u.11.Pz. 下方、「m.」在 2.u.10.Pz. 上方，歸屬不確定"
+   },
+   {
+    "label": "XXXX.m.",
+    "lon": 33.0,
+    "lat": 53.85,
+    "divisions": [
+     "2.u.10.Pz."
+    ],
+    "conf": "unsure",
+    "note": "字緊鄰 2.u.10.Pz. 下方與 98. 右側；圖上印作 XXXX.m."
+   },
+   {
+    "label": "XXXXVII.m.",
+    "lon": 33.6,
+    "lat": 52.0,
+    "divisions": [
+     "29.m.",
+     "17.Pz.",
+     "18.Pz."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXIV.m.",
+    "lon": 33.75,
+    "lat": 51.6,
+    "divisions": [
+     "10.m.",
+     "3.Pz."
+    ],
+    "conf": "rough",
+    "note": "字在 Gluchow 下方"
+   }
+  ],
+  "hq": [
+   {
+    "label": "Mitte",
+    "lon": 32.0,
+    "lat": 54.85,
+    "place": "Smolensk",
+    "conf": "rough",
+    "note": "棋盤格旗，旗下方框內印 Smolensk；座標取框與城鎮圓圈位置"
+   },
+   {
+    "label": "4.",
+    "lon": 32.0,
+    "lat": 54.85,
+    "place": "Smolensk",
+    "conf": "rough",
+    "note": "棋盤格旗（集團軍旗），與 Mitte 共用 Smolensk 框"
+   },
+   {
+    "label": "9.",
+    "lon": 32.2,
+    "lat": 55.25,
+    "place": "",
+    "conf": "rough",
+    "note": "棋盤格旗；旗桿底端在 Duchowschtschina 北方，沒有細線連到城鎮"
+   },
+   {
+    "label": "3",
+    "lon": 32.0,
+    "lat": 55.45,
+    "place": "",
+    "conf": "rough",
+    "note": "沙漏圖案旗（裝甲集群旗），在 Br. 900 橢圓內；旗桿底端有小菱形"
+   },
+   {
+    "label": "4",
+    "lon": 32.85,
+    "lat": 53.95,
+    "place": "Petowitschi",
+    "conf": "rough",
+    "note": "沙漏圖案旗；旗桿底端有小菱形，座標取旗桿底端；地名在其西側"
+   },
+   {
+    "label": "4",
+    "lon": 33.5,
+    "lat": 54.0,
+    "place": "",
+    "conf": "rough",
+    "note": "第二面也印「4」的沙漏圖案旗，在上一面東邊約 0.6 度；兩面都是沙漏旗，分不出哪面是哪個單位"
+   },
+   {
+    "label": "2.",
+    "lon": 33.15,
+    "lat": 53.7,
+    "place": "Dubrowka",
+    "conf": "rough",
+    "note": "棋盤格旗（集團軍旗），旗桿底端在 Dubrowka 字樣附近"
+   },
+   {
+    "label": "2",
+    "lon": 33.65,
+    "lat": 51.65,
+    "place": "Gluchow",
+    "conf": "rough",
+    "note": "沙漏圖案旗；旗桿底端在 Gluchow 字樣上方的框線處"
+   }
+  ],
+  "soviet_hq": [
+   {
+    "label": "22.",
+    "lon": 32.65,
+    "lat": 56.8,
+    "place": "",
+    "conf": "rough",
+    "note": "北部座標比例誤差較大"
+   },
+   {
+    "label": "29.",
+    "lon": 32.45,
+    "lat": 56.3,
+    "place": "",
+    "conf": "rough",
+    "note": "在摺縫旁；摺縫處緯度會錯位"
+   },
+   {
+    "label": "30.",
+    "lon": 33.2,
+    "lat": 55.7,
+    "place": "Staro-Nikitinka",
+    "conf": "unsure",
+    "note": "只有粗紅色數字，沒看到旗；寫在 Staro-Nikitinka 字樣左上"
+   },
+   {
+    "label": "19.",
+    "lon": 33.25,
+    "lat": 54.95,
+    "place": "Dorogobush",
+    "conf": "clear",
+    "note": "旗桿底端連到 Dorogobush"
+   },
+   {
+    "label": "24.",
+    "lon": 33.6,
+    "lat": 54.75,
+    "place": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "43.",
+    "lon": 33.65,
+    "lat": 54.4,
+    "place": "Spass Demensk",
+    "conf": "rough",
+    "note": "旗在 Spass Demensk 字樣上方"
+   },
+   {
+    "label": "50.",
+    "lon": 34.35,
+    "lat": 53.45,
+    "place": "",
+    "conf": "unsure",
+    "note": "只有粗紅色數字，沒看到旗；在 Ordshonikidsegrad 附近"
+   },
+   {
+    "label": "Brjans(k)",
+    "lon": 34.1,
+    "lat": 52.45,
+    "place": "",
+    "conf": "rough",
+    "note": "旗旁大字 Brjans…，被切在 SW/SE 格交界"
+   },
+   {
+    "label": "13.",
+    "lon": 34.1,
+    "lat": 52.3,
+    "place": "",
+    "conf": "rough",
+    "note": "紅色格子旗，在 Brjans 旗下方"
+   },
+   {
+    "label": "West",
+    "lon": 34.15,
+    "lat": 55.4,
+    "place": "",
+    "conf": "rough",
+    "note": "旗在 Wjasma 東北方"
+   },
+   {
+    "label": "Ob.Kdo. West",
+    "lon": 34.45,
+    "lat": 55.3,
+    "place": "",
+    "conf": "rough",
+    "note": "旗桿底端在旗下方一小段"
+   },
+   {
+    "label": "49.(Res.)",
+    "lon": 34.4,
+    "lat": 55.1,
+    "place": "Wjasma",
+    "conf": "rough",
+    "note": "虛線方框；框內另有 (248.u.220.m.)?"
+   },
+   {
+    "label": "35.? (Res.)",
+    "lon": 34.45,
+    "lat": 55.85,
+    "place": "",
+    "conf": "unsure",
+    "note": "虛線方框，框內只有文字，沒有看到旗"
+   },
+   {
+    "label": "Res.-Armeen",
+    "lon": 34.95,
+    "lat": 55.5,
+    "place": "Gshatsk",
+    "conf": "clear",
+    "note": "旗桿底端接到 Gshatsk 圓圈"
+   },
+   {
+    "label": "32.(Res.)",
+    "lon": 35.7,
+    "lat": 55.1,
+    "place": "",
+    "conf": "rough",
+    "note": "虛線方框；框內另有 2.,7.,8.,13.,18."
+   },
+   {
+    "label": "31.(Res.)",
+    "lon": 34.25,
+    "lat": 56.3,
+    "place": "Rshew",
+    "conf": "rough",
+    "note": "虛線方框；在摺縫旁；框內另有 (247.)；旗桿底端附近是 Rshew"
+   },
+   {
+    "label": "33.(Res.)",
+    "lon": 35.0,
+    "lat": 54.5,
+    "place": "Mossalsk",
+    "conf": "rough",
+    "note": "虛線方框；框內另有 (9.,21.?)"
+   }
+  ],
+  "notes": "1001 的符號畫法與 0930 不同：許多師合併成「A u. B」、「5.u.11.Pz.」「2.u.10.Pz.」「7.u.6.Pz.」「25.m. u. 9.Pz.」，XXXXVI.m. 周圍的弧線、XII.、VII.、34.、258. 重疊得很密，快速部隊弧線的歸屬只能取字的位置（rough）。原圖在 51N 以南仍有 Tle. 25.m.；只在放大圖看到，六格圖範圍外。圖上有一個「2.」旗（集團軍旗）和一個「2」沙漏旗（Gluchow 一帶）；有兩面印「4」的沙漏旗。SE 格左緣有紅色車輛圖樣與「250 Kfz. 200 Fhrzg.」字樣，是紅色（蘇軍）情報標記，未記。NW 格左側 Witebsk 附近的藍色小旗符號旁寫 250.span.（西班牙師），未記。紅色「3.」（Brjansk 東）只有數字、沒有旗，未記。Moscow 旁有一面紅旗無字，未記。"
+ },
+ "1002": {
+  "mobile": [
+   {
+    "unit": "19.Pz.",
+    "lon": 30.2,
+    "lat": 55.85,
+    "faces": "oval",
+    "near": "Ussjat 西",
+    "conf": "rough",
+    "note": "橢圓，南北向傾斜；位在 NW 格左緣，橢圓被切掉一小截，中心估計"
+   },
+   {
+    "unit": "Tle. 19.Pz.",
+    "lon": 30.45,
+    "lat": 55.1,
+    "faces": "oval",
+    "near": "Witebsk 南",
+    "conf": "unsure",
+    "note": "一行字被兩條藍線上下夾住（與 1001 相同的畫法）；不確定是否為部隊符號"
+   },
+   {
+    "unit": "14.m.",
+    "lon": 31.55,
+    "lat": 55.8,
+    "faces": "oval",
+    "near": "Wetish 北東",
+    "conf": "clear",
+    "note": "傾斜橢圓"
+   },
+   {
+    "unit": "Br. 900",
+    "lon": 32.0,
+    "lat": 55.5,
+    "faces": "oval",
+    "near": "Duchowschtschina 北",
+    "conf": "clear",
+    "note": "大橢圓，內含司令部旗「3」"
+   },
+   {
+    "unit": "36.m.",
+    "lon": 32.4,
+    "lat": 55.6,
+    "faces": "E",
+    "near": "Beresnewo 東南",
+    "conf": "rough",
+    "note": "圖上沒有 Tle./Rdtle. 前綴；弧線朝東"
+   },
+   {
+    "unit": "1.Pz.",
+    "lon": 32.65,
+    "lat": 55.6,
+    "faces": "E",
+    "near": "Beresnewo 東",
+    "conf": "rough",
+    "note": "弧線與 36.m.、M.7.Pz. 的弧線相連，歸屬靠字的位置"
+   },
+   {
+    "unit": "M.7.Pz.",
+    "lon": 32.8,
+    "lat": 55.55,
+    "faces": "E",
+    "near": "",
+    "conf": "rough",
+    "note": "圖上印作 M.7.Pz.，M. 應是 Ma.（主力）；弧線朝東"
+   },
+   {
+    "unit": "6.P. u. Tle. 7.",
+    "lon": 33.0,
+    "lat": 55.5,
+    "faces": "E",
+    "near": "Staro-Nikitinka 南西",
+    "conf": "unsure",
+    "note": "字被一條粗黑線蓋住：只讀得到 6.P. u. 與 Tle. 7?；可能是 6.Pz. 與 Tle. 7.Pz."
+   },
+   {
+    "unit": "20.Pz.",
+    "lon": 32.55,
+    "lat": 54.05,
+    "faces": "oval",
+    "near": "Petrowitschi 北東",
+    "conf": "clear",
+    "note": "大橢圓，東緣接司令部旗「4」"
+   },
+   {
+    "unit": "3.m.",
+    "lon": 33.2,
+    "lat": 53.95,
+    "faces": "oval",
+    "near": "",
+    "conf": "rough",
+    "note": "橢圓／環形，在 XXXXVI. m. 字下方；圈線與旁邊弧線相連"
+   },
+   {
+    "unit": "SS R.",
+    "lon": 33.15,
+    "lat": 53.85,
+    "faces": "oval",
+    "near": "Dubrowka 北",
+    "conf": "clear",
+    "note": "圖上印作 SS „R.“；橢圓"
+   },
+   {
+    "unit": "5.Pz.",
+    "lon": 33.5,
+    "lat": 54.07,
+    "faces": "E",
+    "near": "",
+    "conf": "rough",
+    "note": "字斜向，弧線朝東；與 11.Pz.、252. 的弧線擠在一起"
+   },
+   {
+    "unit": "11.Pz.",
+    "lon": 33.65,
+    "lat": 54.15,
+    "faces": "E",
+    "near": "Spass Demensk 南",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "unit": "2.Pz.",
+    "lon": 33.8,
+    "lat": 54.05,
+    "faces": "E",
+    "near": "",
+    "conf": "rough",
+    "note": "字旁有 +Tle. 258.（步兵師的一部），不是快速部隊"
+   },
+   {
+    "unit": "10.Pz.",
+    "lon": 34.0,
+    "lat": 54.05,
+    "faces": "E",
+    "near": "Ljudinowo 西",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "unit": "1.K.D.",
+    "lon": 33.15,
+    "lat": 52.55,
+    "faces": "E",
+    "near": "Pogar 西",
+    "conf": "rough",
+    "note": "只有字，右側是長的藍色虛線；不確定有沒有自己的符號"
+   },
+   {
+    "unit": "29.m.",
+    "lon": 33.8,
+    "lat": 52.25,
+    "faces": "E",
+    "near": "Sseredina-Buda 北",
+    "conf": "rough",
+    "note": "細長平拱形，由 33.5E 一帶向東延伸；位置取弧線中段"
+   },
+   {
+    "unit": "17.Pz.",
+    "lon": 34.15,
+    "lat": 52.25,
+    "faces": "NE",
+    "near": "Sseredina-Buda 北東",
+    "conf": "rough",
+    "note": "細長舌形朝東北，尖端約在 34.3E 52.35N；位置取中段"
+   },
+   {
+    "unit": "18.Pz.",
+    "lon": 34.45,
+    "lat": 52.25,
+    "faces": "NE",
+    "near": "Sseredina-Buda 東",
+    "conf": "rough",
+    "note": "細長舌形朝東北，尖端約在 34.6E 52.4N；字是「18 Pz」沒有句點；位置取中段"
+   },
+   {
+    "unit": "Ma 3.Pz.",
+    "lon": 34.35,
+    "lat": 52.0,
+    "faces": "NE",
+    "near": "Michailowskij 南",
+    "conf": "rough",
+    "note": "字寫作「Ma / 3.Pz.」；拱形朝上，有長腿向南延伸；旁邊有一個無字的藍色小弧"
+   },
+   {
+    "unit": "Tle. 3.Pz.",
+    "lon": 34.2,
+    "lat": 51.7,
+    "faces": "NE",
+    "near": "Gluchoff 東",
+    "conf": "rough",
+    "note": "字下方一條向東北上揚的短弧線"
+   },
+   {
+    "unit": "10.m.",
+    "lon": 34.0,
+    "lat": 51.85,
+    "faces": "oval",
+    "near": "Gluchoff 北東",
+    "conf": "clear",
+    "note": "封閉的粗橢圓，內寫 10.m"
+   },
+   {
+    "unit": "V.A. 25.m. u. 9.Pz.",
+    "lon": 33.9,
+    "lat": 51.35,
+    "faces": "E",
+    "near": "Konotop 東",
+    "conf": "rough",
+    "note": "一個弧線，字寫成 V.A. 25.m. / u. / 9.Pz."
+   },
+   {
+    "unit": "J.R. Gr.D.",
+    "lon": 34.05,
+    "lat": 51.15,
+    "faces": "E",
+    "near": "Popowa 東",
+    "conf": "rough",
+    "note": "圖上印作 J.R. „Gr.D.“"
+   },
+   {
+    "unit": "4.Pz.",
+    "lon": 35.25,
+    "lat": 52.5,
+    "faces": "NE",
+    "near": "Dmitrowsk 西",
+    "conf": "rough",
+    "note": "很長的舌形由西南（約 34.5E 52.3N）伸向東北，尖端在 Dmitrowsk 圓圈旁，這裡取尖端；舌形中段約 34.95E 52.4N"
+   },
+   {
+    "unit": "V.A. 4.Pz.",
+    "lon": 35.75,
+    "lat": 52.75,
+    "faces": "N",
+    "near": "Kromy",
+    "conf": "clear",
+    "note": "拱形朝北，上方有藍色箭頭指向 Orel 方向；在 SE 格；地名被符號蓋住，讀作 Kromy"
+   },
+   {
+    "unit": "Tle. 25.m.",
+    "lon": 34.1,
+    "lat": 50.77,
+    "faces": "E",
+    "near": "Romny 東",
+    "conf": "unsure",
+    "note": "在六格圖範圍之外（51N 以南），只在放大圖看到；虛線弧與 Tle. 9.Pz. 共用"
+   },
+   {
+    "unit": "Tle. 9.Pz.",
+    "lon": 34.1,
+    "lat": 50.72,
+    "faces": "E",
+    "near": "Romny 東",
+    "conf": "unsure",
+    "note": "同上，在 51N 以南，只在放大圖看到"
+   },
+   {
+    "unit": "16.m.",
+    "lon": 33.98,
+    "lat": 50.6,
+    "faces": "E",
+    "near": "Romny 東南",
+    "conf": "unsure",
+    "note": "在六格圖範圍之外，只在放大圖看到；只有字，右側是藍色虛線"
+   },
+   {
+    "unit": "V.A. XXIV",
+    "lon": 33.45,
+    "lat": 50.75,
+    "faces": "E",
+    "near": "Romny 西",
+    "conf": "unsure",
+    "note": "在六格圖範圍之外，只在放大圖看到；字讀作 V.A. XXIV（後面可能還有 m.，被弧線蓋住）；是否算快速部隊不確定"
+   }
+  ],
+  "corps": [
+   {
+    "label": "XXXXI.m.",
+    "lon": 32.5,
+    "lat": 55.5,
+    "divisions": [
+     "36.m.",
+     "1.Pz.",
+     "M.7.Pz."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "LVI.m.",
+    "lon": 32.55,
+    "lat": 55.4,
+    "divisions": [],
+    "conf": "rough",
+    "note": "圖上印作 LVI.m（沒有句點）；周圍是 XXXXI.m.、V.、35.、Tjapolowo，沒有緊挨的快速部隊符號"
+   },
+   {
+    "label": "LVII.m.",
+    "lon": 32.75,
+    "lat": 53.85,
+    "divisions": [],
+    "conf": "rough",
+    "note": "字在 20.Pz. 橢圓與 SS R. 橢圓之間，歸屬不清"
+   },
+   {
+    "label": "XXXXVI.m.",
+    "lon": 33.2,
+    "lat": 54.05,
+    "divisions": [
+     "3.m.",
+     "5.Pz.",
+     "11.Pz."
+    ],
+    "conf": "rough",
+    "note": "「m.」在 3.m. 橢圓上方"
+   },
+   {
+    "label": "XXXX.m.",
+    "lon": 33.45,
+    "lat": 53.9,
+    "divisions": [
+     "2.Pz.",
+     "10.Pz."
+    ],
+    "conf": "unsure",
+    "note": "圖上印作 XXXX.；字下方是 98. 與 SS R. 橢圓"
+   },
+   {
+    "label": "XXXXVII.m.",
+    "lon": 33.95,
+    "lat": 52.1,
+    "divisions": [
+     "29.m.",
+     "17.Pz.",
+     "18.Pz."
+    ],
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "XXIV.m.",
+    "lon": 34.65,
+    "lat": 52.15,
+    "divisions": [
+     "Ma 3.Pz.",
+     "4.Pz.",
+     "18.Pz."
+    ],
+    "conf": "unsure",
+    "note": "字在 18.Pz. 與 4.Pz. 兩條長舌的基部"
+   },
+   {
+    "label": "XXXXVIII.m.",
+    "lon": 33.75,
+    "lat": 51.0,
+    "divisions": [
+     "Tle. 25.m.",
+     "Tle. 9.Pz.",
+     "V.A. 25.m. u. 9.Pz."
+    ],
+    "conf": "rough",
+    "note": "在 51N 邊緣，只在放大圖看到完整；周圍有 V.A.134.、V.A. 75、V.A. XXIV 等前衛"
+   }
+  ],
+  "hq": [
+   {
+    "label": "Mitte",
+    "lon": 32.0,
+    "lat": 54.85,
+    "place": "Smolensk",
+    "conf": "rough",
+    "note": "棋盤格旗，下方框內印 Smolensk；這晚圖上只有 Mitte 旗，Smolensk 框裡沒有「4.」旗"
+   },
+   {
+    "label": "9.",
+    "lon": 32.35,
+    "lat": 55.3,
+    "place": "Tjapolowo",
+    "conf": "rough",
+    "note": "棋盤格旗，下方框內印 Tjapolowo；座標取框中央"
+   },
+   {
+    "label": "3",
+    "lon": 32.05,
+    "lat": 55.4,
+    "place": "",
+    "conf": "rough",
+    "note": "沙漏圖案旗（裝甲集群旗），在 Br. 900 橢圓內；旗桿底端有小菱形"
+   },
+   {
+    "label": "4",
+    "lon": 32.85,
+    "lat": 54.05,
+    "place": "",
+    "conf": "rough",
+    "note": "沙漏圖案旗，在 20.Pz. 橢圓東緣；字「4」在旗右下、VII. 下方"
+   },
+   {
+    "label": "4.",
+    "lon": 32.85,
+    "lat": 53.9,
+    "place": "Ross… (名字被蓋住)",
+    "conf": "rough",
+    "note": "棋盤格旗（集團軍旗），緊貼在上面那面「4」旗的下方；旗桿底端在 20.Pz. 橢圓東南緣"
+   },
+   {
+    "label": "",
+    "lon": 33.45,
+    "lat": 53.95,
+    "place": "",
+    "conf": "unsure",
+    "note": "一面沙漏圖案旗，旁邊沒有看到數字，只有下方的 XXXX. 軍號；不確定要不要算裝甲集群旗"
+   },
+   {
+    "label": "2.",
+    "lon": 33.3,
+    "lat": 53.65,
+    "place": "Dubrowka",
+    "conf": "rough",
+    "note": "棋盤格旗（集團軍旗），旗桿底端在 Dubrowka 字樣下方"
+   },
+   {
+    "label": "2",
+    "lon": 33.7,
+    "lat": 51.65,
+    "place": "Gluchoff",
+    "conf": "rough",
+    "note": "沙漏圖案旗，旗桿底端在 Gluchoff 字樣下方的框線處"
+   }
+  ],
+  "soviet_hq": [
+   {
+    "label": "22.",
+    "lon": 32.6,
+    "lat": 56.75,
+    "place": "",
+    "conf": "rough",
+    "note": "北部座標比例誤差較大"
+   },
+   {
+    "label": "29.",
+    "lon": 32.4,
+    "lat": 56.3,
+    "place": "",
+    "conf": "rough",
+    "note": "在摺縫旁"
+   },
+   {
+    "label": "30.",
+    "lon": 32.95,
+    "lat": 55.7,
+    "place": "Staro-Nikitinka",
+    "conf": "rough",
+    "note": "旗桿底端在 Staro-Nikitinka 字樣上方；旁邊有「Kol. aller Waffen」紅字"
+   },
+   {
+    "label": "19.",
+    "lon": 33.15,
+    "lat": 55.2,
+    "place": "",
+    "conf": "rough",
+    "note": "這晚旗在 Dorogobush 北方約 0.25 度，旗桿底端沒有連到城鎮（與 0930、1001 不同）"
+   },
+   {
+    "label": "24.",
+    "lon": 33.65,
+    "lat": 54.75,
+    "place": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "43.",
+    "lon": 33.8,
+    "lat": 54.35,
+    "place": "Spass Demensk",
+    "conf": "rough",
+    "note": "旗桿底端在 Spass Demensk 字樣左側；旁邊有 (107.)"
+   },
+   {
+    "label": "13.",
+    "lon": 33.8,
+    "lat": 52.3,
+    "place": "",
+    "conf": "rough",
+    "note": "紅色格子旗，在 29.m. 弧線北邊"
+   },
+   {
+    "label": "3.",
+    "lon": 34.45,
+    "lat": 52.75,
+    "place": "",
+    "conf": "rough",
+    "note": "在 SE 格左緣、Nawlja 附近的紅色格子旗"
+   },
+   {
+    "label": "40.",
+    "lon": 35.0,
+    "lat": 51.4,
+    "place": "Korenewo",
+    "conf": "rough",
+    "note": "旗桿底端接近 Korenewo 圓圈；旁有紅色箭頭朝東北"
+   },
+   {
+    "label": "50.",
+    "lon": 34.3,
+    "lat": 53.4,
+    "place": "",
+    "conf": "unsure",
+    "note": "只有粗紅色數字，沒看到旗；在 Ordshonikidsegrad 附近"
+   },
+   {
+    "label": "West",
+    "lon": 34.15,
+    "lat": 55.35,
+    "place": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "Ob.Kdo. West",
+    "lon": 34.5,
+    "lat": 55.2,
+    "place": "",
+    "conf": "rough",
+    "note": ""
+   },
+   {
+    "label": "49.(Res.)",
+    "lon": 34.45,
+    "lat": 55.05,
+    "place": "Wjasma",
+    "conf": "rough",
+    "note": "虛線方框；框內另有 (248.u.220.m.)?"
+   },
+   {
+    "label": "35.(Res.)?",
+    "lon": 34.4,
+    "lat": 55.85,
+    "place": "",
+    "conf": "unsure",
+    "note": "虛線方框，框內只有文字，沒有看到旗"
+   },
+   {
+    "label": "Res.-Armeen",
+    "lon": 34.95,
+    "lat": 55.5,
+    "place": "Gshatsk",
+    "conf": "clear",
+    "note": "旗桿底端接到 Gshatsk 圓圈"
+   },
+   {
+    "label": "32.(Res.)",
+    "lon": 35.7,
+    "lat": 55.1,
+    "place": "",
+    "conf": "rough",
+    "note": "虛線方框；框內另有 (2.,7.,8.,13.,18.)"
+   },
+   {
+    "label": "31.(Res.)",
+    "lon": 34.25,
+    "lat": 56.3,
+    "place": "Rshew",
+    "conf": "rough",
+    "note": "虛線方框；在摺縫旁；框內另有 (247.)"
+   },
+   {
+    "label": "33.(Res.)",
+    "lon": 35.0,
+    "lat": 54.45,
+    "place": "Mossalsk",
+    "conf": "rough",
+    "note": "虛線方框；框內另有 (9.,21.?)"
+   }
+  ],
+  "notes": "1002 的快速部隊畫法又與 1001 不同：36.m.、1.Pz.、M.7.Pz. 各自一個弧線排在 55.5N 一帶，Br. 900 與 14.m.、19.Pz. 為橢圓；南面 29.m.、17.Pz.、18.Pz.、4.Pz. 是平行的細長舌形，位置只能取中段或尖端（rough）。19.Pz. 橢圓出現在 NW 格左緣（30.2E 55.85N）。SE 格出現 V.A. 4.Pz. 往 Orel 方向（35.75E 52.75N）。XXIV.m.、XXXXVIII.m. 附近有許多 V.A.（134.、75、XXIV）在六格圖範圍外，只在放大圖看到。「Brjansker Front」是紅色大字加箭頭，沒有旗，未記入 soviet_hq。紅色「varm」小符號（Maloarchangelsk 附近）與「15」（Orel 附近）未記。5.、7.、25. 等帶圈的步兵師與 XII.、XIII.、VII. 等軍號不是快速部隊，未記。"
+ }
+}

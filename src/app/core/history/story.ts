@@ -20,6 +20,41 @@ export interface StoryStop {
   readonly sourceIds: readonly string[];
   /** A question put to the reader before the story moves on to this stop. */
   readonly guess?: StoryGuess;
+  /** A choice put to the reader on this stop, part of the way through its narration. */
+  readonly decision?: StoryDecision;
+}
+
+/**
+ * "In this commander's place, what would you do?" Nothing branches on the answer: whatever the
+ * reader picks, the story goes on to say what was decided. See `core/history/story-decision.ts`.
+ */
+export interface StoryDecision {
+  /**
+   * How many paragraphs of the narration set the scene. The rest tell what was decided, so they
+   * are held back until the reader has chosen or passed.
+   */
+  readonly afterParagraphs: number;
+  /** Whose decision it is and what has to be decided. */
+  readonly prompt: LocalizedText;
+  /** The courses offered, in the order shown; exactly one of them was the one taken. */
+  readonly options: readonly DecisionOption[];
+}
+
+/**
+ * How a course stands in the sources read for the chapter:
+ * - `taken`: it is what was decided.
+ * - `urged`: a source records someone pressing for it, and it was not done.
+ * - `unrecorded`: it is put before the reader as a possibility; none of the sources read for
+ *   the chapter records anyone proposing it, and the screen must say so.
+ */
+export type DecisionStanding = 'taken' | 'urged' | 'unrecorded';
+
+export interface DecisionOption {
+  readonly id: string;
+  readonly label: LocalizedText;
+  readonly standing: DecisionStanding;
+  /** What the sources say about this course: who decided or urged it, or that none records it. */
+  readonly note: LocalizedText;
 }
 
 /**

@@ -1,0 +1,24 @@
+import { CHAPTER_IDS, chapterIdOf, DEFAULT_CHAPTER_ID, loadChapter } from './chapters';
+
+describe('chapters', () => {
+  it('lists three chapters, the first of which is the default', () => {
+    expect(CHAPTER_IDS).toEqual(['minsk-1941', 'france-1940', 'vyazma-1941']);
+    expect(DEFAULT_CHAPTER_ID).toBe(CHAPTER_IDS[0]);
+  });
+
+  it('takes a missing or unknown name as the default chapter', () => {
+    expect(chapterIdOf('france-1940')).toBe('france-1940');
+    expect(chapterIdOf(null)).toBe('minsk-1941');
+    expect(chapterIdOf('waterloo-1815')).toBe('minsk-1941');
+  });
+
+  it('loads for every id the chapter of that id, with a scenario, cities and river names', async () => {
+    for (const id of CHAPTER_IDS) {
+      const chapter = await loadChapter(id);
+      expect(chapter.id).toBe(id);
+      expect(chapter.scenario.events.length, id).toBeGreaterThan(0);
+      expect(chapter.cities.length, id).toBeGreaterThan(0);
+      expect(Object.keys(chapter.riverNames).length, id).toBeGreaterThan(0);
+    }
+  });
+});

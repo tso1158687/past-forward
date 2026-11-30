@@ -1,6 +1,12 @@
 import { computed, inject, Injectable, signal } from '@angular/core';
 import { GeographicLocation } from '../../core/geo/geo-types';
-import { StoryGuess, StoryStop, travelTo } from '../../core/history/story';
+import {
+  DecisionOption,
+  StoryDecision,
+  StoryGuess,
+  StoryStop,
+  travelTo,
+} from '../../core/history/story';
 import { gradeGuess, GuessAnswer, guessAnswer, GuessResult } from '../../core/history/story-guess';
 import { TimelineStore } from '../timeline/timeline-store';
 
@@ -11,12 +17,24 @@ export interface OpenQuestion extends GuessAnswer {
   readonly guess: StoryGuess;
 }
 
+/** What the reader did with a stop's decision: the course they picked, or none if they passed. */
+export interface DecisionOutcome {
+  readonly stop: StoryStop;
+  readonly decision: StoryDecision;
+  /** Undefined when the reader passed. */
+  readonly chosen: DecisionOption | undefined;
+}
+
 /**
  * Runs the guided story. It moves the timeline from stop to stop and steps aside the moment the
  * user moves the timeline themselves; the user can then pick the story up where it was left.
  *
  * Before a stop that has a question, the story waits on the stop before it and asks; it goes on
  * when the reader points at the map or passes. Each question is asked once per run of the story.
+ *
+ * A stop may also put a decision to the reader part of the way through its narration. The story
+ * does not branch on it: it only keeps what the reader picked, so that the stop can then say
+ * what was decided at the time.
  */
 @Injectable({ providedIn: 'root' })
 export class StoryStore {
@@ -35,6 +53,11 @@ export class StoryStore {
   private readonly results = signal<ReadonlyMap<string, GuessResult>>(new Map());
   /** Ids of the stops whose question the reader passed over in this run. */
   private readonly passed = signal<ReadonlySet<string>>(new Set());
+  /**
+   * The decisions the reader has dealt with in this run, by the id of their stop: the id of the
+   * course picked, or null when they passed.
+   */
+  private readonly choices = signal<ReadonlyMap<string, string | null>>(new Map());
 
   readonly active = computed(
     () => this.index() !== null && this.timeline.userActions() === this.userActionsAtLastStep(),
@@ -72,10 +95,25 @@ export class StoryStore {
       .map((stop) => ({ stop, result: this.results().get(stop.id) })),
   );
 
-  /** Starts the story from its first stop, with every question open again. */
+  /** The decision of the stop the story is on, while the reader has neither chosen nor passed. */
+  readonly openDecision = computed<StoryDecision | undefined>(() => {
+    const stop = this.currentStop();
+    if (!stop?.decision || this.question() || this.choices().has(stop.id)) return undefined;
+    return stop.decision;
+  });
+  /** What the reader did with the decision of the stop the story is on, once they have. */
+  readonly currentOutcome = computed(() => {
+    const stop = this.currentStop();
+    return stop ? this.outcomeFor(stop) : undefined;
+  });
+  /** Every decision the reader has dealt with in this run, in the order of the stops. */
+  readonly outcomes = computed(() => this.stops.flatMap((stop) => this.outcomeFor(stop) ?? []));
+
+  /** Starts the story from its first stop, with every question and decision open again. */
   start(): void {
     this.results.set(new Map());
     this.passed.set(new Set());
+    this.choices.set(new Map());
     this.goTo(0);
   }
 
@@ -83,10 +121,17 @@ export class StoryStore {
     this.goTo(this.lastIndex() ?? 0);
   }
 
-  /** Goes on to the next stop; from an open question, without guessing. */
+  /**
+   * Goes on to the next stop; from an open question, without guessing. An open decision is
+   * passed first, so that the reader sees what was decided before the story moves on.
+   */
   next(): void {
     if (this.question()) {
       this.passQuestion();
+      return;
+    }
+    if (this.openDecision()) {
+      this.passDecision();
       return;
     }
     const index = this.currentIndex();
@@ -124,6 +169,22 @@ export class StoryStore {
     this.goTo(index);
   }
 
+  /** Takes the course with this id as the reader's pick for the open decision. */
+  choose(optionId: string): void {
+    const decision = this.openDecision();
+    const stop = this.currentStop();
+    if (!decision || !stop) return;
+    if (!decision.options.some((option) => option.id === optionId)) return;
+    this.choices.update((choices) => new Map(choices).set(stop.id, optionId));
+  }
+
+  /** Closes the open decision without a pick; what was decided is shown all the same. */
+  passDecision(): void {
+    const stop = this.currentStop();
+    if (!this.openDecision() || !stop) return;
+    this.choices.update((choices) => new Map(choices).set(stop.id, null));
+  }
+
   leave(): void {
     this.timeline.stopTravel();
     this.askingIndex.set(null);
@@ -132,6 +193,16 @@ export class StoryStore {
 
   private resultFor(stop: StoryStop | undefined): GuessResult | undefined {
     return stop ? this.results().get(stop.id) : undefined;
+  }
+
+  private outcomeFor(stop: StoryStop): DecisionOutcome | undefined {
+    const choice = this.choices().get(stop.id);
+    if (!stop.decision || choice === undefined) return undefined;
+    return {
+      stop,
+      decision: stop.decision,
+      chosen: stop.decision.options.find((option) => option.id === choice),
+    };
   }
 
   /** Whether the stop has a question that the reader has neither answered nor passed. */
