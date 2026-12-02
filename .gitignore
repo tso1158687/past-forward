@@ -10,6 +10,8 @@
 /node_modules
 npm-debug.log
 yarn-error.log
+# This project uses pnpm; pnpm-lock.yaml is the only lockfile kept
+/package-lock.json
 
 # IDEs and editors
 .idea/
