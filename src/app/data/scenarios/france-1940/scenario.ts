@@ -42,6 +42,7 @@ export const FRANCE_SCENARIO: Scenario = {
   epoch: { year: 1940, month: 5, day: 10 },
   timeRange: { startDay: 0, endDay: 26 },
   units: FRANCE_UNITS,
+  attacker: 'german',
   situations: FRANCE_SITUATIONS,
   situationsHold: true,
   story: FRANCE_STORY,

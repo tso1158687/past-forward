@@ -17,8 +17,11 @@ export interface TerrainSurface {
 export function createTerrainSurface(
   grid: ElevationGrid,
   verticalExaggeration: number,
+  mapScale = 1,
 ): TerrainSurface {
-  const projection = createMapProjection(grid.bounds);
+  const projection = createMapProjection(grid.bounds, mapScale);
+  // Heights grow with the map, so that a hill keeps its shape whatever the scale.
+  const unitsPerMeter = (verticalExaggeration * mapScale) / 1000;
   return {
     grid,
     projection,
@@ -26,7 +29,7 @@ export function createTerrainSurface(
       const { x, z } = projection.project(location);
       // Water is drawn as a flat surface at sea level rather than as a basin.
       const landMeters = Math.max(sampleElevationMeters(grid, location), 0);
-      return new Vector3(x, (landMeters / 1000) * verticalExaggeration + lift, z);
+      return new Vector3(x, landMeters * unitsPerMeter + lift, z);
     },
   };
 }

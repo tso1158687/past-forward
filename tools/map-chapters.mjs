@@ -467,8 +467,88 @@ const VYAZMA_1941 = {
   },
 };
 
+const SHANGHAI_1937 = {
+  /** Suzhou to the mouth of the Yangtze, Hangzhou Bay to the Yangtze. Degrees, WGS84. */
+  bounds: { west: 120.45, east: 122.05, south: 30.5, north: 31.9 },
+  /** The region is only about 150 km across, a fifth of the other chapters', so it is drawn larger. */
+  mapScale: 5,
+  /** About 0.13 km a pixel: the 2048 samples across the region are not stretched. */
+  tileZoom: 10,
+  /**
+   * The delta lies a few metres above the sea and Lake Tai shows in the elevation data as dry
+   * ground, so the lake is sunk by name.
+   */
+  landMask: { lakes: ['Tai Hu'] },
+  /**
+   * The elevation data is a surface model, and here most of its relief is today's buildings: the
+   * delta itself is flat. Ground counts as a hill only where it stays above 30 m across nearly a
+   * kilometre; the rest is drawn level (docs/research/shanghai-borders.md, on the base map).
+   */
+  plain: {
+    belowMeters: 30,
+    levelMeters: 3,
+    minFeatureKm: 0.9,
+    /** Shanghai east of Sheshan: no natural ground there rises above a few metres. */
+    noHills: [{ west: 121.27, east: 122.05, south: 30.78, north: 31.9 }],
+  },
+  /**
+   * Natural Earth draws the Huangpu and Suzhou Creek as one coarse line that is wrong at this
+   * scale, so every waterway comes from OpenStreetMap: the ones the battle was fought along.
+   * `wayName` is for a waterway OpenStreetMap has not gathered into a relation.
+   */
+  naturalEarthRivers: false,
+  waterways: [
+    { name: 'Huangpu', relation: 19289628, scaleRank: 7 },
+    { name: 'Suzhou Creek', relation: 9064903, scaleRank: 9 },
+    { name: 'Wenzaobang', wayName: '蕰藻浜' },
+    { name: 'Grand Canal', relation: 1112801 },
+  ],
+  /**
+   * No state border crosses this map. What is drawn is the two foreign settlements inside
+   * Shanghai, each an OpenHistoricalMap relation taken whole: neither was extended after 1914, and
+   * how their outlines were checked against 1937 is in docs/research/shanghai-borders.md.
+   */
+  borders: {
+    source: 'openhistoricalmap',
+    lines: [
+      { id: 'international-settlement', relations: [2661237] },
+      { id: 'french-concession', relations: [2661233] },
+    ],
+  },
+  /**
+   * The two trunk lines open in August 1937, each as the OpenStreetMap station nodes it runs
+   * through in order; some are closed stations used only as waypoints. The Wusong branch and the
+   * Suzhou–Jiaxing line have no track in OpenStreetMap and are not drawn. Recorded in
+   * docs/research/shanghai-railways.md.
+   */
+  railways: {
+    researchDocument: 'docs/research/shanghai-railways.md',
+    lines: [
+      {
+        id: 'jinghu',
+        // 上海（今上海站）, 上海西（舊眞如）, 安亭, 天福庵, 陸家浜（舊站）, 昆山, 正儀, 蘇州, 滸墅關, 望亭
+        stations: [
+          7161749775, 7169128140, 8453216531, 13674205765, 7794833429, 8453216530, 1709842762,
+          5218876252, 1709833429, 8453216528,
+        ],
+      },
+      {
+        id: 'hu-hang',
+        // 南浦站（日暉港）, 新龍華, 莘莊, 新橋, 松江北（舊松江）, 石湖蕩, 楓涇, 嘉善, 嘉興, 王店, 海寧（硤石）
+        stations: [
+          11204388844, 7168621492, 7168565706, 7742242697, 2120809169, 3585017047, 9660864437,
+          9660857768, 8789087280, 13909275271, 9660934593,
+        ],
+        // The old line through Songjiang was closed in 2024 and the spur to Rihui Port earlier.
+        formerTrackAfter: [11204388844, 7168621492, 7742242697, 2120809169, 3585017047],
+      },
+    ],
+  },
+};
+
 export const MAP_CHAPTERS = {
   'minsk-1941': MINSK_1941,
   'france-1940': FRANCE_1940,
   'vyazma-1941': VYAZMA_1941,
+  'shanghai-1937': SHANGHAI_1937,
 };

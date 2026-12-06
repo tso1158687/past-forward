@@ -37,6 +37,8 @@ const COLORS: Readonly<Record<Faction, FactionColors>> = {
   british: { face: '#6d5f2c', side: '#40381a', rim: '#efe6c4', symbol: '#fbf3df' },
   belgian: { face: '#9a6712', side: '#5c3e0b', rim: '#f3e6bd', symbol: '#fff7e0' },
   dutch: { face: '#b4551c', side: '#6c3311', rim: '#f6e2c6', symbol: '#fff5e6' },
+  chinese: { face: '#1f4e9c', side: '#122f60', rim: '#f2efe2', symbol: '#ffffff' },
+  japanese: { face: '#f2ecdd', side: '#a99f88', rim: '#b3261e', symbol: '#b3261e' },
 };
 
 const HIGHLIGHT_COLOR = '#ffd95a';

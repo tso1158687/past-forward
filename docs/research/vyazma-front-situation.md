@@ -184,7 +184,7 @@
 
 | 資料 | 來自 |
 | --- | --- |
-| `germanFront` | `final.json` 的 `front`：留在線上的符號由北到南，加上兩端延伸到地圖外的點 |
+| `attackerFront` | `final.json` 的 `front`：留在線上的符號由北到南，加上兩端延伸到地圖外的點 |
 | `pockets[].outline` | 採用的紅圈的輪廓。兩組都描了的時候取 A 組描的（`overrides.json` 的 `ring_from` 可以改選 B 組，這一章沒有用到），座標四捨五入到 0.01 度 |
 | `pockets[].description` | `gen_situations.py` 由圖集的字組成；`zh-TW` 與 `en` 各一句，德文照原樣 |
 | `arrows` | 不在這個檔案裡。`scenario.ts` 用 `movementArrows()` 把摩托化軍前後兩個有圖的晚上的位置連起來，短於 10 公里的不畫 |

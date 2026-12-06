@@ -36,7 +36,8 @@ export function isFirmAnswer(position: UnitPosition): boolean {
 
 /**
  * A marker stands for the foremost part of a formation that is itself spread over tens of
- * kilometres, so a guess this near to it is as good as right.
+ * kilometres, so a guess this near to it is as good as right. Both limits are for a map drawn at
+ * scale 1; on a map drawn larger, of a battle fought over less ground, they shrink to match.
  */
 export const CLOSE_GUESS_KM = 15;
 /** Within this, the guess had the right area. */
@@ -44,9 +45,10 @@ export const NEAR_GUESS_KM = 50;
 
 export type GuessCloseness = 'close' | 'near' | 'far';
 
-export function guessCloseness(km: number): GuessCloseness {
-  if (km <= CLOSE_GUESS_KM) return 'close';
-  return km <= NEAR_GUESS_KM ? 'near' : 'far';
+/** `mapScale` is the chapter's: how much larger than a campaign-sized map its map is drawn. */
+export function guessCloseness(km: number, mapScale = 1): GuessCloseness {
+  if (km * mapScale <= CLOSE_GUESS_KM) return 'close';
+  return km * mapScale <= NEAR_GUESS_KM ? 'near' : 'far';
 }
 
 /** The reader's guess for one stop, measured against the answer. */
@@ -62,9 +64,10 @@ export function gradeGuess(
   stopId: string,
   guess: GeographicLocation,
   actual: GeographicLocation,
+  mapScale = 1,
 ): GuessResult {
   const km = distanceKm(guess, actual);
-  return { stopId, guess, actual, distanceKm: km, closeness: guessCloseness(km) };
+  return { stopId, guess, actual, distanceKm: km, closeness: guessCloseness(km, mapScale) };
 }
 
 /** The camera is this many times as far away as the guess and the answer are apart. */

@@ -71,6 +71,7 @@ class TimedLayers {
       const reach = reachedLine(scenario.situations, calendarDay);
       const view = toSituationView(
         world.situation,
+        scenario.attacker,
         reach,
         MESSAGES_ZH_TW.chapters['minsk-1941'].situation,
         text,

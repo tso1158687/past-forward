@@ -44,6 +44,7 @@ export const VYAZMA_SCENARIO: Scenario = {
   epoch: { year: 1941, month: 9, day: 30 },
   timeRange: { startDay: 0, endDay: 17 },
   units: VYAZMA_UNITS,
+  attacker: 'german',
   situations: VYAZMA_SITUATIONS,
   situationsHold: true,
   story: VYAZMA_STORY,

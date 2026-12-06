@@ -9,4 +9,5 @@ export const VYAZMA_CHAPTER: Chapter = {
   scenario: VYAZMA_SCENARIO,
   cities: VYAZMA_CITIES,
   riverNames: VYAZMA_RIVER_NAMES,
+  mapScale: 1,
 };

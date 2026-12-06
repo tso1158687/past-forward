@@ -1,6 +1,6 @@
 # 查證用的小工具
 
-做法國戰役一章時寫的四支工具，之後的章節可以直接用。流程見 [docs/chapter-playbook.md](../../docs/chapter-playbook.md)。
+做法國戰役一章時寫的四支工具，加上淞滬會戰一章補的一支，之後的章節可以直接用。流程見 [docs/chapter-playbook.md](../../docs/chapter-playbook.md)。
 它們處理的影片、網頁與全文都放在工作暫存區，不放進專案。
 
 | 檔案 | 做什麼 |
@@ -9,6 +9,7 @@
 | `html2txt.py` | 把存下來的網頁轉成可以搜尋的純文字 |
 | `check_quotes.py` | 檢查研究文件裡的每句引文是不是真的在來源全文裡 |
 | `units_table.py` | 從部隊資料檔列出每一筆位置，產生研究文件裡「寫進資料的位置」對照表 |
+| `units-table.mjs` | 同一件事，但直接載入章節資料而不是讀程式碼的寫法，不必配合每一章的小函式命名；做淞滬會戰一章時寫的，四章都能用。加 `--check <文件>` 可以檢查文件裡的對照表有沒有和資料脫節 |
 
 ## 讀影片的字幕
 
@@ -69,3 +70,17 @@ python3 tools/research/units_table.py src/app/data/scenarios/france-1940/ german
 輸出是 Markdown 表格，每支部隊一張，貼進 `docs/research/<章節>-unit-positions.md`。資料改了就重跑一次再貼。
 它認的是法國一章的寫法（`placed(may(14), 經度, 緯度, '說明', SEEN 或 RELAYED, 來源, '約略的原因')`）；
 新的一章若換了輔助函式的名字，要改程式開頭的對照。
+
+## 部隊位置的對照表
+
+```bash
+node tools/research/units-table.mjs <章節>
+```
+
+印出這一章每個部隊、每一筆位置的表（日期、座標、核對程度、說明、來源），貼進研究文件。改過資料之後檢查文件有沒有跟上：
+
+```bash
+node tools/research/units-table.mjs <章節> --check docs/research/<文件>.md
+```
+
+有哪一列不在文件裡就列出來，並以非零狀態結束。它用的是 Angular 建置工具帶進來的 esbuild，不寫任何檔案到專案裡。

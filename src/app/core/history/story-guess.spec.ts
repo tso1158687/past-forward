@@ -77,6 +77,12 @@ describe('guessCloseness', () => {
     expect(guessCloseness(NEAR_GUESS_KM)).toBe('near');
     expect(guessCloseness(NEAR_GUESS_KM + 1)).toBe('far');
   });
+
+  it('is stricter on a map drawn larger', () => {
+    expect(guessCloseness(CLOSE_GUESS_KM / 5, 5)).toBe('close');
+    expect(guessCloseness(CLOSE_GUESS_KM / 5 + 1, 5)).toBe('near');
+    expect(guessCloseness(NEAR_GUESS_KM / 5 + 1, 5)).toBe('far');
+  });
 });
 
 describe('gradeGuess', () => {

@@ -72,6 +72,8 @@ const TRAIL_COLORS: Readonly<Record<Faction, string>> = {
   british: '#a48f3d',
   belgian: '#c9951f',
   dutch: '#e0762b',
+  chinese: '#2f6fc4',
+  japanese: '#d8432f',
 };
 const TRAIL_WIDTH_PIXELS = 3.5;
 const TRAIL_LIFT = 0.4;

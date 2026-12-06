@@ -5,6 +5,7 @@ import { GeographicLocation } from './core/geo/geo-types';
 import { HistoricalBorder } from './core/history/scenario';
 import { City } from './data/map/city';
 import { FRANCE_CHAPTER } from './data/scenarios/france-1940/chapter';
+import { SHANGHAI_CHAPTER } from './data/scenarios/shanghai-1937/chapter';
 import { VYAZMA_CHAPTER } from './data/scenarios/vyazma-1941/chapter';
 import type { GuessView } from './scene/layers/guess-layer';
 import type { PlaceMarker } from './scene/layers/place-layer';
@@ -355,9 +356,11 @@ describe('App', () => {
     expect(links.map((link) => link.getAttribute('href'))).toEqual([
       '?chapter=france-1940',
       '?chapter=vyazma-1941',
+      '?chapter=shanghai-1937',
     ]);
     expect(links[0].textContent).toContain('法國戰役');
     expect(links[1].textContent).toContain('颱風行動');
+    expect(links[2].textContent).toContain('淞滬會戰');
   });
 });
 
@@ -639,7 +642,7 @@ describe('App on the Vyazma chapter', () => {
     return { fixture, element, map, store: TestBed.inject(TimelineStore) };
   }
 
-  it('shows the chapter, its own notice and the way to the two other chapters', async () => {
+  it('shows the chapter, its own notice and the way to the other chapters', async () => {
     const { element } = await render();
     expect(element.querySelector('h1')?.textContent).toContain('颱風行動');
     const notice = element.querySelector('.data-notice')?.textContent;
@@ -649,6 +652,7 @@ describe('App on the Vyazma chapter', () => {
     expect(links.map((link) => link.getAttribute('href'))).toEqual([
       '?chapter=minsk-1941',
       '?chapter=france-1940',
+      '?chapter=shanghai-1937',
     ]);
   });
 
@@ -689,5 +693,82 @@ describe('App on the Vyazma chapter', () => {
     await fixture.whenStable();
     expect(map.situation()?.pockets.length).toBe(1);
     expect(map.situation()?.pockets[0].label).toBe('前緣後方的蘇軍（估計）');
+  });
+});
+
+describe('App on the Shanghai chapter', () => {
+  async function render() {
+    TestBed.overrideProvider(CURRENT_CHAPTER, { useValue: SHANGHAI_CHAPTER });
+    TestBed.overrideComponent(App, {
+      remove: { imports: [MapView] },
+      add: { imports: [MapViewStub] },
+    });
+    const fixture = TestBed.createComponent(App);
+    await fixture.whenStable();
+    const element = fixture.nativeElement as HTMLElement;
+    const map = fixture.debugElement.children
+      .map((child) => child.componentInstance as unknown)
+      .find((instance): instance is MapViewStub => instance instanceof MapViewStub)!;
+    return { fixture, element, map, store: TestBed.inject(TimelineStore) };
+  }
+
+  it('shows the chapter, its own notice and the way to the other chapters', async () => {
+    const { element } = await render();
+    expect(element.querySelector('h1')?.textContent).toContain('淞滬會戰');
+    const notice = element.querySelector('.data-notice')?.textContent;
+    expect(notice).toContain('這場會戰沒有找到逐日的態勢圖');
+    expect(notice).toContain('只有五個師有棋子');
+    expect(notice).not.toContain('圖集只有 9 個晚上有圖');
+    const links = [...element.querySelectorAll<HTMLAnchorElement>('.chapter-menu a')];
+    expect(links.map((link) => link.getAttribute('href'))).toEqual([
+      '?chapter=minsk-1941',
+      '?chapter=france-1940',
+      '?chapter=vyazma-1941',
+    ]);
+  });
+
+  it('plays the 92 days from 13 August 1937 with the places and settlement limits of this chapter', async () => {
+    const { element, map, store } = await render();
+    expect(store.scenario).toBe(SHANGHAI_CHAPTER.scenario);
+    expect(element.querySelector('app-timeline-bar')?.textContent).toContain('1937年8月13日');
+    expect(map.cities().map((city) => city.id)).toContain('luodian');
+    expect(map.borders().map((border) => border.id)).toEqual([
+      'international-settlement',
+      'french-concession',
+    ]);
+  });
+
+  it('opens with only the formations a source places on the first day, marked by their type', async () => {
+    const { map } = await render();
+    expect(map.units().map((unit) => unit.id)).toEqual(['jp-snlf', 'cn-88d', 'cn-87d']);
+    const pieceOf = (id: string) => map.units().find((unit) => unit.id === id);
+    expect(pieceOf('jp-snlf')?.symbol).toEqual({ kind: 'character', character: '陸' });
+    expect(pieceOf('cn-88d')?.symbol).toEqual({ kind: 'character', character: '師' });
+    expect(pieceOf('cn-88d')?.number).toBe('88');
+  });
+
+  it('brings the Japanese divisions onto the map as they land, and interpolates between stated days', async () => {
+    const { fixture, map, store } = await render();
+    // 23 August, the evening of the landings on the Yangtze shore.
+    store.seek(10.5);
+    await fixture.whenStable();
+    expect(map.units().map((unit) => unit.id)).toContain('jp-11d');
+    // The 11th Division is stated on 28 August and 28 September; 10 September lies between.
+    store.seek(28.5);
+    await fixture.whenStable();
+    expect(map.units().find((unit) => unit.id === 'jp-11d')?.basis).toBe('interpolated');
+  });
+
+  it('says which evening the estimate is of when it is held, and shows the Sihang Warehouse pocket', async () => {
+    const { fixture, map, store } = await render();
+    expect(map.situation()?.frontLabel).toBe('日軍戰線（估計）');
+    store.seek(1.5);
+    await fixture.whenStable();
+    expect(map.situation()?.frontLabel).toBe('日軍戰線（8月13日晚的估計）');
+    // 27 October, the evening after the withdrawal from Zhabei.
+    store.seek(75.5);
+    await fixture.whenStable();
+    expect(map.situation()?.pockets.length).toBe(1);
+    expect(map.situation()?.pockets[0].label).toBe('被圍的國軍（估計）');
   });
 });

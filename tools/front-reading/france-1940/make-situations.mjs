@@ -509,7 +509,7 @@ const evening = (
   sourceIds: readonly string[],
 ): FrontSituation => ({
   day,
-  germanFront: places(front),
+  attackerFront: places(front),
   reached: reached.map(places),
   pockets,
   arrows: [],

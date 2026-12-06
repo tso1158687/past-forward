@@ -36,7 +36,16 @@ const OUTPUT_DIR = join(ROOT, 'public', 'map', CHAPTER_ID);
 /** The chapter's region. Degrees, WGS84. */
 const BOUNDS = CHAPTER.bounds;
 const GRID_WIDTH = 2048;
-const TILE_ZOOM = 8;
+/**
+ * Zoom 8 is about 0.4 km a pixel at these latitudes, enough for a region 600 to 800 km wide. A
+ * chapter whose region is much smaller asks for a higher zoom.
+ */
+const TILE_ZOOM = CHAPTER.tileZoom ?? 8;
+/**
+ * How much larger than the other chapters' maps this one is drawn (the chapter's `mapScale` in
+ * the application). Lines are simplified that much less, so that they look as fine on screen.
+ */
+const MAP_SCALE = CHAPTER.mapScale ?? 1;
 const TILE_SIZE = 256;
 /**
  * Elevation is stored as Int16 in whole metres. Finer steps showed no difference on the map, even
@@ -54,7 +63,7 @@ const RIVER_DATASETS = ['ne_10m_rivers_lake_centerlines', 'ne_10m_rivers_europe'
 
 const OHM_OVERPASS_URL = 'https://overpass-api.openhistoricalmap.org/api/interpreter';
 /** Points closer than this to the simplified line are dropped; the relief grid is about 0.4 km. */
-const BORDER_TOLERANCE_KM = 0.15;
+const BORDER_TOLERANCE_KM = 0.15 / MAP_SCALE;
 
 async function fetchCached(url, cacheName) {
   const cachePath = join(CACHE_DIR, cacheName);
@@ -164,6 +173,74 @@ function removeSpikes(elevations, width, height) {
   return replaced;
 }
 
+/** The smallest or largest value within `radius` samples along rows, then along columns. */
+function squareWindowExtreme(values, width, height, radius, pick) {
+  const alongRows = new Float32Array(values.length);
+  for (let row = 0; row < height; row++) {
+    for (let col = 0; col < width; col++) {
+      let extreme = values[row * width + col];
+      for (let c = Math.max(0, col - radius); c <= Math.min(width - 1, col + radius); c++) {
+        extreme = pick(extreme, values[row * width + c]);
+      }
+      alongRows[row * width + col] = extreme;
+    }
+  }
+  const result = new Float32Array(values.length);
+  for (let row = 0; row < height; row++) {
+    for (let col = 0; col < width; col++) {
+      let extreme = alongRows[row * width + col];
+      for (let r = Math.max(0, row - radius); r <= Math.min(height - 1, row + radius); r++) {
+        extreme = pick(extreme, alongRows[r * width + col]);
+      }
+      result[row * width + col] = extreme;
+    }
+  }
+  return result;
+}
+
+/**
+ * Levels a river plain whose relief in the elevation data is today's buildings rather than
+ * ground: the data is a surface model, and at the scale of a city-sized chapter a district of
+ * tower blocks reads as hills. Ground counts as a hill only where it stays above `belowMeters`
+ * across `minFeatureKm` (a tower does not: the streets around it are low); everything else is
+ * drawn at `levelMeters`. Between `belowMeters` and twice that, a hill fades into the plain.
+ * `noHills` lists boxes known to have no natural hill at all, where even a dense cluster of
+ * towers is levelled.
+ */
+function levelPlain(
+  elevations,
+  width,
+  height,
+  { belowMeters, levelMeters, minFeatureKm, noHills = [] },
+) {
+  const midLat = (BOUNDS.north + BOUNDS.south) / 2;
+  const cellKm = ((BOUNDS.east - BOUNDS.west) * Math.cos(degToRad(midLat)) * 111.32) / (width - 1);
+  const radius = Math.max(1, Math.round(minFeatureKm / cellKm / 2));
+  const eroded = squareWindowExtreme(elevations, width, height, radius, Math.min);
+  const opened = squareWindowExtreme(eroded, width, height, radius, Math.max);
+  const hillFree = rasterizeRings(
+    noHills.map(({ west, east, south, north }) => [
+      [west, south],
+      [east, south],
+      [east, north],
+      [west, north],
+      [west, south],
+    ]),
+    width,
+    height,
+  );
+  let levelled = 0;
+  for (let i = 0; i < elevations.length; i++) {
+    if (elevations[i] <= 0) continue;
+    const t =
+      hillFree[i] === 1 ? 0 : Math.min(1, Math.max(0, (opened[i] - belowMeters) / belowMeters));
+    const hill = t * t * (3 - 2 * t);
+    if (hill < 1) levelled++;
+    elevations[i] = levelMeters + (elevations[i] - levelMeters) * hill;
+  }
+  return levelled;
+}
+
 /**
  * terrain.bin holds, for each sample, how far it is from what its west, north and north-west
  * neighbours predict (west + north - north-west), gzipped. Neighbouring heights are close, so the
@@ -201,6 +278,7 @@ async function bakeTerrain() {
     }
   }
   const spikes = removeSpikes(elevations, width, height);
+  const levelled = CHAPTER.plain ? levelPlain(elevations, width, height, CHAPTER.plain) : 0;
   const landMask = CHAPTER.landMask
     ? await applyLandMask(elevations, width, height, CHAPTER.landMask)
     : undefined;
@@ -231,6 +309,7 @@ async function bakeTerrain() {
   await writeFile(join(OUTPUT_DIR, 'terrain.json'), JSON.stringify(meta, null, 2) + '\n');
   console.log(
     `terrain: ${width}x${height}, ${meta.minElevationMeters}..${meta.maxElevationMeters} m, ${spikes} spikes removed` +
+      (levelled ? `, ${levelled} samples levelled as plain` : '') +
       (landMask ? `, land mask raised ${landMask.raised} and sank ${landMask.sunk} samples` : ''),
   );
 }
@@ -291,7 +370,7 @@ function rasterizeRings(rings, width, height) {
  * below sea level. A sample counts as land where Natural Earth has land, unless it is in one of
  * the chapter's open lakes or in an area that was still water at the time.
  */
-async function applyLandMask(elevations, width, height, { lakes, waterIn1940 }) {
+async function applyLandMask(elevations, width, height, { lakes, waterIn1940 = [] }) {
   const land = JSON.parse(
     await fetchCached(NATURAL_EARTH_URL('ne_10m_land'), 'ne_10m_land.geojson'),
   );
@@ -357,20 +436,32 @@ function featureLines(geometry) {
   return geometry.type === 'MultiLineString' ? geometry.coordinates : [geometry.coordinates];
 }
 
-/** Added waterways rank below every Natural Earth river, so they are drawn as minor ones. */
+/**
+ * Added waterways rank below every Natural Earth river, so they are drawn as minor ones, unless
+ * the chapter gives one a rank of its own.
+ */
 const WATERWAY_SCALE_RANK = 12;
-const WATERWAY_TOLERANCE_KM = 0.2;
+const WATERWAY_TOLERANCE_KM = 0.2 / MAP_SCALE;
 
-/** The member ways of an OpenStreetMap waterway relation, joined into lines. */
-async function loadWaterway(relationId) {
-  const query = `[out:json][timeout:180];relation(${relationId});way(r);out geom;`;
-  const { elements } = await queryOsm(query, `osm/waterway-${relationId}.json`);
+/**
+ * An OpenStreetMap waterway, joined into lines: the member ways of a waterway relation, or, for a
+ * waterway nobody has gathered into a relation, every waterway in the region with that name.
+ */
+async function loadWaterway({ relation, wayName }) {
+  if (relation) {
+    const query = `[out:json][timeout:180];relation(${relation});way(r);out geom;`;
+    const { elements } = await queryOsm(query, `osm/waterway-${relation}.json`);
+    return chainWays(elements);
+  }
+  const box = [BOUNDS.south, BOUNDS.west, BOUNDS.north, BOUNDS.east].join(',');
+  const query = `[out:json][timeout:180];way["waterway"]["name"="${wayName}"](${box});out geom;`;
+  const { elements } = await queryOsm(query, `osm/waterway-named-${wayName}-${CHAPTER_ID}.json`);
   return chainWays(elements);
 }
 
 async function bakeRivers() {
   const riversByName = new Map();
-  for (const dataset of RIVER_DATASETS) {
+  for (const dataset of CHAPTER.naturalEarthRivers === false ? [] : RIVER_DATASETS) {
     const geojson = JSON.parse(await fetchCached(NATURAL_EARTH_URL(dataset), `${dataset}.geojson`));
     for (const feature of geojson.features) {
       const lines = featureLines(feature.geometry).flatMap(clipLineToBounds);
@@ -383,20 +474,23 @@ async function bakeRivers() {
       riversByName.set(key, river);
     }
   }
-  for (const { name, relation } of CHAPTER.waterways ?? []) {
-    const lines = (await loadWaterway(relation))
+  for (const { name, scaleRank = WATERWAY_SCALE_RANK, ...waterway } of CHAPTER.waterways ?? []) {
+    const lines = (await loadWaterway(waterway))
       .flatMap(clipLineToBounds)
       .map((line) => simplifyLine(line, WATERWAY_TOLERANCE_KM));
     if (lines.length === 0) throw new Error(`Waterway ${name} has no line inside the region`);
-    const river = riversByName.get(name) ?? { name, scaleRank: WATERWAY_SCALE_RANK, lines: [] };
+    const river = riversByName.get(name) ?? { name, scaleRank, lines: [] };
     river.lines.push(...lines);
     riversByName.set(name, river);
   }
   const rivers = [...riversByName.values()].sort((a, b) => a.scaleRank - b.scaleRank);
   const output = {
-    source:
-      'Natural Earth 1:10m rivers (public domain)' +
-      (CHAPTER.waterways ? '; added waterways © OpenStreetMap contributors (ODbL)' : ''),
+    source: [
+      ...(CHAPTER.naturalEarthRivers === false
+        ? []
+        : ['Natural Earth 1:10m rivers (public domain)']),
+      ...(CHAPTER.waterways ? ['added waterways © OpenStreetMap contributors (ODbL)'] : []),
+    ].join('; '),
     rivers,
   };
   await writeFile(join(OUTPUT_DIR, 'rivers.json'), JSON.stringify(output) + '\n');
@@ -543,8 +637,12 @@ async function bakeBorders() {
     const loaded = [];
     // One request at a time: this is a small volunteer-run server.
     for (const relationId of relations) loaded.push(await loadBoundaryWays(relationId));
-    const shared = [...loaded[0].ways.values()].filter((way) => loaded[1].ways.has(way.id));
-    const lines = chainWays(shared)
+    // Two relations name the states on either side, and the border is what they share; one
+    // relation alone is an enclave drawn whole, such as a foreign settlement inside a city.
+    const course = [...loaded[0].ways.values()].filter(
+      (way) => loaded.length === 1 || loaded[1].ways.has(way.id),
+    );
+    const lines = chainWays(course)
       .flatMap(clipLineToBounds)
       .map((line) => simplifyLine(line, BORDER_TOLERANCE_KM))
       .sort((a, b) => b.length - a.length);
@@ -555,6 +653,11 @@ async function bakeBorders() {
       .sort()
       .at(-1);
     borders.push({ id, relations, dataTimestamp, lines });
+  }
+  // Lines whose course the chapter states outright, such as a defence line sketched through
+  // the places the sources name.
+  for (const { id, lines: courses, source } of CHAPTER.borders.drawn ?? []) {
+    borders.push({ id, source, lines: courses.flatMap(clipLineToBounds) });
   }
   const output = {
     source: 'OpenHistoricalMap (CC0), boundary relations as listed for each border',
@@ -577,7 +680,7 @@ const RAILWAYS = CHAPTER.railways.lines;
 const RAIL_CORRIDOR_DEGREES = 0.3;
 /** A route this much longer than the straight line has probably strayed onto another line. */
 const RAIL_MAX_DETOUR = 1.5;
-const RAILWAY_TOLERANCE_KM = 0.3;
+const RAILWAY_TOLERANCE_KM = 0.3 / MAP_SCALE;
 /**
  * Way ends this close are taken to be joined: in today's network a few pieces meet without a shared
  * node (2 m apart at Zhabinka); pieces of a lifted line's bed often lie farther apart.

@@ -63,7 +63,7 @@ const ATLAS_EVENINGS = [sept(30), ...[1, 2, 4, 6, 7, 9, 13, 16].map(oct)];
 describe('Vyazma 1941 scenario', () => {
   const { events, sources, timeRange, situations, units, story } = VYAZMA_SCENARIO;
   const lastCalendarDay = timeRange.endDay - 1;
-  const frontOn = (day: number) => situations.find((s) => s.day === day)!.germanFront;
+  const frontOn = (day: number) => situations.find((s) => s.day === day)!.attackerFront;
 
   it('covers 30 September to 16 October 1941, 17 days', () => {
     expect(VYAZMA_SCENARIO.epoch).toEqual({ year: 1941, month: 9, day: 30 });
@@ -370,25 +370,27 @@ describe('Vyazma 1941 scenario', () => {
     });
 
     it('draws each front from beyond the northern edge of the map to beyond the southern edge', () => {
-      for (const { day, germanFront, reached } of situations) {
+      for (const { day, attackerFront, reached } of situations) {
         expect(reached, `day ${day}`).toBeUndefined();
-        expect(germanFront.length, `day ${day}`).toBeGreaterThan(10);
-        expect(germanFront[0].lat, `day ${day}`).toBeGreaterThanOrEqual(MAP_BOUNDS.north);
-        expect(germanFront.at(-1)!.lat, `day ${day}`).toBeLessThanOrEqual(MAP_BOUNDS.south);
+        expect(attackerFront.length, `day ${day}`).toBeGreaterThan(10);
+        expect(attackerFront[0].lat, `day ${day}`).toBeGreaterThanOrEqual(MAP_BOUNDS.north);
+        expect(attackerFront.at(-1)!.lat, `day ${day}`).toBeLessThanOrEqual(MAP_BOUNDS.south);
       }
     });
 
     it('runs every front from north to south without turning back', () => {
-      for (const { day, germanFront } of situations) {
-        for (let i = 1; i < germanFront.length; i++) {
-          expect(germanFront[i].lat, `day ${day}, point ${i}`).toBeLessThan(germanFront[i - 1].lat);
+      for (const { day, attackerFront } of situations) {
+        for (let i = 1; i < attackerFront.length; i++) {
+          expect(attackerFront[i].lat, `day ${day}, point ${i}`).toBeLessThan(
+            attackerFront[i - 1].lat,
+          );
         }
       }
     });
 
     it('keeps every front between the western and eastern edges of the map', () => {
-      for (const { day, germanFront } of situations) {
-        for (const point of germanFront) {
+      for (const { day, attackerFront } of situations) {
+        for (const point of attackerFront) {
           expect(point.lon, `day ${day}`).toBeGreaterThan(MAP_BOUNDS.west);
           expect(point.lon, `day ${day}`).toBeLessThan(MAP_BOUNDS.east);
         }
@@ -398,12 +400,12 @@ describe('Vyazma 1941 scenario', () => {
     it('shades a reach that never moves back west, and is never behind the evening front', () => {
       const latitudes = Array.from({ length: 62 }, (_, i) => MAP_BOUNDS.south + 0.05 + i * 0.1);
       let previous: readonly Point[] = [];
-      for (const { day, germanFront } of situations) {
+      for (const { day, attackerFront } of situations) {
         const reach = reachedLine(situations, day);
         for (const lat of latitudes) {
           const place = { lon: MAP_BOUNDS.west, lat };
           expect(kmAheadOf(reach, place), `day ${day}, ${lat}°N`).toBeLessThanOrEqual(
-            kmAheadOf(germanFront, place) + 1e-6,
+            kmAheadOf(attackerFront, place) + 1e-6,
           );
           if (previous.length > 0) {
             expect(kmAheadOf(reach, place), `day ${day}, ${lat}°N`).toBeLessThanOrEqual(
@@ -428,13 +430,13 @@ describe('Vyazma 1941 scenario', () => {
     });
 
     it('keeps every ring on the map and behind the front, with what the atlas writes of it', () => {
-      for (const { day, pockets, germanFront } of situations) {
+      for (const { day, pockets, attackerFront } of situations) {
         for (const pocket of pockets) {
           expect(pocket.outline.length, `day ${day}`).toBeGreaterThanOrEqual(3);
           expect(pocket.outline.every(isOnMap), `day ${day}`).toBe(true);
           const lon = pocket.outline.reduce((sum, p) => sum + p.lon, 0) / pocket.outline.length;
           const lat = pocket.outline.reduce((sum, p) => sum + p.lat, 0) / pocket.outline.length;
-          expect(kmAheadOf(germanFront, { lon, lat }), `day ${day}`).toBeLessThan(0);
+          expect(kmAheadOf(attackerFront, { lon, lat }), `day ${day}`).toBeLessThan(0);
           expect(pocket.description['zh-TW'], `day ${day}`).toMatch(/圖集/);
           expect(pocket.description.en, `day ${day}`).toBeTruthy();
         }
@@ -498,8 +500,8 @@ describe('Vyazma 1941 scenario', () => {
       const placeOf = (eventId: string, name: string) =>
         events.find((e) => e.id === eventId)!.places.find((p) => p.name.en === name)!.location;
       const moscow = placeOf('moscow-evacuation', 'Moscow');
-      for (const { day, germanFront } of situations)
-        expect(kmAheadOf(germanFront, moscow), `day ${day}`).toBeGreaterThan(60);
+      for (const { day, attackerFront } of situations)
+        expect(kmAheadOf(attackerFront, moscow), `day ${day}`).toBeGreaterThan(60);
       expect(kmAheadOf(frontOn(oct(2)), placeOf('orel', 'Oryol'))).toBeGreaterThan(0);
       // The sheet of 6 October already has a German symbol at Vyazma; that of 4 October has none.
       expect(kmAheadOf(frontOn(oct(4)), placeOf('vyazma-pocket', 'Vyazma'))).toBeGreaterThan(0);
@@ -514,8 +516,8 @@ describe('Vyazma 1941 scenario', () => {
       // Mozhaisk is still ahead of the last sheet; so is Tula, on every sheet.
       const cityAt = (id: string) => VYAZMA_CITIES.find((city) => city.id === id)!.location;
       expect(kmAheadOf(frontOn(oct(16)), cityAt('mozhaysk'))).toBeGreaterThan(0);
-      for (const { day, germanFront } of situations)
-        expect(kmAheadOf(germanFront, cityAt('tula')), `day ${day}`).toBeGreaterThan(0);
+      for (const { day, attackerFront } of situations)
+        expect(kmAheadOf(attackerFront, cityAt('tula')), `day ${day}`).toBeGreaterThan(0);
     });
 
     it('draws arrows only from the stated positions of the motorized corps', () => {

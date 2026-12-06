@@ -36,6 +36,8 @@ import { createTerrainTexture } from './terrain/terrain-texture';
 /** Everything the scene draws. It is plain data: the scene never decides what is on the map. */
 export interface MapSceneContent {
   readonly elevation: ElevationGrid;
+  /** How many scene units a kilometre on the ground takes; see `createMapProjection`. */
+  readonly mapScale: number;
   readonly rivers: readonly SceneRiver[];
   readonly borders: readonly SceneBorder[];
   readonly railways: readonly SceneRailway[];
@@ -90,8 +92,12 @@ export class MapScene {
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, MAX_PIXEL_RATIO));
     this.scene.background = new Color(SCENE_CONFIG.backgroundColor);
 
-    this.surface = createTerrainSurface(content.elevation, SCENE_CONFIG.verticalExaggeration);
-    const mapSize = this.surface.projection.sizeKm;
+    this.surface = createTerrainSurface(
+      content.elevation,
+      SCENE_CONFIG.verticalExaggeration,
+      content.mapScale,
+    );
+    const mapSize = this.surface.projection.size;
     const surfaceGeometry = createTerrainSurfaceGeometry(
       this.surface,
       SCENE_CONFIG.terrainMeshColumns,
@@ -126,15 +132,17 @@ export class MapScene {
 
   /**
    * Smoothly centres the view on a place, keeping the current viewing angle. `distanceKm` is how
-   * far the camera ends up from it; closer shows less of the map.
+   * far the camera ends up from it, in kilometres on the ground; closer shows less of the map.
+   * Without it the camera takes the usual distance for looking at one place.
    */
-  focusOn(
-    location: GeographicLocation,
-    distanceKm: number = SCENE_CONFIG.camera.focusDistance,
-  ): void {
+  focusOn(location: GeographicLocation, distanceKm?: number): void {
     const target = this.surface.positionAt(location);
+    const distance =
+      distanceKm === undefined
+        ? SCENE_CONFIG.camera.focusDistance
+        : distanceKm * this.surface.projection.scale;
     void this.controls.moveTo(target.x, 0, target.z, true);
-    void this.controls.dollyTo(distanceKm, true);
+    void this.controls.dollyTo(distance, true);
   }
 
   /**
@@ -222,7 +230,7 @@ export class MapScene {
     moveToInitialView(
       this.controls,
       this.camera,
-      this.surface.projection.sizeKm,
+      this.surface.projection.size,
       this.host.clientWidth,
       true,
     );
@@ -247,8 +255,8 @@ export class MapScene {
     const { grid, projection } = this.surface;
     const colorMap = createTerrainTexture(grid, {
       cellSizeMeters: {
-        eastWest: (projection.sizeKm.width * 1000) / (grid.width - 1),
-        northSouth: (projection.sizeKm.depth * 1000) / (grid.height - 1),
+        eastWest: ((projection.size.width / projection.scale) * 1000) / (grid.width - 1),
+        northSouth: ((projection.size.depth / projection.scale) * 1000) / (grid.height - 1),
       },
       reliefStrength: SCENE_CONFIG.hillshadeStrength,
     });

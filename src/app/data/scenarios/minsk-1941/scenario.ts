@@ -19,6 +19,7 @@ export const MINSK_SCENARIO: Scenario = {
   epoch: { year: 1941, month: 6, day: 22 },
   timeRange: { startDay: 0, endDay: 18 },
   units: MINSK_UNITS,
+  attacker: 'german',
   situations: MINSK_SITUATIONS,
   // The atlas draws every evening, so an evening without a situation shows none.
   situationsHold: false,

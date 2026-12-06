@@ -46,7 +46,7 @@ const pocket = (outline: Coordinates, description: LocalizedText): Pocket => ({
 /** One evening as drawn on the atlas sheet for that day. The atlas has no sheet for the others. */
 const evening = (day: number, front: Coordinates, pockets: readonly Pocket[]): FrontSituation => ({
   day,
-  germanFront: places(front),
+  attackerFront: places(front),
   pockets,
   arrows: [],
   sourceIds: ['okh-atlas'],

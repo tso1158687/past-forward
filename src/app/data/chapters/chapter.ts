@@ -3,7 +3,7 @@ import { LocalizedText } from '../../core/i18n/localized-text';
 import { City } from '../map/city';
 
 /** The chapters of the book. A chapter's id also names its folder of map assets in public/map/. */
-export type ChapterId = 'minsk-1941' | 'france-1940' | 'vyazma-1941';
+export type ChapterId = 'minsk-1941' | 'france-1940' | 'vyazma-1941' | 'shanghai-1937';
 
 /**
  * One chapter: a scenario and the map it plays on. Each chapter has its own region, so its
@@ -19,6 +19,12 @@ export interface Chapter {
    * chapter's rivers.json. Rivers not listed are drawn without a label.
    */
   readonly riverNames: Readonly<Record<string, LocalizedText>>;
+  /**
+   * How much larger than the other chapters' maps this one is drawn: 1 for a campaign that covers
+   * 600 to 800 km, 5 for a battle fought within 150 km. A presentation choice, made so that every
+   * chapter's map is about the same size on screen; distances in the data stay real kilometres.
+   */
+  readonly mapScale: number;
 }
 
 /** Where the chapter's baked map assets are served from, relative to the page. */

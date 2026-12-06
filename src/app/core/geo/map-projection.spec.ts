@@ -39,8 +39,18 @@ describe('createMapProjection', () => {
   it('reports the projected size of the bounds', () => {
     const northWest = projection.project({ lon: BOUNDS.west, lat: BOUNDS.north });
     const southEast = projection.project({ lon: BOUNDS.east, lat: BOUNDS.south });
-    expect(projection.sizeKm.width).toBeCloseTo(southEast.x - northWest.x);
-    expect(projection.sizeKm.depth).toBeCloseTo(southEast.z - northWest.z);
+    expect(projection.size.width).toBeCloseTo(southEast.x - northWest.x);
+    expect(projection.size.depth).toBeCloseTo(southEast.z - northWest.z);
+  });
+
+  it('draws a kilometre as `scale` map units', () => {
+    const enlarged = createMapProjection(BOUNDS, 5);
+    const plain = projection.project(MINSK);
+    const scaled = enlarged.project(MINSK);
+    expect(scaled.x).toBeCloseTo(plain.x * 5);
+    expect(scaled.z).toBeCloseTo(plain.z * 5);
+    expect(enlarged.size.width).toBeCloseTo(projection.size.width * 5);
+    expect(enlarged.unproject(scaled).lon).toBeCloseTo(MINSK.lon, 9);
   });
 
   it('keeps distances within 3% of the great-circle distance inside the region', () => {

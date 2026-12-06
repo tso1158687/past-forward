@@ -1,5 +1,6 @@
 import { MilitaryUnit, UnitPosition } from '../../core/history/scenario';
 import { WorldState } from '../../core/history/world-state';
+import { MESSAGES_ZH_TW } from '../i18n/messages.zh-TW';
 import { sameUnitMarkers, toUnitMarkers, toUnitTrails, unitTransition } from './unit-markers';
 
 const position = (day: number, lon: number, estimated = false): UnitPosition => ({
@@ -38,7 +39,7 @@ const UNITS = [
 ];
 const TEXT = {
   text: (value: { 'zh-TW': string }) => value['zh-TW'],
-  typeCharacter: { 'motorized-corps': '甲', army: '步' },
+  typeCharacter: MESSAGES_ZH_TW.units.typeCharacter,
   factionCharacter: { french: '法' },
 };
 

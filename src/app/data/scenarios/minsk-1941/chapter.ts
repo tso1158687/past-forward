@@ -9,4 +9,5 @@ export const MINSK_CHAPTER: Chapter = {
   scenario: MINSK_SCENARIO,
   cities: MINSK_CITIES,
   riverNames: MINSK_RIVER_NAMES,
+  mapScale: 1,
 };

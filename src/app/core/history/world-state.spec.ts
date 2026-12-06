@@ -64,6 +64,7 @@ const SCENARIO: Scenario = {
   epoch: { year: 1941, month: 6, day: 22 },
   timeRange: { startDay: 0, endDay: 10 },
   units: [MOVER, STATIONARY, SIGHTED],
+  attacker: 'german',
   situations: [],
   situationsHold: false,
   story: [],
@@ -186,7 +187,7 @@ describe('deriveWorldState', () => {
   it('shows the front situation of the calendar day, and none on a day without one', () => {
     const evening = {
       day: 9,
-      germanFront: [
+      attackerFront: [
         { lon: 27, lat: 56 },
         { lon: 28, lat: 50 },
       ],
@@ -204,7 +205,7 @@ describe('deriveWorldState', () => {
   it('keeps showing the latest earlier situation when the scenario holds situations', () => {
     const evening: FrontSituation = {
       day: 4,
-      germanFront: [],
+      attackerFront: [],
       pockets: [],
       arrows: [],
       sourceIds: ['source'],

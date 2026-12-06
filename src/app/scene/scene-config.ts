@@ -1,5 +1,6 @@
 /**
- * Tunable presentation constants. Scene units are kilometres on the map plane; +y is up.
+ * Tunable presentation constants. Scene units are kilometres on the map plane times the
+ * chapter's map scale (1 for a campaign-sized region); +y is up.
  */
 export const SCENE_CONFIG = {
   /**

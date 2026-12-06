@@ -158,6 +158,7 @@ export class MapView {
   private toSceneContent(assets: MapAssets): MapSceneContent {
     return {
       elevation: assets.elevation,
+      mapScale: this.chapter.mapScale,
       rivers: assets.rivers.map((river) => {
         const name = this.chapter.riverNames[river.name];
         return { ...river, label: name ? this.i18n.text(name) : undefined };

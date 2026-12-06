@@ -4,7 +4,7 @@ const BOUNDS = { west: 20, east: 30, south: 50, north: 56 };
 
 const situation = (day: number): FrontSituation => ({
   day,
-  germanFront: [
+  attackerFront: [
     { lon: 24, lat: 56.5 },
     { lon: 25, lat: 53 },
     { lon: 24.5, lat: 49.5 },
@@ -39,9 +39,12 @@ describe('situationOn', () => {
 });
 
 describe('reachedLine', () => {
-  const evening = (day: number, germanFront: FrontSituation['germanFront']): FrontSituation => ({
+  const evening = (
+    day: number,
+    attackerFront: FrontSituation['attackerFront'],
+  ): FrontSituation => ({
     ...situation(day),
-    germanFront,
+    attackerFront,
   });
   // Day 1 pushes ahead in the north, day 2 in the south; day 2 falls back in the north.
   const situations = [
@@ -60,7 +63,7 @@ describe('reachedLine', () => {
   ];
 
   it('is the evening front itself on the first evening', () => {
-    expect(reachedLine(situations, 0)).toEqual(situations[0].germanFront);
+    expect(reachedLine(situations, 0)).toEqual(situations[0].attackerFront);
   });
 
   it('keeps the farthest point of every evening so far, meeting where the fronts cross', () => {
@@ -72,7 +75,7 @@ describe('reachedLine', () => {
   });
 
   it('ignores evenings after the day', () => {
-    expect(reachedLine(situations, 1)).toEqual(situations[1].germanFront);
+    expect(reachedLine(situations, 1)).toEqual(situations[1].attackerFront);
   });
 
   it('has no line before the first evening with a front', () => {
@@ -82,7 +85,7 @@ describe('reachedLine', () => {
 
 describe('advanceArea', () => {
   it('closes the front line along the western edge of the map', () => {
-    expect(advanceArea(situation(0).germanFront, BOUNDS)).toEqual([
+    expect(advanceArea(situation(0).attackerFront, BOUNDS)).toEqual([
       { lon: 20, lat: 56.5 },
       { lon: 24, lat: 56.5 },
       { lon: 25, lat: 53 },

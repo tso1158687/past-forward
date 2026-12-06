@@ -10,17 +10,19 @@
 | 第一個歷史章節 | Past Forward: Operation Barbarossa／歷史進行式：巴巴羅薩行動 |
 | 第二個歷史章節 | Past Forward: The Fall of France／歷史進行式：法國戰役 |
 | 第三個歷史章節 | Past Forward: Operation Typhoon／歷史進行式：颱風行動 |
+| 第四個歷史章節 | Past Forward: The Battle of Shanghai／歷史進行式：淞滬會戰 |
 | 長期方向 | 歷史探索、架空歷史、AI 戰略模擬 |
 
-目前有三章，在標題下方的「章節」切換：
+目前有四章，在標題下方的「章節」切換：
 
 | 章節 | 範圍 | 網址 |
 | --- | --- | --- |
 | 巴巴羅薩行動：明斯克 | 1941 年 6 月 22 日至 7 月 9 日，中央集團軍群在明斯克方向的攻勢 | 預設，或 `?chapter=minsk-1941` |
 | 法國戰役：黃色方案 | 1940 年 5 月 10 日至 6 月 4 日，從入侵荷比盧到敦克爾克撤退結束 | `?chapter=france-1940` |
 | 颱風行動：維亞濟馬與布良斯克 | 1941 年 9 月 30 日至 10 月 16 日，從第 2 裝甲集群進攻到莫斯科開始疏散 | `?chapter=vyazma-1941` |
+| 淞滬會戰 | 1937 年 8 月 13 日至 11 月 12 日，從閘北開火到南市陷落 | `?chapter=shanghai-1937` |
 
-各章的功能相同，史料的條件不同：第一章有逐日的德軍圖集，第二章沒有，所以第二章有比較多標示為推算或估計的內容，見下面「第二章：法國戰役」；第三章用同一本圖集，但 17 天裡只有 9 個晚上有圖，而且只畫德軍，見「第三章：維亞濟馬—布良斯克」。
+各章的功能相同，史料的條件不同：第一章有逐日的德軍圖集，第二章沒有，所以第二章有比較多標示為推算或估計的內容，見下面「第二章：法國戰役」；第三章用同一本圖集，但 17 天裡只有 9 個晚上有圖，而且只畫德軍，見「第三章：維亞濟馬—布良斯克」；第四章沒有參考影片，也沒有任何逐日的態勢圖，戰線全是估計，國軍只有五個師有棋子，見「第四章：淞滬會戰」。
 
 第一章的進度：**Milestone 1 至 6 完成**：MVP 的五個里程碑做完後，Milestone 6 打磨了第一章（圖層開關、面板不擋地圖、棋子避讓、載入更快、倒轉播放）。時間軸上有 12 個對照過史料的事件，地圖上有 11 支部隊的棋子（德軍 5 個摩托化軍與 2 個集團軍、蘇軍 4 個集團軍），每一筆位置都附來源與核對程度；換日期時棋子會滑行，後面留下軌跡線。另有每晚的德軍前緣與推進範圍、前緣後方的蘇軍（兩個包圍圈），以及圖集上每晚的德軍藍色箭頭；前兩者標為估計。底圖上另有 1941 年已通車的 10 條主要鐵路。按標題下的「開始導覽」可以照 14 站的旁白走完這一章。
 
@@ -41,7 +43,7 @@ pnpm start        # 開發伺服器，http://localhost:4200
 | `pnpm test:watch` | 單元測試（監看模式） |
 | `pnpm lint` | ESLint |
 | `pnpm format` / `pnpm format:check` | Prettier |
-| `pnpm bake:map <章節>` | 從開放資料重新產生 `public/map/<章節>/` 的地形、河流、國界與鐵路；章節是 `minsk-1941`、`france-1940` 或 `vyazma-1941`，設定在 `tools/map-chapters.mjs` |
+| `pnpm bake:map <章節>` | 從開放資料重新產生 `public/map/<章節>/` 的地形、河流、國界與鐵路；章節是 `minsk-1941`、`france-1940`、`vyazma-1941` 或 `shanghai-1937`，設定在 `tools/map-chapters.mjs` |
 
 ### 線上版
 
@@ -66,7 +68,7 @@ pnpm start        # 開發伺服器，http://localhost:4200
 
 ## 畫面上的內容從哪裡來
 
-以下到「資料授權與署名」之前講的是第一章；另外兩章不同的地方在後面的「第二章：法國戰役」與「第三章：維亞濟馬—布良斯克」。
+以下到「資料授權與署名」之前講的是第一章；另外三章不同的地方在後面的「第二章：法國戰役」、「第三章：維亞濟馬—布良斯克」與「第四章：淞滬會戰」。
 
 | 內容 | 來源 | 說明 |
 | --- | --- | --- |
@@ -160,17 +162,39 @@ pnpm start        # 開發伺服器，http://localhost:4200
 讀圖的讀數、裁決與產生資料的程式在 [tools/atlas-reading/vyazma-1941/](tools/atlas-reading/vyazma-1941/README.md)。
 時間軸的起訖是 1941 年 9 月 30 日至 10 月 16 日，共 17 天；莫扎伊斯克失守與之後的莫斯科城下之戰沒有做。
 
+### 第四章：淞滬會戰
+
+地圖範圍是上海與它的四周，西到蘇州、南到杭州灣（東經 120.45 至 122.05 度、北緯 30.5 至 31.9 度，約 152 × 156 公里）。這一仗打在一百五十公里以內，所以這一章的地圖在畫面上放大五倍；資料裡的距離仍是真實的公里。
+這一章沒有參考影片，來源是自己找的。和前三章不同的地方：
+
+| 內容 | 第四章的做法 | 依據 |
+| --- | --- | --- |
+| 來源 | 美國外交文件集 1937 年卷、日本亞洲歷史資料中心公開的陸軍檔案影像、美軍編的日本專論、美國海軍陸戰隊隊史、1939 年《中國年鑑》、《申報》逐日轉錄。國軍的官方戰史與近年的專書都還在版權期內，沒有讀：日軍一側有一手紀錄，國軍一側幾乎只有報紙與二手研究 | [docs/research/shanghai-events-verified.md](docs/research/shanghai-events-verified.md) |
+| 地形 | 三十公尺以下的起伏畫成平地（高程資料量到的多半是今日的樓房）；海岸線與長江口的沙洲是今日的形狀 | [docs/research/shanghai-borders.md](docs/research/shanghai-borders.md) |
+| 河流 | 黃浦江、蘇州河（吳淞江）、蘊藻浜與運河，全部取自 OpenStreetMap | 同上 |
+| 界線 | 公共租界與法租界，取自 OpenHistoricalMap；越界築路區、國防工事線沒有畫 | 同上 |
+| 城鎮 | 38 個，座標用老鎮的位置，名稱用 1937 年的寫法 | [docs/research/shanghai-place-names.md](docs/research/shanghai-place-names.md) |
+| 事件 | 26 個：23 個確認、2 個只有二手來源、1 個有爭議。日期有出入時採日軍紀錄，中方報導寫在說明裡 | [docs/research/shanghai-events-verified.md](docs/research/shanghai-events-verified.md) |
+| 部隊 | 13 個棋子、62 筆位置。日軍 8 個（海軍特別陸戰隊、6 個師團、1 個支隊）；國軍只有 5 個師，遠少於實際，位置都是二手的 | [docs/research/shanghai-unit-positions.md](docs/research/shanghai-unit-positions.md) |
+| 每晚的態勢 | 17 個晚上的日軍戰線與到達範圍，全部是估計：把來源寫明「某日占領某地」的村鎮連起來圍成的，不是讀圖讀出來的。淡紅色是日軍到達的範圍，藍色斜線的小圈是四行倉庫 | [docs/research/shanghai-front-situation.md](docs/research/shanghai-front-situation.md) |
+| 箭頭 | 程式把每個日軍棋子前後兩晚的位置連起來 | 同上 |
+| 鐵路 | 京滬（原滬寧）與滬杭甬兩條；通車年份只有維基百科的依據 | [docs/research/shanghai-railways.md](docs/research/shanghai-railways.md) |
+| 導覽 | 18 站，三題猜測、兩個決策點 | [docs/research/shanghai-story.md](docs/research/shanghai-story.md) |
+
+每一晚態勢的依據與產生資料的程式在 [tools/front-reading/shanghai-1937/](tools/front-reading/shanghai-1937/README.md)。
+時間軸的起訖是 1937 年 8 月 13 日至 11 月 12 日，共 92 天；之後往南京的追擊沒有做。
+
 ### 資料授權與署名
 
 地圖右下角常駐一行署名，依各資料的授權要求：
 
-- 鐵路、第二與第三章補的河流與運河、部分城市座標：© OpenStreetMap 貢獻者，[ODbL](https://www.openstreetmap.org/copyright)。
+- 鐵路、第二與第三章補的河流與運河、第四章的全部河流、部分城市座標：© OpenStreetMap 貢獻者，[ODbL](https://www.openstreetmap.org/copyright)。
 - 地形：[Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)。適用於這張地圖範圍的署名原文：
   - Europe terrain data produced using Copernicus data and information funded by the European Union - EU-DEM layers
   - Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration
   - United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey
-- 國界：第一章取自 OpenHistoricalMap（CC0），第二章取自 Natural Earth（公有領域）；河流：Natural Earth。第二章的馬其諾防線工事座標取自 Wikidata（CC0）。
-- 第一章的部隊位置與態勢讀自 1942 年德軍圖集，掃描檔在維基共享資源標為公有領域。第二章的態勢讀自美國陸軍軍官學校戰史系的戰役圖與英國官方戰史的附圖；我們只讀圖上的線，沒有重製圖。第三章讀的是同一本 1942 年德軍圖集，掃描取自美國國會圖書館（公有領域）。
+- 國界：第一章取自 OpenHistoricalMap（CC0），第二章取自 Natural Earth（公有領域）；第四章的租界界線取自 OpenHistoricalMap（CC0）；河流：Natural Earth。第二章的馬其諾防線工事座標取自 Wikidata（CC0）。
+- 第一章的部隊位置與態勢讀自 1942 年德軍圖集，掃描檔在維基共享資源標為公有領域。第二章的態勢讀自美國陸軍軍官學校戰史系的戰役圖與英國官方戰史的附圖；我們只讀圖上的線，沒有重製圖。第三章讀的是同一本 1942 年德軍圖集，掃描取自美國國會圖書館（公有領域）。第四章的日軍位置讀自日本防衛省防衛研究所收藏、亞洲歷史資料中心公開的檔案影像；我們只讀內容，沒有重製影像。
 
 ## 專案結構
 
@@ -184,11 +208,11 @@ src/app/
     history/  劇本、事件、來源與部隊的型別；由日期推導世界狀態
     i18n/     多語系文字型別
   data/     靜態資料：章節清單（chapters/）、地圖資產載入（map/），以及每一章自己的資料
-            （scenarios/minsk-1941、scenarios/france-1940、scenarios/vyazma-1941：城市、河流名稱、事件、部隊、態勢、國界、鐵路、導覽與來源）
+            （scenarios/minsk-1941、scenarios/france-1940、scenarios/vyazma-1941、scenarios/shanghai-1937：城市、河流名稱、事件、部隊、態勢、國界、鐵路、導覽與來源）
   scene/    three.js 呈現層：地形、河流、國界、標籤、單位與事件地點標記、鏡頭。不含歷史邏輯，也不依賴 Angular
   ui/       Angular 元件（地圖、時間軸、事件面板）、目前章節（chapters/）、時間軸狀態管理與介面文字
 tools/      離線資料烘焙腳本（bake-map-data.mjs，各章的設定在 map-chapters.mjs）；
-            atlas-reading/ 是第一章讀圖集的工具、讀數與裁決（第三章的在 atlas-reading/vyazma-1941/）；front-reading/france-1940/ 是第二章讀戰線的
+            atlas-reading/ 是第一章讀圖集的工具、讀數與裁決（第三章的在 atlas-reading/vyazma-1941/）；front-reading/france-1940/ 是第二章讀戰線的，front-reading/shanghai-1937/ 是第四章每晚態勢的紀錄與產生器；research/ 是查證用的小工具
 public/map/ 烘焙產生的地圖資產，每章一個資料夾
 docs/       專案概要、路線、決策紀錄、開發日誌、史料研究
 ```
@@ -201,7 +225,7 @@ docs/       專案概要、路線、決策紀錄、開發日誌、史料研究
 
 ## 已知限制
 
-第二章特有的限制（沒有逐日圖集、部隊位置稀疏、戰線只有 12 個晚上等）列在 [docs/roadmap.md](docs/roadmap.md) 的 Milestone 7；第三章的（只畫德軍、圖集只有 9 個晚上、蘇方的經過大半只有維基百科等）列在 Milestone 10。以下是共通的與第一章的：
+第二章特有的限制（沒有逐日圖集、部隊位置稀疏、戰線只有 12 個晚上等）列在 [docs/roadmap.md](docs/roadmap.md) 的 Milestone 7；第三章的（只畫德軍、圖集只有 9 個晚上、蘇方的經過大半只有維基百科等）列在 Milestone 10；第四章的（戰線全是估計、國軍只有五個師、國軍一側沒有一手來源等）列在 Milestone 11。以下是共通的與第一章的：
 
 - 地形解析度約 0.4 公里，拉到最近時會看得出模糊。
 - 投影是簡單的等距圓柱投影，區域南北邊緣的東西向比例誤差約 6%。
@@ -219,7 +243,7 @@ docs/       專案概要、路線、決策紀錄、開發日誌、史料研究
 | 做到哪裡、下一步是什麼 | [docs/roadmap.md](docs/roadmap.md) |
 | 為什麼這樣選（技術與設計決策） | [docs/decisions.md](docs/decisions.md) |
 | 每次做了什麼、留下什麼沒做完 | [docs/devlog.md](docs/devlog.md) |
-| 史料研究：影片說了什麼、查證到哪裡 | [docs/research/](docs/research/)（`minsk-` 開頭是第一章，`france-` 開頭是第二章，`vyazma-` 開頭是第三章） |
+| 史料研究：影片說了什麼、查證到哪裡 | [docs/research/](docs/research/)（`minsk-` 開頭是第一章，`france-` 開頭是第二章，`vyazma-` 開頭是第三章，`shanghai-` 開頭是第四章） |
 | 要再加一章，照什麼順序做 | [docs/chapter-playbook.md](docs/chapter-playbook.md) |
 
 `CLAUDE.md` 是給 AI 協作工具看的專案規則，內容包含「每次工作結束前要更新上面哪些文件」。

@@ -133,6 +133,23 @@
     0 0 5px #fff0ec;
 }
 
+/* Where the side on the offensive is drawn in red, the two names swap colours with the shading. */
+.situation-label-front[data-tone='red'] {
+  color: #7a140c;
+  text-shadow:
+    0 0 3px #fff0ec,
+    0 0 3px #fff0ec,
+    0 0 5px #fff0ec;
+}
+
+.situation-label-pocket[data-tone='red'] {
+  color: #123a7a;
+  text-shadow:
+    0 0 3px #e6f0ff,
+    0 0 3px #e6f0ff,
+    0 0 5px #e6f0ff;
+}
+
 /*
  * The name tag of a unit, shown above its piece while the piece is hovered or selected: an
  * emblem for the side (iron cross or red star) and the unit's designation, in a frame of the
@@ -202,11 +219,23 @@
   background: rgb(82 40 14 / 92%);
 }
 
-/* The Allied sides have no emblem; the piece itself carries the country's character. */
+.unit-marker[data-faction='chinese'] {
+  border-color: #8fb4dc;
+  background: rgb(22 40 78 / 92%);
+}
+
+.unit-marker[data-faction='japanese'] {
+  border-color: #e0685c;
+  background: rgb(72 26 24 / 92%);
+}
+
+/* These sides have no emblem; the piece itself carries the country's character. */
 .unit-marker[data-faction='french']::before,
 .unit-marker[data-faction='british']::before,
 .unit-marker[data-faction='belgian']::before,
-.unit-marker[data-faction='dutch']::before {
+.unit-marker[data-faction='dutch']::before,
+.unit-marker[data-faction='chinese']::before,
+.unit-marker[data-faction='japanese']::before {
   display: none;
 }
 

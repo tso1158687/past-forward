@@ -44,12 +44,14 @@ ul {
   letter-spacing: 0.1em;
 }
 
-.faction[data-faction='german'] {
+.faction[data-faction='german'],
+.faction[data-faction='chinese'] {
   color: #8fb4dc;
 }
 
 .faction[data-faction='soviet'],
-.faction[data-faction='french'] {
+.faction[data-faction='french'],
+.faction[data-faction='japanese'] {
   color: #ef8a7e;
 }
 

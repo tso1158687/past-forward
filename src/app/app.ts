@@ -48,7 +48,7 @@ import { UnitPanel } from './ui/units/unit-panel';
 const WIDE_SCREEN_QUERY = '(min-width: 1200px)';
 /**
  * How close the camera may come when it shows a guess beside its answer on a stop that has no
- * view of its own.
+ * view of its own: this many kilometres on a map drawn at scale 1, fewer on one drawn larger.
  */
 const CLOSEST_REVEAL_KM = 260;
 /** A touch screen with no mouse or trackpad. */
@@ -134,6 +134,7 @@ export class App {
   private readonly fullSituationView = computed(() =>
     toSituationView(
       this.situation(),
+      this.timeline.scenario.attacker,
       this.reach(),
       this.i18n.chapterMessages().situation,
       (text) => this.i18n.text(text),
@@ -184,7 +185,8 @@ export class App {
       this.selectedCityId.set(null);
       const result = untracked(this.story.currentResult);
       if (result) {
-        const camera = revealCamera(result, stop.camera?.distanceKm ?? CLOSEST_REVEAL_KM);
+        const closest = stop.camera?.distanceKm ?? CLOSEST_REVEAL_KM / this.chapter.mapScale;
+        const camera = revealCamera(result, closest);
         this.mapView().focusOn(camera.target, camera.distanceKm);
         this.revealAfterRender(result.actual);
       } else if (stop.camera) this.focusClear(stop.camera.target, stop.camera.distanceKm);

@@ -23,7 +23,9 @@ export function situationWithLayers(
   if (!view || (layers.front && layers.arrows)) return view;
   return {
     ...view,
-    ...(layers.front ? {} : { front: [], reach: [], reachAreas: [], pockets: [] }),
+    ...(layers.front
+      ? {}
+      : { front: [], furtherFronts: [], reach: [], reachAreas: [], pockets: [] }),
     ...(layers.arrows ? {} : { arrows: [] }),
   };
 }

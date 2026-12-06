@@ -34,10 +34,18 @@ export interface UnitPosition {
 }
 
 /** Whose unit it is. Each chapter uses the sides that fought in it. */
-export type Faction = 'german' | 'soviet' | 'french' | 'british' | 'belgian' | 'dutch';
+export type Faction =
+  'german' | 'soviet' | 'french' | 'british' | 'belgian' | 'dutch' | 'chinese' | 'japanese';
 
 /** What kind of formation a unit is; decides the symbol on its piece. */
-export type UnitType = 'motorized-corps' | 'army';
+/**
+ * The kind of formation a piece stands for. `motorized-corps` and `army` are the German and Soviet
+ * formations of 1940–41; the rest are those of the fighting around Shanghai in 1937: a division
+ * (Chinese 師, Japanese 師団), a detachment formed for one task (支隊), the Japanese navy's landing
+ * force, and the Chinese corps (軍) and army group (集團軍).
+ */
+export type UnitType =
+  'motorized-corps' | 'army' | 'division' | 'detachment' | 'landing-force' | 'corps' | 'army-group';
 
 export interface MilitaryUnit {
   readonly id: string;
@@ -121,6 +129,8 @@ export interface Scenario {
   readonly epoch: CalendarDate;
   readonly timeRange: TimeRange;
   readonly units: readonly MilitaryUnit[];
+  /** The side on the offensive: the one whose front and advance the situations trace. */
+  readonly attacker: Faction;
   /** At most one per calendar day, in order of `day`. */
   readonly situations: readonly FrontSituation[];
   /**

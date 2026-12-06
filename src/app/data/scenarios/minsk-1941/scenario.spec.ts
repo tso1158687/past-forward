@@ -270,11 +270,11 @@ describe('Minsk 1941 scenario', () => {
     });
 
     it('draws each front from beyond the northern edge of the map to beyond the southern edge', () => {
-      for (const { day, germanFront } of situations) {
-        expect(germanFront.length, `day ${day}`).toBeGreaterThanOrEqual(2);
-        expect(germanFront[0].lat, `day ${day}`).toBeGreaterThanOrEqual(MAP_BOUNDS.north);
-        expect(germanFront.at(-1)!.lat, `day ${day}`).toBeLessThanOrEqual(MAP_BOUNDS.south);
-        const latitudes = germanFront.map((point) => point.lat);
+      for (const { day, attackerFront } of situations) {
+        expect(attackerFront.length, `day ${day}`).toBeGreaterThanOrEqual(2);
+        expect(attackerFront[0].lat, `day ${day}`).toBeGreaterThanOrEqual(MAP_BOUNDS.north);
+        expect(attackerFront.at(-1)!.lat, `day ${day}`).toBeLessThanOrEqual(MAP_BOUNDS.south);
+        const latitudes = attackerFront.map((point) => point.lat);
         expect(latitudes, `day ${day}`).toEqual([...latitudes].sort((a, b) => b - a));
       }
     });
@@ -314,9 +314,11 @@ describe('Minsk 1941 scenario', () => {
     });
 
     it('runs every front from north to south without turning back', () => {
-      for (const { day, germanFront } of situations) {
-        for (let i = 1; i < germanFront.length; i++) {
-          expect(germanFront[i].lat, `day ${day}, point ${i}`).toBeLessThan(germanFront[i - 1].lat);
+      for (const { day, attackerFront } of situations) {
+        for (let i = 1; i < attackerFront.length; i++) {
+          expect(attackerFront[i].lat, `day ${day}, point ${i}`).toBeLessThan(
+            attackerFront[i - 1].lat,
+          );
         }
       }
     });
@@ -324,13 +326,13 @@ describe('Minsk 1941 scenario', () => {
     it('shades a reach that never moves back west, and is never behind the evening front', () => {
       const latitudes = Array.from({ length: 56 }, (_, i) => MAP_BOUNDS.south + i * 0.1);
       let previous: readonly Point[] = [];
-      for (const { day, germanFront } of situations) {
+      for (const { day, attackerFront } of situations) {
         const reach = reachedLine(situations, day);
         for (const lat of latitudes) {
           const place = { lon: MAP_BOUNDS.west, lat };
           // The reach lies at or east of every point a line passes through at that latitude.
           expect(kmAheadOf(reach, place), `day ${day}, ${lat}°N`).toBeLessThanOrEqual(
-            kmAheadOf(germanFront, place) + 1e-6,
+            kmAheadOf(attackerFront, place) + 1e-6,
           );
           if (previous.length > 0) {
             expect(kmAheadOf(reach, place), `day ${day}, ${lat}°N`).toBeLessThanOrEqual(
@@ -360,7 +362,7 @@ describe('Minsk 1941 scenario', () => {
       ];
       for (const { event: id, day, places } of reached) {
         const event = events.find((candidate) => candidate.id === id);
-        const front = situations.find((situation) => situation.day === day)?.germanFront ?? [];
+        const front = situations.find((situation) => situation.day === day)?.attackerFront ?? [];
         for (const name of places) {
           const place = event?.places.find((candidate) => candidate.name.en === name);
           if (!place) throw new Error(`${id} has no place "${name}"`);
@@ -371,7 +373,7 @@ describe('Minsk 1941 scenario', () => {
       }
       // Where the Dvina was first crossed on 4 July is disputed; one of the two places will do.
       const crossing = events.find((event) => event.id === 'advance-resumes');
-      const front = situations.find((situation) => situation.day === 12)?.germanFront ?? [];
+      const front = situations.find((situation) => situation.day === 12)?.attackerFront ?? [];
       const nearest = Math.min(
         ...(crossing?.places ?? []).map((place) => kmAheadOf(front, place.location)),
       );

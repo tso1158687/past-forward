@@ -11,6 +11,7 @@ import { CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
 import { ElevationGrid } from '../../core/geo/elevation-grid';
 import { GeographicLocation } from '../../core/geo/geo-types';
 import { advanceArea } from '../../core/history/front-situation';
+import { Faction } from '../../core/history/scenario';
 import { isSea } from '../terrain/terrain-palette';
 import { TerrainSurface } from '../terrain/terrain-surface';
 import { arrowShape } from './arrow-shape';
@@ -18,13 +19,17 @@ import { createLabel } from './label';
 
 /** What to shade on the map for one evening. Everything in it is an estimate. */
 export interface SituationView {
-  /** A line through the foremost German units that evening, drawn dashed. */
+  /** The side on the offensive; the shading takes its colour. */
+  readonly attacker: Faction;
+  /** A line through the attacker's foremost units that evening, drawn dashed. */
   readonly front: readonly GeographicLocation[];
+  /** Stretches of the front apart from that line, drawn the same way but not named. */
+  readonly furtherFronts: readonly (readonly GeographicLocation[])[];
   /** Everything the foremost units had reached by that evening lies west of this; it is shaded. */
   readonly reach: readonly GeographicLocation[];
   /** Further areas reached by that evening, each a closed outline; shaded the same way. */
   readonly reachAreas: readonly (readonly GeographicLocation[])[];
-  /** The German arrows of the evening, as drawn on the source: tail to tip. */
+  /** The attacker's arrows of the evening, as drawn on the source: tail to tip. */
   readonly arrows: readonly SituationArrowView[];
   readonly frontLabel: string;
   readonly pockets: readonly SituationPocket[];
@@ -44,16 +49,50 @@ export interface SituationPocket {
 
 /** The painting is this many pixels wide; the height follows the map's proportions. */
 const CANVAS_WIDTH = 1536;
-const ADVANCE_FILL = 'rgba(47, 111, 196, 0.26)';
-const FRONT_STROKE = 'rgba(28, 74, 150, 0.85)';
-const POCKET_FILL = 'rgba(216, 67, 47, 0.3)';
-const POCKET_STROKE = 'rgba(160, 32, 20, 0.9)';
-const HATCH_STROKE = 'rgba(160, 32, 20, 0.55)';
+
+/** The colours of one side's shading: its advance and arrows, or the forces of it cut off. */
+interface Tone {
+  readonly advanceFill: string;
+  readonly frontStroke: string;
+  readonly pocketFill: string;
+  readonly pocketStroke: string;
+  readonly hatchStroke: string;
+  readonly arrowStroke: string;
+  readonly arrowCasing: string;
+}
+
+const BLUE: Tone = {
+  advanceFill: 'rgba(47, 111, 196, 0.26)',
+  frontStroke: 'rgba(28, 74, 150, 0.85)',
+  pocketFill: 'rgba(47, 111, 196, 0.3)',
+  pocketStroke: 'rgba(22, 58, 140, 0.9)',
+  hatchStroke: 'rgba(22, 58, 140, 0.55)',
+  arrowStroke: 'rgba(22, 58, 140, 0.95)',
+  arrowCasing: 'rgba(230, 240, 255, 0.75)',
+};
+const RED: Tone = {
+  advanceFill: 'rgba(216, 67, 47, 0.24)',
+  frontStroke: 'rgba(160, 32, 20, 0.85)',
+  pocketFill: 'rgba(216, 67, 47, 0.3)',
+  pocketStroke: 'rgba(160, 32, 20, 0.9)',
+  hatchStroke: 'rgba(160, 32, 20, 0.55)',
+  arrowStroke: 'rgba(150, 26, 16, 0.95)',
+  arrowCasing: 'rgba(255, 238, 232, 0.75)',
+};
+
+/**
+ * The attacker's advance is shaded in the colour of its pieces and the forces cut off behind it
+ * in the other one: blue and red for the German offensives, red and blue for the Japanese one.
+ */
+function tonesFor(attacker: Faction): { readonly name: string; advance: Tone; pocket: Tone } {
+  return attacker === 'japanese'
+    ? { name: 'red', advance: RED, pocket: BLUE }
+    : { name: 'blue', advance: BLUE, pocket: RED };
+}
+
 const HATCH_SPACING_PIXELS = 7;
 /** Estimates are drawn with dashed edges, like estimated unit positions. */
 const DASH_PIXELS = [9, 6];
-const ARROW_STROKE = 'rgba(22, 58, 140, 0.95)';
-const ARROW_CASING = 'rgba(230, 240, 255, 0.75)';
 const ARROW_WIDTH_PIXELS = 4;
 const ARROW_DASH_PIXELS = [8, 5];
 /** Length of the arrowhead along the shaft, and its half-width, in painting pixels. */
@@ -74,7 +113,7 @@ interface Sheet {
 }
 
 /**
- * Shades the estimated German advance and the forces cut off behind it onto the relief. The
+ * Shades the attacker's estimated advance and the forces cut off behind it onto the relief. The
  * shading is painted on a texture laid over the terrain, so it follows hills and is hidden behind
  * them like the ground itself. A new evening fades in over the previous one; no in-between shape
  * is ever drawn.
@@ -168,6 +207,7 @@ export class SituationLayer {
     if (!context) return;
     context.clearRect(0, 0, canvas.width, canvas.height);
     if (view) {
+      const { advance, pocket: cutOff } = tonesFor(view.attacker);
       const trace = (points: readonly GeographicLocation[], close: boolean) => {
         context.beginPath();
         points.forEach((location, i) => {
@@ -190,27 +230,29 @@ export class SituationLayer {
       }
       context.save();
       context.clip();
-      context.fillStyle = ADVANCE_FILL;
+      context.fillStyle = advance.advanceFill;
       context.fillRect(0, 0, canvas.width, canvas.height);
       context.restore();
 
       context.lineJoin = 'round';
       context.setLineDash(DASH_PIXELS);
-      trace(view.front, false);
-      context.strokeStyle = FRONT_STROKE;
+      context.strokeStyle = advance.frontStroke;
       context.lineWidth = 3.5;
-      context.stroke();
+      for (const front of [view.front, ...view.furtherFronts]) {
+        trace(front, false);
+        context.stroke();
+      }
 
-      const hatch = context.createPattern(hatchTile(), 'repeat');
+      const hatch = context.createPattern(hatchTile(cutOff.hatchStroke), 'repeat');
       for (const pocket of view.pockets) {
         trace(pocket.outline, true);
-        context.fillStyle = POCKET_FILL;
+        context.fillStyle = cutOff.pocketFill;
         context.fill();
         if (hatch) {
           context.fillStyle = hatch;
           context.fill();
         }
-        context.strokeStyle = POCKET_STROKE;
+        context.strokeStyle = cutOff.pocketStroke;
         context.lineWidth = 2.5;
         context.stroke();
       }
@@ -224,7 +266,7 @@ export class SituationLayer {
         context.drawImage(seaMask, 0, 0);
         context.restore();
       }
-      for (const arrow of view.arrows) this.paintArrow(context, canvas, arrow);
+      for (const arrow of view.arrows) this.paintArrow(context, canvas, arrow, advance);
     }
     sheet.texture.needsUpdate = true;
   }
@@ -234,6 +276,7 @@ export class SituationLayer {
     context: CanvasRenderingContext2D,
     canvas: HTMLCanvasElement,
     arrow: SituationArrowView,
+    tone: Tone,
   ): void {
     const shape = arrowShape(
       arrow.points.map((location) => this.canvasPoint(canvas, location)),
@@ -259,7 +302,7 @@ export class SituationLayer {
     context.lineJoin = 'round';
     context.setLineDash([]);
     traceShaft();
-    context.strokeStyle = ARROW_CASING;
+    context.strokeStyle = tone.arrowCasing;
     context.lineWidth = ARROW_WIDTH_PIXELS + 3;
     context.stroke();
     traceHead();
@@ -270,12 +313,12 @@ export class SituationLayer {
     context.lineCap = dashed ? 'butt' : 'round';
     context.setLineDash(dashed ? ARROW_DASH_PIXELS : []);
     traceShaft();
-    context.strokeStyle = ARROW_STROKE;
+    context.strokeStyle = tone.arrowStroke;
     context.lineWidth = ARROW_WIDTH_PIXELS;
     context.stroke();
     context.setLineDash([]);
     traceHead();
-    context.fillStyle = ARROW_STROKE;
+    context.fillStyle = tone.arrowStroke;
     context.fill();
   }
 
@@ -293,12 +336,13 @@ export class SituationLayer {
   private replaceLabels(view: SituationView | undefined): void {
     this.clearLabels();
     if (!view) return;
+    const tone = tonesFor(view.attacker).name;
     if (view.front.length >= 2) {
       const label = createLabel('situation-label situation-label-front', view.frontLabel);
-      label.position.copy(
-        this.surface.positionAt(pointAlong(view.front, FRONT_LABEL_FRACTION), LABEL_LIFT),
-      );
-      // The name ends at the line, on the shaded side.
+      label.element.dataset['tone'] = tone;
+      const anchor = pointAlong(view.front, FRONT_LABEL_FRACTION);
+      label.position.copy(this.surface.positionAt(anchor, LABEL_LIFT));
+      // The name ends at the line, west of it.
       label.center.set(1, 0.5);
       this.labels.add(label);
     }
@@ -306,6 +350,7 @@ export class SituationLayer {
     const largest = [...view.pockets].sort((a, b) => extent(b.outline) - extent(a.outline))[0];
     if (largest) {
       const label = createLabel('situation-label situation-label-pocket', largest.label);
+      label.element.dataset['tone'] = tone;
       label.element.title = view.pockets.map((pocket) => pocket.description).join('\n');
       label.position.copy(this.surface.positionAt(centreOf(largest.outline), LABEL_LIFT));
       this.labels.add(label);
@@ -364,13 +409,13 @@ function signedArea(points: readonly { readonly x: number; readonly y: number }[
 }
 
 /** A small tile of diagonal lines; repeated, it hatches an area. */
-function hatchTile(): HTMLCanvasElement {
+function hatchTile(stroke: string): HTMLCanvasElement {
   const size = HATCH_SPACING_PIXELS;
   const tile = document.createElement('canvas');
   tile.width = tile.height = size;
   const context = tile.getContext('2d');
   if (context) {
-    context.strokeStyle = HATCH_STROKE;
+    context.strokeStyle = stroke;
     context.lineWidth = 1.2;
     // One diagonal through the tile, plus its continuations in the corners so that tiles join.
     for (const offset of [-size, 0, size]) {

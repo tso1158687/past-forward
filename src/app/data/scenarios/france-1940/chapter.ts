@@ -9,4 +9,5 @@ export const FRANCE_CHAPTER: Chapter = {
   scenario: FRANCE_SCENARIO,
   cities: FRANCE_CITIES,
   riverNames: FRANCE_RIVER_NAMES,
+  mapScale: 1,
 };

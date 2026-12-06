@@ -8,6 +8,7 @@ import {
   travelTo,
 } from '../../core/history/story';
 import { gradeGuess, GuessAnswer, guessAnswer, GuessResult } from '../../core/history/story-guess';
+import { CURRENT_CHAPTER } from '../chapters/current-chapter';
 import { TimelineStore } from '../timeline/timeline-store';
 
 /** A question the story has put to the reader, with what it is about. */
@@ -39,6 +40,7 @@ export interface DecisionOutcome {
 @Injectable({ providedIn: 'root' })
 export class StoryStore {
   private readonly timeline = inject(TimelineStore);
+  private readonly mapScale = inject(CURRENT_CHAPTER).mapScale;
   readonly stops = this.timeline.scenario.story;
 
   /** Index of the stop the story is on, or null when it has not started or was left. */
@@ -155,7 +157,12 @@ export class StoryStore {
     const question = this.question();
     const index = this.askingIndex();
     if (!question || index === null) return;
-    const result = gradeGuess(question.stop.id, location, question.position.location);
+    const result = gradeGuess(
+      question.stop.id,
+      location,
+      question.position.location,
+      this.mapScale,
+    );
     this.results.update((results) => new Map(results).set(question.stop.id, result));
     this.goTo(index);
   }

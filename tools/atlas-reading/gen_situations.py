@@ -45,7 +45,7 @@ const evening = (
   arrows: readonly SituationArrow[] = [],
 ): FrontSituation => ({
   day,
-  germanFront: places(front),
+  attackerFront: places(front),
   pockets,
   arrows,
   sourceIds: ['okh-atlas'],

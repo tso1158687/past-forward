@@ -327,7 +327,7 @@ describe('France 1940 scenario', () => {
       for (const situation of situations) {
         expect(situation.reached?.length, `day ${situation.day}`).toBe(1);
         expect(situation.reached![0].length, `day ${situation.day}`).toBeGreaterThan(20);
-        expect(situation.germanFront.length, `day ${situation.day}`).toBeGreaterThan(10);
+        expect(situation.attackerFront.length, `day ${situation.day}`).toBeGreaterThan(10);
         expect(situation.sourceIds.length, `day ${situation.day}`).toBeGreaterThan(0);
       }
     });
@@ -336,7 +336,7 @@ describe('France 1940 scenario', () => {
       const margin = 0.05;
       for (const situation of situations) {
         const corners = [
-          ...situation.germanFront,
+          ...situation.attackerFront,
           ...situation.reached!.flat(),
           ...situation.pockets.flatMap((pocket) => pocket.outline),
         ];

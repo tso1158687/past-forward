@@ -1,7 +1,12 @@
 import { Chapter, ChapterId } from './chapter';
 
 /** Every chapter, in the order the chapter menu lists them. */
-export const CHAPTER_IDS: readonly ChapterId[] = ['minsk-1941', 'france-1940', 'vyazma-1941'];
+export const CHAPTER_IDS: readonly ChapterId[] = [
+  'minsk-1941',
+  'france-1940',
+  'vyazma-1941',
+  'shanghai-1937',
+];
 
 /** The chapter shown when the address names none, or one that does not exist. */
 export const DEFAULT_CHAPTER_ID: ChapterId = 'minsk-1941';
@@ -16,6 +21,8 @@ const LOADERS: Readonly<Record<ChapterId, () => Promise<Chapter>>> = {
     import('../scenarios/france-1940/chapter').then((file) => file.FRANCE_CHAPTER),
   'vyazma-1941': () =>
     import('../scenarios/vyazma-1941/chapter').then((file) => file.VYAZMA_CHAPTER),
+  'shanghai-1937': () =>
+    import('../scenarios/shanghai-1937/chapter').then((file) => file.SHANGHAI_CHAPTER),
 };
 
 /** The chapter a name stands for; the default one when the name is missing or unknown. */

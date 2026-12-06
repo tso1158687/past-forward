@@ -3,9 +3,16 @@ import type { UnitTrail } from '../../scene/layers/unit-layer';
 import { ALL_MAP_LAYERS, situationWithLayers, trailsWithLayers } from './map-layers';
 
 const VIEW: SituationView = {
+  attacker: 'german',
   front: [
     { lon: 25, lat: 55 },
     { lon: 25, lat: 52 },
+  ],
+  furtherFronts: [
+    [
+      { lon: 24, lat: 51 },
+      { lon: 25, lat: 50 },
+    ],
   ],
   reach: [
     { lon: 26, lat: 55 },
@@ -43,7 +50,14 @@ describe('situationWithLayers', () => {
 
   it('leaves out the front, the reached area and the pockets but keeps the arrows', () => {
     const view = situationWithLayers(VIEW, { ...ALL_MAP_LAYERS, front: false });
-    expect(view).toEqual({ ...VIEW, front: [], reach: [], reachAreas: [], pockets: [] });
+    expect(view).toEqual({
+      ...VIEW,
+      front: [],
+      furtherFronts: [],
+      reach: [],
+      reachAreas: [],
+      pockets: [],
+    });
   });
 
   it('leaves out only the arrows', () => {
