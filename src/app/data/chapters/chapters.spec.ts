@@ -1,8 +1,16 @@
 import { CHAPTER_IDS, chapterIdOf, DEFAULT_CHAPTER_ID, loadChapter } from './chapters';
 
 describe('chapters', () => {
-  it('lists four chapters, the first of which is the default', () => {
-    expect(CHAPTER_IDS).toEqual(['minsk-1941', 'france-1940', 'vyazma-1941', 'shanghai-1937']);
+  it('lists seven chapters, the first of which is the default', () => {
+    expect(CHAPTER_IDS).toEqual([
+      'minsk-1941',
+      'france-1940',
+      'vyazma-1941',
+      'shanghai-1937',
+      'nanjing-1937',
+      'wuhan-1938',
+      'stalingrad-1942',
+    ]);
     expect(DEFAULT_CHAPTER_ID).toBe(CHAPTER_IDS[0]);
   });
 

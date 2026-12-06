@@ -35,7 +35,16 @@ export interface UnitPosition {
 
 /** Whose unit it is. Each chapter uses the sides that fought in it. */
 export type Faction =
-  'german' | 'soviet' | 'french' | 'british' | 'belgian' | 'dutch' | 'chinese' | 'japanese';
+  | 'german'
+  | 'soviet'
+  | 'french'
+  | 'british'
+  | 'belgian'
+  | 'dutch'
+  | 'chinese'
+  | 'japanese'
+  | 'romanian'
+  | 'italian';
 
 /** What kind of formation a unit is; decides the symbol on its piece. */
 /**

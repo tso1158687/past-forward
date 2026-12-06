@@ -5,8 +5,11 @@ import { GeographicLocation } from './core/geo/geo-types';
 import { HistoricalBorder } from './core/history/scenario';
 import { City } from './data/map/city';
 import { FRANCE_CHAPTER } from './data/scenarios/france-1940/chapter';
+import { NANJING_CHAPTER } from './data/scenarios/nanjing-1937/chapter';
 import { SHANGHAI_CHAPTER } from './data/scenarios/shanghai-1937/chapter';
+import { STALINGRAD_CHAPTER } from './data/scenarios/stalingrad-1942/chapter';
 import { VYAZMA_CHAPTER } from './data/scenarios/vyazma-1941/chapter';
+import { WUHAN_CHAPTER } from './data/scenarios/wuhan-1938/chapter';
 import type { GuessView } from './scene/layers/guess-layer';
 import type { PlaceMarker } from './scene/layers/place-layer';
 import type { SituationView } from './scene/layers/situation-layer';
@@ -357,10 +360,16 @@ describe('App', () => {
       '?chapter=france-1940',
       '?chapter=vyazma-1941',
       '?chapter=shanghai-1937',
+      '?chapter=nanjing-1937',
+      '?chapter=wuhan-1938',
+      '?chapter=stalingrad-1942',
     ]);
     expect(links[0].textContent).toContain('法國戰役');
     expect(links[1].textContent).toContain('颱風行動');
     expect(links[2].textContent).toContain('淞滬會戰');
+    expect(links[3].textContent).toContain('南京保衛戰');
+    expect(links[4].textContent).toContain('武漢會戰');
+    expect(links[5].textContent).toContain('史達林格勒戰役');
   });
 });
 
@@ -653,6 +662,9 @@ describe('App on the Vyazma chapter', () => {
       '?chapter=minsk-1941',
       '?chapter=france-1940',
       '?chapter=shanghai-1937',
+      '?chapter=nanjing-1937',
+      '?chapter=wuhan-1938',
+      '?chapter=stalingrad-1942',
     ]);
   });
 
@@ -724,6 +736,9 @@ describe('App on the Shanghai chapter', () => {
       '?chapter=minsk-1941',
       '?chapter=france-1940',
       '?chapter=vyazma-1941',
+      '?chapter=nanjing-1937',
+      '?chapter=wuhan-1938',
+      '?chapter=stalingrad-1942',
     ]);
   });
 
@@ -770,5 +785,202 @@ describe('App on the Shanghai chapter', () => {
     await fixture.whenStable();
     expect(map.situation()?.pockets.length).toBe(1);
     expect(map.situation()?.pockets[0].label).toBe('被圍的國軍（估計）');
+  });
+});
+
+describe('App on the Nanjing chapter', () => {
+  async function render() {
+    TestBed.overrideProvider(CURRENT_CHAPTER, { useValue: NANJING_CHAPTER });
+    TestBed.overrideComponent(App, {
+      remove: { imports: [MapView] },
+      add: { imports: [MapViewStub] },
+    });
+    const fixture = TestBed.createComponent(App);
+    await fixture.whenStable();
+    const element = fixture.nativeElement as HTMLElement;
+    const map = fixture.debugElement.children
+      .map((child) => child.componentInstance as unknown)
+      .find((instance): instance is MapViewStub => instance instanceof MapViewStub)!;
+    return { fixture, element, map, store: TestBed.inject(TimelineStore) };
+  }
+
+  it('shows the chapter, its own notice and the way to the other chapters', async () => {
+    const { element } = await render();
+    expect(element.querySelector('h1')?.textContent).toContain('南京保衛戰');
+    const notice = element.querySelector('.data-notice')?.textContent;
+    expect(notice).toContain('南京衛戍司令長官部');
+    expect(notice).toContain('各來源的數字不相加');
+    expect(notice).not.toContain('只有五個師有棋子');
+    const links = [...element.querySelectorAll<HTMLAnchorElement>('.chapter-menu a')];
+    expect(links.map((link) => link.getAttribute('href'))).toEqual([
+      '?chapter=minsk-1941',
+      '?chapter=france-1940',
+      '?chapter=vyazma-1941',
+      '?chapter=shanghai-1937',
+      '?chapter=wuhan-1938',
+      '?chapter=stalingrad-1942',
+    ]);
+  });
+
+  it('plays the 35 days from 13 November 1937 with the places of this chapter and no border', async () => {
+    const { element, map, store } = await render();
+    expect(store.scenario).toBe(NANJING_CHAPTER.scenario);
+    expect(element.querySelector('app-timeline-bar')?.textContent).toContain('1937年11月13日');
+    expect(map.cities().map((city) => city.id)).toContain('zhonghuamen');
+    expect(map.borders()).toEqual([]);
+  });
+
+  it('opens with the one division a source places on the first day, and brings on the garrison command later', async () => {
+    const { fixture, map, store } = await render();
+    expect(map.units().map((unit) => unit.id)).toEqual(['jp-16d']);
+    expect(map.units()[0].symbol).toEqual({ kind: 'character', character: '師' });
+    expect(map.units()[0].number).toBe('16');
+    // 3 December: the Garrison Command is stated on 27 November and 12 December.
+    store.seek(20.5);
+    await fixture.whenStable();
+    expect(map.units().find((unit) => unit.id === 'cn-nanjing-garrison')?.basis).toBe(
+      'interpolated',
+    );
+    expect(map.units().find((unit) => unit.id === 'jp-kunisaki')?.symbol).toEqual({
+      kind: 'character',
+      character: '支',
+    });
+  });
+
+  it('says which evening the estimate is of when it is held, and shows no pocket', async () => {
+    const { fixture, map, store } = await render();
+    expect(map.situation()?.frontLabel).toBe('日軍戰線（估計）');
+    store.seek(1.5);
+    await fixture.whenStable();
+    expect(map.situation()?.frontLabel).toBe('日軍戰線（11月13日晚的估計）');
+    expect(map.situation()?.pockets).toEqual([]);
+  });
+});
+
+describe('App on the Wuhan chapter', () => {
+  async function render() {
+    TestBed.overrideProvider(CURRENT_CHAPTER, { useValue: WUHAN_CHAPTER });
+    TestBed.overrideComponent(App, {
+      remove: { imports: [MapView] },
+      add: { imports: [MapViewStub] },
+    });
+    const fixture = TestBed.createComponent(App);
+    await fixture.whenStable();
+    const element = fixture.nativeElement as HTMLElement;
+    const map = fixture.debugElement.children
+      .map((child) => child.componentInstance as unknown)
+      .find((instance): instance is MapViewStub => instance instanceof MapViewStub)!;
+    return { fixture, element, map, store: TestBed.inject(TimelineStore) };
+  }
+
+  it('shows the chapter, its own notice and the way to the other chapters', async () => {
+    const { element } = await render();
+    expect(element.querySelector('h1')?.textContent).toContain('武漢會戰');
+    const notice = element.querySelector('.data-notice')?.textContent;
+    expect(notice).toContain('這一章沒有國軍的棋子');
+    expect(notice).toContain('共 15 個晚上');
+    expect(notice).not.toContain('南京衛戍司令長官部');
+    const links = [...element.querySelectorAll<HTMLAnchorElement>('.chapter-menu a')];
+    expect(links.map((link) => link.getAttribute('href'))).toEqual([
+      '?chapter=minsk-1941',
+      '?chapter=france-1940',
+      '?chapter=vyazma-1941',
+      '?chapter=shanghai-1937',
+      '?chapter=nanjing-1937',
+      '?chapter=stalingrad-1942',
+    ]);
+  });
+
+  it('plays the 142 days from 12 June 1938 with the places of this chapter and no border', async () => {
+    const { element, map, store } = await render();
+    expect(store.scenario).toBe(WUHAN_CHAPTER.scenario);
+    expect(element.querySelector('app-timeline-bar')?.textContent).toContain('1938年6月12日');
+    expect(map.cities().map((city) => city.id)).toContain('tianjiazhen');
+    expect(map.borders()).toEqual([]);
+  });
+
+  it('opens with the detachment at Anqing, and interpolates between stated days', async () => {
+    const { fixture, map, store } = await render();
+    expect(map.units().map((unit) => unit.id)).toEqual(['jp-hata']);
+    expect(map.units()[0].symbol).toEqual({ kind: 'character', character: '支' });
+    expect(map.units()[0].number).toBe('');
+    // 2 July: the 6th Division is stated on 18 June and 24 July.
+    store.seek(20.5);
+    await fixture.whenStable();
+    expect(map.units().find((unit) => unit.id === 'jp-6d')?.basis).toBe('interpolated');
+    expect(map.units().find((unit) => unit.id === 'jp-6d')?.number).toBe('6');
+  });
+
+  it('says which evening the estimate is of when it is held, and shows no pocket', async () => {
+    const { fixture, map, store } = await render();
+    expect(map.situation()?.frontLabel).toBe('日軍戰線（估計）');
+    store.seek(3.5);
+    await fixture.whenStable();
+    expect(map.situation()?.frontLabel).toBe('日軍戰線（6月13日晚的估計）');
+    expect(map.situation()?.pockets).toEqual([]);
+  });
+});
+
+describe('App on the Stalingrad chapter', () => {
+  async function render() {
+    TestBed.overrideProvider(CURRENT_CHAPTER, { useValue: STALINGRAD_CHAPTER });
+    TestBed.overrideComponent(App, {
+      remove: { imports: [MapView] },
+      add: { imports: [MapViewStub] },
+    });
+    const fixture = TestBed.createComponent(App);
+    await fixture.whenStable();
+    const element = fixture.nativeElement as HTMLElement;
+    const map = fixture.debugElement.children
+      .map((child) => child.componentInstance as unknown)
+      .find((instance): instance is MapViewStub => instance instanceof MapViewStub)!;
+    return { fixture, element, map, store: TestBed.inject(TimelineStore) };
+  }
+
+  it('shows the chapter, its own notice and the way to the other chapters', async () => {
+    const { element } = await render();
+    expect(element.querySelector('h1')?.textContent).toContain('史達林格勒戰役');
+    const notice = element.querySelector('.data-notice')?.textContent;
+    expect(notice).toContain('201 天裡只有 11 個晚上有圖可以描');
+    expect(notice).not.toContain('這一章沒有國軍的棋子');
+    const links = [...element.querySelectorAll<HTMLAnchorElement>('.chapter-menu a')];
+    expect(links.map((link) => link.getAttribute('href'))).toEqual([
+      '?chapter=minsk-1941',
+      '?chapter=france-1940',
+      '?chapter=vyazma-1941',
+      '?chapter=shanghai-1937',
+      '?chapter=nanjing-1937',
+      '?chapter=wuhan-1938',
+    ]);
+  });
+
+  it('plays the 201 days from 17 July 1942 with the places of this chapter and no border', async () => {
+    const { element, map, store } = await render();
+    expect(store.scenario).toBe(STALINGRAD_CHAPTER.scenario);
+    expect(element.querySelector('app-timeline-bar')?.textContent).toContain('1942年7月17日');
+    expect(map.cities().map((city) => city.id)).toContain('kalach');
+    expect(map.borders()).toEqual([]);
+  });
+
+  it('opens with no piece, since no source places a formation on the first day, and brings them on later', async () => {
+    const { fixture, map, store } = await render();
+    expect(map.units()).toEqual([]);
+    // 15 September, in the city.
+    store.seek(60.5);
+    await fixture.whenStable();
+    const pieceOf = (id: string) => map.units().find((unit) => unit.id === id);
+    expect(pieceOf('de-51k')?.symbol).toEqual({ kind: 'character', character: '軍' });
+    expect(pieceOf('de-51k')?.number).toBe('51');
+    expect(pieceOf('su-13gd')?.symbol).toEqual({ kind: 'star' });
+    expect(pieceOf('su-13gd')?.number).toBe('13');
+    expect(pieceOf('su-62a')?.basis).toBe('interpolated');
+  });
+
+  it('says which evening the line is of when it is held over the days without a map', async () => {
+    const { fixture, map, store } = await render();
+    expect(map.situation()?.frontLabel).toBe('德軍戰線（估計）');
+    store.seek(3.5);
+    await fixture.whenStable();
+    expect(map.situation()?.frontLabel).toBe('德軍戰線（7月17日晚的估計）');
   });
 });

@@ -446,14 +446,15 @@ const WATERWAY_TOLERANCE_KM = 0.2 / MAP_SCALE;
 /**
  * An OpenStreetMap waterway, joined into lines: the member ways of a waterway relation, or, for a
  * waterway nobody has gathered into a relation, every waterway in the region with that name.
+ * `within` narrows the region when another waterway of the same name lies elsewhere on the map.
  */
-async function loadWaterway({ relation, wayName }) {
+async function loadWaterway({ relation, wayName, within = BOUNDS }) {
   if (relation) {
     const query = `[out:json][timeout:180];relation(${relation});way(r);out geom;`;
     const { elements } = await queryOsm(query, `osm/waterway-${relation}.json`);
     return chainWays(elements);
   }
-  const box = [BOUNDS.south, BOUNDS.west, BOUNDS.north, BOUNDS.east].join(',');
+  const box = [within.south, within.west, within.north, within.east].join(',');
   const query = `[out:json][timeout:180];way["waterway"]["name"="${wayName}"](${box});out geom;`;
   const { elements } = await queryOsm(query, `osm/waterway-named-${wayName}-${CHAPTER_ID}.json`);
   return chainWays(elements);

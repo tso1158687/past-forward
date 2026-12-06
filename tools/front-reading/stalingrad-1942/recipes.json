@@ -1,0 +1,813 @@
+{
+ "evenings": [
+  {
+   "date": "1942-07-17",
+   "basis": "《Stalingrad to Berlin》地圖 3 的「German front line, 17 Jul」（讀圖者 A）。頓河沿岸一段照河道走；博科夫斯卡亞的尖角與折回米列羅沃的線照圖。卡緬斯克與齊姆良斯卡亞以北的幾小段，圖上與主線不相連，只畫線、不圍範圍。",
+   "areas": [
+    {
+     "name": "頓河以西與博科夫斯卡亞突出部",
+     "main": true,
+     "outline": [
+      {
+       "along": "Don",
+       "from": [
+        39.7627,
+        50.6984
+       ]
+      },
+      {
+       "read": [
+        "A1",
+        "1942-07-17",
+        "stb-map3",
+        0
+       ],
+       "from": 19
+      },
+      {
+       "read": [
+        "A1",
+        "1942-07-17",
+        "stb-map3",
+        1
+       ]
+      },
+      {
+       "read": [
+        "A1",
+        "1942-07-17",
+        "stb-map3",
+        2
+       ]
+      },
+      {
+       "edge": [
+        [
+         39.4,
+         48.67
+        ],
+        [
+         39.4,
+         50.7
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "read": [
+      "A1",
+      "1942-07-17",
+      "stb-map3",
+      3
+     ]
+    },
+    {
+     "read": [
+      "A1",
+      "1942-07-17",
+      "stb-map3",
+      4
+     ]
+    }
+   ],
+   "sourceIds": [
+    "ziemke-stalingrad-to-berlin"
+   ]
+  },
+  {
+   "date": "1942-07-25",
+   "basis": "《Stalingrad to Berlin》地圖 3 的「German front line, 25 Jul」（讀圖者 A），圖上是一整條線。韋申斯卡亞以西圖上沒有另畫 25 日的線，沿用頓河。",
+   "areas": [
+    {
+     "name": "頓河大彎曲部以西、頓河下游以北",
+     "main": true,
+     "outline": [
+      {
+       "along": "Don",
+       "from": [
+        39.7627,
+        50.6984
+       ]
+      },
+      {
+       "read": [
+        "A1",
+        "1942-07-25",
+        "stb-map3",
+        0
+       ]
+      },
+      {
+       "edge": [
+        [
+         39.4,
+         50.7
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "ziemke-stalingrad-to-berlin"
+   ]
+  },
+  {
+   "date": "1942-08-19",
+   "basis": "《Moscow to Stalingrad》地圖 33 的「Approximate front, 19 Aug」（讀圖者 A）。圖上沿頓河的幾段（克列緬斯卡亞的河灣、特列霍斯特羅夫斯卡亞到卡拉奇以南）照河道走；頓河以東到阿布加涅羅沃車站的線照圖。線在阿布加涅羅沃東南就停了，往南到圖邊是直線收邊，不是戰線。",
+   "areas": [
+    {
+     "name": "頓河大彎曲部與第 4 裝甲集團軍的突出部",
+     "main": true,
+     "outline": [
+      {
+       "along": "Don",
+       "from": [
+        39.7627,
+        50.6984
+       ],
+       "to": [
+        42.94,
+        48.16
+       ]
+      },
+      {
+       "read": [
+        "A1",
+        "1942-08-19",
+        "mts-map33",
+        3
+       ],
+       "from": 1
+      },
+      {
+       "read": [
+        "A1",
+        "1942-08-19",
+        "mts-map33",
+        4
+       ]
+      },
+      {
+       "edge": [
+        [
+         44.4,
+         47.0
+        ],
+        [
+         39.4,
+         47.0
+        ],
+        [
+         39.4,
+         50.7
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "ziemke-bauer-moscow-to-stalingrad"
+   ]
+  },
+  {
+   "date": "1942-09-03",
+   "basis": "《Moscow to Stalingrad》地圖 33 的「Approximate front, 3 Sep」（讀圖者 A）。頓河南岸的兩處蘇軍橋頭堡、從頓河到伏爾加河再繞過市區往南的線照圖，其間沿頓河。線在城南約一百公里處停了，往南到圖邊是直線收邊，不是戰線。",
+   "areas": [
+    {
+     "name": "頓河到伏爾加河",
+     "main": true,
+     "outline": [
+      {
+       "along": "Don",
+       "from": [
+        39.7627,
+        50.6984
+       ]
+      },
+      {
+       "read": [
+        "A1",
+        "1942-09-03",
+        "mts-map33",
+        0
+       ]
+      },
+      {
+       "along": "Don"
+      },
+      {
+       "read": [
+        "A1",
+        "1942-09-03",
+        "mts-map33",
+        1
+       ]
+      },
+      {
+       "along": "Don"
+      },
+      {
+       "read": [
+        "A1",
+        "1942-09-03",
+        "mts-map33",
+        2
+       ],
+       "from": 2
+      },
+      {
+       "edge": [
+        [
+         44.83,
+         47.0
+        ],
+        [
+         39.4,
+         47.0
+        ],
+        [
+         39.4,
+         50.7
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "ziemke-bauer-moscow-to-stalingrad"
+   ]
+  },
+  {
+   "date": "1942-11-18",
+   "basis": "《Stalingrad to Berlin》地圖 4 的「German front, 19 Nov」（讀圖者 B；讀圖者 A 的讀數在克列茨卡亞附近有一點往回跳，兩人其餘相差中位數 2 公里）。圖例寫 11 月 19 日；蘇軍的反攻是 19 日清晨開始的，這條線是反攻開始時的戰線，所以放在 18 日晚上。韋申斯卡亞以西沿頓河。線在城南約一百五十公里處走到紙邊，往南到圖邊是直線收邊。",
+   "areas": [
+    {
+     "name": "頓河到伏爾加河",
+     "main": true,
+     "outline": [
+      {
+       "along": "Don",
+       "from": [
+        39.7627,
+        50.6984
+       ]
+      },
+      {
+       "read": [
+        "B2",
+        "1942-11-19",
+        "stb-map4",
+        0
+       ]
+      },
+      {
+       "edge": [
+        [
+         45.03,
+         47.0
+        ],
+        [
+         39.4,
+         47.0
+        ],
+        [
+         39.4,
+         50.7
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "ziemke-stalingrad-to-berlin"
+   ]
+  },
+  {
+   "date": "1942-11-19",
+   "blank": true,
+   "basis": "11 月 19 日到 27 日，讀過的兩本書沒有一張圖畫出戰線：《Moscow to Stalingrad》地圖 42 只畫 19 日的線與蘇軍的箭頭。這幾天不畫線。",
+   "sourceIds": []
+  },
+  {
+   "date": "1942-11-28",
+   "basis": "沒有這一天的圖。線與包圍圈借用《Stalingrad to Berlin》地圖 4 的「German front, 12 Dec」（戰線用讀圖者 B 的讀數，包圍圈用讀圖者 A 的），依據是 Ziemke 的敘述：蘇軍合圍之後在奇爾河與第 4 裝甲集團軍正面幾乎停止進攻，到 11 月 28 日已把大部分兵力轉向包圍圈；頓河集團軍群的第 17 軍與羅馬尼亞第 3 集團軍守奇爾河到它匯入頓河處。頓河以南到科捷利尼科沃一段，11 月底實際的位置沒有來源。圈的東側（市區沿伏爾加河的一段）改用《Moscow to Stalingrad》地圖 44 的 1 月 10 日那一圈：地圖 4 的比例小，讀出的圈離河岸還有 3 到 8 公里，會把馬馬耶夫崗與主車站畫在圈外，而兩本書都寫德軍守著市區直到 1 月底。",
+   "areas": [
+    {
+     "name": "奇爾河防線以西",
+     "main": true,
+     "outline": [
+      {
+       "along": "Don",
+       "from": [
+        39.7627,
+        50.6984
+       ]
+      },
+      {
+       "read": [
+        "B2",
+        "1942-12-12",
+        "stb-map4",
+        0
+       ]
+      },
+      {
+       "edge": [
+        [
+         44.51,
+         47.0
+        ],
+        [
+         39.4,
+         47.0
+        ],
+        [
+         39.4,
+         50.7
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "史達林格勒包圍圈",
+     "outline": [
+      {
+       "read": [
+        "A2",
+        "1942-12-12",
+        "stb-map4",
+        "pocket"
+       ],
+       "from": 13,
+       "to": 38
+      },
+      {
+       "read": [
+        "A2",
+        "1942-12-12",
+        "stb-map4",
+        "pocket"
+       ],
+       "from": 0,
+       "to": 1
+      },
+      {
+       "read": [
+        "A2",
+        "1943-01-10",
+        "mts-map44",
+        "pocket"
+       ],
+       "to": 32
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "ziemke-stalingrad-to-berlin",
+    "ziemke-bauer-moscow-to-stalingrad"
+   ]
+  },
+  {
+   "date": "1942-12-12",
+   "basis": "《Stalingrad to Berlin》地圖 4 的「German front, 12 Dec」與圍住第 6 集團軍的虛線圈（戰線用讀圖者 B 的讀數，包圍圈用讀圖者 A 的）。圈在西面（卡拉奇一側）圖上有約 20 公里沒有畫，直線接上。圈的東側（市區沿伏爾加河的一段）改用《Moscow to Stalingrad》地圖 44 的 1 月 10 日那一圈：地圖 4 的比例小，讀出的圈離河岸還有 3 到 8 公里，會把馬馬耶夫崗與主車站畫在圈外，而兩本書都寫德軍守著市區直到 1 月底。",
+   "areas": [
+    {
+     "name": "奇爾河防線以西",
+     "main": true,
+     "outline": [
+      {
+       "along": "Don",
+       "from": [
+        39.7627,
+        50.6984
+       ]
+      },
+      {
+       "read": [
+        "B2",
+        "1942-12-12",
+        "stb-map4",
+        0
+       ]
+      },
+      {
+       "edge": [
+        [
+         44.51,
+         47.0
+        ],
+        [
+         39.4,
+         47.0
+        ],
+        [
+         39.4,
+         50.7
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "史達林格勒包圍圈",
+     "outline": [
+      {
+       "read": [
+        "A2",
+        "1942-12-12",
+        "stb-map4",
+        "pocket"
+       ],
+       "from": 13,
+       "to": 38
+      },
+      {
+       "read": [
+        "A2",
+        "1942-12-12",
+        "stb-map4",
+        "pocket"
+       ],
+       "from": 0,
+       "to": 1
+      },
+      {
+       "read": [
+        "A2",
+        "1943-01-10",
+        "mts-map44",
+        "pocket"
+       ],
+       "to": 32
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "ziemke-stalingrad-to-berlin",
+    "ziemke-bauer-moscow-to-stalingrad"
+   ]
+  },
+  {
+   "date": "1942-12-24",
+   "basis": "《Stalingrad to Berlin》地圖 4 的「German front, 24 Dec」（讀圖者 A）。圖上是三段：莫羅佐夫斯克以北一小段、奇爾河一段、從頓河往東到梅什科瓦河再折向東南的一段；段與段之間、以及莫羅佐夫斯克以西，圖上沒有線，範圍用直線收邊，那幾段不是戰線。包圍圈用同一張圖的 24 日那一圈；圈的東側（市區沿伏爾加河的一段）改用《Moscow to Stalingrad》地圖 44 的 1 月 10 日那一圈：地圖 4 的比例小，讀出的圈離河岸還有 3 到 8 公里，會把馬馬耶夫崗與主車站畫在圈外，而兩本書都寫德軍守著市區直到 1 月底。",
+   "areas": [
+    {
+     "name": "奇爾河與科捷利尼科沃方向",
+     "main": true,
+     "outline": [
+      {
+       "read": [
+        "A2",
+        "1942-12-24",
+        "stb-map4",
+        1
+       ]
+      },
+      {
+       "read": [
+        "A2",
+        "1942-12-24",
+        "stb-map4",
+        0
+       ]
+      },
+      {
+       "read": [
+        "A2",
+        "1942-12-24",
+        "stb-map4",
+        2
+       ]
+      },
+      {
+       "edge": [
+        [
+         44.05,
+         47.0
+        ],
+        [
+         39.4,
+         47.0
+        ],
+        [
+         39.4,
+         48.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "史達林格勒包圍圈",
+     "outline": [
+      {
+       "read": [
+        "A2",
+        "1942-12-24",
+        "stb-map4",
+        "pocket"
+       ],
+       "from": 10,
+       "to": 35
+      },
+      {
+       "read": [
+        "A2",
+        "1942-12-24",
+        "stb-map4",
+        "pocket"
+       ],
+       "from": 0,
+       "to": 1
+      },
+      {
+       "read": [
+        "A2",
+        "1943-01-10",
+        "mts-map44",
+        "pocket"
+       ],
+       "to": 28
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "ziemke-stalingrad-to-berlin",
+    "ziemke-bauer-moscow-to-stalingrad"
+   ]
+  },
+  {
+   "date": "1943-01-09",
+   "basis": "外圍：《Stalingrad to Berlin》地圖 5 的「German front line, 9 Jan」（讀圖者 A），圖上是兩段（塔欽斯卡亞以北到頓河、薩爾河以南），中間與北端以西沒有線，直線收邊。包圍圈：《Moscow to Stalingrad》地圖 44 的「Approximate front, 10 Jan」，是蘇軍 10 日清晨開始進攻時的那一圈。",
+   "areas": [
+    {
+     "name": "頓涅茨河與頓河下游之間",
+     "main": true,
+     "outline": [
+      {
+       "read": [
+        "A2",
+        "1943-01-09",
+        "stb-map5",
+        0
+       ]
+      },
+      {
+       "read": [
+        "A2",
+        "1943-01-09",
+        "stb-map5",
+        1
+       ]
+      },
+      {
+       "edge": [
+        [
+         39.4,
+         47.0
+        ],
+        [
+         39.4,
+         48.39
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "史達林格勒包圍圈",
+     "outline": [
+      {
+       "read": [
+        "A2",
+        "1943-01-10",
+        "mts-map44",
+        "pocket"
+       ]
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "ziemke-stalingrad-to-berlin",
+    "ziemke-bauer-moscow-to-stalingrad"
+   ]
+  },
+  {
+   "date": "1943-01-12",
+   "basis": "包圍圈：《Moscow to Stalingrad》地圖 44 的「Approximate front, 12 Jan」（讀圖者 A）。外圍沒有這一天的圖，沿用 1 月 9 日的線。",
+   "areas": [
+    {
+     "name": "頓涅茨河與頓河下游之間",
+     "main": true,
+     "outline": [
+      {
+       "read": [
+        "A2",
+        "1943-01-09",
+        "stb-map5",
+        0
+       ]
+      },
+      {
+       "read": [
+        "A2",
+        "1943-01-09",
+        "stb-map5",
+        1
+       ]
+      },
+      {
+       "edge": [
+        [
+         39.4,
+         47.0
+        ],
+        [
+         39.4,
+         48.39
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "史達林格勒包圍圈",
+     "outline": [
+      {
+       "read": [
+        "A2",
+        "1943-01-12",
+        "mts-map44",
+        "pocket"
+       ]
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "ziemke-stalingrad-to-berlin",
+    "ziemke-bauer-moscow-to-stalingrad"
+   ]
+  },
+  {
+   "date": "1943-01-17",
+   "basis": "包圍圈：《Moscow to Stalingrad》地圖 44 的「Approximate front, 17 Jan」（讀圖者 A）。外圍沒有這一天的圖，沿用 1 月 9 日的線。",
+   "areas": [
+    {
+     "name": "頓涅茨河與頓河下游之間",
+     "main": true,
+     "outline": [
+      {
+       "read": [
+        "A2",
+        "1943-01-09",
+        "stb-map5",
+        0
+       ]
+      },
+      {
+       "read": [
+        "A2",
+        "1943-01-09",
+        "stb-map5",
+        1
+       ]
+      },
+      {
+       "edge": [
+        [
+         39.4,
+         47.0
+        ],
+        [
+         39.4,
+         48.39
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "史達林格勒包圍圈",
+     "outline": [
+      {
+       "read": [
+        "A2",
+        "1943-01-17",
+        "mts-map44",
+        "pocket"
+       ]
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "ziemke-stalingrad-to-berlin",
+    "ziemke-bauer-moscow-to-stalingrad"
+   ]
+  },
+  {
+   "date": "1943-01-19",
+   "basis": "外圍：《Moscow to Stalingrad》地圖 43 的「Approximate front, 19 Jan」（讀圖者 A）：從伏羅希洛夫格勒沿頓涅茨河到頓河，再沿馬內奇河往東南。包圍圈沒有這一天的圖，沿用 1 月 17 日那一圈；Ziemke 寫蘇軍 18 到 21 日暫停進攻、重整部隊。",
+   "areas": [
+    {
+     "name": "頓涅茨河以西、馬內奇河以南",
+     "main": true,
+     "outline": [
+      {
+       "read": [
+        "A2",
+        "1943-01-19",
+        "mts-map43",
+        0
+       ]
+      },
+      {
+       "read": [
+        "A2",
+        "1943-01-19",
+        "mts-map43",
+        1
+       ]
+      },
+      {
+       "edge": [
+        [
+         39.4,
+         47.0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "史達林格勒包圍圈",
+     "outline": [
+      {
+       "read": [
+        "A2",
+        "1943-01-17",
+        "mts-map44",
+        "pocket"
+       ]
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "ziemke-bauer-moscow-to-stalingrad"
+   ]
+  },
+  {
+   "date": "1943-01-22",
+   "basis": "外圍沿用 1 月 19 日的線。包圍圈不畫：蘇軍 1 月 22 日恢復總攻，26 日在馬馬耶夫崗把包圍圈切成兩塊，讀過的兩本書都沒有 1 月 17 日之後的圈。《Stalingrad to Berlin》地圖 7 有 1 月 30 日的外圍戰線，沒有採用：它與 1 月 19 日那張圖在頓涅茨河一段相差 10 到 15 公里，兩位讀圖者都說這張圖的對位誤差可達 5 到 15 公里，分不出是戰線移動還是誤差。",
+   "areas": [
+    {
+     "name": "頓涅茨河以西、馬內奇河以南",
+     "main": true,
+     "outline": [
+      {
+       "read": [
+        "A2",
+        "1943-01-19",
+        "mts-map43",
+        0
+       ]
+      },
+      {
+       "read": [
+        "A2",
+        "1943-01-19",
+        "mts-map43",
+        1
+       ]
+      },
+      {
+       "edge": [
+        [
+         39.4,
+         47.0
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "ziemke-bauer-moscow-to-stalingrad"
+   ]
+  }
+ ]
+}

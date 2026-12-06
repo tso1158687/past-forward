@@ -229,13 +229,25 @@
   background: rgb(72 26 24 / 92%);
 }
 
+.unit-marker[data-faction='romanian'] {
+  border-color: #7fc4cb;
+  background: rgb(20 50 54 / 92%);
+}
+
+.unit-marker[data-faction='italian'] {
+  border-color: #a9c183;
+  background: rgb(40 50 28 / 92%);
+}
+
 /* These sides have no emblem; the piece itself carries the country's character. */
 .unit-marker[data-faction='french']::before,
 .unit-marker[data-faction='british']::before,
 .unit-marker[data-faction='belgian']::before,
 .unit-marker[data-faction='dutch']::before,
 .unit-marker[data-faction='chinese']::before,
-.unit-marker[data-faction='japanese']::before {
+.unit-marker[data-faction='japanese']::before,
+.unit-marker[data-faction='romanian']::before,
+.unit-marker[data-faction='italian']::before {
   display: none;
 }
 

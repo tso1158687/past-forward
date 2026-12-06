@@ -1,0 +1,15 @@
+{
+  "bounds": {
+    "west": 118,
+    "east": 121.6,
+    "south": 30.5,
+    "north": 32.6
+  },
+  "width": 2048,
+  "height": 1402,
+  "metersPerUnit": 1,
+  "encoding": "planar-residual-int16-gzip",
+  "minElevationMeters": -170,
+  "maxElevationMeters": 1073,
+  "source": "Terrain Tiles on AWS Open Data (Mapzen terrarium), zoom 8"
+}

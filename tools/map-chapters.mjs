@@ -546,9 +546,244 @@ const SHANGHAI_1937 = {
   },
 };
 
+/** The pursuit from Shanghai to Nanjing, 1937 (skeleton; the range is not final). */
+const NANJING_1937 = {
+  /** Wuhu to Shanghai, Hangzhou Bay to north of the Yangtze. Degrees, WGS84. */
+  bounds: { west: 118.0, east: 121.6, south: 30.5, north: 32.6 },
+  /** The region is about 340 km across, half the first chapters', so it is drawn twice as large. */
+  mapScale: 2,
+  /** The delta lies a few metres above the sea; its lakes are sunk by name. */
+  landMask: { lakes: ['Tai Hu', 'Shijiu Hu', 'Ge Hu'] },
+  /**
+   * Natural Earth draws the Yangtze. Added from OpenStreetMap: the canal the pursuit followed from
+   * Suzhou to Zhenjiang, the river under the south wall of Nanjing, and the Huangpu, which shows
+   * where Shanghai is. Recorded in docs/research/nanjing-place-names.md.
+   */
+  waterways: [
+    { name: 'Grand Canal', relation: 1112801 },
+    { name: 'Qinhuai', relation: 19289657 },
+    { name: 'Huangpu', relation: 19289628, scaleRank: 9 },
+  ],
+  borders: { source: 'natural-earth', lines: [] },
+  /**
+   * The lines open in November 1937, each as the OpenStreetMap station nodes it runs through in
+   * order; some are closed stations used only as waypoints. High-speed track beside the old lines
+   * is left out. Not drawn: the Suzhou–Jiaxing line and the Nanjing city railway (no track in
+   * OpenStreetMap), and the 1936 link past Guanghua Gate (rebuilt in 1958 on another junction).
+   * The Tianjin–Pukou line ended at the ferry opposite Xiaguan; no bridge crossed the Yangtze.
+   * Recorded in docs/research/nanjing-railways.md.
+   */
+  railways: {
+    researchDocument: 'docs/research/nanjing-railways.md',
+    trackFilter: '["highspeed"!="yes"]',
+    lines: [
+      {
+        id: 'jinghu',
+        // 上海, 上海西（舊眞如）, 安亭, 天福庵, 陸家浜（舊站）, 昆山, 正儀, 蘇州, 滸墅關, 望亭, 周涇巷, 無錫,
+        // 橫林（舊站）, 戚墅堰, 常州, 奔牛, 呂城, 丹陽, 新豐（舊站）, 三山（舊站）, 鎮江, 高資, 橋頭鎮（舊站）,
+        // 下蜀, 龍潭, 南京東, 興衛村, 南京, 南京西（1937 年的下關站）
+        stations: [
+          7161749775, 7169128140, 8453216531, 13674205765, 7794833429, 8453216530, 1709842762,
+          5218876252, 1709833429, 8453216528, 8453216527, 1983466271, 13674205763, 8453216524,
+          8453216523, 6199049698, 2666710929, 267224937, 13674205761, 13674205752, 1971813821,
+          1709805051, 13674205751, 1709799617, 1709795978, 1337206981, 1709793868, 267225237,
+          9218083763,
+        ],
+        // A short break in today's track east of Xingweicun.
+        formerTrackAfter: [1337206981],
+      },
+      {
+        id: 'hu-hang',
+        // 南浦站（日暉港）, 新龍華, 莘莊, 新橋, 松江北（舊松江）, 石湖蕩, 楓涇, 嘉善, 嘉興, 王店, 海寧（硤石）
+        stations: [
+          11204388844, 7168621492, 7168565706, 7742242697, 2120809169, 3585017047, 9660864437,
+          9660857768, 8789087280, 13909275271, 9660934593,
+        ],
+        // The old line through Songjiang was closed in 2024 and the spur to Rihui Port earlier.
+        formerTrackAfter: [11204388844, 7168621492, 7742242697, 2120809169, 3585017047],
+      },
+      {
+        id: 'jiangnan',
+        // 中華門, 西善橋, 江寧鎮, 銅井, 安江, 慈湖, 馬鞍山, 采石, 當塗, 塔橋, 蕪湖東, 蕪湖, 火龍崗, 八里灣,
+        // 灣沚, 三元（舊站）, 橋頭汪（舊站）, 巷口橋, 宣城, 孫家埠
+        stations: [
+          1027660030, 1027662960, 1768187578, 1768189965, 1776176405, 1029070953, 1029084857,
+          9235207767, 1768168796, 1768168795, 3751701578, 9235207765, 2987531157, 3316389462,
+          14130327829, 1768168819, 13906608193, 1768168820, 6240058953, 7272083193,
+        ],
+      },
+      {
+        id: 'jinpu',
+        // 浦口, 浦鎮, 林場, 高里, 永寧鎮, 東葛, 烏衣（舊站）, 滁州北（舊滁縣）, 沙河集, 張八嶺, 三界
+        stations: [
+          10258400668, 10258402247, 13452844558, 1524297087, 1524299950, 6558478659, 13674205749,
+          8454361479, 8454361478, 8454361477, 8454361476,
+        ],
+        // Short breaks in today's track north of Puzhen and west of Gaoli.
+        formerTrackAfter: [10258402247, 1524297087],
+      },
+    ],
+  },
+};
+
+const WUHAN_1938 = {
+  /** Hefei and Anqing to beyond Wuhan, Nanchang to the Huai. Degrees, WGS84. */
+  bounds: { west: 112.9, east: 117.8, south: 28.5, north: 32.7 },
+  /** About 470 km across, two thirds of the campaign-sized chapters', so it is drawn larger. */
+  mapScale: 1.5,
+  /** The middle Yangtze plain lies a few metres above the sea; its lakes are sunk by name. */
+  landMask: {
+    lakes: [
+      'Poyang Hu',
+      'Chao Hu',
+      'Liangzi Hu',
+      'Long Hu',
+      'Daguan Hu',
+      'Po Hu',
+      'Hong Hu',
+      'Huangtang Hu',
+      'Wuchang Hu',
+      'Dongting Hu',
+    ],
+  },
+  /**
+   * Natural Earth draws the Yangtze, the Han and the Huai. Added from OpenStreetMap: the rivers
+   * the texts of the chapter name north of the Dabie Mountains. The Pi is two relations (its east
+   * branch and the river below the confluence); the Shi relation runs on as the Shiguan to the
+   * Huai. Recorded in docs/research/wuhan-place-names.md.
+   */
+  waterways: [
+    { name: 'Pi', relation: 9067388 },
+    { name: 'Pi', relation: 9067389 },
+    { name: 'Shi', relation: 19662602 },
+    { name: 'Huang', relation: 19659639 },
+  ],
+  borders: { source: 'natural-earth', lines: [] },
+  /**
+   * The two trunk lines that met at Wuhan and were running in June 1938, each as the OpenStreetMap
+   * station nodes it runs through in order. No bridge crossed the Yangtze until 1957, so the two
+   * are not joined. The Nanchang–Jiujiang line was pulled up in mid-June 1938 and is not drawn.
+   * Recorded in docs/research/wuhan-railways.md.
+   */
+  railways: {
+    researchDocument: 'docs/research/wuhan-railways.md',
+    lines: [
+      {
+        id: 'pinghan',
+        // 新安店, 明港, 長台關, 信陽, 柳林, 李家寨, 武勝關, 廣水, 花園, 孝感, 三汊埠, 祝家灣, 橫店西,
+        // 滠口, 江岸（舊站）, 漢口大智門（舊站）
+        stations: [
+          3621006236, 1329779045, 3621005061, 6237929169, 3612292370, 8014005627, 9312908633,
+          4441733026, 4448663390, 8014005486, 8014005485, 3613934610, 3856476012, 5175991194,
+          11027135376, 11027135339,
+        ],
+        // The track from Shekou into the old Hankou termini has been lifted.
+        formerTrackAfter: [5175991194, 11027135376],
+      },
+      {
+        id: 'yuehan',
+        // 武昌北（徐家棚舊站）, 武昌, 紙坊, 山坡, 咸寧, 赤壁（舊蒲圻）, 趙李橋, 臨湘, 雲溪, 岳陽,
+        // 岳陽南, 桃林, 汨羅, 古培塘, 川山坪
+        stations: [
+          11425269060, 317750134, 8337379793, 8337379795, 8308266738, 2662698249, 8330598971,
+          4582610497, 8330390824, 8308266739, 12855205050, 8330381402, 8373975417, 8330381465,
+          8330381532,
+        ],
+        // The track from the old ferry station at Xujiapeng to Wuchang is disused.
+        formerTrackAfter: [11425269060],
+      },
+    ],
+  },
+};
+
+const STALINGRAD_1942 = {
+  /** The middle Don to beyond the Volga, the Sal steppe to Kamyshin. Degrees, WGS84. */
+  bounds: { west: 39.4, east: 46.0, south: 47.0, north: 50.7 },
+  /** About 480 km across, two thirds of the campaign-sized chapters', so it is drawn larger. */
+  mapScale: 1.5,
+  /**
+   * The Volga below Stalingrad and the steppe east of it lie below sea level, so land is taken
+   * from Natural Earth rather than from the elevation. No lake is sunk: the two reservoirs
+   * Natural Earth draws here were filled in the 1950s.
+   */
+  landMask: { lakes: [] },
+  /**
+   * Natural Earth draws the Volga, the Don and the Chir. Added from OpenStreetMap: the small
+   * rivers the texts of the chapter name. OpenStreetMap has no relation for most of them, and
+   * another Rossoshka lies in the north-west corner of the map, so that one is looked for only
+   * west of Stalingrad. Recorded in docs/research/stalingrad-place-names.md.
+   */
+  waterways: [
+    { name: 'Tsaritsa', relation: 2211328 },
+    { name: 'Yesaulovsky Aksay', wayName: 'Аксай Есауловский' },
+    { name: 'Myshkova', wayName: 'Мышкова' },
+    {
+      name: 'Rossoshka',
+      wayName: 'Россошка',
+      within: { west: 43.5, east: 44.6, south: 48.4, north: 49.2 },
+    },
+  ],
+  borders: { source: 'natural-earth', lines: [] },
+  /**
+   * The four lines open in July 1942 that the fighting ran along. The line up the Volga from
+   * Ilovlya was opened during the battle and the one east of the river met the city only by
+   * ferry; neither is drawn. Recorded in docs/research/stalingrad-railways.md.
+   */
+  railways: {
+    researchDocument: 'docs/research/stalingrad-railways.md',
+    lines: [
+      {
+        id: 'stalingrad-likhaya',
+        // Волгоград I, Карповская, Мариновка, Ляпичев, Чир, Суровикино, Обливская, Чернышков,
+        // Морозовская, Тацинская, Белая Калитва, Лихая
+        stations: [
+          6429297365, 2155904028, 2217978439, 3745953597, 8713150920, 3745995567, 1398620793,
+          1401090432, 1146054186, 1397008810, 1401255870, 4250026574,
+        ],
+      },
+      {
+        id: 'stalingrad-povorino',
+        // Волгоград I, Мамаев Курган, Гумрак, Котлубань, Качалино, Иловля I, Лог, Калинино,
+        // Арчеда, Зеленовская, Рогожино, Страхово, Солоново, Филоново, Бударино
+        stations: [
+          6429297365, 5524952648, 9325339761, 10621063378, 847758995, 11691666020, 11867485118,
+          2193820789, 1677934562, 2810450015, 2018332326, 3744491343, 11868668810, 10675347361,
+          363371315,
+        ],
+      },
+      {
+        id: 'stalingrad-tikhoretskaya',
+        // Волгоград I, Волгоград II, Ельшанка, Бекетовская, Чапурники, Канальная, Тингута,
+        // Абганерово, Жутово, Гремячая, Котельниково, Семичная, Ремонтная, Зимовники, Куберле.
+        // Chapurniki keeps the line on the 1899 track through Sarepta and off today's cut-off,
+        // which that line did not take. Two stations on the line are not listed because their
+        // nodes lie beside a siding that today's data does not join to the main track there:
+        // Sarepta (the route from it runs out along the siding and back) and Chilekovo.
+        stations: [
+          6429297365, 10611519416, 10611502625, 1155494883, 2449649000, 7323421258, 2280512891,
+          6419354127, 6371121147, 3745960561, 6429297362, 10613650976, 6429297363, 6429297364,
+          1399089877,
+        ],
+      },
+      {
+        id: 'rossosh-likhaya',
+        // Россошь, Митрофановка, Журавка, Зайцевка, Сергеевка, Кутейниково, Виноградовка,
+        // Боченково, Миллерово, Глубокая, Погорелово, Каменская, Лихая
+        stations: [
+          6439771788, 1359227278, 1313260625, 5542680653, 3600891381, 3600891380, 3600891377,
+          8954824705, 287933814, 1396868643, 1396879013, 898933896, 4250026574,
+        ],
+      },
+    ],
+  },
+};
+
 export const MAP_CHAPTERS = {
   'minsk-1941': MINSK_1941,
   'france-1940': FRANCE_1940,
   'vyazma-1941': VYAZMA_1941,
   'shanghai-1937': SHANGHAI_1937,
+  'nanjing-1937': NANJING_1937,
+  'wuhan-1938': WUHAN_1938,
+  'stalingrad-1942': STALINGRAD_1942,
 };

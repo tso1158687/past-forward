@@ -67,6 +67,14 @@ ul {
   color: #f3a467;
 }
 
+.faction[data-faction='romanian'] {
+  color: #7fc4cb;
+}
+
+.faction[data-faction='italian'] {
+  color: #a9c183;
+}
+
 h2 {
   font-size: 17px;
   line-height: 1.3;

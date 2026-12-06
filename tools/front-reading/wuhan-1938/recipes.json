@@ -1,0 +1,1385 @@
+{
+ "places": {
+  "r-east": {
+   "name": "長江，地圖東緣",
+   "at": [
+    117.7934,
+    31.1245
+   ],
+   "from": "底圖的長江線在地圖東緣的端點"
+  },
+  "r-anqing": {
+   "name": "長江，安慶",
+   "at": [
+    117.0333,
+    30.4906
+   ],
+   "from": "底圖的長江線上離安慶最近的一點"
+  },
+  "r-matang": {
+   "name": "長江，馬當",
+   "at": [
+    116.6051,
+    30.0177
+   ],
+   "from": "底圖的長江線上離馬當最近的一點"
+  },
+  "r-hukou": {
+   "name": "長江，湖口",
+   "at": [
+    116.2359,
+    29.7813
+   ],
+   "from": "底圖的長江線上離湖口最近的一點"
+  },
+  "r-jiujiang": {
+   "name": "長江，九江與小池口之間",
+   "at": [
+    115.9988,
+    29.744
+   ],
+   "from": "底圖的長江線上離九江最近的一點"
+  },
+  "r-fuchikou": {
+   "name": "長江，富池口",
+   "at": [
+    115.45,
+    29.8776
+   ],
+   "from": "底圖的長江線上離富池口最近的一點"
+  },
+  "r-banbishan": {
+   "name": "長江，半壁山",
+   "at": [
+    115.4267,
+    29.8953
+   ],
+   "from": "底圖的長江線上離半壁山最近的一點"
+  },
+  "r-tianjiazhen": {
+   "name": "長江，田家鎮",
+   "at": [
+    115.4172,
+    29.9094
+   ],
+   "from": "底圖的長江線上離田家鎮最近的一點"
+  },
+  "r-qichun": {
+   "name": "長江，蘄州",
+   "at": [
+    115.3015,
+    30.0674
+   ],
+   "from": "底圖的長江線上離蘄州最近的一點"
+  },
+  "r-echeng": {
+   "name": "長江，鄂城",
+   "at": [
+    114.8803,
+    30.415
+   ],
+   "from": "底圖的長江線上離鄂城最近的一點"
+  },
+  "r-gedian": {
+   "name": "長江，葛店",
+   "at": [
+    114.613,
+    30.5736
+   ],
+   "from": "底圖的長江線上離葛店最近的一點"
+  },
+  "r-wuhan": {
+   "name": "長江，漢口與武昌之間",
+   "at": [
+    114.2874,
+    30.576
+   ],
+   "from": "底圖的長江線上離漢口最近的一點"
+  },
+  "leiming": {
+   "name": "雷鳴附近",
+   "at": [
+    115.56,
+    29.315
+   ],
+   "from": "部隊位置文件（第 106 師團 10 月 6 日）用的座標，由德安按來源的方位與距離推算"
+  },
+  "ruoxi": {
+   "name": "箬溪",
+   "at": [
+    115.277,
+    29.319
+   ],
+   "from": "部隊位置文件（第 27 師團 10 月 5 日）用的座標，由武寧縣城推算"
+  },
+  "paishi": {
+   "name": "排市",
+   "at": [
+    115.056,
+    29.723
+   ],
+   "from": "部隊位置文件（第 9 師團 10 月 2 日）用的座標"
+  },
+  "xintanpu": {
+   "name": "辛潭舖",
+   "at": [
+    114.901,
+    29.723
+   ],
+   "from": "部隊位置文件（第 27 師團 10 月 18 日）用的座標，由排市推算"
+  },
+  "tieshan": {
+   "name": "大冶鐵山",
+   "at": [
+    114.884,
+    30.203
+   ],
+   "from": "部隊位置文件（波田支隊 10 月 20 日）用的座標"
+  },
+  "jinniu": {
+   "name": "金牛鎮",
+   "at": [
+    114.623,
+    30.017
+   ],
+   "from": "部隊位置文件（第 9 師團 10 月 24 日）用的座標"
+  },
+  "shazichang": {
+   "name": "沙子場",
+   "at": [
+    115.467,
+    29.96
+   ],
+   "from": "部隊位置文件（今村支隊 9 月 20 日）用的座標，由田家鎮按來源的方位與距離推算"
+  },
+  "henggouqiao": {
+   "name": "橫溝橋",
+   "at": [
+    114.357,
+    29.932
+   ],
+   "from": "部隊位置文件（第 27 師團 10 月 27 日）用的座標"
+  }
+ },
+ "paths": {},
+ "evenings": [
+  {
+   "date": "1938-06-12",
+   "basis": "合肥在這一章開始以前已經在日軍手裡：戰後日本軍官替美軍寫的專論寫坂井支隊「已在」合肥布陣，日本陸軍編的《支那事變陸戰概史》寫「既ニ廬州ニ位置ス」。舒城是 6 月 8 日（專論）或 9 日（陸軍省的概要）占領的。這一晚只畫合肥到舒城的一段線。合肥以北與以東、一直到地圖東緣，讀過的來源沒有寫日軍占了哪些地方，範圍用直線收到東緣，那幾條邊不是戰線。安慶是 12 日還是 13 日占領，兩份日方文件說法不同，這一晚不畫。",
+   "areas": [
+    {
+     "name": "長江以北，合肥、黃梅到漢口這一路日軍到達的範圍",
+     "main": true,
+     "outline": [
+      [
+       "hefei",
+       "shucheng"
+      ],
+      {
+       "edge": [
+        [
+         117.8,
+         31.469
+        ],
+        [
+         117.8,
+         31.864
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "jacar-army-ministry-wuhan-outline",
+    "jacar-land-war-history-1938",
+    "jm-179"
+   ]
+  },
+  {
+   "date": "1938-06-13",
+   "basis": "安慶：戰後日本軍官替美軍寫的專論寫 6 月 12 日占領，陸軍省的概要寫 13 日；到 13 日晚，兩種說法都已經占領。桐城 13 日占領。線從合肥經舒城、桐城，折到安慶的江岸；桐城到安慶之間沒有記載，直線相連。安慶以東到地圖東緣沿長江收邊，江的南岸在誰手裡，讀過的來源沒有寫，江岸不是戰線。線與長江之間的地方，來源沒有逐一記載，整塊畫成到達的範圍。",
+   "areas": [
+    {
+     "name": "長江以北，合肥、黃梅到漢口這一路日軍到達的範圍",
+     "main": true,
+     "outline": [
+      [
+       "hefei",
+       "shucheng",
+       "tongcheng",
+       "anqing",
+       "r-anqing"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-anqing",
+       "to": "r-east"
+      },
+      {
+       "edge": [
+        [
+         117.8,
+         31.1245
+        ],
+        [
+         117.8,
+         31.864
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "jacar-army-ministry-wuhan-outline",
+    "jacar-land-war-history-1938",
+    "jacar-central-china-army-map",
+    "jm-179"
+   ]
+  },
+  {
+   "date": "1938-06-18",
+   "basis": "潛山 6 月 18 日占領（陸軍省的概要寫 17 日突破潛山一帶的陣地）。線從桐城延到潛山，再折到安慶的江岸；潛山到安慶之間沒有記載，直線相連。其餘同前一晚。",
+   "areas": [
+    {
+     "name": "長江以北，合肥、黃梅到漢口這一路日軍到達的範圍",
+     "main": true,
+     "outline": [
+      [
+       "hefei",
+       "shucheng",
+       "tongcheng",
+       "qianshan",
+       "anqing",
+       "r-anqing"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-anqing",
+       "to": "r-east"
+      },
+      {
+       "edge": [
+        [
+         117.8,
+         31.1245
+        ],
+        [
+         117.8,
+         31.864
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "jacar-army-ministry-wuhan-outline",
+    "jacar-land-war-history-1938",
+    "jm-179"
+   ]
+  },
+  {
+   "date": "1938-07-04",
+   "basis": "波田支隊溯江：6 月 26 日占領馬當要塞，29 日彭澤，7 月 4 日湖口。江南從這一晚起另畫一塊：從馬當的江岸經馬當、彭澤到湖口，再沿長江收邊；這一塊離江有多寬沒有記載，寬度只是示意。江北同前一晚。",
+   "areas": [
+    {
+     "name": "長江以北，合肥、黃梅到漢口這一路日軍到達的範圍",
+     "main": true,
+     "outline": [
+      [
+       "hefei",
+       "shucheng",
+       "tongcheng",
+       "qianshan",
+       "anqing",
+       "r-anqing"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-anqing",
+       "to": "r-east"
+      },
+      {
+       "edge": [
+        [
+         117.8,
+         31.1245
+        ],
+        [
+         117.8,
+         31.864
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "長江以南日軍到達的範圍",
+     "outline": [
+      [
+       "r-matang",
+       "matang",
+       "pengze",
+       "hukou",
+       "r-hukou"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-hukou",
+       "to": "r-matang"
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "jacar-army-ministry-wuhan-outline",
+    "jacar-land-war-history-1938",
+    "jacar-central-china-army-map",
+    "jm-179"
+   ]
+  },
+  {
+   "date": "1938-07-26",
+   "basis": "波田支隊 7 月 23 日在姑塘登陸，26 日占領九江（日方文件另有 25 日海軍陸戰隊先登陸的說法）；第 6 師團 26 日占領太湖。江南的一塊延到九江；江北的線延到太湖，太湖到安慶江岸之間沒有記載，直線收邊，不是戰線。九江對岸的小池口 25 日有占領的記載，地方太小，等江北的線接過來再畫。",
+   "areas": [
+    {
+     "name": "長江以北，合肥、黃梅到漢口這一路日軍到達的範圍",
+     "main": true,
+     "outline": [
+      [
+       "hefei",
+       "shucheng",
+       "tongcheng",
+       "qianshan",
+       "taihu"
+      ],
+      {
+       "edge": [
+        "anqing",
+        "r-anqing"
+       ]
+      },
+      {
+       "along": "Yangtze",
+       "from": "r-anqing",
+       "to": "r-east"
+      },
+      {
+       "edge": [
+        [
+         117.8,
+         31.1245
+        ],
+        [
+         117.8,
+         31.864
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "長江以南日軍到達的範圍",
+     "outline": [
+      [
+       "r-matang",
+       "matang",
+       "pengze",
+       "hukou",
+       "gutang",
+       "jiujiang",
+       "r-jiujiang"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-jiujiang",
+       "to": "r-matang"
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "jacar-army-ministry-wuhan-outline",
+    "jacar-land-war-history-1938",
+    "jacar-11th-army-outline",
+    "jacar-11th-army-report",
+    "jacar-central-china-army-map",
+    "jm-179"
+   ]
+  },
+  {
+   "date": "1938-08-02",
+   "basis": "江北：第 6 師團 8 月 1 日占領宿松，2 日占領黃梅（第 11 軍的作戰經過概要另寫 8 月 28 日，這裡取四份文件都寫的 2 日）；線經宿松、黃梅接到小池口的江岸，安慶到小池口之間改沿長江收邊。江南：陸軍省的概要記 7 月 31 日占領沙河站，線從湖口經姑塘到沙河，沙河到九江江岸之間直線收邊。",
+   "areas": [
+    {
+     "name": "長江以北，合肥、黃梅到漢口這一路日軍到達的範圍",
+     "main": true,
+     "outline": [
+      [
+       "hefei",
+       "shucheng",
+       "tongcheng",
+       "qianshan",
+       "taihu",
+       "susong",
+       "huangmei",
+       "xiaochikou",
+       "r-jiujiang"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-jiujiang",
+       "to": "r-east"
+      },
+      {
+       "edge": [
+        [
+         117.8,
+         31.1245
+        ],
+        [
+         117.8,
+         31.864
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "長江以南日軍到達的範圍",
+     "outline": [
+      [
+       "r-matang",
+       "matang",
+       "pengze",
+       "hukou",
+       "gutang",
+       "shahe"
+      ],
+      {
+       "edge": [
+        "r-jiujiang"
+       ]
+      },
+      {
+       "along": "Yangtze",
+       "from": "r-jiujiang",
+       "to": "r-matang"
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "jacar-army-ministry-wuhan-outline",
+    "jacar-land-war-history-1938",
+    "jacar-11th-army-report",
+    "jacar-central-china-army-map",
+    "jm-179"
+   ]
+  },
+  {
+   "date": "1938-08-30",
+   "basis": "江南：8 月 21 日占領星子，24 日占領瑞昌；線從湖口越過鄱陽湖口到星子，經沙河到瑞昌，瑞昌到九江江岸之間沒有記載，直線收邊。第 2 軍從合肥一帶出發：第 10 師團 28 日占領六安，第 13 師團 29 日（陸軍省的概要寫 30 日）占領霍山；另畫一塊，線從六安到霍山，背後接回舒城與合肥。江北黃梅一路同前一晚。",
+   "areas": [
+    {
+     "name": "長江以北，合肥、黃梅到漢口這一路日軍到達的範圍",
+     "main": true,
+     "outline": [
+      [
+       "hefei",
+       "shucheng",
+       "tongcheng",
+       "qianshan",
+       "taihu",
+       "susong",
+       "huangmei",
+       "xiaochikou",
+       "r-jiujiang"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-jiujiang",
+       "to": "r-east"
+      },
+      {
+       "edge": [
+        [
+         117.8,
+         31.1245
+        ],
+        [
+         117.8,
+         31.864
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "第 2 軍在大別山以北與越過大別山到達的範圍",
+     "outline": [
+      [
+       "luan",
+       "huoshan"
+      ],
+      {
+       "edge": [
+        "shucheng",
+        "hefei"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "長江以南日軍到達的範圍",
+     "outline": [
+      [
+       "r-matang",
+       "matang",
+       "pengze",
+       "hukou",
+       "xingzi",
+       "shahe",
+       "ruichang"
+      ],
+      {
+       "edge": [
+        "r-jiujiang"
+       ]
+      },
+      {
+       "along": "Yangtze",
+       "from": "r-jiujiang",
+       "to": "r-matang"
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "jacar-army-ministry-wuhan-outline",
+    "jacar-land-war-history-1938",
+    "jacar-2nd-army-outline",
+    "jacar-11th-army-report",
+    "jacar-central-china-army-map",
+    "jm-179"
+   ]
+  },
+  {
+   "date": "1938-09-07",
+   "basis": "第 2 軍：9 月 2 日占領葉家集，6 日（陸軍省的概要）或 7 日占領固始；線從固始經葉家集到霍山。固始到合肥之間、也就是這一塊的北邊，讀過的來源沒有寫，直線收邊，不是戰線。江北：第 6 師團 6 日占領廣濟（今日的梅川），線從宿松到廣濟，廣濟到小池口江岸之間直線收邊。江南：3 日占領馬回嶺，線從星子經馬回嶺到瑞昌。",
+   "areas": [
+    {
+     "name": "長江以北，合肥、黃梅到漢口這一路日軍到達的範圍",
+     "main": true,
+     "outline": [
+      [
+       "hefei",
+       "shucheng",
+       "tongcheng",
+       "qianshan",
+       "taihu",
+       "susong",
+       "guangji"
+      ],
+      {
+       "edge": [
+        "xiaochikou",
+        "r-jiujiang"
+       ]
+      },
+      {
+       "along": "Yangtze",
+       "from": "r-jiujiang",
+       "to": "r-east"
+      },
+      {
+       "edge": [
+        [
+         117.8,
+         31.1245
+        ],
+        [
+         117.8,
+         31.864
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "第 2 軍在大別山以北與越過大別山到達的範圍",
+     "outline": [
+      {
+       "edge": [
+        "shucheng",
+        "hefei"
+       ]
+      },
+      [
+       "gushi",
+       "yejiji",
+       "huoshan"
+      ]
+     ]
+    },
+    {
+     "name": "長江以南日軍到達的範圍",
+     "outline": [
+      [
+       "r-matang",
+       "matang",
+       "pengze",
+       "hukou",
+       "xingzi",
+       "mahuiling",
+       "ruichang"
+      ],
+      {
+       "edge": [
+        "r-jiujiang"
+       ]
+      },
+      {
+       "along": "Yangtze",
+       "from": "r-jiujiang",
+       "to": "r-matang"
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "jacar-army-ministry-wuhan-outline",
+    "jacar-land-war-history-1938",
+    "jacar-2nd-army-outline",
+    "jacar-11th-army-outline",
+    "jacar-11th-army-report",
+    "jacar-central-china-army-map",
+    "jm-179"
+   ]
+  },
+  {
+   "date": "1938-09-21",
+   "basis": "第 2 軍：9 月 11 日占領富金山，16 日商城，17 日潢川（光州），20 日光山，21 日羅山。商城以南，第 16 師團的先遣部隊 20 日進出到沙窩南方地區，第 13 師團的沼田支隊 21 日進出到新店北方地區，之後都受阻。線從羅山經光山、沙窩、新店、富金山到霍山，面向大別山；沙窩與新店兩處畫到地圖上的標記為止，是約略位置（新店 10 月 7 至 8 日才有占領的記載；陸戰概史另有一句寫某中隊「二十一日」占領新店，原件辨識不清，月份是從上下文推的，這裡不採）。北邊從合肥經固始、潢川到羅山直線收邊，不是戰線。江北：今村支隊 20 日進出到沙子場（田家鎮東北約 7 公里）南側高地，線從廣濟延到那裡，座標是推算的約略位置。江南同前一晚。",
+   "areas": [
+    {
+     "name": "長江以北，合肥、黃梅到漢口這一路日軍到達的範圍",
+     "main": true,
+     "outline": [
+      [
+       "hefei",
+       "shucheng",
+       "tongcheng",
+       "qianshan",
+       "taihu",
+       "susong",
+       "guangji",
+       "shazichang"
+      ],
+      {
+       "edge": [
+        "xiaochikou",
+        "r-jiujiang"
+       ]
+      },
+      {
+       "along": "Yangtze",
+       "from": "r-jiujiang",
+       "to": "r-east"
+      },
+      {
+       "edge": [
+        [
+         117.8,
+         31.1245
+        ],
+        [
+         117.8,
+         31.864
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "第 2 軍在大別山以北與越過大別山到達的範圍",
+     "outline": [
+      {
+       "edge": [
+        "shucheng",
+        "hefei",
+        "gushi",
+        "huangchuan"
+       ]
+      },
+      [
+       "luoshan",
+       "guangshan",
+       "shawo",
+       "xindian-shangcheng",
+       "fujinshan",
+       "huoshan"
+      ]
+     ]
+    },
+    {
+     "name": "長江以南日軍到達的範圍",
+     "outline": [
+      [
+       "r-matang",
+       "matang",
+       "pengze",
+       "hukou",
+       "xingzi",
+       "mahuiling",
+       "ruichang"
+      ],
+      {
+       "edge": [
+        "r-jiujiang"
+       ]
+      },
+      {
+       "along": "Yangtze",
+       "from": "r-jiujiang",
+       "to": "r-matang"
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "jacar-army-ministry-wuhan-outline",
+    "jacar-land-war-history-1938",
+    "jacar-2nd-army-outline",
+    "jacar-11th-army-outline",
+    "jacar-11th-army-report",
+    "jacar-central-china-army-map",
+    "jm-179"
+   ]
+  },
+  {
+   "date": "1938-09-29",
+   "basis": "江南：波田支隊 9 月 24 日占領富池口，線從瑞昌接到富池口的江岸。江北：第 6 師團的今村支隊 29 日占領田家鎮要塞，線從廣濟接到田家鎮的江岸。第 2 軍一塊同前一晚。",
+   "areas": [
+    {
+     "name": "長江以北，合肥、黃梅到漢口這一路日軍到達的範圍",
+     "main": true,
+     "outline": [
+      [
+       "hefei",
+       "shucheng",
+       "tongcheng",
+       "qianshan",
+       "taihu",
+       "susong",
+       "guangji",
+       "tianjiazhen",
+       "r-tianjiazhen"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-tianjiazhen",
+       "to": "r-east"
+      },
+      {
+       "edge": [
+        [
+         117.8,
+         31.1245
+        ],
+        [
+         117.8,
+         31.864
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "第 2 軍在大別山以北與越過大別山到達的範圍",
+     "outline": [
+      {
+       "edge": [
+        "shucheng",
+        "hefei",
+        "gushi",
+        "huangchuan"
+       ]
+      },
+      [
+       "luoshan",
+       "guangshan",
+       "shawo",
+       "xindian-shangcheng",
+       "fujinshan",
+       "huoshan"
+      ]
+     ]
+    },
+    {
+     "name": "長江以南日軍到達的範圍",
+     "outline": [
+      [
+       "r-matang",
+       "matang",
+       "pengze",
+       "hukou",
+       "xingzi",
+       "mahuiling",
+       "ruichang",
+       "fuchikou",
+       "r-fuchikou"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-fuchikou",
+       "to": "r-matang"
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "jacar-army-ministry-wuhan-outline",
+    "jacar-land-war-history-1938",
+    "jacar-11th-army-outline",
+    "jacar-11th-army-report",
+    "jm-179"
+   ]
+  },
+  {
+   "date": "1938-10-12",
+   "basis": "第 2 軍：10 月 6 日在柳林附近切斷京漢線，9 日到洋河鎮附近，12 日占領信陽；商城以南的新店 7 至 8 日占領，沙窩一帶到這一晚還在打，那一段線同 9 月 21 日晚。線從信陽經柳林、光山、沙窩、新店、富金山到霍山。江北：10 月 8 日占領蘄州，線從廣濟接到蘄州的江岸。江南：4 日占領半壁山，9 日突破隘口街；第 106 師團走到雷鳴附近（10 月 6 日前後起被圍），第 27 師團 5 日攻略箬溪，第 9 師團 2 日到排市附近。線從星子經隘口、雷鳴附近、箬溪、排市接到半壁山的江岸；雷鳴、箬溪、排市的座標是部隊位置文件裡推算的約略位置，這幾段只表示日軍走到那一帶。陽新 18 日才占領，這一晚在線外。",
+   "areas": [
+    {
+     "name": "長江以北，合肥、黃梅到漢口這一路日軍到達的範圍",
+     "main": true,
+     "outline": [
+      [
+       "hefei",
+       "shucheng",
+       "tongcheng",
+       "qianshan",
+       "taihu",
+       "susong",
+       "guangji",
+       "qichun",
+       "r-qichun"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-qichun",
+       "to": "r-east"
+      },
+      {
+       "edge": [
+        [
+         117.8,
+         31.1245
+        ],
+        [
+         117.8,
+         31.864
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "第 2 軍在大別山以北與越過大別山到達的範圍",
+     "outline": [
+      {
+       "edge": [
+        "shucheng",
+        "hefei",
+        "gushi",
+        "huangchuan",
+        "luoshan",
+        "yanghe"
+       ]
+      },
+      [
+       "xinyang",
+       "liulin",
+       "guangshan",
+       "shawo",
+       "xindian-shangcheng",
+       "fujinshan",
+       "huoshan"
+      ]
+     ]
+    },
+    {
+     "name": "長江以南日軍到達的範圍",
+     "outline": [
+      [
+       "r-matang",
+       "matang",
+       "pengze",
+       "hukou",
+       "xingzi",
+       "aikou",
+       "leiming",
+       "ruoxi",
+       "paishi",
+       "banbishan",
+       "r-banbishan"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-banbishan",
+       "to": "r-matang"
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "jacar-army-ministry-wuhan-outline",
+    "jacar-land-war-history-1938",
+    "jacar-2nd-army-outline",
+    "jacar-11th-army-outline",
+    "jacar-11th-army-report",
+    "jacar-central-china-army-map",
+    "jm-179"
+   ]
+  },
+  {
+   "date": "1938-10-22",
+   "basis": "江北：第 6 師團 10 月 17 日起從廣濟追擊，21 日占領浠水，同日到竹瓦店，22 日到新洲以東的新店；線接到這裡，新店到鄂城對面江岸之間沒有記載，直線收邊。江南：18 日占領陽新，21 日大冶，22 日鄂城；第 27 師團 18 日到辛潭舖，波田支隊 20 日攻略大冶鐵山附近。線從箬溪經辛潭舖、鐵山到鄂城的江岸；辛潭舖、鐵山是部隊位置文件裡的約略位置。第 2 軍一塊同前一晚。",
+   "areas": [
+    {
+     "name": "長江以北，合肥、黃梅到漢口這一路日軍到達的範圍",
+     "main": true,
+     "outline": [
+      [
+       "hefei",
+       "shucheng",
+       "tongcheng",
+       "qianshan",
+       "taihu",
+       "susong",
+       "guangji",
+       "xishui",
+       "zhuwadian",
+       "xindian-xinzhou"
+      ],
+      {
+       "edge": [
+        "r-echeng"
+       ]
+      },
+      {
+       "along": "Yangtze",
+       "from": "r-echeng",
+       "to": "r-east"
+      },
+      {
+       "edge": [
+        [
+         117.8,
+         31.1245
+        ],
+        [
+         117.8,
+         31.864
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "第 2 軍在大別山以北與越過大別山到達的範圍",
+     "outline": [
+      {
+       "edge": [
+        "shucheng",
+        "hefei",
+        "gushi",
+        "huangchuan",
+        "luoshan",
+        "yanghe"
+       ]
+      },
+      [
+       "xinyang",
+       "liulin",
+       "guangshan",
+       "shawo",
+       "xindian-shangcheng",
+       "fujinshan",
+       "huoshan"
+      ]
+     ]
+    },
+    {
+     "name": "長江以南日軍到達的範圍",
+     "outline": [
+      [
+       "r-matang",
+       "matang",
+       "pengze",
+       "hukou",
+       "xingzi",
+       "aikou",
+       "leiming",
+       "ruoxi",
+       "xintanpu",
+       "tieshan",
+       "echeng",
+       "r-echeng"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-echeng",
+       "to": "r-matang"
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "jacar-army-ministry-wuhan-outline",
+    "jacar-land-war-history-1938",
+    "jacar-2nd-army-outline",
+    "jacar-11th-army-outline",
+    "jacar-11th-army-report",
+    "jacar-central-china-army-map",
+    "jm-179"
+   ]
+  },
+  {
+   "date": "1938-10-25",
+   "basis": "江北：第 6 師團 10 月 23 日占領新洲，24 日黃陂，25 日上午先遣隊到橫店，傍晚進入漢口的東北角；線經新洲、黃陂、橫店到漢口的江岸。漢口這一晚只進了東北角，整座城畫在線上。江南：25 日突破葛店附近的陣地，第 9 師團 24 日起攻擊金牛鎮附近；線從辛潭舖經金牛鎮到葛店的江岸。第 2 軍：一路 22 日在平靖關以西越過省境，24 日到應山；另一路 23 至 24 日在小界嶺越過省境，25 日到麻城。兩路都畫成從原來的線伸出去的窄條，寬度只是示意；平靖關、應山、小界嶺、麻城在來源裡是「突破」「進出」「到達」，不是占領。",
+   "areas": [
+    {
+     "name": "長江以北，合肥、黃梅到漢口這一路日軍到達的範圍",
+     "main": true,
+     "outline": [
+      [
+       "hefei",
+       "shucheng",
+       "tongcheng",
+       "qianshan",
+       "taihu",
+       "susong",
+       "guangji",
+       "xishui",
+       "zhuwadian",
+       "xindian-xinzhou",
+       "xinzhou",
+       "huangpi",
+       "hengdian",
+       "hankou",
+       "r-wuhan"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-wuhan",
+       "to": "r-east"
+      },
+      {
+       "edge": [
+        [
+         117.8,
+         31.1245
+        ],
+        [
+         117.8,
+         31.864
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "第 2 軍在大別山以北與越過大別山到達的範圍",
+     "outline": [
+      {
+       "edge": [
+        "shucheng",
+        "hefei",
+        "gushi",
+        "huangchuan",
+        "luoshan",
+        "yanghe"
+       ]
+      },
+      [
+       "xinyang",
+       "pingjingguan",
+       "yingshan",
+       "liulin",
+       "guangshan",
+       "shawo",
+       "macheng",
+       "xiaojieling",
+       "xindian-shangcheng",
+       "fujinshan",
+       "huoshan"
+      ]
+     ]
+    },
+    {
+     "name": "長江以南日軍到達的範圍",
+     "outline": [
+      [
+       "r-matang",
+       "matang",
+       "pengze",
+       "hukou",
+       "xingzi",
+       "aikou",
+       "leiming",
+       "ruoxi",
+       "xintanpu",
+       "jinniu",
+       "gedian",
+       "r-gedian"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-gedian",
+       "to": "r-matang"
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "jacar-army-ministry-wuhan-outline",
+    "jacar-land-war-history-1938",
+    "jacar-2nd-army-outline",
+    "jacar-11th-army-outline",
+    "jacar-11th-army-report",
+    "jacar-central-china-army-map",
+    "jm-179"
+   ]
+  },
+  {
+   "date": "1938-10-27",
+   "basis": "10 月 26 日清晨波田支隊進入武昌，27 日攻略漢陽，漢口的攻略也在 27 日完成；第 6 師團的一部 26 日（陸軍省的概要）或 27 日到黃陂以北的河口鎮。江南：27 日攻略德安（江西），第 9 師團 27 日傍晚到賀勝橋、第 27 師團同日到橫溝橋附近，切斷粵漢線；線從隘口經德安、雷鳴附近、箬溪、辛潭舖、橫溝橋、賀勝橋到武昌。第 2 軍：越過大別山的一路 26 日到宋埠、26 或 27 日到黃安，西邊的一路 26 日到安陸（日方文件寫「德安」，28 日完全占領）。黃安、宋埠、安陸這幾處在來源裡多半是「到達」「進出」。河口鎮是兩塊範圍碰到的地方；宋埠與新洲之間沒有記載，不相連。",
+   "areas": [
+    {
+     "name": "長江以北，合肥、黃梅到漢口這一路日軍到達的範圍",
+     "main": true,
+     "outline": [
+      [
+       "hefei",
+       "shucheng",
+       "tongcheng",
+       "qianshan",
+       "taihu",
+       "susong",
+       "guangji",
+       "xishui",
+       "zhuwadian",
+       "xindian-xinzhou",
+       "xinzhou",
+       "hekou",
+       "hengdian",
+       "hankou",
+       "hanyang",
+       "r-wuhan"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-wuhan",
+       "to": "r-east"
+      },
+      {
+       "edge": [
+        [
+         117.8,
+         31.1245
+        ],
+        [
+         117.8,
+         31.864
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "第 2 軍在大別山以北與越過大別山到達的範圍",
+     "outline": [
+      {
+       "edge": [
+        "shucheng",
+        "hefei",
+        "gushi",
+        "huangchuan",
+        "luoshan",
+        "yanghe"
+       ]
+      },
+      [
+       "xinyang",
+       "pingjingguan",
+       "yingshan",
+       "anlu",
+       "liulin",
+       "guangshan",
+       "shawo",
+       "huangan",
+       "hekou",
+       "songbu",
+       "macheng",
+       "xiaojieling",
+       "xindian-shangcheng",
+       "fujinshan",
+       "huoshan"
+      ]
+     ]
+    },
+    {
+     "name": "長江以南日軍到達的範圍",
+     "outline": [
+      [
+       "r-matang",
+       "matang",
+       "pengze",
+       "hukou",
+       "xingzi",
+       "aikou",
+       "dean",
+       "leiming",
+       "ruoxi",
+       "xintanpu",
+       "henggouqiao",
+       "hesheng",
+       "wuchang",
+       "r-wuhan"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-wuhan",
+       "to": "r-matang"
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "jacar-army-ministry-wuhan-outline",
+    "jacar-land-war-history-1938",
+    "jacar-2nd-army-outline",
+    "jacar-11th-army-outline",
+    "jacar-11th-army-report",
+    "jacar-central-china-army-map",
+    "jm-179"
+   ]
+  },
+  {
+   "date": "1938-10-31",
+   "basis": "江南：第 27 師團 10 月 28 日攻略咸寧，線從辛潭舖經咸寧、賀勝橋到武昌。第 2 軍：28 日武勝關、平靖關都被突破，後續部隊南下；岡田支隊 28 日完全占領安陸，30 日到應城；第 13 師團的一部 30 日向孝感附近的京漢線突進。線從信陽經平靖關、應山、安陸、應城到孝感；孝感到河口鎮之間沒有記載，直線收邊，不是戰線。廣水、花園在這一塊裡面，來源只有 29 日與 27 至 31 日「到附近」的記載。應城、孝感在來源裡是「進出」「突進」，不是占領。大別山裡面（麻城、宋埠以東，霍山、潛山以西）讀過的來源沒有日軍到達的記載，留在範圍外。江北漢口一路同前一晚。",
+   "areas": [
+    {
+     "name": "長江以北，合肥、黃梅到漢口這一路日軍到達的範圍",
+     "main": true,
+     "outline": [
+      [
+       "hefei",
+       "shucheng",
+       "tongcheng",
+       "qianshan",
+       "taihu",
+       "susong",
+       "guangji",
+       "xishui",
+       "zhuwadian",
+       "xindian-xinzhou",
+       "xinzhou",
+       "hekou",
+       "hengdian",
+       "hankou",
+       "hanyang",
+       "r-wuhan"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-wuhan",
+       "to": "r-east"
+      },
+      {
+       "edge": [
+        [
+         117.8,
+         31.1245
+        ],
+        [
+         117.8,
+         31.864
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "第 2 軍在大別山以北與越過大別山到達的範圍",
+     "outline": [
+      {
+       "edge": [
+        "shucheng",
+        "hefei",
+        "gushi",
+        "huangchuan",
+        "luoshan",
+        "yanghe"
+       ]
+      },
+      [
+       "xinyang",
+       "pingjingguan",
+       "yingshan",
+       "anlu",
+       "yingcheng",
+       "xiaogan"
+      ],
+      [
+       "hekou",
+       "songbu",
+       "macheng",
+       "xiaojieling",
+       "xindian-shangcheng",
+       "fujinshan",
+       "huoshan"
+      ]
+     ]
+    },
+    {
+     "name": "長江以南日軍到達的範圍",
+     "outline": [
+      [
+       "r-matang",
+       "matang",
+       "pengze",
+       "hukou",
+       "xingzi",
+       "aikou",
+       "dean",
+       "leiming",
+       "ruoxi",
+       "xintanpu",
+       "xianning",
+       "hesheng",
+       "wuchang",
+       "r-wuhan"
+      ],
+      {
+       "along": "Yangtze",
+       "from": "r-wuhan",
+       "to": "r-matang"
+      }
+     ]
+    }
+   ],
+   "sourceIds": [
+    "jacar-army-ministry-wuhan-outline",
+    "jacar-land-war-history-1938",
+    "jacar-2nd-army-outline",
+    "jacar-11th-army-outline",
+    "jacar-11th-army-report",
+    "jacar-central-china-army-map",
+    "jm-179"
+   ]
+  }
+ ]
+}

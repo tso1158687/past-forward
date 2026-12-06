@@ -18,8 +18,9 @@
 | 9 | 明斯克一章的猜測題、兩章的關鍵決策點 | 完成（2026-11-30），同日推送上線 |
 | 10 | 第三章：維亞濟馬—布良斯克（颱風行動） | 完成（2026-11-30），同日推送上線 |
 | 11 | 第四章：淞滬會戰 | 完成（2026-12-05），2026-12-06 推送上線 |
-| 12 | 第五章：武漢會戰 | 進行中（2026-12-06 開始，decisions U44） |
-| 13 | 第六章：史達林格勒戰役 | 進行中（2026-12-06 開始，decisions U44） |
+| 12 | 第五章：武漢會戰 | 完成（2026-12-06），留在本機，未推送（decisions U44） |
+| 13 | 第六章：史達林格勒戰役 | 完成（2026-12-06），留在本機，未推送（decisions U44） |
+| 14 | 第七章：南京保衛戰 | 完成（2026-12-06），留在本機，未推送（decisions U45） |
 
 線上版：https://tso1158687.github.io/past-forward/ （2026-11-26 起，推送 main 就自動部署，decisions U34、D66）。第二章在 2026-11-29 推送（decisions U36），法國一章的猜測題與新開場在 2026-11-30 推送（U39）。
 
@@ -31,6 +32,14 @@
 | 法國戰役：黃色方案 | 1940 年 5 月 10 日至 6 月 4 日 | `?chapter=france-1940` |
 | 颱風行動：維亞濟馬與布良斯克 | 1941 年 9 月 30 日至 10 月 16 日 | `?chapter=vyazma-1941` |
 | 淞滬會戰 | 1937 年 8 月 13 日至 11 月 12 日 | `?chapter=shanghai-1937` |
+
+本機另有三章做完、還沒有推送（要不要推送由使用者決定），選單裡排在淞滬會戰後面：
+
+| 章節 | 範圍 | 網址 |
+| --- | --- | --- |
+| 南京保衛戰 | 1937 年 11 月 13 日至 12 月 17 日 | `?chapter=nanjing-1937` |
+| 武漢會戰 | 1938 年 6 月 12 日至 10 月 31 日 | `?chapter=wuhan-1938` |
+| 史達林格勒戰役 | 1942 年 7 月 17 日至 1943 年 2 月 2 日 | `?chapter=stalingrad-1942` |
 
 要再加一章，照 [chapter-playbook.md](chapter-playbook.md) 的流程。
 
@@ -325,6 +334,95 @@ MVP 完成後，先把第一章處理到好讀、好用，再談擴大範圍（d
 - 鐵路通車年份、城鎮 1937 年的行政歸屬、川沙口的位置只有二手依據。
 - 手機與觸控沒有測。
 
+## Milestone 12 — 第五章：武漢會戰（完成，2026-12-06；留在本機，未推送）
+
+使用者要求用相同的標準加入這場會戰，沒有參考影片，來源自己找，細節先由我決定（decisions U44、D123 至 D136、D149）。流程照 [chapter-playbook.md](chapter-playbook.md)。
+
+地圖（合肥、安慶到武漢以西，南昌以北到淮河，約 470 × 470 公里，畫面上放大 1.5 倍）：
+
+- [x] 地形、十個湖、河流（長江、漢水、淮河、贛江，另從 OpenStreetMap 補淠河、史河、潢河）
+- [x] 73 個城鎮（[research/wuhan-place-names.md](research/wuhan-place-names.md)）
+- [x] 平漢、粵漢兩條鐵路（[research/wuhan-railways.md](research/wuhan-railways.md)）
+
+資料：
+
+- [x] 候選事件清單，取自中、英、日文維基百科，只當索引（[research/wuhan-events-candidates.md](research/wuhan-events-candidates.md)）
+- [x] 43 個事件節點：20 個確認、3 個有記載但沒有核對到原文、20 個各來源說法不一（[research/wuhan-events-verified.md](research/wuhan-events-verified.md)）
+- [x] 16 個棋子（日軍九個師團、七個支隊）、90 筆位置，4 筆親自看過影像，51 筆約略（[research/wuhan-unit-positions.md](research/wuhan-unit-positions.md)）
+- [x] 15 個晚上的日軍到達範圍，分三塊，照占領日期連城鎮，程式產生（[research/wuhan-front-situation.md](research/wuhan-front-situation.md)，工具在 `tools/front-reading/wuhan-1938/`）
+- [x] 導覽 19 站、53 段旁白、三題猜測、一個決策點（9 月漢口的安全區），每段旁白附依據（[research/wuhan-story.md](research/wuhan-story.md)）
+
+已知限制：
+
+- **沒有中方的棋子。** 讀過的來源沒有能連成逐日位置的中方記載（D132）；中方的說法幾乎只來自 1943 年的一本手冊。
+- **位置多半是助手讀出的、多半是約略的**（90 筆裡 86 筆與 51 筆，D126）。
+- **戰線是城鎮連線**，大別山山區內部與合肥以北以東沒有記載（D133）。
+- 萬家嶺的點是照「德安西方十八公里」推算的（D134）。
+- 日方文件之間日期常差一天；採作戰部隊自己的紀錄，其餘寫在說明裡。
+- 鐵路通車年份只有維基百科；湖與江岸是今日的形狀。
+- 手機與觸控沒有測。
+
+## Milestone 13 — 第六章：史達林格勒戰役（完成，2026-12-06；留在本機，未推送）
+
+同上（decisions U44、D123 至 D128、D137 至 D142）。
+
+地圖（頓河中游到伏爾加河以東，約 483 × 411 公里，畫面上放大 1.5 倍）：
+
+- [x] 地形（伏爾加河下游低於海平面，陸地照 Natural Earth 判斷）、河流（伏爾加河、頓河、奇爾河，另補察里察河、阿克賽河、梅什科瓦河、羅索什卡河）；1950 年代才蓄水的兩個水庫不畫
+- [x] 52 個城鎮（[research/stalingrad-place-names.md](research/stalingrad-place-names.md)）
+- [x] 四條鐵路（[research/stalingrad-railways.md](research/stalingrad-railways.md)）；沒有國界線（[research/stalingrad-borders.md](research/stalingrad-borders.md)）
+
+資料：
+
+- [x] 候選事件清單（[research/stalingrad-events-candidates.md](research/stalingrad-events-candidates.md)）
+- [x] 47 個事件節點：33 個確認、14 個各來源說法不一（[research/stalingrad-events-verified.md](research/stalingrad-events-verified.md)）
+- [x] 21 個棋子（德軍 7、蘇軍 12、羅馬尼亞 1、義大利 1）、76 筆位置，11 筆親自看過原文，59 筆約略（[research/stalingrad-unit-positions.md](research/stalingrad-unit-positions.md)）
+- [x] 14 個晚上的德軍控制範圍與包圍圈，取自官方戰史的附圖，兩位讀圖者各讀一次再裁決（[research/stalingrad-front-situation.md](research/stalingrad-front-situation.md)，工具在 `tools/front-reading/stalingrad-1942/`）
+- [x] 導覽 19 站、77 段旁白、三題猜測、兩個決策點（11 月突圍還是固守；12 月要不要下令「雷鳴」），每段旁白附依據（[research/stalingrad-story.md](research/stalingrad-story.md)）
+
+程式：
+
+- [x] 羅馬尼亞、義大利兩個陣營（D139）
+- [x] 烘焙河流時可以限定範圍（地圖上另有一條同名的河）
+
+已知限制：
+
+- **幾乎只有一個來源：美國陸軍的兩本官方戰史**，它依據的是德軍檔案；蘇方的逐日戰報沒有取得（下載被權限檢查擋下，D128），蘇軍一邊多半是轉述。
+- **201 天只有 14 個晚上有態勢**，11 月 19 日至 27 日不畫線，11 月 28 日的包圍圈是照文字估計的（D138）。
+- 整章畫的是德軍控制的範圍；反攻之後顏色沒有換邊（D138）。
+- 棋子只到集團軍與軍一級；市區巷戰的師、團看不到（D140）。
+- 希特勒第 41、45 號指令與哈爾德日記 1942 年的部分沒有取得全文。
+- 齊姆良斯卡亞、下奇爾斯卡亞、蘇維埃茨基的位置是約略的或今日的位置（D141）。
+- 手機與觸控沒有測。
+
+## Milestone 14 — 第七章：南京保衛戰（完成，2026-12-06；留在本機，未推送）
+
+使用者在前兩章開工後補的一章（decisions U45、D123 至 D128、D143 至 D148）。
+
+地圖（蕪湖到上海、杭州灣到長江以北，約 342 × 233 公里，畫面上放大兩倍）：
+
+- [x] 地形、太湖等三個湖、河流（長江，另補大運河、秦淮河、黃浦江）
+- [x] 66 個城鎮（[research/nanjing-place-names.md](research/nanjing-place-names.md)）
+- [x] 京滬、滬杭甬、江南、津浦四條鐵路（[research/nanjing-railways.md](research/nanjing-railways.md)）
+
+資料：
+
+- [x] 候選事件清單（[research/nanjing-events-candidates.md](research/nanjing-events-candidates.md)）
+- [x] 34 個事件節點：18 個確認、2 個有記載但沒有核對到原文、14 個各來源說法不一（[research/nanjing-events-verified.md](research/nanjing-events-verified.md)）
+- [x] 12 個棋子（日軍八個師團、三個支隊，中方只有南京衛戍司令長官部）、73 筆位置，3 筆親自看過影像，51 筆約略（[research/nanjing-unit-positions.md](research/nanjing-unit-positions.md)）
+- [x] 12 個晚上的日軍到達範圍，照占領日期連城鎮（[research/nanjing-front-situation.md](research/nanjing-front-situation.md)，工具在 `tools/front-reading/nanjing-1937/`）
+- [x] 導覽 14 站、63 段旁白、兩題猜測、一個決策點（12 月的三日停火提議），每段旁白附依據（[research/nanjing-story.md](research/nanjing-story.md)）
+- [x] 城破之後的兩個事件與最後兩站：只用當時的文書與判決書的原句，數字並列不相加（D144）
+
+已知限制：
+
+- **守軍幾乎不在地圖上**：讀過的來源沒有可以查證的守軍番號與位置（D146）。
+- **城破之後城內的事只寫了文書上有的**：兩份判決書、兩封美國外交電報、日軍自己的幾份報告；回憶錄、日記與後來的研究都沒有用（D144）。這一段期間沒有美國外交人員在城內，電報寫的是別人的轉述。
+- 守不守南京的軍事會議、撤退命令的經過，讀過的一手來源沒有記載，沒有寫。
+- 戰線是城鎮連線；位置多半是助手讀出的、多半是約略的。
+- 日軍文件的「寧國」當成宣城，是這一章自己的讀法（D146）。
+- 手機與觸控沒有測。
+
 ## 之後
 
-第五章（武漢會戰）與第六章（史達林格勒戰役）正在做（decisions U44），做完後留在本機，推送由使用者決定。原本的方向（擴大到 1941 年 6 月至 12 月的整個巴巴羅薩行動）仍然可行；V2、V3 見 [project-brief.md](project-brief.md)。
+武漢會戰、史達林格勒戰役、南京保衛戰三章做完後留在本機（decisions U44、U45），推送由使用者決定；標了「要檢視」的決定與還沒決定的事列在 [decisions.md](decisions.md) 的「尚未決定」。原本的方向（擴大到 1941 年 6 月至 12 月的整個巴巴羅薩行動）仍然可行；V2、V3 見 [project-brief.md](project-brief.md)。

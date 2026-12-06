@@ -1,0 +1,4665 @@
+{
+ "reader": "B",
+ "batch": 2,
+ "mapNotes": {
+  "mts-map42-pdfp485.png": "比例尺 1 px≈0.172 km。圖例只有 \"Approximate front, 19 Nov\" 一種線(細虛線)，即 11 月 19 日戰線；箭頭沒有日期。定位用 Morozovsk、Kotelnikovo、Kletskaya、Gumrak 四點，殘差約 3 km。座標由圖上城鎮記號做最小平方仿射擬合轉成經緯度，再與 rivers.json 的伏爾加河折線核對；這是根據圖面的估計，圖例本身就寫 approximate。onRiver 只在擬合誤差夠小時才判得出來。",
+  "stb-map4-pdfp64.png": "比例尺 1 px≈0.175 km。線型：實線=11 月 19 日、長虛線=12 月 12 日、刻痕線=12 月 24 日；箭頭尖端標 22 NOV(Kalach)、27 NOV(Kotelnikovo)，記在 arrowTips。定位用 7 個城鎮點，殘差最大約 4.6 km。座標由圖上城鎮記號做最小平方仿射擬合轉成經緯度，再與 rivers.json 的伏爾加河折線核對；這是根據圖面的估計，圖例本身就寫 approximate。onRiver 只在擬合誤差夠小時才判得出來。",
+  "mts-map43-pdfp503.png": "比例尺 1 px≈0.444 km。線型：虛線=12 月 16 日、圓點串=1 月 19 日。定位用 Kharkov、Rostov、伏爾加格勒記號、Kotelnikovo 四點，殘差最大約 4.4 km，但圖幅大、遠處誤差可能 5–15 km，所以 onRiver 可能漏標。12 月 16 日的 pocket 圖上畫得模糊，信心低。",
+  "stb-map5-pdfp80.png": "比例尺 1 px≈0.408 km。線型：12 月 15 日=兩端有刻痕的粗虛線、12 月 28 日=無刻痕的粗虛線與許多互不相連的小弧、1 月 9 日=粗點線、1 月 19 日=斜線陰影線。定位用 Rostov、Elista、Kotelnikovo 與一個估計的伏爾加錨點(約 44.52E, 48.72N，是估計)；四點擬合殘差為零不代表準確，伏爾加圈東緣與 rivers.json 約差 3–5 km，其餘地區誤差可能 5–15 km，onRiver 可能漏標。12 月 28 日的線型難以與 15 日區分，信心低。",
+  "mts-map44-pdfp514.png": "比例尺 1 px≈0.0485 km(大比例尺市區圖)。線型：1 月 10 日=虛線圈；1 月 12 日=圓點串、只畫了西側；1 月 17 日=「o——o」線、只畫了西側，因此 1/12 與 1/17 放 front、pocket 填 null。以 Gumrak 記號(44.378E, 48.778N)為錨點，旋轉約 0.5°；東岸點離伏爾加 0–1.2 km，Karpovka 預測位置與圖上相差 1 km 內。圖上沒有看到更晚日期的線。",
+  "stb-map7-pdfp96.png": "比例尺 1 px≈0.395 km。與任務表不同：圖例的 1 月 15 日是 \"Second Army line\"(德軍第 2 軍團線)，畫在 Voronezh—Liski 一帶、整條在範圍外，所以填 null；1 月 30 日是兩端有括弧的虛線，2 月 18 日(斜線)不在要讀的範圍。定位只有 Kharkov、Rostov 交會點、Taganrog 三點，東西向是弱軸，誤差可能 10 km 以上，onRiver 可能漏標。"
+ },
+ "evenings": [
+  {
+   "date": "1942-11-19",
+   "map": "mts-map42-pdfp485.png",
+   "lineOnMap": "圖例 \"Approximate front, 19 Nov\" 的細虛線(--- ---)",
+   "confidence": "medium",
+   "front": [
+    [
+     {
+      "place": "Serafimovich",
+      "where": "90 km west of",
+      "lon": 41.484,
+      "lat": 49.619,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "64 km west of",
+      "lon": 41.842,
+      "lat": 49.581,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "54 km west of",
+      "lon": 41.986,
+      "lat": 49.551,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "47 km west of",
+      "lon": 42.108,
+      "lat": 49.468,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "42 km southwest of",
+      "lon": 42.204,
+      "lat": 49.43,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "42 km southwest of",
+      "lon": 42.278,
+      "lat": 49.355,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Serafimovich",
+      "where": "25 km southwest of",
+      "lon": 42.449,
+      "lat": 49.459,
+      "onRiver": null,
+      "note": "與前一段終點相距約 17 km(缺口未連)"
+     },
+     {
+      "place": "Serafimovich",
+      "where": "20 km southwest of",
+      "lon": 42.515,
+      "lat": 49.475,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "16 km southwest of",
+      "lon": 42.589,
+      "lat": 49.472,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "16 km southwest of",
+      "lon": 42.651,
+      "lat": 49.454,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "21 km south of",
+      "lon": 42.77,
+      "lat": 49.392,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kletskaya",
+      "where": "7 km northwest of",
+      "lon": 42.967,
+      "lat": 49.341,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kletskaya",
+      "where": "5 km west of",
+      "lon": 42.984,
+      "lat": 49.308,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Kletskaya",
+      "where": "26 km southwest of",
+      "lon": 42.869,
+      "lat": 49.116,
+      "onRiver": null,
+      "note": "與前一段終點相距約 23 km(缺口未連)"
+     },
+     {
+      "place": "Kletskaya",
+      "where": "15 km southwest of",
+      "lon": 42.972,
+      "lat": 49.186,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kletskaya",
+      "where": "13 km southwest of",
+      "lon": 42.978,
+      "lat": 49.209,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kletskaya",
+      "where": "7 km south of",
+      "lon": 43.072,
+      "lat": 49.251,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kletskaya",
+      "where": "16 km east of",
+      "lon": 43.28,
+      "lat": 49.292,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kletskaya",
+      "where": "21 km east of",
+      "lon": 43.34,
+      "lat": 49.288,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kremenskaya",
+      "where": "27 km south of",
+      "lon": 43.475,
+      "lat": 49.237,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kremenskaya",
+      "where": "31 km southeast of",
+      "lon": 43.639,
+      "lat": 49.226,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kremenskaya",
+      "where": "38 km southeast of",
+      "lon": 43.736,
+      "lat": 49.188,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Karpovka",
+      "where": "43 km north of",
+      "lon": 43.93,
+      "lat": 49.091,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Karpovka",
+      "where": "37 km north of",
+      "lon": 43.943,
+      "lat": 49.031,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Karpovka",
+      "where": "34 km north of",
+      "lon": 44.004,
+      "lat": 49.008,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Gumrak",
+      "where": "23 km northwest of",
+      "lon": 44.126,
+      "lat": 48.903,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Gumrak",
+      "where": "18 km northwest of",
+      "lon": 44.186,
+      "lat": 48.883,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Gumrak",
+      "where": "15 km northwest of",
+      "lon": 44.246,
+      "lat": 48.882,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Gumrak",
+      "where": "17 km north of",
+      "lon": 44.435,
+      "lat": 48.922,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Volzhskiy",
+      "where": "15 km northwest of",
+      "lon": 44.654,
+      "lat": 48.91,
+      "onRiver": "Volga",
+      "note": ""
+     },
+     {
+      "place": "Volzhskiy",
+      "where": "13 km northwest of",
+      "lon": 44.679,
+      "lat": 48.892,
+      "onRiver": "Volga",
+      "note": ""
+     },
+     {
+      "place": "Volzhskiy",
+      "where": "11 km northwest of",
+      "lon": 44.675,
+      "lat": 48.865,
+      "onRiver": "Volga",
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "11 km northeast of",
+      "lon": 44.611,
+      "lat": 48.775,
+      "onRiver": "Volga",
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "9 km southwest of",
+      "lon": 44.449,
+      "lat": 48.637,
+      "onRiver": "Volga",
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "18 km southwest of",
+      "lon": 44.343,
+      "lat": 48.592,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "22 km southwest of",
+      "lon": 44.32,
+      "lat": 48.557,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "29 km south of",
+      "lon": 44.359,
+      "lat": 48.467,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "31 km south of",
+      "lon": 44.407,
+      "lat": 48.441,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "32 km south of",
+      "lon": 44.551,
+      "lat": 48.422,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "36 km south of",
+      "lon": 44.587,
+      "lat": 48.392,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "51 km south of",
+      "lon": 44.67,
+      "lat": 48.264,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "73 km south of",
+      "lon": 44.688,
+      "lat": 48.069,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "84 km south of",
+      "lon": 44.692,
+      "lat": 47.964,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "90 km south of",
+      "lon": 44.729,
+      "lat": 47.919,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "101 km south of",
+      "lon": 44.72,
+      "lat": 47.814,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "111 km south of",
+      "lon": 44.735,
+      "lat": 47.724,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Akhtubinsk",
+      "where": "121 km southwest of",
+      "lon": 44.881,
+      "lat": 47.618,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Akhtubinsk",
+      "where": "126 km southwest of",
+      "lon": 44.884,
+      "lat": 47.543,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "128 km east of",
+      "lon": 44.837,
+      "lat": 47.498,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "117 km east of",
+      "lon": 44.684,
+      "lat": 47.461,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Elista",
+      "where": "130 km northeast of",
+      "lon": 44.9,
+      "lat": 47.393,
+      "onRiver": null,
+      "note": "與前一段終點相距約 18 km(缺口未連)"
+     },
+     {
+      "place": "Elista",
+      "where": "122 km northeast of",
+      "lon": 44.91,
+      "lat": 47.318,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Elista",
+      "where": "115 km northeast of",
+      "lon": 44.917,
+      "lat": 47.243,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Elista",
+      "where": "113 km northeast of",
+      "lon": 45.05,
+      "lat": 47.168,
+      "onRiver": null,
+      "note": "與前一段終點相距約 13 km(缺口未連)"
+     },
+     {
+      "place": "Elista",
+      "where": "107 km northeast of",
+      "lon": 45.065,
+      "lat": 47.093,
+      "onRiver": null,
+      "note": ""
+     }
+    ]
+   ],
+   "pocket": null,
+   "arrowTips": [],
+   "notes": "線在圖上分成5段(各段首尾相距 km: [17, 23, 18, 13])：第1段由圖框西緣(約41.5E)起、第2段繞過 Serafimovich 南面的突出部、第3段從 Kletskaya 西南接上後一路向東南經 Sirotinskaya、Golubinskiy 北面、Gumrak 北面，在 Stalingrad 北郊轉南沿伏爾加河西岸(靠河一側有線，沒有留白)，再經 Beketovka 西面向南；第4、5段是南端兩小段虛線，之後線在紙面上淡出。第2與第3段相接處(Kletskaya)約5 km 的缺口、第1與第2段(Serafimovich 一帶)約10 km 缺口，都是粗箭頭或地名壓住造成，沒有連起來。圖上的箭頭沒有標日期，arrowTips 留空。實線 XXXX 是軍團分界，不是戰線，沒有讀。"
+  },
+  {
+   "date": "1942-11-19",
+   "map": "stb-map4-pdfp64.png",
+   "lineOnMap": "圖例 \"GERMAN FRONT, 19 NOV\" 的粗實線",
+   "confidence": "medium",
+   "front": [
+    [
+     {
+      "place": "Millerovo",
+      "where": "99 km northeast of",
+      "lon": 41.247,
+      "lat": 49.635,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "102 km west of",
+      "lon": 41.318,
+      "lat": 49.647,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "97 km west of",
+      "lon": 41.389,
+      "lat": 49.672,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "92 km west of",
+      "lon": 41.459,
+      "lat": 49.676,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "80 km west of",
+      "lon": 41.625,
+      "lat": 49.654,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "64 km west of",
+      "lon": 41.839,
+      "lat": 49.588,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "58 km west of",
+      "lon": 41.933,
+      "lat": 49.548,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "50 km west of",
+      "lon": 42.059,
+      "lat": 49.475,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "41 km southwest of",
+      "lon": 42.218,
+      "lat": 49.42,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "37 km southwest of",
+      "lon": 42.296,
+      "lat": 49.412,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "32 km southwest of",
+      "lon": 42.367,
+      "lat": 49.426,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "20 km southwest of",
+      "lon": 42.501,
+      "lat": 49.486,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "14 km southwest of",
+      "lon": 42.596,
+      "lat": 49.495,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "18 km southeast of",
+      "lon": 42.849,
+      "lat": 49.441,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Kletskaya",
+      "where": "16 km northwest of",
+      "lon": 42.944,
+      "lat": 49.431,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Kletskaya",
+      "where": "12 km northwest of",
+      "lon": 42.991,
+      "lat": 49.415,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Kletskaya",
+      "where": "9 km northwest of",
+      "lon": 43.006,
+      "lat": 49.385,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Kletskaya",
+      "where": "3 km southeast of",
+      "lon": 43.094,
+      "lat": 49.297,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Kletskaya",
+      "where": "7 km east of",
+      "lon": 43.158,
+      "lat": 49.301,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Kletskaya",
+      "where": "11 km east of",
+      "lon": 43.205,
+      "lat": 49.326,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Kletskaya",
+      "where": "16 km east of",
+      "lon": 43.283,
+      "lat": 49.326,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kremenskaya",
+      "where": "19 km south of",
+      "lon": 43.394,
+      "lat": 49.314,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kremenskaya",
+      "where": "27 km southeast of",
+      "lon": 43.615,
+      "lat": 49.257,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kremenskaya",
+      "where": "47 km southeast of",
+      "lon": 43.805,
+      "lat": 49.123,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Karpovka",
+      "where": "40 km north of",
+      "lon": 43.9,
+      "lat": 49.061,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Gumrak",
+      "where": "26 km northwest of",
+      "lon": 44.107,
+      "lat": 48.927,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Gumrak",
+      "where": "20 km northwest of",
+      "lon": 44.216,
+      "lat": 48.921,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Gumrak",
+      "where": "18 km north of",
+      "lon": 44.343,
+      "lat": 48.935,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Gumrak",
+      "where": "19 km northeast of",
+      "lon": 44.499,
+      "lat": 48.933,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Volzhskiy",
+      "where": "18 km northwest of",
+      "lon": 44.627,
+      "lat": 48.921,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Volzhskiy",
+      "where": "14 km northwest of",
+      "lon": 44.658,
+      "lat": 48.891,
+      "onRiver": "Volga",
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "6 km northeast of",
+      "lon": 44.565,
+      "lat": 48.74,
+      "onRiver": "Volga",
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "7 km south of",
+      "lon": 44.471,
+      "lat": 48.65,
+      "onRiver": "Volga",
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "11 km southwest of",
+      "lon": 44.408,
+      "lat": 48.631,
+      "onRiver": "Volga",
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "17 km southwest of",
+      "lon": 44.361,
+      "lat": 48.59,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "21 km southwest of",
+      "lon": 44.347,
+      "lat": 48.551,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "27 km south of",
+      "lon": 44.362,
+      "lat": 48.49,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "30 km south of",
+      "lon": 44.426,
+      "lat": 48.448,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "31 km south of",
+      "lon": 44.568,
+      "lat": 48.439,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "46 km south of",
+      "lon": 44.621,
+      "lat": 48.306,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "71 km south of",
+      "lon": 44.654,
+      "lat": 48.078,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "83 km south of",
+      "lon": 44.683,
+      "lat": 47.978,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "96 km south of",
+      "lon": 44.743,
+      "lat": 47.863,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "110 km south of",
+      "lon": 44.834,
+      "lat": 47.749,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Akhtubinsk",
+      "where": "117 km southwest of",
+      "lon": 45.032,
+      "lat": 47.557,
+      "onRiver": null,
+      "note": ""
+     }
+    ]
+   ],
+   "pocket": null,
+   "arrowTips": [
+    {
+     "label": "22 NOV",
+     "place": "Kalach",
+     "lon": 43.451,
+     "lat": 48.688
+    },
+    {
+     "label": "27 NOV",
+     "place": "Kotelnikovo",
+     "lon": 43.162,
+     "lat": 47.651
+    }
+   ],
+   "notes": "線從圖框西緣(約41.25E)沿頓河(圖上 Don R.)往東：在 Serafimovich 附近(紙面 x≈400–520)被一支蘇軍突破箭頭的外框壓住約 10 km，我沿箭頭下緣讀成連續；過 Kletskaya 後被粗箭頭壓住兩處(各約 5 km)，同樣照走向連續讀；之後向東南直線到 Pan'shirskiy 北，接 Stalingrad 北郊後沿伏爾加河西岸南下，過 Beketovka 後沿河向南出圖。上述被箭頭壓住的地方信心較低。圖上 12 月 12 日、24 日的虛線／刻紋線不屬此晚。"
+  },
+  {
+   "date": "1942-12-12",
+   "map": "stb-map4-pdfp64.png",
+   "lineOnMap": "圖例 \"GERMAN FRONT, 12 DEC\" 的粗虛線(— — —)",
+   "confidence": "medium",
+   "front": [
+    [
+     {
+      "place": "Millerovo",
+      "where": "93 km northeast of",
+      "lon": 41.248,
+      "lat": 49.564,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "97 km west of",
+      "lon": 41.389,
+      "lat": 49.593,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "85 km west of",
+      "lon": 41.547,
+      "lat": 49.606,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "68 km west of",
+      "lon": 41.784,
+      "lat": 49.558,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "63 km west of",
+      "lon": 41.862,
+      "lat": 49.553,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "58 km west of",
+      "lon": 41.926,
+      "lat": 49.537,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "55 km west of",
+      "lon": 41.974,
+      "lat": 49.511,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "54 km west of",
+      "lon": 42.005,
+      "lat": 49.471,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "59 km southwest of",
+      "lon": 41.989,
+      "lat": 49.374,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "71 km southwest of",
+      "lon": 41.896,
+      "lat": 49.245,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "79 km southwest of",
+      "lon": 41.818,
+      "lat": 49.194,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "81 km southwest of",
+      "lon": 41.826,
+      "lat": 49.163,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "77 km southwest of",
+      "lon": 41.985,
+      "lat": 49.092,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "79 km southwest of",
+      "lon": 42.002,
+      "lat": 49.055,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "64 km northwest of",
+      "lon": 42.159,
+      "lat": 48.962,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "61 km northwest of",
+      "lon": 42.175,
+      "lat": 48.927,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "60 km northwest of",
+      "lon": 42.159,
+      "lat": 48.893,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "60 km northwest of",
+      "lon": 42.122,
+      "lat": 48.856,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "56 km north of",
+      "lon": 42.075,
+      "lat": 48.833,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "52 km north of",
+      "lon": 42.051,
+      "lat": 48.797,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "44 km northeast of",
+      "lon": 42.059,
+      "lat": 48.716,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "38 km northeast of",
+      "lon": 42.138,
+      "lat": 48.629,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "35 km northeast of",
+      "lon": 42.253,
+      "lat": 48.492,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "38 km east of",
+      "lon": 42.305,
+      "lat": 48.472,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "38 km west of",
+      "lon": 42.359,
+      "lat": 48.479,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "33 km west of",
+      "lon": 42.423,
+      "lat": 48.498,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "22 km west of",
+      "lon": 42.555,
+      "lat": 48.57,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "12 km west of",
+      "lon": 42.684,
+      "lat": 48.605,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "7 km west of",
+      "lon": 42.751,
+      "lat": 48.607,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "4 km southwest of",
+      "lon": 42.798,
+      "lat": 48.588,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "10 km south of",
+      "lon": 42.87,
+      "lat": 48.519,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "21 km southeast of",
+      "lon": 43.003,
+      "lat": 48.447,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "26 km southeast of",
+      "lon": 43.081,
+      "lat": 48.429,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Kalach",
+      "where": "31 km southwest of",
+      "lon": 43.265,
+      "lat": 48.465,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kalach",
+      "where": "30 km southwest of",
+      "lon": 43.315,
+      "lat": 48.46,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Kalach",
+      "where": "30 km southwest of",
+      "lon": 43.35,
+      "lat": 48.441,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Kalach",
+      "where": "32 km southwest of",
+      "lon": 43.357,
+      "lat": 48.422,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Kalach",
+      "where": "35 km southwest of",
+      "lon": 43.327,
+      "lat": 48.396,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "39 km southeast of",
+      "lon": 43.068,
+      "lat": 48.288,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "43 km south of",
+      "lon": 43.009,
+      "lat": 48.235,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "54 km south of",
+      "lon": 42.946,
+      "lat": 48.127,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "45 km north of",
+      "lon": 42.907,
+      "lat": 48.009,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "27 km northwest of",
+      "lon": 42.9,
+      "lat": 47.815,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "19 km northwest of",
+      "lon": 42.943,
+      "lat": 47.738,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "15 km northwest of",
+      "lon": 42.983,
+      "lat": 47.709,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "11 km northwest of",
+      "lon": 43.028,
+      "lat": 47.702,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "22 km north of",
+      "lon": 43.245,
+      "lat": 47.815,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "25 km northeast of",
+      "lon": 43.311,
+      "lat": 47.828,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "28 km northeast of",
+      "lon": 43.375,
+      "lat": 47.835,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "35 km northeast of",
+      "lon": 43.533,
+      "lat": 47.812,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "39 km northeast of",
+      "lon": 43.611,
+      "lat": 47.79,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "42 km east of",
+      "lon": 43.678,
+      "lat": 47.756,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "45 km east of",
+      "lon": 43.73,
+      "lat": 47.713,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "55 km east of",
+      "lon": 43.855,
+      "lat": 47.528,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "63 km east of",
+      "lon": 43.962,
+      "lat": 47.497,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "78 km east of",
+      "lon": 44.174,
+      "lat": 47.57,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "83 km east of",
+      "lon": 44.244,
+      "lat": 47.608,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "92 km east of",
+      "lon": 44.362,
+      "lat": 47.617,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "99 km east of",
+      "lon": 44.457,
+      "lat": 47.595,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "102 km east of",
+      "lon": 44.493,
+      "lat": 47.537,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "107 km east of",
+      "lon": 44.511,
+      "lat": 47.385,
+      "onRiver": null,
+      "note": ""
+     }
+    ]
+   ],
+   "pocket": [
+    {
+     "place": "Gumrak",
+     "where": "14 km north of",
+     "lon": 44.344,
+     "lat": 48.906,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "15 km northeast of",
+     "lon": 44.469,
+     "lat": 48.903,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "17 km northeast of",
+     "lon": 44.547,
+     "lat": 48.877,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Volzhskiy",
+     "where": "15 km west of",
+     "lon": 44.588,
+     "lat": 48.841,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "11 km northeast of",
+     "lon": 44.581,
+     "lat": 48.791,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "5 km northeast of",
+     "lon": 44.548,
+     "lat": 48.74,
+     "onRiver": "Volga",
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "7 km southwest of",
+     "lon": 44.455,
+     "lat": 48.66,
+     "onRiver": "Volga",
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "18 km southwest of",
+     "lon": 44.313,
+     "lat": 48.612,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "24 km southwest of",
+     "lon": 44.252,
+     "lat": 48.576,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "22 km southeast of",
+     "lon": 44.188,
+     "lat": 48.562,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "18 km southeast of",
+     "lon": 44.124,
+     "lat": 48.573,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "14 km southeast of",
+     "lon": 44.063,
+     "lat": 48.593,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "5 km southwest of",
+     "lon": 43.934,
+     "lat": 48.661,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "9 km west of",
+     "lon": 43.856,
+     "lat": 48.677,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Kalach",
+     "where": "15 km east of",
+     "lon": 43.745,
+     "lat": 48.668,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Kalach",
+     "where": "14 km east of",
+     "lon": 43.731,
+     "lat": 48.679,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "12 km west of",
+     "lon": 43.825,
+     "lat": 48.743,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "20 km northeast of",
+     "lon": 44.098,
+     "lat": 48.862,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "17 km northwest of",
+     "lon": 44.233,
+     "lat": 48.895,
+     "onRiver": null,
+     "note": ""
+    }
+   ],
+   "arrowTips": [],
+   "notes": "front：粗虛線一條，由圖框西緣沿頓河、再順 Chir R. 向南，在 Chir Sta 附近折向西南，沿 Aksay R. 下到 Kotelnikovo 北面再轉東南出圖(Kotelnikovo 以北在中途轉為北上又南下的折線是圖上畫的樣子)。pocket：圍住第6軍團的虛線圈，圖上西側(Kalach 與 Karpovka 之間，紙面約120 px≈20 km)沒有畫線，我照畫出的兩端點序列讀，最後一點到第一點之間是直線閉合；東面貼伏爾加河西岸有畫線。pocket 外廓約1428 km²。"
+  },
+  {
+   "date": "1942-12-24",
+   "map": "stb-map4-pdfp64.png",
+   "lineOnMap": "圖例 \"GERMAN FRONT, 24 DEC\" 的帶刻痕實線(IIIII)",
+   "confidence": "medium",
+   "front": [
+    [
+     {
+      "place": "Morozovsk",
+      "where": "36 km north of",
+      "lon": 41.877,
+      "lat": 48.672,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "51 km north of",
+      "lon": 41.9,
+      "lat": 48.809,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "59 km north of",
+      "lon": 41.932,
+      "lat": 48.88,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "65 km north of",
+      "lon": 41.97,
+      "lat": 48.929,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "69 km north of",
+      "lon": 42.017,
+      "lat": 48.961,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "70 km northwest of",
+      "lon": 42.064,
+      "lat": 48.969,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "67 km northwest of",
+      "lon": 42.097,
+      "lat": 48.954,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "65 km northwest of",
+      "lon": 42.105,
+      "lat": 48.928,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "50 km north of",
+      "lon": 42.004,
+      "lat": 48.788,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "43 km north of",
+      "lon": 41.988,
+      "lat": 48.727,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "38 km north of",
+      "lon": 41.996,
+      "lat": 48.671,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "34 km northeast of",
+      "lon": 42.029,
+      "lat": 48.625,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "32 km northeast of",
+      "lon": 42.108,
+      "lat": 48.574,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "30 km northeast of",
+      "lon": 42.187,
+      "lat": 48.481,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "32 km east of",
+      "lon": 42.241,
+      "lat": 48.45,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "37 km east of",
+      "lon": 42.319,
+      "lat": 48.432,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "32 km southwest of",
+      "lon": 42.463,
+      "lat": 48.473,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "19 km southwest of",
+      "lon": 42.607,
+      "lat": 48.539,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "10 km southwest of",
+      "lon": 42.725,
+      "lat": 48.557,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "9 km southwest of",
+      "lon": 42.777,
+      "lat": 48.537,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "17 km south of",
+      "lon": 42.889,
+      "lat": 48.454,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "23 km southeast of",
+      "lon": 42.972,
+      "lat": 48.418,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "30 km southeast of",
+      "lon": 43.102,
+      "lat": 48.394,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "33 km southeast of",
+      "lon": 43.096,
+      "lat": 48.364,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "37 km south of",
+      "lon": 42.997,
+      "lat": 48.289,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "54 km north of",
+      "lon": 42.869,
+      "lat": 48.085,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "43 km northwest of",
+      "lon": 42.863,
+      "lat": 47.976,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Kotelnikovo",
+      "where": "45 km north of",
+      "lon": 42.959,
+      "lat": 48.017,
+      "onRiver": "Don",
+      "note": "與前一段終點相距約 8 km(缺口未連)"
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "46 km north of",
+      "lon": 43.006,
+      "lat": 48.038,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "46 km north of",
+      "lon": 43.072,
+      "lat": 48.048,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "46 km north of",
+      "lon": 43.217,
+      "lat": 48.043,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "49 km north of",
+      "lon": 43.261,
+      "lat": 48.064,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "57 km north of",
+      "lon": 43.334,
+      "lat": 48.127,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kalach",
+      "where": "55 km south of",
+      "lon": 43.478,
+      "lat": 48.193,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kalach",
+      "where": "52 km south of",
+      "lon": 43.633,
+      "lat": 48.218,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kalach",
+      "where": "53 km south of",
+      "lon": 43.7,
+      "lat": 48.219,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kalach",
+      "where": "55 km south of",
+      "lon": 43.752,
+      "lat": 48.206,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kalach",
+      "where": "58 km south of",
+      "lon": 43.759,
+      "lat": 48.185,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kalach",
+      "where": "59 km south of",
+      "lon": 43.731,
+      "lat": 48.167,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "62 km northeast of",
+      "lon": 43.768,
+      "lat": 48.0,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "59 km east of",
+      "lon": 43.888,
+      "lat": 47.801,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "65 km east of",
+      "lon": 44.007,
+      "lat": 47.663,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "74 km east of",
+      "lon": 44.115,
+      "lat": 47.556,
+      "onRiver": null,
+      "note": ""
+     }
+    ]
+   ],
+   "pocket": [
+    {
+     "place": "Gumrak",
+     "where": "12 km north of",
+     "lon": 44.344,
+     "lat": 48.885,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "13 km northeast of",
+     "lon": 44.469,
+     "lat": 48.883,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "14 km northeast of",
+     "lon": 44.533,
+     "lat": 48.852,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "11 km north of",
+     "lon": 44.548,
+     "lat": 48.801,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "2 km southwest of",
+     "lon": 44.471,
+     "lat": 48.701,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "20 km southwest of",
+     "lon": 44.282,
+     "lat": 48.602,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "22 km southeast of",
+     "lon": 44.219,
+     "lat": 48.587,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "17 km southeast of",
+     "lon": 44.141,
+     "lat": 48.588,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "12 km southeast of",
+     "lon": 44.063,
+     "lat": 48.614,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "4 km southwest of",
+     "lon": 43.934,
+     "lat": 48.681,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "11 km west of",
+     "lon": 43.825,
+     "lat": 48.713,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "12 km west of",
+     "lon": 43.809,
+     "lat": 48.708,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "19 km northeast of",
+     "lon": 44.131,
+     "lat": 48.842,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "15 km northwest of",
+     "lon": 44.216,
+     "lat": 48.865,
+     "onRiver": null,
+     "note": ""
+    }
+   ],
+   "arrowTips": [],
+   "notes": "front：刻痕線分兩段(缺口約9 km)：第1段起自 Chir 河上游西側(圖上約 x=400,y=1170 處懸空端)，往北折成一個髮夾彎後沿 Chir R. 南下、過 Chir Sta 南面向西南；第2段自 Kumskiy 北面的弧線開始，往東轉再南下到 Zalivskiy 以西併入 12 月 12 日虛線附近。pocket：圈在 12 月 12 日圈內側，西側同樣有一段沒畫線(約15–20 km)，照端點序列讀。"
+  },
+  {
+   "date": "1942-12-16",
+   "map": "mts-map43-pdfp503.png",
+   "lineOnMap": "圖例 \"Approximate front, 16 Dec\" 的細虛線(— — —)",
+   "confidence": "low",
+   "front": [
+    [
+     {
+      "place": "Alekseyevka",
+      "where": "76 km east of",
+      "lon": 39.753,
+      "lat": 50.798,
+      "onRiver": null,
+      "note": "範圍外多留的一點"
+     },
+     {
+      "place": "Alekseyevka",
+      "where": "80 km east of",
+      "lon": 39.823,
+      "lat": 50.566,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Alekseyevka",
+      "where": "87 km east of",
+      "lon": 39.903,
+      "lat": 50.489,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Alekseyevka",
+      "where": "94 km east of",
+      "lon": 39.95,
+      "lat": 50.385,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Alekseyevka",
+      "where": "101 km southeast of",
+      "lon": 39.973,
+      "lat": 50.257,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Alekseyevka",
+      "where": "115 km southeast of",
+      "lon": 40.001,
+      "lat": 50.037,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "122 km north of",
+      "lon": 40.221,
+      "lat": 50.03,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "119 km north of",
+      "lon": 40.36,
+      "lat": 50.004,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "103 km north of",
+      "lon": 40.629,
+      "lat": 49.85,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "105 km north of",
+      "lon": 40.724,
+      "lat": 49.859,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "98 km north of",
+      "lon": 40.889,
+      "lat": 49.759,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "96 km northeast of",
+      "lon": 41.114,
+      "lat": 49.667,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "89 km northeast of",
+      "lon": 41.276,
+      "lat": 49.502,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "90 km west of",
+      "lon": 41.497,
+      "lat": 49.491,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "73 km west of",
+      "lon": 41.736,
+      "lat": 49.477,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Serafimovich",
+      "where": "58 km west of",
+      "lon": 41.984,
+      "lat": 49.386,
+      "onRiver": null,
+      "note": "與前一段終點相距約 21 km(缺口未連)"
+     },
+     {
+      "place": "Serafimovich",
+      "where": "73 km southwest of",
+      "lon": 41.902,
+      "lat": 49.215,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "80 km southwest of",
+      "lon": 41.864,
+      "lat": 49.133,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "82 km southwest of",
+      "lon": 41.89,
+      "lat": 49.095,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Surovikino",
+      "where": "68 km northwest of",
+      "lon": 42.092,
+      "lat": 48.968,
+      "onRiver": null,
+      "note": "與前一段終點相距約 20 km(缺口未連)"
+     },
+     {
+      "place": "Surovikino",
+      "where": "60 km northwest of",
+      "lon": 42.161,
+      "lat": 48.895,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "52 km west of",
+      "lon": 42.184,
+      "lat": 48.775,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "44 km northeast of",
+      "lon": 42.152,
+      "lat": 48.69,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "38 km northeast of",
+      "lon": 42.185,
+      "lat": 48.605,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "38 km east of",
+      "lon": 42.316,
+      "lat": 48.474,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "31 km southwest of",
+      "lon": 42.496,
+      "lat": 48.451,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "17 km southwest of",
+      "lon": 42.691,
+      "lat": 48.491,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "12 km south of",
+      "lon": 42.893,
+      "lat": 48.504,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "18 km southeast of",
+      "lon": 43.013,
+      "lat": 48.493,
+      "onRiver": "Chir",
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Surovikino",
+      "where": "32 km southeast of",
+      "lon": 43.037,
+      "lat": 48.35,
+      "onRiver": null,
+      "note": "與前一段終點相距約 16 km(缺口未連)"
+     },
+     {
+      "place": "Surovikino",
+      "where": "45 km south of",
+      "lon": 42.965,
+      "lat": 48.206,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "52 km north of",
+      "lon": 42.929,
+      "lat": 48.078,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "33 km northwest of",
+      "lon": 42.937,
+      "lat": 47.896,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "19 km northwest of",
+      "lon": 42.973,
+      "lat": 47.757,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "10 km northwest of",
+      "lon": 43.047,
+      "lat": 47.696,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "7 km north of",
+      "lon": 43.107,
+      "lat": 47.696,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "18 km north of",
+      "lon": 43.162,
+      "lat": 47.797,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "37 km northeast of",
+      "lon": 43.395,
+      "lat": 47.914,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "51 km northeast of",
+      "lon": 43.608,
+      "lat": 47.966,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "51 km northeast of",
+      "lon": 43.669,
+      "lat": 47.928,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "53 km northeast of",
+      "lon": 43.711,
+      "lat": 47.924,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Kotelnikovo",
+      "where": "48 km east of",
+      "lon": 43.781,
+      "lat": 47.684,
+      "onRiver": null,
+      "note": "與前一段終點相距約 27 km(缺口未連)"
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "61 km east of",
+      "lon": 43.961,
+      "lat": 47.658,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "79 km east of",
+      "lon": 44.201,
+      "lat": 47.617,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "98 km east of",
+      "lon": 44.441,
+      "lat": 47.576,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "109 km east of",
+      "lon": 44.581,
+      "lat": 47.518,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "115 km east of",
+      "lon": 44.645,
+      "lat": 47.43,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Elista",
+      "where": "112 km north of",
+      "lon": 44.663,
+      "lat": 47.286,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Elista",
+      "where": "95 km north of",
+      "lon": 44.64,
+      "lat": 47.131,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Elista",
+      "where": "81 km north of",
+      "lon": 44.604,
+      "lat": 47.003,
+      "onRiver": null,
+      "note": ""
+     }
+    ]
+   ],
+   "pocket": [
+    {
+     "place": "Gumrak",
+     "where": "16 km northwest of",
+     "lon": 44.294,
+     "lat": 48.911,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "15 km north of",
+     "lon": 44.413,
+     "lat": 48.907,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "14 km northeast of",
+     "lon": 44.51,
+     "lat": 48.869,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "12 km northeast of",
+     "lon": 44.566,
+     "lat": 48.808,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "7 km northeast of",
+     "lon": 44.569,
+     "lat": 48.754,
+     "onRiver": "Volga",
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "3 km southeast of",
+     "lon": 44.518,
+     "lat": 48.691,
+     "onRiver": "Volga",
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "11 km southwest of",
+     "lon": 44.425,
+     "lat": 48.629,
+     "onRiver": "Volga",
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "20 km southwest of",
+     "lon": 44.32,
+     "lat": 48.57,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "25 km southeast of",
+     "lon": 44.197,
+     "lat": 48.531,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "9 km south of",
+     "lon": 44.008,
+     "lat": 48.626,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "10 km southwest of",
+     "lon": 43.857,
+     "lat": 48.668,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "15 km west of",
+     "lon": 43.774,
+     "lat": 48.668,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Kalach",
+     "where": "15 km east of",
+     "lon": 43.743,
+     "lat": 48.699,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "13 km north of",
+     "lon": 43.958,
+     "lat": 48.82,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "19 km northwest of",
+     "lon": 44.181,
+     "lat": 48.887,
+     "onRiver": null,
+     "note": ""
+    }
+   ],
+   "arrowTips": [],
+   "notes": "front：虛線在範圍內分5段(各段首尾相距 km: [21, 20, 16, 27])：自 Don R. 上游(紙面北緣外)沿河南下，經 Rossosh、Boguchar 到 Veshenskaya 一帶；其後中斷處多被粗箭頭或 '5th Tank' 字樣壓住；Chir R. 一帶到 Morozovsk 北，再沿齊姆良水庫位置(1942年無水庫，讀圖上河道)南端折回；另一段在 Kotelnikovo 以東轉南。第1段已裁到範圍內(外多留1點)。pocket：只畫成一個示意大小的虛線輪廓並標 '6A'，輪廓尺寸約等於實際口袋，所以讀了，但東面被 Stalingrad 標記與伏爾加河壓住，閉合處是估計，信心 low。"
+  },
+  {
+   "date": "1943-01-19",
+   "map": "mts-map43-pdfp503.png",
+   "lineOnMap": "圖例 \"Approximate front, 19 Jan\" 的圓點線(oooooo)",
+   "confidence": "medium",
+   "front": [
+    [
+     {
+      "place": "Alekseyevka",
+      "where": "62 km east of",
+      "lon": 39.545,
+      "lat": 50.518,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Alekseyevka",
+      "where": "63 km southeast of",
+      "lon": 39.473,
+      "lat": 50.374,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Alekseyevka",
+      "where": "65 km southeast of",
+      "lon": 39.36,
+      "lat": 50.246,
+      "onRiver": null,
+      "note": "範圍外多留的一點"
+     }
+    ],
+    [
+     {
+      "place": "Luhansk",
+      "where": "76 km north of",
+      "lon": 39.362,
+      "lat": 49.251,
+      "onRiver": null,
+      "note": "與前一段終點相距約 111 km(缺口未連)；範圍外多留的一點"
+     },
+     {
+      "place": "Luhansk",
+      "where": "68 km north of",
+      "lon": 39.532,
+      "lat": 49.163,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Luhansk",
+      "where": "60 km north of",
+      "lon": 39.577,
+      "lat": 49.089,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Luhansk",
+      "where": "53 km north of",
+      "lon": 39.604,
+      "lat": 49.016,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Luhansk",
+      "where": "40 km northeast of",
+      "lon": 39.586,
+      "lat": 48.884,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Luhansk",
+      "where": "23 km northeast of",
+      "lon": 39.608,
+      "lat": 48.671,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Luhansk",
+      "where": "25 km east of",
+      "lon": 39.673,
+      "lat": 48.54,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kamensk Shakhtinskiy",
+      "where": "32 km west of",
+      "lon": 39.818,
+      "lat": 48.347,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kamensk Shakhtinskiy",
+      "where": "23 km southwest of",
+      "lon": 40.034,
+      "lat": 48.186,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kamensk Shakhtinskiy",
+      "where": "19 km south of",
+      "lon": 40.285,
+      "lat": 48.164,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Belaya Kalitva",
+      "where": "24 km west of",
+      "lon": 40.472,
+      "lat": 48.119,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Belaya Kalitva",
+      "where": "21 km southwest of",
+      "lon": 40.655,
+      "lat": 48.019,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Belaya Kalitva",
+      "where": "33 km south of",
+      "lon": 40.846,
+      "lat": 47.892,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Belaya Kalitva",
+      "where": "43 km south of",
+      "lon": 40.921,
+      "lat": 47.811,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Shakhty",
+      "where": "47 km east of",
+      "lon": 40.9,
+      "lat": 47.745,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Shakhty",
+      "where": "43 km east of",
+      "lon": 40.843,
+      "lat": 47.683,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Shakhty",
+      "where": "37 km east of",
+      "lon": 40.744,
+      "lat": 47.628,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Shakhty",
+      "where": "28 km southeast of",
+      "lon": 40.585,
+      "lat": 47.581,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Shakhty",
+      "where": "25 km south of",
+      "lon": 40.397,
+      "lat": 47.51,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Novocherkassk",
+      "where": "18 km east of",
+      "lon": 40.316,
+      "lat": 47.456,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Novocherkassk",
+      "where": "19 km southeast of",
+      "lon": 40.263,
+      "lat": 47.308,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Novocherkassk",
+      "where": "30 km southeast of",
+      "lon": 40.275,
+      "lat": 47.181,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Novocherkassk",
+      "where": "37 km southeast of",
+      "lon": 40.348,
+      "lat": 47.138,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Novocherkassk",
+      "where": "45 km southeast of",
+      "lon": 40.457,
+      "lat": 47.108,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Novocherkassk",
+      "where": "66 km southeast of",
+      "lon": 40.769,
+      "lat": 47.048,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Salsk",
+      "where": "66 km northwest of",
+      "lon": 41.088,
+      "lat": 46.988,
+      "onRiver": null,
+      "note": "範圍外多留的一點"
+     }
+    ]
+   ],
+   "pocket": null,
+   "arrowTips": [],
+   "notes": "圓點線自圖框北緣一路蜿蜒向南(Rossosh 西側、Kamensk Shakhtinskiy 西、Belokalitvenskaya 東南、Rostov 東北)，再沿 Manych 一帶向東南。第1段已裁到範圍內(外多留1點)。段間缺口 km: [111]。西側有一段落在 39.4E 以西，已裁掉並保留邊界外一點。"
+  },
+  {
+   "date": "1942-12-15",
+   "map": "stb-map5-pdfp80.png",
+   "lineOnMap": "圖例 \"GERMAN FRONT LINE, 15 DEC 1942\"：帶短橫缺口的粗虛線",
+   "confidence": "medium",
+   "front": [
+    [
+     {
+      "place": "Serafimovich",
+      "where": "94 km west of",
+      "lon": 41.425,
+      "lat": 49.537,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "76 km west of",
+      "lon": 41.679,
+      "lat": 49.527,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "62 km west of",
+      "lon": 41.877,
+      "lat": 49.518,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "49 km west of",
+      "lon": 42.073,
+      "lat": 49.482,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "46 km southwest of",
+      "lon": 42.145,
+      "lat": 49.414,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "52 km southwest of",
+      "lon": 42.123,
+      "lat": 49.34,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "64 km southwest of",
+      "lon": 42.005,
+      "lat": 49.259,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "71 km southwest of",
+      "lon": 41.966,
+      "lat": 49.185,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Serafimovich",
+      "where": "74 km southwest of",
+      "lon": 42.01,
+      "lat": 49.11,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "62 km northwest of",
+      "lon": 42.191,
+      "lat": 48.959,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "55 km northwest of",
+      "lon": 42.224,
+      "lat": 48.891,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "47 km northeast of",
+      "lon": 42.181,
+      "lat": 48.705,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "41 km northeast of",
+      "lon": 42.228,
+      "lat": 48.604,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "37 km west of",
+      "lon": 42.373,
+      "lat": 48.48,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "17 km west of",
+      "lon": 42.628,
+      "lat": 48.552,
+      "onRiver": "Chir",
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "11 km southwest of",
+      "lon": 42.727,
+      "lat": 48.551,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "24 km southeast of",
+      "lon": 43.015,
+      "lat": 48.417,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "35 km southeast of",
+      "lon": 43.08,
+      "lat": 48.334,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Surovikino",
+      "where": "45 km south of",
+      "lon": 43.026,
+      "lat": 48.223,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "54 km north of",
+      "lon": 42.934,
+      "lat": 48.101,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "42 km northwest of",
+      "lon": 42.884,
+      "lat": 47.971,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "27 km northwest of",
+      "lon": 42.857,
+      "lat": 47.778,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Kotelnikovo",
+      "where": "54 km northeast of",
+      "lon": 43.648,
+      "lat": 47.974,
+      "onRiver": null,
+      "note": "與前一段終點相距約 63 km(缺口未連)"
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "52 km east of",
+      "lon": 43.818,
+      "lat": 47.756,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Kotelnikovo",
+      "where": "43 km east of",
+      "lon": 43.702,
+      "lat": 47.694,
+      "onRiver": null,
+      "note": "與前一段終點相距約 11 km(缺口未連)"
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "52 km east of",
+      "lon": 43.841,
+      "lat": 47.637,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "66 km east of",
+      "lon": 44.026,
+      "lat": 47.594,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "82 km east of",
+      "lon": 44.22,
+      "lat": 47.54,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "102 km east of",
+      "lon": 44.452,
+      "lat": 47.395,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "106 km east of",
+      "lon": 44.492,
+      "lat": 47.347,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "109 km east of",
+      "lon": 44.498,
+      "lat": 47.291,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Elista",
+      "where": "92 km north of",
+      "lon": 44.409,
+      "lat": 47.146,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Elista",
+      "where": "73 km north of",
+      "lon": 44.351,
+      "lat": 46.975,
+      "onRiver": null,
+      "note": "範圍外多留的一點"
+     }
+    ]
+   ],
+   "pocket": [
+    {
+     "place": "Gumrak",
+     "where": "19 km northwest of",
+     "lon": 44.205,
+     "lat": 48.908,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "14 km north of",
+     "lon": 44.409,
+     "lat": 48.906,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "16 km northeast of",
+     "lon": 44.534,
+     "lat": 48.875,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "15 km north of",
+     "lon": 44.569,
+     "lat": 48.837,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "10 km northeast of",
+     "lon": 44.571,
+     "lat": 48.792,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "5 km southwest of",
+     "lon": 44.462,
+     "lat": 48.674,
+     "onRiver": "Volga",
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "18 km southwest of",
+     "lon": 44.329,
+     "lat": 48.597,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "24 km southeast of",
+     "lon": 44.163,
+     "lat": 48.528,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "20 km south of",
+     "lon": 44.063,
+     "lat": 48.529,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "10 km southwest of",
+     "lon": 43.868,
+     "lat": 48.643,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "11 km west of",
+     "lon": 43.827,
+     "lat": 48.688,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "10 km west of",
+     "lon": 43.842,
+     "lat": 48.725,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "9 km northwest of",
+     "lon": 43.888,
+     "lat": 48.755,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "19 km northwest of",
+     "lon": 44.187,
+     "lat": 48.897,
+     "onRiver": null,
+     "note": ""
+    }
+   ],
+   "arrowTips": [],
+   "notes": "front：分3段(缺口 km: [63, 11])：北段沿 Chir 河向南、在 Morozovsk 東側繞過 Tsimlyansk 一帶往南；東段在 Kotelnikovo 以東(圖上 LVII Pz 與 VII RUM 之間)先一小段、再一段向東南彎出，之後接圖上南端(範圍外)。pocket：圖上 Stalingrad 位置畫了一圈同樣線型的粗虛線，讀成 pocket，信心 medium；圈內西面有一小段刻痕線(19 日 Jan)另記在 1943-01-19。"
+  },
+  {
+   "date": "1942-12-28",
+   "map": "stb-map5-pdfp80.png",
+   "lineOnMap": "圖例 \"GERMAN FRONT LINE, 28 DEC 1942\"：沒有缺口的粗實短橫",
+   "confidence": "low",
+   "front": [
+    [
+     {
+      "place": "Morozovsk",
+      "where": "35 km west of",
+      "lon": 41.354,
+      "lat": 48.393,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "24 km west of",
+      "lon": 41.509,
+      "lat": 48.395,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "17 km northwest of",
+      "lon": 41.622,
+      "lat": 48.42,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "13 km northeast of",
+      "lon": 41.928,
+      "lat": 48.447,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "20 km northeast of",
+      "lon": 42.066,
+      "lat": 48.442,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "40 km east of",
+      "lon": 42.344,
+      "lat": 48.461,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Millerovo",
+      "where": "6 km south of",
+      "lon": 40.41,
+      "lat": 48.888,
+      "onRiver": null,
+      "note": "與前一段終點相距約 150 km(缺口未連)"
+     },
+     {
+      "place": "Millerovo",
+      "where": "4 km southeast of",
+      "lon": 40.423,
+      "lat": 48.91,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "6 km east of",
+      "lon": 40.468,
+      "lat": 48.921,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "9 km east of",
+      "lon": 40.512,
+      "lat": 48.909,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "11 km southeast of",
+      "lon": 40.521,
+      "lat": 48.883,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "11 km southeast of",
+      "lon": 40.491,
+      "lat": 48.861,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "9 km south of",
+      "lon": 40.441,
+      "lat": 48.858,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Millerovo",
+      "where": "22 km southwest of",
+      "lon": 40.145,
+      "lat": 48.824,
+      "onRiver": null,
+      "note": "與前一段終點相距約 22 km(缺口未連)"
+     },
+     {
+      "place": "Millerovo",
+      "where": "15 km southwest of",
+      "lon": 40.246,
+      "lat": 48.841,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "18 km southwest of",
+      "lon": 40.292,
+      "lat": 48.788,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Millerovo",
+      "where": "39 km southeast of",
+      "lon": 40.643,
+      "lat": 48.624,
+      "onRiver": null,
+      "note": "與前一段終點相距約 32 km(缺口未連)"
+     },
+     {
+      "place": "Millerovo",
+      "where": "38 km southeast of",
+      "lon": 40.701,
+      "lat": 48.657,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "44 km southeast of",
+      "lon": 40.754,
+      "lat": 48.623,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Kamensk Shakhtinskiy",
+      "where": "28 km northeast of",
+      "lon": 40.533,
+      "lat": 48.495,
+      "onRiver": null,
+      "note": "與前一段終點相距約 22 km(缺口未連)"
+     },
+     {
+      "place": "Kamensk Shakhtinskiy",
+      "where": "34 km northeast of",
+      "lon": 40.608,
+      "lat": 48.532,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Belaya Kalitva",
+      "where": "34 km north of",
+      "lon": 40.665,
+      "lat": 48.483,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Belaya Kalitva",
+      "where": "32 km north of",
+      "lon": 40.691,
+      "lat": 48.471,
+      "onRiver": null,
+      "note": "與前一段終點相距約 2 km(缺口未連)"
+     },
+     {
+      "place": "Belaya Kalitva",
+      "where": "37 km north of",
+      "lon": 40.773,
+      "lat": 48.515,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Belaya Kalitva",
+      "where": "33 km north of",
+      "lon": 40.819,
+      "lat": 48.481,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Millerovo",
+      "where": "66 km northwest of",
+      "lon": 39.821,
+      "lat": 49.394,
+      "onRiver": null,
+      "note": "與前一段終點相距約 125 km(缺口未連)"
+     },
+     {
+      "place": "Millerovo",
+      "where": "60 km northwest of",
+      "lon": 39.868,
+      "lat": 49.356,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "55 km northwest of",
+      "lon": 39.903,
+      "lat": 49.311,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Millerovo",
+      "where": "66 km northwest of",
+      "lon": 39.628,
+      "lat": 49.258,
+      "onRiver": null,
+      "note": "與前一段終點相距約 21 km(缺口未連)"
+     },
+     {
+      "place": "Millerovo",
+      "where": "61 km northwest of",
+      "lon": 39.74,
+      "lat": 49.275,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "52 km northwest of",
+      "lon": 39.841,
+      "lat": 49.226,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "50 km northwest of",
+      "lon": 39.821,
+      "lat": 49.189,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "56 km northwest of",
+      "lon": 39.702,
+      "lat": 49.145,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Millerovo",
+      "where": "43 km southwest of",
+      "lon": 39.86,
+      "lat": 48.778,
+      "onRiver": null,
+      "note": "與前一段終點相距約 42 km(缺口未連)"
+     },
+     {
+      "place": "Millerovo",
+      "where": "38 km southwest of",
+      "lon": 39.978,
+      "lat": 48.743,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "42 km southwest of",
+      "lon": 39.937,
+      "lat": 48.714,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "44 km southwest of",
+      "lon": 39.889,
+      "lat": 48.729,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Kotelnikovo",
+      "where": "23 km northwest of",
+      "lon": 42.895,
+      "lat": 47.762,
+      "onRiver": null,
+      "note": "與前一段終點相距約 247 km(缺口未連)"
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "7 km northwest of",
+      "lon": 43.093,
+      "lat": 47.682,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Kotelnikovo",
+      "where": "13 km northwest of",
+      "lon": 42.982,
+      "lat": 47.679,
+      "onRiver": null,
+      "note": "與前一段終點相距約 8 km(缺口未連)"
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "10 km northwest of",
+      "lon": 43.055,
+      "lat": 47.697,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "7 km northeast of",
+      "lon": 43.176,
+      "lat": 47.688,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Kotelnikovo",
+      "where": "9 km northeast of",
+      "lon": 43.236,
+      "lat": 47.677,
+      "onRiver": null,
+      "note": "與前一段終點相距約 5 km(缺口未連)"
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "11 km east of",
+      "lon": 43.282,
+      "lat": 47.631,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "13 km southeast of",
+      "lon": 43.295,
+      "lat": 47.583,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "15 km southeast of",
+      "lon": 43.275,
+      "lat": 47.538,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Kotelnikovo",
+      "where": "40 km north of",
+      "lon": 43.343,
+      "lat": 47.966,
+      "onRiver": null,
+      "note": "與前一段終點相距約 48 km(缺口未連)"
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "44 km northeast of",
+      "lon": 43.41,
+      "lat": 47.984,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "46 km northeast of",
+      "lon": 43.535,
+      "lat": 47.946,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Volgodonsk",
+      "where": "40 km east of",
+      "lon": 42.674,
+      "lat": 47.433,
+      "onRiver": null,
+      "note": "與前一段終點相距約 86 km(缺口未連)"
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "35 km southwest of",
+      "lon": 42.743,
+      "lat": 47.462,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "31 km southwest of",
+      "lon": 42.816,
+      "lat": 47.468,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Kotelnikovo",
+      "where": "29 km southwest of",
+      "lon": 42.843,
+      "lat": 47.461,
+      "onRiver": null,
+      "note": "與前一段終點相距約 2 km(缺口未連)"
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "28 km southwest of",
+      "lon": 42.907,
+      "lat": 47.438,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kotelnikovo",
+      "where": "30 km southwest of",
+      "lon": 42.948,
+      "lat": 47.4,
+      "onRiver": null,
+      "note": ""
+     }
+    ]
+   ],
+   "pocket": null,
+   "arrowTips": [],
+   "notes": "圖上這種線型只有一條較長的橫線(Morozovsk 北面，向東接 15 Dec 線)和很多互不相連的小弧：Millerovo 周圍的圓圈與小弧(約10–15 km)、Kamensk 一帶小弧、Kotelnikovo 以北的小弧(約10 km 一段)。每一小弧各自成一段(共15段)；線型與 15 Dec 的差別是沒有刻痕缺口，但小弧太小，無法每條都確認，所以 low。Stalingrad 一圈在此日沒有畫。"
+  },
+  {
+   "date": "1943-01-09",
+   "map": "stb-map5-pdfp80.png",
+   "lineOnMap": "圖例 \"GERMAN FRONT LINE, 9 JAN 1943\"：粗圓點",
+   "confidence": "medium",
+   "front": [
+    [
+     {
+      "place": "Belaya Kalitva",
+      "where": "33 km northeast of",
+      "lon": 41.105,
+      "lat": 48.392,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Belaya Kalitva",
+      "where": "41 km northeast of",
+      "lon": 41.269,
+      "lat": 48.361,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "31 km west of",
+      "lon": 41.413,
+      "lat": 48.296,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "29 km southwest of",
+      "lon": 41.469,
+      "lat": 48.247,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "38 km southwest of",
+      "lon": 41.538,
+      "lat": 48.075,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "50 km southwest of",
+      "lon": 41.501,
+      "lat": 47.959,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Morozovsk",
+      "where": "56 km southwest of",
+      "lon": 41.453,
+      "lat": 47.911,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Volgodonsk",
+      "where": "62 km northwest of",
+      "lon": 41.412,
+      "lat": 47.744,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Volgodonsk",
+      "where": "67 km west of",
+      "lon": 41.294,
+      "lat": 47.652,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Shakhty",
+      "where": "67 km east of",
+      "lon": 41.151,
+      "lat": 47.598,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Volgodonsk",
+      "where": "27 km southwest of",
+      "lon": 42.01,
+      "lat": 47.29,
+      "onRiver": null,
+      "note": "與前一段終點相距約 73 km(缺口未連)"
+     },
+     {
+      "place": "Volgodonsk",
+      "where": "50 km south of",
+      "lon": 42.091,
+      "lat": 47.058,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Volgodonsk",
+      "where": "62 km south of",
+      "lon": 42.154,
+      "lat": 46.95,
+      "onRiver": null,
+      "note": "範圍外多留的一點"
+     }
+    ]
+   ],
+   "pocket": null,
+   "arrowTips": [],
+   "notes": "圓點線分兩段(缺口約73 km，中間被箭頭與 Tsimlyanskaya 字樣隔開)：北段自 Morozovsk 西面向南彎到 Tsimlyansk 西北，南段從 Prolyetarskaya 西北向南出圖。第2段已裁到範圍內(外多留1點)"
+  },
+  {
+   "date": "1943-01-19",
+   "map": "stb-map5-pdfp80.png",
+   "lineOnMap": "圖例 \"GERMAN FRONT LINE, 19 JAN 1943\"：帶刻痕的實線(IIIII)",
+   "confidence": "medium",
+   "front": [
+    [
+     {
+      "place": "Millerovo",
+      "where": "59 km west of",
+      "lon": 39.64,
+      "lat": 49.135,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Millerovo",
+      "where": "44 km west of",
+      "lon": 39.794,
+      "lat": 48.984,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Luhansk",
+      "where": "30 km northeast of",
+      "lon": 39.668,
+      "lat": 48.732,
+      "onRiver": null,
+      "note": "與前一段終點相距約 29 km(缺口未連)"
+     },
+     {
+      "place": "Luhansk",
+      "where": "38 km east of",
+      "lon": 39.849,
+      "lat": 48.581,
+      "onRiver": "Donets",
+      "note": ""
+     },
+     {
+      "place": "Kamensk Shakhtinskiy",
+      "where": "20 km west of",
+      "lon": 39.985,
+      "lat": 48.348,
+      "onRiver": "Donets",
+      "note": ""
+     },
+     {
+      "place": "Kamensk Shakhtinskiy",
+      "where": "7 km south of",
+      "lon": 40.255,
+      "lat": 48.271,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kamensk Shakhtinskiy",
+      "where": "15 km southeast of",
+      "lon": 40.391,
+      "lat": 48.239,
+      "onRiver": "Donets",
+      "note": ""
+     },
+     {
+      "place": "Belaya Kalitva",
+      "where": "10 km west of",
+      "lon": 40.66,
+      "lat": 48.154,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Belaya Kalitva",
+      "where": "15 km south of",
+      "lon": 40.762,
+      "lat": 48.049,
+      "onRiver": "Donets",
+      "note": ""
+     },
+     {
+      "place": "Belaya Kalitva",
+      "where": "30 km south of",
+      "lon": 40.901,
+      "lat": 47.928,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Belaya Kalitva",
+      "where": "38 km south of",
+      "lon": 40.946,
+      "lat": 47.861,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Belaya Kalitva",
+      "where": "46 km south of",
+      "lon": 40.956,
+      "lat": 47.786,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Shakhty",
+      "where": "44 km east of",
+      "lon": 40.853,
+      "lat": 47.675,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Shakhty",
+      "where": "36 km southeast of",
+      "lon": 40.665,
+      "lat": 47.539,
+      "onRiver": "Don",
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Novocherkassk",
+      "where": "27 km southeast of",
+      "lon": 40.223,
+      "lat": 47.197,
+      "onRiver": "Don",
+      "note": "與前一段終點相距約 51 km(缺口未連)"
+     },
+     {
+      "place": "Novocherkassk",
+      "where": "31 km southeast of",
+      "lon": 40.305,
+      "lat": 47.189,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Novocherkassk",
+      "where": "36 km southeast of",
+      "lon": 40.387,
+      "lat": 47.177,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Novocherkassk",
+      "where": "44 km southeast of",
+      "lon": 40.39,
+      "lat": 47.084,
+      "onRiver": null,
+      "note": "與前一段終點相距約 10 km(缺口未連)"
+     },
+     {
+      "place": "Novocherkassk",
+      "where": "53 km southeast of",
+      "lon": 40.573,
+      "lat": 47.085,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Novocherkassk",
+      "where": "71 km southeast of",
+      "lon": 40.876,
+      "lat": 47.071,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Salsk",
+      "where": "62 km northwest of",
+      "lon": 41.115,
+      "lat": 46.957,
+      "onRiver": null,
+      "note": "範圍外多留的一點"
+     }
+    ],
+    [
+     {
+      "place": "Gumrak",
+      "where": "14 km northwest of",
+      "lon": 44.234,
+      "lat": 48.856,
+      "onRiver": null,
+      "note": "與前一段終點相距約 314 km(缺口未連)"
+     },
+     {
+      "place": "Gumrak",
+      "where": "11 km west of",
+      "lon": 44.235,
+      "lat": 48.807,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Gumrak",
+      "where": "10 km west of",
+      "lon": 44.243,
+      "lat": 48.762,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Gumrak",
+      "where": "10 km southwest of",
+      "lon": 44.272,
+      "lat": 48.717,
+      "onRiver": null,
+      "note": "與前一段終點相距約 5 km(缺口未連)"
+     },
+     {
+      "place": "Stalingrad",
+      "where": "11 km southwest of",
+      "lon": 44.388,
+      "lat": 48.649,
+      "onRiver": null,
+      "note": ""
+     }
+    ]
+   ],
+   "pocket": null,
+   "arrowTips": [],
+   "notes": "刻痕線在範圍內分6段：西北角殘段、沿 Donets／Don 下游的主線(Kamensk 一帶向東南到 Novocherkassk 東)、Rostov 東面兩小段、以及 Stalingrad 圈內西側兩小段(位於 pocket 圖形內，只有線的一側，沒有畫完整圈)。段間缺口(km)依序: [30, 51, 10, 314, 5]。第4段已裁到範圍內(外多留1點)"
+  },
+  {
+   "date": "1943-01-10",
+   "map": "mts-map44-pdfp514.png",
+   "lineOnMap": "圖例 \"Approximate front, 10 Jan\"：細虛線(------)",
+   "confidence": "medium",
+   "front": null,
+   "pocket": [
+    {
+     "place": "Gumrak",
+     "where": "17 km north of",
+     "lon": 44.422,
+     "lat": 48.93,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "16 km northeast of",
+     "lon": 44.487,
+     "lat": 48.906,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "15 km northeast of",
+     "lon": 44.506,
+     "lat": 48.887,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Volzhskiy",
+     "where": "16 km northwest of",
+     "lon": 44.59,
+     "lat": 48.866,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Volzhskiy",
+     "where": "12 km northwest of",
+     "lon": 44.627,
+     "lat": 48.837,
+     "onRiver": "Volga",
+     "note": ""
+    },
+    {
+     "place": "Volzhskiy",
+     "where": "9 km west of",
+     "lon": 44.649,
+     "lat": 48.8,
+     "onRiver": "Volga",
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "5 km east of",
+     "lon": 44.565,
+     "lat": 48.724,
+     "onRiver": "Volga",
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "3 km south of",
+     "lon": 44.5,
+     "lat": 48.684,
+     "onRiver": "Volga",
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "10 km south of",
+     "lon": 44.457,
+     "lat": 48.627,
+     "onRiver": "Volga",
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "13 km southwest of",
+     "lon": 44.395,
+     "lat": 48.619,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "17 km southwest of",
+     "lon": 44.339,
+     "lat": 48.6,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Stalingrad",
+     "where": "23 km southwest of",
+     "lon": 44.297,
+     "lat": 48.559,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "24 km southeast of",
+     "lon": 44.209,
+     "lat": 48.547,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "22 km southeast of",
+     "lon": 44.168,
+     "lat": 48.549,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "20 km southeast of",
+     "lon": 44.132,
+     "lat": 48.555,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "15 km southeast of",
+     "lon": 44.081,
+     "lat": 48.588,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "13 km southeast of",
+     "lon": 44.051,
+     "lat": 48.594,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "7 km south of",
+     "lon": 44.005,
+     "lat": 48.643,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "4 km south of",
+     "lon": 43.995,
+     "lat": 48.669,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "2 km southwest of",
+     "lon": 43.958,
+     "lat": 48.686,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "8 km west of",
+     "lon": 43.876,
+     "lat": 48.686,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "12 km west of",
+     "lon": 43.827,
+     "lat": 48.67,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "14 km west of",
+     "lon": 43.794,
+     "lat": 48.668,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "16 km west of",
+     "lon": 43.761,
+     "lat": 48.67,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Kalach",
+     "where": "14 km east of",
+     "lon": 43.725,
+     "lat": 48.689,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Kalach",
+     "where": "14 km east of",
+     "lon": 43.725,
+     "lat": 48.711,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Kalach",
+     "where": "16 km east of",
+     "lon": 43.744,
+     "lat": 48.737,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "14 km northwest of",
+     "lon": 43.8,
+     "lat": 48.755,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "13 km northwest of",
+     "lon": 43.845,
+     "lat": 48.787,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "12 km northwest of",
+     "lon": 43.875,
+     "lat": 48.791,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "14 km north of",
+     "lon": 43.914,
+     "lat": 48.818,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "14 km north of",
+     "lon": 43.95,
+     "lat": 48.824,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "18 km north of",
+     "lon": 43.976,
+     "lat": 48.862,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "21 km north of",
+     "lon": 44.028,
+     "lat": 48.891,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Karpovka",
+     "where": "23 km north of",
+     "lon": 44.061,
+     "lat": 48.906,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "22 km northwest of",
+     "lon": 44.133,
+     "lat": 48.898,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "21 km northwest of",
+     "lon": 44.179,
+     "lat": 48.911,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "17 km northwest of",
+     "lon": 44.219,
+     "lat": 48.891,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "14 km northwest of",
+     "lon": 44.281,
+     "lat": 48.889,
+     "onRiver": null,
+     "note": ""
+    },
+    {
+     "place": "Gumrak",
+     "where": "16 km northwest of",
+     "lon": 44.284,
+     "lat": 48.91,
+     "onRiver": null,
+     "note": ""
+    }
+   ],
+   "arrowTips": [],
+   "notes": "整圈虛線，pocket 外廓約1707 km²。西南角(Karpovka 以南、圖例方框遮住的一小段，約 10 km)被圖例框蓋住，點序列在該處是直線連接，信心稍低；東面貼伏爾加河西岸有畫線；北面在 VIII Corps 箭頭處有一個方形凹口(照畫的讀)。"
+  },
+  {
+   "date": "1943-01-12",
+   "map": "mts-map44-pdfp514.png",
+   "lineOnMap": "圖例 \"Approximate front, 12 Jan\"：小圓圈串(oooooo)",
+   "confidence": "medium",
+   "front": [
+    [
+     {
+      "place": "Karpovka",
+      "where": "18 km north of",
+      "lon": 43.982,
+      "lat": 48.862,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Karpovka",
+      "where": "14 km north of",
+      "lon": 44.014,
+      "lat": 48.822,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Karpovka",
+      "where": "9 km north of",
+      "lon": 43.982,
+      "lat": 48.787,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Karpovka",
+      "where": "6 km north of",
+      "lon": 43.974,
+      "lat": 48.758,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Karpovka",
+      "where": "4 km northwest of",
+      "lon": 43.948,
+      "lat": 48.727,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Karpovka",
+      "where": "2 km southwest of",
+      "lon": 43.953,
+      "lat": 48.693,
+      "onRiver": null,
+      "note": ""
+     }
+    ]
+   ],
+   "pocket": null,
+   "arrowTips": [],
+   "notes": "圖上這一晚只畫了西側一段圓圈串(自 Rossoshka 西北向南沿 Rossoshka R. 到 Karpovka)，北、東、南三面都沒有畫，無法成圈，所以放 front、pocket 填 null；點序由北到南。"
+  },
+  {
+   "date": "1943-01-17",
+   "map": "mts-map44-pdfp514.png",
+   "lineOnMap": "圖例 \"Approximate front, 17 Jan\"：兩端有小圓圈的實線(o——o)",
+   "confidence": "medium",
+   "front": [
+    [
+     {
+      "place": "Gumrak",
+      "where": "17 km northwest of",
+      "lon": 44.22,
+      "lat": 48.889,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Gumrak",
+      "where": "15 km northwest of",
+      "lon": 44.203,
+      "lat": 48.853,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Gumrak",
+      "where": "16 km northwest of",
+      "lon": 44.183,
+      "lat": 48.837,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Gumrak",
+      "where": "14 km west of",
+      "lon": 44.19,
+      "lat": 48.818,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Gumrak",
+      "where": "9 km west of",
+      "lon": 44.26,
+      "lat": 48.779,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Gumrak",
+      "where": "11 km southwest of",
+      "lon": 44.267,
+      "lat": 48.714,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Gumrak",
+      "where": "12 km southwest of",
+      "lon": 44.281,
+      "lat": 48.686,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "16 km southwest of",
+      "lon": 44.324,
+      "lat": 48.632,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Stalingrad",
+      "where": "15 km southwest of",
+      "lon": 44.352,
+      "lat": 48.619,
+      "onRiver": null,
+      "note": ""
+     }
+    ]
+   ],
+   "pocket": null,
+   "arrowTips": [],
+   "notes": "圖上這一晚只畫了西側一段實線(自 Rossoshka 一線向南經 Voroponovo Station 到 IV Pz Corps 字樣以南，並在南端接上 10 Jan 虛線)，北、東、南面沒畫，pocket 填 null；實線上每隔一段有空心小圓圈，是線的一部分，沒當成城鎮。"
+  },
+  {
+   "date": "1943-01-15",
+   "map": "stb-map7-pdfp96.png",
+   "lineOnMap": "圖例 \"SECOND ARMY LINE, 15 JAN\"：粗橫虛線",
+   "confidence": "low",
+   "front": null,
+   "pocket": null,
+   "arrowTips": [],
+   "notes": "圖例上 15 Jan 是 Second Army line(德軍第2軍團線)，畫在 Voronezh—Liski 一帶(約51.0–52.0N、38–39E 以西，Don 西岸)，整條在範圍(北緯50.7以南)外，所以 front 填 null。"
+  },
+  {
+   "date": "1943-01-30",
+   "map": "stb-map7-pdfp96.png",
+   "lineOnMap": "圖例 \"GERMAN FRONT LINE, 30 JAN\"：兩端帶小直角的粗虛線",
+   "confidence": "medium",
+   "front": [
+    [
+     {
+      "place": "Luhansk",
+      "where": "4 km northwest of",
+      "lon": 39.283,
+      "lat": 48.59,
+      "onRiver": null,
+      "note": "範圍外多留的一點"
+     },
+     {
+      "place": "Luhansk",
+      "where": "12 km southeast of",
+      "lon": 39.479,
+      "lat": 48.516,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Luhansk",
+      "where": "35 km southeast of",
+      "lon": 39.68,
+      "lat": 48.349,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kamensk Shakhtinskiy",
+      "where": "18 km west of",
+      "lon": 40.01,
+      "lat": 48.363,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kamensk Shakhtinskiy",
+      "where": "14 km south of",
+      "lon": 40.195,
+      "lat": 48.212,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Kamensk Shakhtinskiy",
+      "where": "24 km south of",
+      "lon": 40.372,
+      "lat": 48.132,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Belaya Kalitva",
+      "where": "26 km southwest of",
+      "lon": 40.645,
+      "lat": 47.971,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Belaya Kalitva",
+      "where": "35 km south of",
+      "lon": 40.732,
+      "lat": 47.877,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Shakhty",
+      "where": "36 km east of",
+      "lon": 40.747,
+      "lat": 47.744,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Shakhty",
+      "where": "29 km east of",
+      "lon": 40.648,
+      "lat": 47.65,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Shakhty",
+      "where": "24 km southeast of",
+      "lon": 40.44,
+      "lat": 47.534,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Novocherkassk",
+      "where": "17 km east of",
+      "lon": 40.299,
+      "lat": 47.471,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Rostov",
+      "where": "16 km northeast of",
+      "lon": 39.869,
+      "lat": 47.328,
+      "onRiver": null,
+      "note": "與前一段終點相距約 36 km(缺口未連)"
+     },
+     {
+      "place": "Novocherkassk",
+      "where": "10 km southwest of",
+      "lon": 39.98,
+      "lat": 47.363,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Novocherkassk",
+      "where": "9 km southeast of",
+      "lon": 40.162,
+      "lat": 47.363,
+      "onRiver": null,
+      "note": ""
+     }
+    ],
+    [
+     {
+      "place": "Bataysk",
+      "where": "20 km east of",
+      "lon": 39.998,
+      "lat": 47.202,
+      "onRiver": "Don",
+      "note": "與前一段終點相距約 22 km(缺口未連)"
+     },
+     {
+      "place": "Novocherkassk",
+      "where": "25 km south of",
+      "lon": 40.18,
+      "lat": 47.206,
+      "onRiver": "Don",
+      "note": ""
+     },
+     {
+      "place": "Novocherkassk",
+      "where": "36 km southeast of",
+      "lon": 40.281,
+      "lat": 47.122,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Novocherkassk",
+      "where": "54 km southeast of",
+      "lon": 40.462,
+      "lat": 47.01,
+      "onRiver": null,
+      "note": ""
+     },
+     {
+      "place": "Bataysk",
+      "where": "59 km southeast of",
+      "lon": 40.462,
+      "lat": 46.922,
+      "onRiver": null,
+      "note": "範圍外多留的一點"
+     }
+    ]
+   ],
+   "pocket": null,
+   "arrowTips": [],
+   "notes": "範圍內分3段(缺口 km: [36, 22])：主線自 Lisichansk 東向東南經 Voroshilovgrad(Luhansk)北面、Kamensk 一帶，沿 Donets／Don 向南彎到 Novocherkassk 以北；Rostov 以東另有兩小段(Novocherkassk 與 Rostov 之間的弧，與沿 Aksay 方向向南的線)。第1段已裁到範圍內(外多留1點); 第3段已裁到範圍內(外多留1點)。X 方向的比例尺位移影響較大，信心 medium。"
+  }
+ ]
+}
