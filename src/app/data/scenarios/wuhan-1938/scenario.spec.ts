@@ -495,7 +495,10 @@ describe('Wuhan 1938 scenario', () => {
   });
 
   describe('units', () => {
-    it('has nine Japanese divisions and seven detachments, and no Chinese formation', () => {
+    const japanese = units.filter((unit) => unit.faction === 'japanese');
+    const chinese = units.filter((unit) => unit.faction === 'chinese');
+
+    it('has nine Japanese divisions and seven detachments, and fourteen Chinese formations', () => {
       expect(
         units.map((unit) => `${unit.faction} ${unit.type} ${unit.ordinal ?? unit.id}`),
       ).toEqual([
@@ -515,6 +518,20 @@ describe('Wuhan 1938 scenario', () => {
         'japanese detachment jp-takashina',
         'japanese detachment jp-okada',
         'japanese detachment jp-suzuki',
+        'chinese division 53',
+        'chinese division 26',
+        'chinese corps cn-liu-ruming',
+        'chinese corps 4',
+        'chinese division 52',
+        'chinese division 195',
+        'chinese corps 71',
+        'chinese corps 55',
+        'chinese division 38',
+        'chinese corps 17',
+        'chinese division 79',
+        'chinese division 87',
+        'chinese corps cn-yu-jishi',
+        'chinese division 190',
       ]);
       expect(new Set(units.map((unit) => unit.id)).size).toBe(units.length);
     });
@@ -555,8 +572,8 @@ describe('Wuhan 1938 scenario', () => {
       }
     });
 
-    it('rests every position on a record of the Japanese army or on the monographs written from them', () => {
-      for (const { id, positions } of units) {
+    it('rests every Japanese position on a record of the Japanese army or on the monographs written from them', () => {
+      for (const { id, positions } of japanese) {
         for (const position of positions) {
           expect(
             position.sourceIds.some(
@@ -582,14 +599,47 @@ describe('Wuhan 1938 scenario', () => {
       ]);
     });
 
-    it('states the units inside the area reached that evening, or near its edge', () => {
+    it('places every Chinese formation from the archive catalogue, at least twice, never as read first-hand', () => {
+      for (const { id, positions } of chinese) {
+        expect(positions.length, id).toBeGreaterThanOrEqual(2);
+        for (const position of positions) {
+          const label = `${id} day ${position.day}`;
+          expect(position.sourceIds, label).toContain('drnh-catalogue');
+          // The catalogue gives a summary of each telegram; the telegrams were not read.
+          expect(position.certainty, label).toBe('reported');
+        }
+      }
+    });
+
+    it('keeps the Chinese formations out of the area the Japanese had reached, or on its edge', () => {
+      // A Chinese formation fights at the front, so it stands outside the outline or on a town
+      // the outline joins. It is compared with the outline shown that evening and with the next
+      // one, because the towns it defended are taken between the two.
+      for (const unit of chinese) {
+        for (const position of unit.positions) {
+          const label = `${unit.id} day ${position.day}`;
+          const shown = shownOn(position.day);
+          const next =
+            situations.find((candidate) => candidate.day >= position.day) ?? situations.at(-1)!;
+          for (const situation of [shown, next]) {
+            const inside = situation.reached!.some((outline) =>
+              isInside(outline, position.location),
+            );
+            const nearEdge = kmFromOutlines(situation.reached!, position.location) < 10;
+            expect(!inside || nearEdge, label).toBe(true);
+          }
+        }
+      }
+    });
+
+    it('states the Japanese units inside the area reached that evening, or near its edge', () => {
       // A unit is compared with the next evening that has an outline of its own: on the evenings
       // in between, the line on the map is an earlier one that the unit has outrun.
       // The Hata detachment at Anqing on 12 June is the exception: the records give 12 and 13 June
       // for the town, and the outline shows it from the later date.
       const beforeItsOutline = (unitId: string, day: number) =>
         unitId === 'jp-hata' && day === jun(12);
-      for (const unit of units) {
+      for (const unit of japanese) {
         for (const position of unit.positions) {
           if (beforeItsOutline(unit.id, position.day)) continue;
           const label = `${unit.id} day ${position.day}`;

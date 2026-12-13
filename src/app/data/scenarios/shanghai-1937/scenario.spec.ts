@@ -459,7 +459,7 @@ describe('Shanghai 1937 scenario', () => {
     const japanese = units.filter((unit) => unit.faction === 'japanese');
     const chinese = units.filter((unit) => unit.faction === 'chinese');
 
-    it('has the landing force, six Japanese divisions, one detachment and five Chinese divisions', () => {
+    it('has the landing force, six Japanese divisions, one detachment and fourteen Chinese formations', () => {
       expect(units.map((unit) => `${unit.faction} ${unit.type} ${unit.ordinal ?? '—'}`)).toEqual([
         'japanese landing-force —',
         'japanese division 3',
@@ -474,14 +474,23 @@ describe('Shanghai 1937 scenario', () => {
         'chinese division 98',
         'chinese division 36',
         'chinese division 55',
+        'chinese army-group 15',
+        'chinese division 11',
+        'chinese division 67',
+        'chinese division 14',
+        'chinese division 6',
+        'chinese division 51',
+        'chinese corps 66',
+        'chinese division 26',
+        'chinese division 105',
       ]);
       expect(new Set(units.map((unit) => unit.id)).size).toBe(units.length);
       expect(JAPANESE_DIVISIONS.map((unit) => unit.type)).not.toContain('landing-force');
     });
 
     it('places every unit by interpolation between stated positions, except the 98th Division', () => {
-      // Its three rows are weeks apart and stand for different troops, so it is shown on those
-      // three days only instead of waiting on ground the Japanese had taken in the meantime.
+      // Its rows are weeks apart and some stand for different troops, so it is shown on the stated
+      // days only instead of waiting on ground the Japanese had taken in the meantime.
       const shownOnStatedDaysOnly = units.filter((unit) => !unit.interpolatesGaps);
       expect(shownOnStatedDaysOnly.map((unit) => unit.id)).toEqual(['cn-98d']);
       const onMap = (day: number) =>
@@ -542,12 +551,38 @@ describe('Shanghai 1937 scenario', () => {
       }
     });
 
-    it('never marks as read first-hand a position that rests only on the thesis or the press', () => {
-      const secondHand = new Set(['whitney-thesis', 'shenbao']);
+    it('never marks as read first-hand a position that rests only on the thesis, the press or the archive catalogue', () => {
+      // The catalogue gives a cataloguer's summary of each telegram; the telegrams were not read.
+      const secondHand = new Set(['whitney-thesis', 'shenbao', 'drnh-catalogue']);
       for (const { id, positions } of units) {
         for (const position of positions) {
           if (position.sourceIds.every((sourceId) => secondHand.has(sourceId)))
             expect(position.certainty, `${id} day ${position.day}`).toBe('reported');
+        }
+      }
+    });
+
+    it('shows every Chinese formation added from the archive catalogue on two evenings at least', () => {
+      const fromCatalogue = chinese.filter((unit) =>
+        unit.positions.every((position) => position.sourceIds.includes('drnh-catalogue')),
+      );
+      expect(fromCatalogue.map((unit) => unit.id)).toEqual([
+        'cn-15ag',
+        'cn-11d',
+        'cn-67d',
+        'cn-14d',
+        'cn-6d',
+        'cn-51d',
+        'cn-66c',
+        'cn-26d',
+        'cn-105d',
+      ]);
+      for (const { id, positions } of fromCatalogue) {
+        expect(positions.length, id).toBeGreaterThanOrEqual(2);
+        for (const position of positions) {
+          expect(position.description['zh-TW'], `${id} day ${position.day}`).toMatch(
+            /^國史館目錄的摘要：/,
+          );
         }
       }
     });

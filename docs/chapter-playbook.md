@@ -81,6 +81,7 @@
 - 兩章用過、之後多半還用得到的來源：哈爾德日記美軍英譯本（archive.org `HalderWarJournal`，單檔全文，OCR 有雜訊）；
   HyperWar（ibiblio.org/hyperwar）上各國官方戰史；美國陸軍的 DA Pamphlet 系列；美國軍事學院（West Point）戰史地圖集的公開圖檔；
   London Gazette 的 Despatches（掃描圖，要自己辨識）。
+- 中國戰場國軍一側的來源：國史館「檔案史料文物查詢系統」的目錄，訪客可以檢索《蔣中正總統文物》《陳誠副總統文物》每一件電報的一行摘要（影像要登入才能看）。摘要只能算轉述；怎麼選、怎麼寫見 decisions D152 與 `docs/research/wuhan-unit-positions.md` 的「國軍：來源、規則與依據」。
 
 ### 4. 程式與地圖（可同時）
 
@@ -106,6 +107,7 @@
 - 戰場小得多的章節（淞滬會戰只有 150 公里）不要硬把範圍拉大：在 `chapter.ts` 設 `mapScale`（場景裡一公里放大成幾個單位，淞滬是 5），鏡頭限制、線寬、棋子大小就都照原樣合用；
   資料裡的距離仍是真實的公里。猜測題的門檻會跟著縮（decisions D105、D119），`scenario.spec.ts` 裡以公里寫的門檻也要除以比例。
 - 平原上的大城市，高程資料量到的是今日的樓房，放大後像丘陵：在 `tools/map-chapters.mjs` 設 `plain`（多少公尺以下抹平）。
+- 地圖畫得比 800 公里小很多的章節，地形圖磚要用細一級或兩級的（`tools/map-chapters.mjs` 的 `tileZoom`；細的圖磚在平原上有顆粒，可以開 `calmFlats` 把平地抹平、丘陵不動）。山高過一千公尺的章節，在 `chapter.ts` 用 `verticalExaggeration` 把高度誇張從 30 倍調低，不然山會變成尖刺（decisions D151）。
   Natural Earth 的河在這個比例太粗，整章的河都用 `waterways` 從 OpenStreetMap 取。
 - 烘焙可以分開跑：`node tools/bake-map-data.mjs <章節> terrain`（或 `rivers`、`borders`、`railways`）。
 - 低於海平面的陸地（荷蘭）會被當成海：在 `tools/map-chapters.mjs` 設 `landMask`。當時還是水面、後來才填的地方用 `waterIn1940` 這類多邊形標出來。

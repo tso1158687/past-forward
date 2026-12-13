@@ -9,7 +9,7 @@
   "height": 2039,
   "metersPerUnit": 1,
   "encoding": "planar-residual-int16-gzip",
-  "minElevationMeters": -318,
-  "maxElevationMeters": 1704,
-  "source": "Terrain Tiles on AWS Open Data (Mapzen terrarium), zoom 8"
+  "minElevationMeters": -99,
+  "maxElevationMeters": 1746,
+  "source": "Terrain Tiles on AWS Open Data (Mapzen terrarium), zoom 10"
 }

@@ -38,6 +38,8 @@ export interface MapSceneContent {
   readonly elevation: ElevationGrid;
   /** How many scene units a kilometre on the ground takes; see `createMapProjection`. */
   readonly mapScale: number;
+  /** How many times taller than life the relief is drawn; left out, `SCENE_CONFIG` decides. */
+  readonly verticalExaggeration?: number;
   readonly rivers: readonly SceneRiver[];
   readonly borders: readonly SceneBorder[];
   readonly railways: readonly SceneRailway[];
@@ -78,6 +80,7 @@ export class MapScene {
   private readonly resizeObserver: ResizeObserver;
   /** While true, a click on the bare map picks a point of the ground instead of a piece. */
   private picking = false;
+  private readonly hillshadeStrength: number;
 
   private animationFrame = 0;
   private lastFrameTime = performance.now();
@@ -92,11 +95,12 @@ export class MapScene {
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, MAX_PIXEL_RATIO));
     this.scene.background = new Color(SCENE_CONFIG.backgroundColor);
 
-    this.surface = createTerrainSurface(
-      content.elevation,
-      SCENE_CONFIG.verticalExaggeration,
-      content.mapScale,
-    );
+    const exaggeration = content.verticalExaggeration ?? SCENE_CONFIG.verticalExaggeration;
+    // Relief drawn less tall is shaded less strongly by the same share, so that mountains do not
+    // come out as a pattern of black and white.
+    this.hillshadeStrength =
+      SCENE_CONFIG.hillshadeStrength * (exaggeration / SCENE_CONFIG.verticalExaggeration);
+    this.surface = createTerrainSurface(content.elevation, exaggeration, content.mapScale);
     const mapSize = this.surface.projection.size;
     const surfaceGeometry = createTerrainSurfaceGeometry(
       this.surface,
@@ -258,7 +262,7 @@ export class MapScene {
         eastWest: ((projection.size.width / projection.scale) * 1000) / (grid.width - 1),
         northSouth: ((projection.size.depth / projection.scale) * 1000) / (grid.height - 1),
       },
-      reliefStrength: SCENE_CONFIG.hillshadeStrength,
+      reliefStrength: this.hillshadeStrength,
     });
     colorMap.anisotropy = this.renderer.capabilities.getMaxAnisotropy();
     return createTerrainMesh(this.surface, surfaceGeometry, colorMap, {

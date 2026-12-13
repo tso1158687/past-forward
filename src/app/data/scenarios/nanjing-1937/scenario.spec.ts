@@ -465,7 +465,7 @@ describe('Nanjing 1937 scenario', () => {
     const japanese = units.filter((unit) => unit.faction === 'japanese');
     const chinese = units.filter((unit) => unit.faction === 'chinese');
 
-    it('has eight Japanese divisions, three detachments and the one Chinese command', () => {
+    it('has eight Japanese divisions, three detachments, the Chinese command and three Chinese formations', () => {
       expect(
         units.map((unit) => `${unit.faction} ${unit.type} ${unit.ordinal ?? unit.id}`),
       ).toEqual([
@@ -481,6 +481,9 @@ describe('Nanjing 1937 scenario', () => {
         'japanese division 18',
         'japanese detachment jp-kunisaki',
         'chinese army-group cn-nanjing-garrison',
+        'chinese division 128',
+        'chinese corps 7',
+        'chinese division 51',
       ]);
       expect(new Set(units.map((unit) => unit.id)).size).toBe(units.length);
     });
@@ -553,7 +556,26 @@ describe('Nanjing 1937 scenario', () => {
       }
     });
 
-    it('keeps the Chinese command outside the area reached until the city falls', () => {
+    it('places the Chinese formations from the archive catalogue, at least twice, never as read first-hand', () => {
+      const formations = chinese.filter((unit) => unit.id !== 'cn-nanjing-garrison');
+      expect(formations).toHaveLength(3);
+      for (const { id, positions } of formations) {
+        expect(positions.length, id).toBeGreaterThanOrEqual(2);
+        for (const position of positions) {
+          const label = `${id} day ${position.day}`;
+          expect(position.sourceIds, label).toContain('drnh-catalogue');
+          expect(position.description['zh-TW'], label).toMatch(/^國史館目錄的摘要：/);
+        }
+      }
+      for (const { id, positions } of chinese) {
+        for (const position of positions) {
+          if (position.sourceIds.includes('drnh-catalogue'))
+            expect(position.certainty, `${id} day ${position.day}`).toBe('reported');
+        }
+      }
+    });
+
+    it('keeps the Chinese pieces outside the area reached until the city falls', () => {
       for (const unit of chinese) {
         for (const position of unit.positions.filter((candidate) => candidate.day < dec(13)))
           expect(heldOn(position.day, position.location), `${unit.id} day ${position.day}`).toBe(

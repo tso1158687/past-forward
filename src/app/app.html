@@ -17,7 +17,7 @@
   (mapPicked)="story.answer($event)"
 />
 
-<div class="dock top-dock">
+<div class="dock top-dock" [class.touring]="story.active()">
   <header class="panel title-bar">
     <p class="brand">{{ messages.brandName }} · Past Forward</p>
     <h1>{{ chapterMessages.title }}</h1>
@@ -28,6 +28,17 @@
         @for (other of otherChapters; track other.id) {
           <a [href]="other.link">{{ messages.chapters[other.id].menuLabel }}</a>
         }
+        <!-- A phone has no room for seven links; there the same chapters sit in one drop-down. -->
+        <select
+          class="chapter-select"
+          [attr.aria-label]="messages.chapterMenu"
+          (change)="openChapter($event)"
+        >
+          <option value="" selected disabled>{{ messages.chapterMenu }}</option>
+          @for (other of otherChapters; track other.id) {
+            <option [value]="other.link">{{ messages.chapters[other.id].menuLabel }}</option>
+          }
+        </select>
       </nav>
     }
     @if (!story.active()) {
@@ -56,7 +67,7 @@
   >
     <summary>
       <span class="badge">{{ messages.prototypeBadge }}</span>
-      {{ messages.dataNoticeTitle }}
+      <span class="notice-title">{{ messages.dataNoticeTitle }}</span>
     </summary>
     <ul>
       @for (line of chapterMessages.dataNotice; track line) {

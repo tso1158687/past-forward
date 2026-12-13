@@ -35,8 +35,8 @@ const WUHAN_SITUATIONS: readonly FrontSituation[] = WUHAN_FRONTS.map((situation,
  * Events and unit positions are researched; how each was verified is recorded in docs/research/
  * (the wuhan-*.md documents). No source draws every evening here, so a unit stands on a stated
  * position only on the days a source gives one and is placed by interpolation in between, and each
- * outline of the Japanese advance is held over the evenings without one of their own. No Chinese
- * formation is placed: the sources read give none a dated position.
+ * outline of the Japanese advance is held over the evenings without one of their own. The Chinese
+ * formations are few, and placed from an archive's summaries of telegrams (chinese-units.ts).
  */
 export const WUHAN_SCENARIO: Scenario = {
   kind: 'history',

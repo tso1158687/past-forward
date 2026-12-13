@@ -182,3 +182,11 @@ h2 {
   line-height: 1.6;
   color: var(--text-muted);
 }
+
+/* Phones: the day's arrows are the only way through the events, so they get a finger's width. */
+@media (max-width: 720px), (max-height: 480px) {
+  .step {
+    width: 40px;
+    height: 40px;
+  }
+}

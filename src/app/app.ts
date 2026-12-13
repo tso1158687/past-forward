@@ -72,6 +72,12 @@ export class App {
   protected readonly otherChapters = CHAPTER_IDS.filter((id) => id !== this.chapter.id).map(
     (id) => ({ id, link: chapterLink(id) }),
   );
+  /** Opens the chapter picked in the drop-down that replaces the chapter links on a phone. */
+  protected openChapter(event: Event): void {
+    const link = (event.target as HTMLSelectElement).value;
+    if (link) location.assign(link);
+  }
+
   /**
    * Below desktop width the data notice starts collapsed so that it does not cover the map; on a
    * wide screen it closes by itself once the reader starts the story or moves the timeline.

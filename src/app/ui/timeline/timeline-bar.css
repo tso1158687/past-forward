@@ -164,14 +164,82 @@
   font-weight: 700;
 }
 
-@media (max-width: 720px) {
-  /* The scrubber and its event markers get a row of their own. */
+/*
+ * Phones, upright or on their side: the event markers are too small for a finger and take up to
+ * six rows, so they go; the events are still one tap away in the panel above the timeline.
+ */
+@media (max-width: 720px), (max-height: 480px) {
+  .event-markers {
+    display: none;
+  }
+
+  .speed span {
+    display: none;
+  }
+
+  .play-backward {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media (max-width: 720px) and (orientation: portrait), (max-width: 720px) and (min-height: 481px) {
+  /* The scrubber gets a row of its own. */
   .track {
     order: 1;
     flex-basis: 100%;
   }
 
-  .speed span {
-    display: none;
+  :host {
+    gap: 10px;
+  }
+
+  .date {
+    min-width: 8em;
+  }
+
+  .date strong {
+    font-size: 15px;
+  }
+}
+
+/*
+ * The narrowest phones have no room for the speed beside the date, so it shares the second row
+ * with the scrubber; the 120px basis is what sends the scrubber down to that row. From 385px up
+ * the speed fits on the first row.
+ */
+@media (max-width: 384px) {
+  .track {
+    flex: 1 1 120px;
+  }
+
+  .speed {
+    order: 2;
+  }
+}
+
+/* A phone on its side: one thin row. */
+@media (max-height: 480px) and (orientation: landscape) {
+  :host {
+    flex-wrap: nowrap;
+    gap: 10px;
+    padding: 4px 14px;
+  }
+
+  .track {
+    flex: 1 1 0;
+  }
+
+  .date {
+    min-width: 8em;
+  }
+
+  .date strong {
+    font-size: 15px;
+  }
+
+  .play {
+    width: 36px;
+    height: 36px;
   }
 }

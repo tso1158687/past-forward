@@ -21,9 +21,9 @@
 | --- | --- | --- |
 | 1 | 1937 年 8 月 13 日，上海閘北響起槍聲。三個月後的 11 月 12 日，日軍的戰史寫道：上海及附近的中國軍隊已經肅清。 | 事件 1（`outbreak`）、事件 26（`nantao`）。「上海及附近的中國軍隊已經肅清」是 JM-179 的話：`jm/JM-179_Central_China_Area_Ops_Record_1937-41.txt:522-523`（“On 12 November, the Expeditionary Army began a full-scale pursuit and cleared Shanghai and its vicinity of Chinese troops”），我自己讀過 |
 | 2 | 這一章看的是這 92 天：仗怎麼從租界邊上的幾條街，打成長江口到杭州灣之間的一場會戰。 | 範圍是我們的決定（decisions D104）：8 月 13 日到 11 月 12 日含頭尾 92 天。「租界邊上的幾條街」指閘北、八字橋（事件 1）；「長江口到杭州灣」指 8 月 23 日與 11 月 5 日的兩次登陸（事件 7、22） |
-| 3 | 紅邊的棋子是日軍，藍色的是中華民國國軍。棋面上的字是部隊的種類：「師」是師（日軍叫師團），「支」是支隊，「陸」是海軍陸戰隊。深色虛線圍起來的是公共租界與法租界。畫面上的每一天，都是那天晚上的情況。 | 介面說明。棋子顏色與棋面的字見 decisions D106、D107；租界界線見「租界」（[shanghai-borders.md](shanghai-borders.md)） |
+| 3 | 紅邊的棋子是日軍，藍色的是中華民國國軍。棋面上的字是部隊的種類：「師」是師（日軍叫師團），「軍」是軍，「集」是集團軍，「支」是支隊，「陸」是海軍陸戰隊。深色虛線圍起來的是公共租界與法租界。畫面上的每一天，都是那天晚上的情況。 | 介面說明。棋子顏色與棋面的字見 decisions D106、D107；租界界線見「租界」（[shanghai-borders.md](shanghai-borders.md)） |
 | 4 | 這場會戰沒有找到逐日的態勢圖：外圈是虛線的棋子，位置是推算的或約略的；淡紅色的範圍是日軍到達的地方，是估計。 | 介面說明。見「部隊」的「寫進資料時的規則」與「戰線」的「畫的是什麼」 |
-| 5 | 國軍的棋子只有五個，比實際少得多。日軍戰後的估計是：8 月 20 日上海一帶約有十四、五個國軍的師，到戰事末期有八十五個。讀過的來源同時寫出番號、地點與日期的，只有這五個。 | 部隊「和前三章的差別」。原文 `jm/JM-179_Central_China_Area_Ops_Record_1937-41.txt:496-499`（“it was estimated that there were approximately 14 or 15 Chinese divisions in the area and thereafter one or two divisions were added each day until, toward the end of the Shanghai Incident, there were 85 Chinese divisions in this area”），我自己讀過 |
+| 5 | 國軍的棋子只有 14 個，比實際少得多。日軍戰後的估計是：8 月 20 日上海一帶約有十四、五個國軍的師，到戰事末期有八十五個。讀過的來源同時寫出番號、地點與日期的，只有這 14 個部隊；其中九個出自國史館目錄替前線電報寫的摘要，電報本身沒有讀到。 | 部隊「和前三章的差別」與「國軍：國史館目錄的摘要（2026-12-13）」（[shanghai-unit-positions.md](shanghai-unit-positions.md)）；14 個是 `chinese-units.ts` 的部隊數，九個是每一筆都出自 `drnh-catalogue` 的部隊（decisions U49、D152）。日軍的估計原文 `jm/JM-179_Central_China_Area_Ops_Record_1937-41.txt:496-499`（“it was estimated that there were approximately 14 or 15 Chinese divisions in the area and thereafter one or two divisions were added each day until, toward the end of the Shanghai Incident, there were 85 Chinese divisions in this area”），我自己讀過 |
 | 6 | 途中有幾處會請你先猜或先選再看，都可以跳過。 | 介面說明。見下面「猜測題」「決策點」 |
 
 ## 第 2 站　閘北開火（8 月 13 日，`outbreak`）

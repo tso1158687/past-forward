@@ -68,3 +68,10 @@ details[open] summary::after {
   color: var(--text-muted);
   font-size: 12px;
 }
+
+@media (max-width: 720px), (max-height: 480px) {
+  .choices label {
+    min-height: 40px;
+    padding: 0;
+  }
+}

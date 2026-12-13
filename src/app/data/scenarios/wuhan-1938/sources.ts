@@ -6,9 +6,10 @@ import { HistoricalSource } from '../../../core/history/historical-event';
  *
  * The Japanese army records are held by the National Institute for Defense Studies, Tokyo, and
  * published as page images by the Japan Center for Asian Historical Records (JACAR); they were read
- * from those images, not from a printed edition. No Chinese army record of the campaign was found
- * in a form that could be read: the Chinese side is told from the government's handbook, a
- * statement of Chiang Kai-shek and what American diplomats were told.
+ * from those images, not from a printed edition. No Chinese army record of the campaign was read
+ * itself: the Chinese side is told from the government's handbook, a statement of Chiang Kai-shek
+ * and what American diplomats were told, and the Chinese units are placed from the one-line
+ * summaries that the catalogue of Academia Historica gives of the telegrams from the front.
  */
 export const WUHAN_SOURCES: readonly HistoricalSource[] = [
   {
@@ -98,6 +99,13 @@ export const WUHAN_SOURCES: readonly HistoricalSource[] = [
     citation: '蔣中正，《為國軍退出武漢告全國國民書》，1938 年 10 月 31 日，依維基文庫。',
     kind: 'primary',
     url: 'https://zh.wikisource.org/wiki/為國軍退出武漢告全國國民書',
+  },
+  {
+    id: 'drnh-catalogue',
+    citation:
+      '國史館，檔案史料文物查詢系統：《蔣中正總統文物》〈特交文電／日寇侵略〉「八年血債」各冊（典藏號 002-090200-…）1938 年 6 月至 10 月各件的目錄「內容描述」；2026 年 12 月以訪客身分讀取。讀的是館方編目人員替每一件電報寫的摘要，不是電報本身。依國史館「政府網站資料開放宣告」利用。',
+    kind: 'reference',
+    url: 'https://ahonline.drnh.gov.tw/index.php?act=Archive',
   },
   {
     id: 'china-handbook-1943',

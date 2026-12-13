@@ -32,6 +32,12 @@ export interface Chapter {
    * chapter's map is about the same size on screen; distances in the data stay real kilometres.
    */
   readonly mapScale: number;
+  /**
+   * How many times taller than life the relief is drawn. Left out, it is the scene's own value,
+   * chosen for plains whose hills are a few hundred metres high; a chapter with mountains gives a
+   * smaller one, or they stand up as needles.
+   */
+  readonly verticalExaggeration?: number;
 }
 
 /** Where the chapter's baked map assets are served from, relative to the page. */

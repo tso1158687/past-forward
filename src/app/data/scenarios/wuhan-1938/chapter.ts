@@ -10,4 +10,6 @@ export const WUHAN_CHAPTER: Chapter = {
   cities: WUHAN_CITIES,
   riverNames: WUHAN_RIVER_NAMES,
   mapScale: 1.5,
+  /** The terrain data reaches 1,746 m; at the scene's thirty times the mountains are needles. */
+  verticalExaggeration: 10,
 };

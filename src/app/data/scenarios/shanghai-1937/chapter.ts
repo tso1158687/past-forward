@@ -14,4 +14,9 @@ export const SHANGHAI_CHAPTER: Chapter = {
   cities: SHANGHAI_CITIES,
   riverNames: SHANGHAI_RIVER_NAMES,
   mapScale: 5,
+  /**
+   * The map is about 150 km across and the terrain data reaches 300 m: at the scene's thirty
+   * times that would stand nine kilometres tall.
+   */
+  verticalExaggeration: 6,
 };

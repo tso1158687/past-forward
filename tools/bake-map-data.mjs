@@ -38,7 +38,8 @@ const BOUNDS = CHAPTER.bounds;
 const GRID_WIDTH = 2048;
 /**
  * Zoom 8 is about 0.4 km a pixel at these latitudes, enough for a region 600 to 800 km wide. A
- * chapter whose region is much smaller asks for a higher zoom.
+ * chapter whose region is smaller, and so drawn larger, asks for a higher zoom: one whose pixel
+ * is no coarser than a cell of the grid (the region's width over GRID_WIDTH).
  */
 const TILE_ZOOM = CHAPTER.tileZoom ?? 8;
 /**
@@ -198,6 +199,70 @@ function squareWindowExtreme(values, width, height, radius, pick) {
   return result;
 }
 
+/** The mean over a square window, as two passes of a running mean. */
+function squareWindowMean(values, width, height, radius) {
+  const alongRows = new Float32Array(values.length);
+  for (let row = 0; row < height; row++) {
+    for (let col = 0; col < width; col++) {
+      let sum = 0;
+      let count = 0;
+      for (let c = Math.max(0, col - radius); c <= Math.min(width - 1, col + radius); c++) {
+        sum += values[row * width + c];
+        count++;
+      }
+      alongRows[row * width + col] = sum / count;
+    }
+  }
+  const result = new Float32Array(values.length);
+  for (let row = 0; row < height; row++) {
+    for (let col = 0; col < width; col++) {
+      let sum = 0;
+      let count = 0;
+      for (let r = Math.max(0, row - radius); r <= Math.min(height - 1, row + radius); r++) {
+        sum += alongRows[r * width + col];
+        count++;
+      }
+      result[row * width + col] = sum / count;
+    }
+  }
+  return result;
+}
+
+/**
+ * Smooths flat ground and leaves hills as they are. At a zoom finer than the first chapters' the
+ * elevation data shows, on a plain, the roofs, trees and measuring noise of a surface model: a
+ * few metres up and down from one sample to the next, which the hillshade turns into a grain.
+ * Where the ground, averaged over `spanKm`, rises or falls less than `flatMeters` within
+ * `reliefKm`, the average is drawn; from `hillMeters` up the data is kept as it is, and in
+ * between the two are mixed.
+ */
+function calmFlats(elevations, width, height, { spanKm, reliefKm, flatMeters, hillMeters }) {
+  const midLat = (BOUNDS.north + BOUNDS.south) / 2;
+  const cellKm = ((BOUNDS.east - BOUNDS.west) * Math.cos(degToRad(midLat)) * 111.32) / (width - 1);
+  const meanRadius = Math.max(1, Math.round(spanKm / cellKm / 2));
+  const reliefRadius = Math.max(1, Math.round(reliefKm / cellKm / 2));
+  // Two passes of the mean are close to a bell-shaped blur, which leaves no square edges.
+  const mean = squareWindowMean(
+    squareWindowMean(elevations, width, height, meanRadius),
+    width,
+    height,
+    meanRadius,
+  );
+  const highest = squareWindowExtreme(mean, width, height, reliefRadius, Math.max);
+  const lowest = squareWindowExtreme(mean, width, height, reliefRadius, Math.min);
+  let calmed = 0;
+  for (let i = 0; i < elevations.length; i++) {
+    const t = Math.min(
+      1,
+      Math.max(0, (highest[i] - lowest[i] - flatMeters) / (hillMeters - flatMeters)),
+    );
+    const hill = t * t * (3 - 2 * t);
+    if (hill < 1) calmed++;
+    elevations[i] = mean[i] + (elevations[i] - mean[i]) * hill;
+  }
+  return calmed;
+}
+
 /**
  * Levels a river plain whose relief in the elevation data is today's buildings rather than
  * ground: the data is a surface model, and at the scale of a city-sized chapter a district of
@@ -278,6 +343,7 @@ async function bakeTerrain() {
     }
   }
   const spikes = removeSpikes(elevations, width, height);
+  const calmed = CHAPTER.calmFlats ? calmFlats(elevations, width, height, CHAPTER.calmFlats) : 0;
   const levelled = CHAPTER.plain ? levelPlain(elevations, width, height, CHAPTER.plain) : 0;
   const landMask = CHAPTER.landMask
     ? await applyLandMask(elevations, width, height, CHAPTER.landMask)
@@ -309,6 +375,7 @@ async function bakeTerrain() {
   await writeFile(join(OUTPUT_DIR, 'terrain.json'), JSON.stringify(meta, null, 2) + '\n');
   console.log(
     `terrain: ${width}x${height}, ${meta.minElevationMeters}..${meta.maxElevationMeters} m, ${spikes} spikes removed` +
+      (calmed ? `, ${calmed} samples of flat ground smoothed` : '') +
       (levelled ? `, ${levelled} samples levelled as plain` : '') +
       (landMask ? `, land mask raised ${landMask.raised} and sank ${landMask.sunk} samples` : ''),
   );

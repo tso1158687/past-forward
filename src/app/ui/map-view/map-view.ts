@@ -159,6 +159,7 @@ export class MapView {
     return {
       elevation: assets.elevation,
       mapScale: this.chapter.mapScale,
+      verticalExaggeration: this.chapter.verticalExaggeration,
       rivers: assets.rivers.map((river) => {
         const name = this.chapter.riverNames[river.name];
         return { ...river, label: name ? this.i18n.text(name) : undefined };

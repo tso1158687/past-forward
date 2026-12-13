@@ -2,6 +2,11 @@
   position: fixed;
   inset: 0;
   display: block;
+  /*
+   * Fingers on a panel may scroll it but not zoom the page: a pinch that starts on a panel would
+   * otherwise magnify the whole fixed layout. The map handles its own gestures.
+   */
+  touch-action: pan-x pan-y;
 }
 
 .panel {
@@ -100,6 +105,11 @@ dd {
 
 .chapter-menu a:hover {
   color: var(--text);
+}
+
+/* Only phones show the drop-down; wider screens keep the links. */
+.chapter-select {
+  display: none;
 }
 
 .story-entry {
@@ -318,32 +328,206 @@ app-unit-panel {
   border-color: var(--accent);
 }
 
-@media (max-width: 720px) {
-  .top-dock {
-    flex-direction: column;
-    align-items: stretch;
+/*
+ * Phones, upright or on their side (decisions U26, D150): not a layout of their own, only enough
+ * to keep every control reachable and some of the map in view. The title bar shrinks to the
+ * title, a chapter drop-down and the tour button; one panel at a time sits above the timeline.
+ */
+@media (max-width: 720px), (max-height: 480px) {
+  .title-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 10px;
+    padding: 8px 12px;
   }
 
+  .title-bar .brand,
+  .title-bar .scope,
+  .chapter-menu a,
+  .chapter-menu-heading {
+    display: none;
+  }
+
+  /* The title and the drop-down share the first row; the tour buttons take the second. */
   .title-bar h1 {
+    flex: 1 1 auto;
     font-size: 17px;
+  }
+
+  .chapter-menu {
+    flex: 0 1 9em;
+    min-width: 64px;
+    margin-top: 0;
+  }
+
+  .story-entry {
+    flex: 1 1 100%;
+    margin-top: 0;
+  }
+
+  .story-link {
+    min-height: 36px;
+  }
+
+  .chapter-select {
+    display: block;
+    width: 100%;
+    height: 36px;
+    padding: 0 8px;
+    border: 1px solid var(--panel-border);
+    border-radius: 6px;
+    background: rgb(255 255 255 / 6%);
+    color: var(--text);
+    font: inherit;
+    font-size: 13px;
+  }
+
+  .story-button {
+    min-height: 36px;
+  }
+
+  /* The tour panel carries the date and title itself, so the map gets the top of the screen. */
+  .top-dock.touring {
+    display: none;
   }
 
   .data-notice {
     width: auto;
+    padding: 8px 12px;
     font-size: 12px;
+  }
+
+  .data-notice ul {
+    max-height: 24vh;
   }
 
   .controls-hint {
     display: none;
   }
 
+  /* Room for one panel: a city card goes over a unit card, and either goes over the events or the
+     tour; closing it brings the one underneath back. */
+  .info-row > :not(:last-child) {
+    display: none;
+  }
+
   app-event-panel,
-  app-unit-panel {
+  app-unit-panel,
+  .city-panel {
     flex-basis: 100%;
-    max-height: 34vh;
+    max-height: 30vh;
+    max-height: 30dvh;
+    overflow-y: auto;
+  }
+
+  .close {
+    width: 40px;
+    height: 40px;
   }
 
   .map-actions {
     justify-content: flex-end;
+  }
+
+  .attribution {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 720px) and (orientation: portrait), (max-width: 720px) and (min-height: 481px) {
+  .top-dock {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+/*
+ * A phone on its side has width to spare and no height: the title bar becomes one row, and the
+ * panel keeps to the left half with the map buttons beside it, so the map shows on the right.
+ */
+@media (max-height: 480px) and (orientation: landscape) {
+  .title-bar {
+    flex: none;
+    flex-wrap: nowrap;
+    padding: 8px 10px;
+  }
+
+  .title-bar h1,
+  .story-entry {
+    flex: none;
+  }
+
+  .title-bar h1 {
+    font-size: 15px;
+  }
+
+  /* Sized from the screen, not from what is left: with the longest title and the two buttons of a
+     paused tour, a 568px screen still has room for the badge of the notice. */
+  .chapter-menu {
+    flex: none;
+    width: clamp(64px, 12vw, 9em);
+  }
+
+  .story-entry {
+    gap: 6px;
+  }
+
+  /* When the row runs out of width the notice gives way first: its title is cut short, and once
+     opened it lies over the right end of the row instead of squeezing into what is left. */
+  .data-notice {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  .data-notice .badge {
+    flex: none;
+  }
+
+  .notice-title {
+    overflow: hidden;
+    min-width: 0;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .data-notice[open] {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: min(340px, 100%);
+  }
+
+  .bottom-dock {
+    display: grid;
+    grid-template-columns: 52vw 1fr;
+  }
+
+  .info-row {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .map-actions {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: end;
+  }
+
+  app-timeline-bar,
+  .attribution {
+    grid-column: 1 / -1;
+  }
+
+  .attribution {
+    justify-self: end;
+  }
+
+  /* Room for the one-row title bar above and the timeline below. */
+  app-event-panel,
+  app-unit-panel,
+  .city-panel {
+    max-height: calc(100vh - 204px);
+    max-height: calc(100dvh - 204px);
   }
 }

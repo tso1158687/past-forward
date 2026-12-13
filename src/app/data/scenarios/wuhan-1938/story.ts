@@ -73,7 +73,7 @@ export const WUHAN_STORY: readonly StoryStop[] = [
       },
       {
         'zh-TW':
-          '中方這一面，日方文件記 6 月中旬中方新編第九戰區，兵力逐次配置在武漢附近；徐州會戰後的第五戰區軍配置在武漢北方的大別山。這些是日方的記載。讀過的來源裡，中國軍隊各部隊的位置沒有能連成逐日的記載，所以地圖上沒有中方的棋子。',
+          '中方這一面，日方文件記 6 月中旬中方新編第九戰區，兵力逐次配置在武漢附近；徐州會戰後的第五戰區軍配置在武漢北方的大別山。這些是日方的記載。讀過的來源裡沒有國軍自己的作戰記錄。地圖上的國軍棋子，出自國史館目錄替前線發給蔣中正的電報寫的摘要：只有 14 個部隊，各有兩到四天的位置，多半是約略的；沒有畫出來的不代表不在場。',
       },
       {
         'zh-TW':
@@ -81,7 +81,7 @@ export const WUHAN_STORY: readonly StoryStop[] = [
       },
     ],
     camera: WHOLE_VIEW,
-    ...telling(['anqing', 'war-areas']),
+    ...telling(['anqing', 'war-areas'], ['drnh-catalogue']),
   },
   {
     id: 'up-the-river',

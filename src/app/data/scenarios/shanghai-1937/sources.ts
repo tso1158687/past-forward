@@ -106,6 +106,13 @@ export const SHANGHAI_SOURCES: readonly HistoricalSource[] = [
     url: 'https://archive.org/details/DTIC_ADA378228',
   },
   {
+    id: 'drnh-catalogue',
+    citation:
+      '國史館，檔案史料文物查詢系統：《蔣中正總統文物》（特交文電的「八年血債」「盧溝禦侮」「領袖指示補編」各冊，典藏號 002-…）與《陳誠副總統文物》（《淞滬戰役戰況副電集》《淞滬戰役陣中日記》《淞滬戰役敵我軍隊配備情形》，典藏號 008-…）1937 年 8 月至 11 月各件的目錄「內容描述」；2026 年 12 月以訪客身分讀取。讀的是館方編目人員替每一件寫的摘要，不是電報或日記本身。依國史館「政府網站資料開放宣告」利用。',
+    kind: 'reference',
+    url: 'https://ahonline.drnh.gov.tw/index.php?act=Archive',
+  },
+  {
     id: 'wiki-zh-huning-railway',
     citation: '維基百科（中文），〈滬寧鐵路〉。',
     kind: 'reference',

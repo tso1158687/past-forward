@@ -1,6 +1,13 @@
 // What `pnpm bake:map <chapter>` bakes for each chapter: the region and which borders, extra
 // waterways and railways to draw on it. The reasons behind each list are in docs/research/.
 
+/**
+ * What counts as flat ground where a chapter asks for it to be smoothed (`calmFlats`): averaged
+ * over half a kilometre, it rises or falls less than 12 m within two kilometres. From 35 m up it
+ * is a hill and keeps every sample.
+ */
+const FLAT_GROUND = { spanKm: 0.5, reliefKm: 2, flatMeters: 12, hillMeters: 35 };
+
 const MINSK_1941 = {
   /** MVP region: eastern Poland to the upper Dnieper. Degrees, WGS84. */
   bounds: { west: 19.5, east: 31.5, south: 50.5, north: 56.0 },
@@ -552,6 +559,10 @@ const NANJING_1937 = {
   bounds: { west: 118.0, east: 121.6, south: 30.5, north: 32.6 },
   /** The region is about 340 km across, half the first chapters', so it is drawn twice as large. */
   mapScale: 2,
+  /** At twice the size a zoom-8 pixel is a kilometre on screen; zoom 10 is finer than the grid. */
+  tileZoom: 10,
+  /** At this zoom the delta shows its roofs and trees as a grain; flat ground is smoothed. */
+  calmFlats: FLAT_GROUND,
   /** The delta lies a few metres above the sea; its lakes are sunk by name. */
   landMask: { lakes: ['Tai Hu', 'Shijiu Hu', 'Ge Hu'] },
   /**
@@ -631,6 +642,10 @@ const WUHAN_1938 = {
   bounds: { west: 112.9, east: 117.8, south: 28.5, north: 32.7 },
   /** About 470 km across, two thirds of the campaign-sized chapters', so it is drawn larger. */
   mapScale: 1.5,
+  /** The grid is 0.23 km a cell here; zoom 9 is 0.26 km a pixel, so zoom 10. */
+  tileZoom: 10,
+  /** At this zoom the river plains show their roofs and trees as a grain; flat ground is smoothed. */
+  calmFlats: FLAT_GROUND,
   /** The middle Yangtze plain lies a few metres above the sea; its lakes are sunk by name. */
   landMask: {
     lakes: [
@@ -701,6 +716,8 @@ const STALINGRAD_1942 = {
   bounds: { west: 39.4, east: 46.0, south: 47.0, north: 50.7 },
   /** About 480 km across, two thirds of the campaign-sized chapters', so it is drawn larger. */
   mapScale: 1.5,
+  /** The grid is 0.24 km a cell here; zoom 9 is 0.20 km a pixel at this latitude. */
+  tileZoom: 9,
   /**
    * The Volga below Stalingrad and the steppe east of it lie below sea level, so land is taken
    * from Natural Earth rather than from the elevation. No lake is sunk: the two reservoirs

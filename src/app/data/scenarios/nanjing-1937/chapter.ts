@@ -10,4 +10,6 @@ export const NANJING_CHAPTER: Chapter = {
   cities: NANJING_CITIES,
   riverNames: NANJING_RIVER_NAMES,
   mapScale: 2,
+  /** The terrain data reaches 1,093 m in the hills; at the scene's thirty times they are needles. */
+  verticalExaggeration: 12,
 };

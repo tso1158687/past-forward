@@ -328,3 +328,38 @@ li.course[data-standing='taken'] .standing {
 .secondary:hover {
   border-color: var(--accent);
 }
+
+/*
+ * Phones, upright or on their side: the title bar is hidden during the tour, so the panel can
+ * leave the top of the screen to the map. A long stop scrolls; the buttons stay in sight.
+ */
+@media (max-width: 720px), (max-height: 480px) {
+  :host {
+    flex-basis: 100%;
+    max-height: 42vh;
+    max-height: 42dvh;
+  }
+
+  :host(.deciding) {
+    max-height: 50vh;
+    max-height: 50dvh;
+  }
+
+  .step {
+    width: 40px;
+    height: 40px;
+  }
+
+  .actions button {
+    min-height: 36px;
+  }
+}
+
+/* A phone on its side: the title bar is gone, so the panel may use the height down to the timeline. */
+@media (max-height: 480px) and (orientation: landscape) {
+  :host,
+  :host(.deciding) {
+    max-height: calc(100vh - 138px);
+    max-height: calc(100dvh - 138px);
+  }
+}

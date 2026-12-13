@@ -10,6 +10,6 @@
   "metersPerUnit": 1,
   "encoding": "planar-residual-int16-gzip",
   "minElevationMeters": 1,
-  "maxElevationMeters": 352,
-  "source": "Terrain Tiles on AWS Open Data (Mapzen terrarium), zoom 8"
+  "maxElevationMeters": 382,
+  "source": "Terrain Tiles on AWS Open Data (Mapzen terrarium), zoom 9"
 }

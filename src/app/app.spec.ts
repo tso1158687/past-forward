@@ -371,6 +371,20 @@ describe('App', () => {
     expect(links[4].textContent).toContain('武漢會戰');
     expect(links[5].textContent).toContain('史達林格勒戰役');
   });
+  it('offers the same chapters in a drop-down, for a screen too narrow for the links', async () => {
+    const { element } = await render();
+    const links = [...element.querySelectorAll<HTMLAnchorElement>('.chapter-menu a')];
+    const select = element.querySelector<HTMLSelectElement>('.chapter-select')!;
+    const [placeholder, ...choices] = [...select.options];
+    expect(placeholder.disabled).toBe(true);
+    expect(select.value).toBe('');
+    expect(choices.map((choice) => choice.value)).toEqual(
+      links.map((link) => link.getAttribute('href')),
+    );
+    expect(choices.map((choice) => choice.textContent?.trim())).toEqual(
+      links.map((link) => link.textContent?.trim()),
+    );
+  });
 });
 
 describe('App on the France chapter', () => {
@@ -729,7 +743,7 @@ describe('App on the Shanghai chapter', () => {
     expect(element.querySelector('h1')?.textContent).toContain('淞滬會戰');
     const notice = element.querySelector('.data-notice')?.textContent;
     expect(notice).toContain('這場會戰沒有找到逐日的態勢圖');
-    expect(notice).toContain('只有五個師有棋子');
+    expect(notice).toContain('14 個部隊有棋子（十二個師、一個軍與一個集團軍的總司令部）');
     expect(notice).not.toContain('圖集只有 9 個晚上有圖');
     const links = [...element.querySelectorAll<HTMLAnchorElement>('.chapter-menu a')];
     expect(links.map((link) => link.getAttribute('href'))).toEqual([
@@ -810,7 +824,7 @@ describe('App on the Nanjing chapter', () => {
     const notice = element.querySelector('.data-notice')?.textContent;
     expect(notice).toContain('南京衛戍司令長官部');
     expect(notice).toContain('各來源的數字不相加');
-    expect(notice).not.toContain('只有五個師有棋子');
+    expect(notice).not.toContain('一個集團軍的總司令部');
     const links = [...element.querySelectorAll<HTMLAnchorElement>('.chapter-menu a')];
     expect(links.map((link) => link.getAttribute('href'))).toEqual([
       '?chapter=minsk-1941',
@@ -830,9 +844,9 @@ describe('App on the Nanjing chapter', () => {
     expect(map.borders()).toEqual([]);
   });
 
-  it('opens with the one division a source places on the first day, and brings on the garrison command later', async () => {
+  it('opens with the two divisions the sources place on the first day, and brings on the garrison command later', async () => {
     const { fixture, map, store } = await render();
-    expect(map.units().map((unit) => unit.id)).toEqual(['jp-16d']);
+    expect(map.units().map((unit) => unit.id)).toEqual(['jp-16d', 'cn-128d']);
     expect(map.units()[0].symbol).toEqual({ kind: 'character', character: '師' });
     expect(map.units()[0].number).toBe('16');
     // 3 December: the Garrison Command is stated on 27 November and 12 December.
@@ -877,7 +891,7 @@ describe('App on the Wuhan chapter', () => {
     const { element } = await render();
     expect(element.querySelector('h1')?.textContent).toContain('武漢會戰');
     const notice = element.querySelector('.data-notice')?.textContent;
-    expect(notice).toContain('這一章沒有國軍的棋子');
+    expect(notice).toContain('14 個部隊有棋子（八個師、三個軍、一個軍團與兩位將領所部）');
     expect(notice).toContain('共 15 個晚上');
     expect(notice).not.toContain('南京衛戍司令長官部');
     const links = [...element.querySelectorAll<HTMLAnchorElement>('.chapter-menu a')];
@@ -942,7 +956,7 @@ describe('App on the Stalingrad chapter', () => {
     expect(element.querySelector('h1')?.textContent).toContain('史達林格勒戰役');
     const notice = element.querySelector('.data-notice')?.textContent;
     expect(notice).toContain('201 天裡只有 11 個晚上有圖可以描');
-    expect(notice).not.toContain('這一章沒有國軍的棋子');
+    expect(notice).not.toContain('14 個部隊有棋子（八個師、三個軍、一個軍團與兩位將領所部）');
     const links = [...element.querySelectorAll<HTMLAnchorElement>('.chapter-menu a')];
     expect(links.map((link) => link.getAttribute('href'))).toEqual([
       '?chapter=minsk-1941',

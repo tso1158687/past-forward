@@ -176,6 +176,13 @@ export const NANJING_SOURCES: readonly HistoricalSource[] = [
     url: 'https://archive.org/details/china-year-book-1939',
   },
   {
+    id: 'drnh-catalogue',
+    citation:
+      '國史館，檔案史料文物查詢系統：《蔣中正總統文物》（特交文電的「八年血債」「盧溝禦侮」「領袖指示補編」各冊、革命文獻、事略稿本，典藏號 002-…）與《陳誠副總統文物》（《各地軍情報告》，典藏號 008-…）1937 年 11 月至 12 月各件的目錄「內容描述」；2026 年 12 月以訪客身分讀取。讀的是館方編目人員替每一件寫的摘要，不是電報本身。依國史館「政府網站資料開放宣告」利用。',
+    kind: 'reference',
+    url: 'https://ahonline.drnh.gov.tw/index.php?act=Archive',
+  },
+  {
     id: 'wiki-zh-huning-railway',
     citation: '中文維基百科，〈滬寧鐵路〉；2026 年 12 月讀取，查京滬鐵路的通車日期。',
     kind: 'reference',
