@@ -1,0 +1,4269 @@
+{
+ "0607": {
+  "front": [
+   {
+    "points": [
+     [
+      -1.131,
+      49.652
+     ],
+     [
+      -1.146,
+      49.642
+     ],
+     [
+      -1.155,
+      49.628
+     ],
+     [
+      -1.16,
+      49.61
+     ],
+     [
+      -1.164,
+      49.593
+     ],
+     [
+      -1.168,
+      49.576
+     ],
+     [
+      -1.175,
+      49.557
+     ],
+     [
+      -1.183,
+      49.54
+     ],
+     [
+      -1.197,
+      49.523
+     ],
+     [
+      -1.214,
+      49.508
+     ],
+     [
+      -1.234,
+      49.494
+     ],
+     [
+      -1.255,
+      49.483
+     ],
+     [
+      -1.278,
+      49.471
+     ],
+     [
+      -1.295,
+      49.46
+     ],
+     [
+      -1.32,
+      49.443
+     ],
+     [
+      -1.331,
+      49.437
+     ],
+     [
+      -1.338,
+      49.429
+     ],
+     [
+      -1.339,
+      49.423
+     ],
+     [
+      -1.351,
+      49.416
+     ],
+     [
+      -1.369,
+      49.411
+     ],
+     [
+      -1.382,
+      49.406
+     ],
+     [
+      -1.391,
+      49.398
+     ],
+     [
+      -1.396,
+      49.388
+     ],
+     [
+      -1.399,
+      49.377
+     ],
+     [
+      -1.403,
+      49.365
+     ],
+     [
+      -1.402,
+      49.354
+     ],
+     [
+      -1.394,
+      49.345
+     ],
+     [
+      -1.382,
+      49.339
+     ],
+     [
+      -1.366,
+      49.335
+     ],
+     [
+      -1.35,
+      49.335
+     ],
+     [
+      -1.331,
+      49.338
+     ],
+     [
+      -1.312,
+      49.34
+     ],
+     [
+      -1.292,
+      49.342
+     ],
+     [
+      -1.273,
+      49.346
+     ],
+     [
+      -1.254,
+      49.351
+     ],
+     [
+      -1.234,
+      49.356
+     ],
+     [
+      -1.215,
+      49.361
+     ],
+     [
+      -1.195,
+      49.365
+     ],
+     [
+      -1.178,
+      49.373
+     ]
+    ],
+    "from": "往北一路畫到海灣裡三條粗黑橫條中最上面那條的左端（沒有接到海岸；北段是粗略位置）",
+    "to": "接到一條粗的xxx分界線，Ste Mère Église 東南方、Carentan 北邊（約(-1.18,49.37)）",
+    "style": "plain",
+    "ticks": "",
+    "conf": "rough",
+    "note": "從海灣的黑條畫出兩條細一點的粗線，往南合成一條，繞過 Ste Mère Église 西側形成一個大圈再回頭向東北；北邊那一段（Vaast 以北到黑條）與圈子本身讀得清楚，兩條線到黑條的連接處讀得粗略；沒有看到小刺"
+   },
+   {
+    "points": [
+     [
+      -1.065,
+      49.397
+     ],
+     [
+      -1.053,
+      49.383
+     ],
+     [
+      -1.038,
+      49.368
+     ],
+     [
+      -1.021,
+      49.354
+     ],
+     [
+      -1.003,
+      49.348
+     ],
+     [
+      -0.986,
+      49.343
+     ],
+     [
+      -0.969,
+      49.332
+     ],
+     [
+      -0.947,
+      49.328
+     ],
+     [
+      -0.921,
+      49.325
+     ],
+     [
+      -0.89,
+      49.318
+     ],
+     [
+      -0.86,
+      49.313
+     ],
+     [
+      -0.824,
+      49.304
+     ],
+     [
+      -0.79,
+      49.295
+     ],
+     [
+      -0.766,
+      49.287
+     ]
+    ],
+    "from": "約(-1.064,49.396)，Grandcamp les B. 西北、一支細箭頭勾形末端的西邊",
+    "to": "停在 Trévières 東南、接近1ST/2ND BR 粗分界線但沒有接上（約(-0.766,49.286)）",
+    "style": "dashed",
+    "ticks": "",
+    "conf": "rough",
+    "note": "粗虛線；每一小段約0.02度長，位置是每段的中點"
+   },
+   {
+    "points": [
+     [
+      -0.755,
+      49.32
+     ],
+     [
+      -0.74,
+      49.322
+     ],
+     [
+      -0.728,
+      49.324
+     ],
+     [
+      -0.708,
+      49.322
+     ],
+     [
+      -0.699,
+      49.321
+     ],
+     [
+      -0.689,
+      49.316
+     ],
+     [
+      -0.679,
+      49.307
+     ],
+     [
+      -0.668,
+      49.3
+     ],
+     [
+      -0.654,
+      49.297
+     ],
+     [
+      -0.644,
+      49.29
+     ],
+     [
+      -0.636,
+      49.281
+     ],
+     [
+      -0.627,
+      49.277
+     ],
+     [
+      -0.615,
+      49.275
+     ],
+     [
+      -0.603,
+      49.275
+     ],
+     [
+      -0.592,
+      49.276
+     ],
+     [
+      -0.58,
+      49.28
+     ],
+     [
+      -0.569,
+      49.284
+     ],
+     [
+      -0.559,
+      49.29
+     ],
+     [
+      -0.547,
+      49.298
+     ],
+     [
+      -0.538,
+      49.303
+     ],
+     [
+      -0.526,
+      49.308
+     ],
+     [
+      -0.514,
+      49.31
+     ],
+     [
+      -0.508,
+      49.308
+     ],
+     [
+      -0.503,
+      49.305
+     ],
+     [
+      -0.497,
+      49.303
+     ],
+     [
+      -0.485,
+      49.3
+     ],
+     [
+      -0.47,
+      49.295
+     ],
+     [
+      -0.456,
+      49.29
+     ],
+     [
+      -0.449,
+      49.287
+     ],
+     [
+      -0.439,
+      49.282
+     ],
+     [
+      -0.427,
+      49.279
+     ],
+     [
+      -0.414,
+      49.278
+     ],
+     [
+      -0.4,
+      49.279
+     ],
+     [
+      -0.388,
+      49.28
+     ],
+     [
+      -0.375,
+      49.278
+     ],
+     [
+      -0.365,
+      49.276
+     ],
+     [
+      -0.357,
+      49.269
+     ],
+     [
+      -0.35,
+      49.259
+     ],
+     [
+      -0.342,
+      49.25
+     ],
+     [
+      -0.334,
+      49.243
+     ],
+     [
+      -0.324,
+      49.237
+     ],
+     [
+      -0.311,
+      49.234
+     ],
+     [
+      -0.295,
+      49.234
+     ],
+     [
+      -0.284,
+      49.232
+     ]
+    ],
+    "from": "接在1ST／2ND BR粗分界線上，Port en B. 西邊（約(-0.755,49.32)）",
+    "to": "停在 Caen 西北，接到符號 25 PZ 的上緣，被符號擋住，看不到是否繼續（約(-0.283,49.232)）",
+    "style": "ticked",
+    "ticks": "S（小刺長在線的南側／內陸側）",
+    "conf": "clear",
+    "note": "Omaha 到 Caen 西北這一整段；在約(-0.385,49.28)有一條向南的粗線（3 CDN／3 BR 分界）和一條向北的粗線接上去，那兩條是分界線不是戰線；最後 0.05 度左右被198 PZ、25 PZ 兩個符號和箭頭蓋住，略為粗略"
+   },
+   {
+    "points": [
+     [
+      -0.74,
+      49.284
+     ],
+     [
+      -0.734,
+      49.293
+     ],
+     [
+      -0.716,
+      49.296
+     ],
+     [
+      -0.701,
+      49.297
+     ],
+     [
+      -0.691,
+      49.294
+     ],
+     [
+      -0.681,
+      49.288
+     ],
+     [
+      -0.671,
+      49.279
+     ],
+     [
+      -0.662,
+      49.27
+     ],
+     [
+      -0.652,
+      49.262
+     ]
+    ],
+    "from": "接在1ST／2ND BR粗分界線上（約(-0.738,49.283)）",
+    "to": "停在 AIR RCN LINE 字樣起點附近（約(-0.652,49.262)）",
+    "style": "plain",
+    "ticks": "",
+    "conf": "unsure",
+    "note": "一條粗的沒有小刺的弧線，在戰線南邊約0.02度，不確定它是戰線的一部分、分界線還是指向 AIR RCN LINE 字樣的引線"
+   }
+  ],
+  "units": [
+   {
+    "label": "709",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.439,
+     49.559
+    ],
+    "dot": null,
+    "near": "Valognes 西北",
+    "conf": "rough",
+    "note": "旗桿式符號，桿子往下到約(-1.41,49.50)，桿端沒看到圓點；框內斜線塗滿，兵種圖案被斜線蓋住（看起來有叉）"
+   },
+   {
+    "label": "?",
+    "echelon": "?",
+    "kind": "unsure",
+    "drawn": "hatched",
+    "box": [
+     -1.332,
+     49.481
+    ],
+    "dot": null,
+    "near": "Montebourg 西南",
+    "conf": "rough",
+    "note": "塗斜線的框，框中心有一個黑圓點；旁邊寫「?」，框下有一支箭頭往下指，箭頭尖約在(-1.29,49.45)；沒有番號"
+   },
+   {
+    "label": "5",
+    "echelon": "ii",
+    "kind": "other",
+    "drawn": "solid",
+    "box": [
+     -1.021,
+     49.471
+    ],
+    "dot": null,
+    "near": "St. Marcouf 東南",
+    "conf": "clear",
+    "note": "框內寫R；框下有一條細線帶箭頭往下彎成一個勾（約(-1.0,49.40)）"
+   },
+   {
+    "label": "116",
+    "echelon": "iii",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.928,
+     49.519
+    ],
+    "dot": null,
+    "near": "St. Marcouf 東",
+    "conf": "clear",
+    "note": "箭頭由符號向下畫（引線，不是戰線）"
+   },
+   {
+    "label": "115",
+    "echelon": "iii",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.908,
+     49.485
+    ],
+    "dot": null,
+    "near": "St. Marcouf 東南",
+    "conf": "clear",
+    "note": "箭頭由符號向下畫"
+   },
+   {
+    "label": "29",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.844,
+     49.437
+    ],
+    "dot": null,
+    "near": "Pte. de la Percée 西北",
+    "conf": "clear",
+    "note": "箭頭由符號向下畫"
+   },
+   {
+    "label": "",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.791,
+     49.399
+    ],
+    "dot": [
+     -0.817,
+     49.368
+    ],
+    "near": "Pte. de la Percée 南",
+    "conf": "rough",
+    "note": "同一個框旁邊沒有看到番號；框左側有細桿往下，桿端沒有明顯圓點（桿端座標列在 dot 供參考）"
+   },
+   {
+    "label": "XXX (框內寫XXX)",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "dashed",
+    "box": [
+     -0.713,
+     49.392
+    ],
+    "dot": [
+     -0.744,
+     49.357
+    ],
+    "near": "Port en B. 北",
+    "conf": "rough",
+    "note": "虛線框，框內畫著粗的XXX字樣；沒有番號；虛線細桿往下，桿端有一小段粗點（約(-0.743,49.357)）"
+   },
+   {
+    "label": "18",
+    "echelon": "iii",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.819,
+     49.337
+    ],
+    "dot": null,
+    "near": "Trévières 東北",
+    "conf": "clear",
+    "note": "左側有一條粗的箭頭引線從116的方向畫進來"
+   },
+   {
+    "label": "4",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.206,
+     49.442
+    ],
+    "dot": null,
+    "near": "Ste Mère Église 東北",
+    "conf": "clear",
+    "note": "框左側有桿往下；框下另有一個空心圓圈約(-1.204,49.419)，有一支箭頭從西南(82、101附近)指向它"
+   },
+   {
+    "label": "82",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "solid",
+    "box": [
+     -1.314,
+     49.4
+    ],
+    "dot": null,
+    "near": "Ste Mère Église 西南",
+    "conf": "clear",
+    "note": "框內寫AB；桿往下到約(-1.337,49.367)，桿端沒有圓點"
+   },
+   {
+    "label": "101",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "solid",
+    "box": [
+     -1.266,
+     49.37
+    ],
+    "dot": null,
+    "near": "Carentan 西北",
+    "conf": "clear",
+    "note": "框內寫AB；桿往下到約(-1.286,49.347)，桿端沒有圓點；符號下方有一支粗箭頭往上指"
+   },
+   {
+    "label": "91",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.426,
+     49.298
+    ],
+    "dot": null,
+    "near": "St. Jore 東",
+    "conf": "rough",
+    "note": "框塗斜線；旁邊有一支粗箭頭往右上畫"
+   },
+   {
+    "label": "919",
+    "echelon": "iii",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.477,
+     49.386
+    ],
+    "dot": null,
+    "near": "Picauville 西",
+    "conf": "rough",
+    "note": "右側有一支粗箭頭往右指"
+   },
+   {
+    "label": "243",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.633,
+     49.416
+    ],
+    "dot": null,
+    "near": "Barneville 東北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "245",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.214,
+     49.159
+    ],
+    "dot": null,
+    "near": "St. Lô 西北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "LXXXIV",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "hatched",
+    "box": [
+     -1.045,
+     49.16
+    ],
+    "dot": [
+     -1.097,
+     49.118
+    ],
+    "near": "St. Lô 北",
+    "conf": "unsure",
+    "note": "框塗斜線，框內有羅馬數字（像LXXXIV但不確定）；框左有「?」；旗桿式細桿往下到St. Lô印刷字樣上方，桿端沒有看到圓點（桿端座標放在dot欄，不是圓點）"
+   },
+   {
+    "label": "914",
+    "echelon": "iii",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.077,
+     49.338
+    ],
+    "dot": null,
+    "near": "Isigny 北",
+    "conf": "clear",
+    "note": "番號下寫(561)"
+   },
+   {
+    "label": "915",
+    "echelon": "iii",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.006,
+     49.299
+    ],
+    "dot": null,
+    "near": "Isigny 東",
+    "conf": "clear",
+    "note": "番號下寫(561)"
+   },
+   {
+    "label": "916",
+    "echelon": "iii",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.898,
+     49.284
+    ],
+    "dot": null,
+    "near": "Trévières 西南",
+    "conf": "clear",
+    "note": "番號下寫(561)"
+   },
+   {
+    "label": "(561)",
+    "echelon": "iii",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.805,
+     49.276
+    ],
+    "dot": null,
+    "near": "Trévières 東南",
+    "conf": "rough",
+    "note": "塗斜線的iii框，下面寫(561)，框旁沒有看到番號"
+   },
+   {
+    "label": "716",
+    "echelon": "xx",
+    "kind": "unsure",
+    "drawn": "hatched",
+    "box": [
+     -0.651,
+     49.19
+    ],
+    "dot": [
+     -0.675,
+     49.167
+    ],
+    "near": "Tilly sur S. 東",
+    "conf": "rough",
+    "note": "框塗斜線；框左下有細桿，桿端沒有明顯圓點（桿端座標放dot欄供參考）"
+   },
+   {
+    "label": "736",
+    "echelon": "iii",
+    "kind": "unsure",
+    "drawn": "hatched",
+    "box": [
+     -0.495,
+     49.08
+    ],
+    "dot": null,
+    "near": "Evrecy 西南",
+    "conf": "rough",
+    "note": "番號最後一字被粗線蓋住，可能是736；框上方有短桿"
+   },
+   {
+    "label": "56",
+    "echelon": "iii",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.634,
+     49.491
+    ],
+    "dot": null,
+    "near": "",
+    "conf": "clear",
+    "note": "虛線框，四角有小箭頭；有一條長細實線從框左下角向下畫（引線）"
+   },
+   {
+    "label": "151",
+    "echelon": "iii",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.591,
+     49.454
+    ],
+    "dot": null,
+    "near": "",
+    "conf": "clear",
+    "note": "虛線框，四角有小箭頭"
+   },
+   {
+    "label": "69",
+    "echelon": "iii",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.542,
+     49.417
+    ],
+    "dot": null,
+    "near": "",
+    "conf": "clear",
+    "note": "虛線框，四角有小箭頭"
+   },
+   {
+    "label": "50",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.503,
+     49.384
+    ],
+    "dot": null,
+    "near": "Courseulles 西北",
+    "conf": "clear",
+    "note": "虛線框；下方有粗箭頭往下指向陸地"
+   },
+   {
+    "label": "7",
+    "echelon": "iii",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.412,
+     49.498
+    ],
+    "dot": null,
+    "near": "",
+    "conf": "clear",
+    "note": "虛線框，四角有小箭頭；下方有粗實線往下畫（引線／箭頭）"
+   },
+   {
+    "label": "CDN 3",
+    "echelon": "xx",
+    "kind": "unsure",
+    "drawn": "dashed",
+    "box": [
+     -0.365,
+     49.463
+    ],
+    "dot": null,
+    "near": "",
+    "conf": "clear",
+    "note": "虛線框，框內寫CDN；框上有XX記號被塗黑一團"
+   },
+   {
+    "label": "CDN 8",
+    "echelon": "iii",
+    "kind": "unsure",
+    "drawn": "dashed",
+    "box": [
+     -0.326,
+     49.418
+    ],
+    "dot": null,
+    "near": "",
+    "conf": "clear",
+    "note": "虛線框，框內寫CDN"
+   },
+   {
+    "label": "CDN 9",
+    "echelon": "iii",
+    "kind": "unsure",
+    "drawn": "dashed",
+    "box": [
+     -0.306,
+     49.391
+    ],
+    "dot": null,
+    "near": "",
+    "conf": "clear",
+    "note": "虛線框，框內寫CDN"
+   },
+   {
+    "label": "185",
+    "echelon": "iii",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.16,
+     49.43
+    ],
+    "dot": null,
+    "near": "",
+    "conf": "clear",
+    "note": "虛線框，四角有小箭頭"
+   },
+   {
+    "label": "27",
+    "echelon": "iii",
+    "kind": "armoured",
+    "drawn": "dashed",
+    "box": [
+     -0.137,
+     49.394
+    ],
+    "dot": null,
+    "near": "",
+    "conf": "clear",
+    "note": "虛線框，框內畫橢圓"
+   },
+   {
+    "label": "9",
+    "echelon": "iii",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.113,
+     49.353
+    ],
+    "dot": null,
+    "near": "Cabourg 北",
+    "conf": "rough",
+    "note": "虛線框，四角有小箭頭；9號旁邊有XX記號"
+   },
+   {
+    "label": "BR",
+    "echelon": "xx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.092,
+     49.316
+    ],
+    "dot": null,
+    "near": "Cabourg 東",
+    "conf": "rough",
+    "note": "虛線框，框內寫BR；上方的XX記號可能屬於它；番號9可能屬於上面那個框也可能屬於這個"
+   },
+   {
+    "label": "BR 8",
+    "echelon": "iii",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.177,
+     49.47
+    ],
+    "dot": null,
+    "near": "",
+    "conf": "clear",
+    "note": "虛線框，框內寫BR；四角有小箭頭"
+   },
+   {
+    "label": "SS 4",
+    "echelon": "iii",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.178,
+     49.275
+    ],
+    "dot": null,
+    "near": "Cabourg 西南",
+    "conf": "clear",
+    "note": "虛線框，框內寫SS；右下有一條虛線細線往下連到下方符號"
+   },
+   {
+    "label": "",
+    "echelon": "iii",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.206,
+     49.212
+    ],
+    "dot": null,
+    "near": "Bonnebosq 西",
+    "conf": "rough",
+    "note": "虛線框，框內畫一個楔形／D形圖案；沒有番號；上方的細虛線連到SS 4"
+   },
+   {
+    "label": "6",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "dashed",
+    "box": [
+     -0.246,
+     49.246
+    ],
+    "dot": null,
+    "near": "Ouistreham 東",
+    "conf": "clear",
+    "note": "框內寫AB"
+   },
+   {
+    "label": "198 (PZ)",
+    "echelon": "iii",
+    "kind": "unsure",
+    "drawn": "hatched",
+    "box": [
+     -0.373,
+     49.217
+    ],
+    "dot": null,
+    "near": "Caen 北",
+    "conf": "rough",
+    "note": "番號像198，下面寫PZ；框塗斜線；上方被戰線蓋住"
+   },
+   {
+    "label": "25 (PZ)",
+    "echelon": "iii",
+    "kind": "unsure",
+    "drawn": "hatched",
+    "box": [
+     -0.286,
+     49.213
+    ],
+    "dot": null,
+    "near": "Caen 東北",
+    "conf": "rough",
+    "note": "番號像25，下面寫PZ；框塗斜線；戰線末端接到框的上緣"
+   },
+   {
+    "label": "21 (PZ)",
+    "echelon": "xx",
+    "kind": "unsure",
+    "drawn": "hatched",
+    "box": [
+     -0.219,
+     49.152
+    ],
+    "dot": null,
+    "near": "Argences 西",
+    "conf": "clear",
+    "note": "框塗斜線，下面寫PZ"
+   },
+   {
+    "label": "50 TKS 125 PGR",
+    "echelon": "?",
+    "kind": "other",
+    "drawn": "solid",
+    "box": [
+     -0.108,
+     49.179
+    ],
+    "dot": null,
+    "near": "Argences 東北",
+    "conf": "clear",
+    "note": "不是長方形，是一個粗圓圈，旁邊寫兩行字；圈左有粗箭頭往西指向25 PZ附近"
+   },
+   {
+    "label": "50 TKS 125 PGR",
+    "echelon": "?",
+    "kind": "other",
+    "drawn": "solid",
+    "box": [
+     -0.071,
+     49.116
+    ],
+    "dot": null,
+    "near": "Argences 東南",
+    "conf": "clear",
+    "note": "粗圓圈，旁邊寫兩行字；圈左上有粗箭頭往西北指"
+   },
+   {
+    "label": "30 TKS 125 PGR",
+    "echelon": "?",
+    "kind": "other",
+    "drawn": "solid",
+    "box": [
+     -0.146,
+     49.084
+    ],
+    "dot": null,
+    "near": "Argences 南",
+    "conf": "clear",
+    "note": "粗圓圈，旁邊寫兩行字；圈上有粗箭頭往北指"
+   },
+   {
+    "label": "30",
+    "echelon": "x",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.427,
+     49.081
+    ],
+    "dot": null,
+    "near": "Coutances 西北",
+    "conf": "clear",
+    "note": "框上方只有一個x；旗桿式細桿往下到約(-1.457,49.05)（Coutances印刷字樣），桿端沒有圓點"
+   },
+   {
+    "label": "121",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     0.173,
+     49.088
+    ],
+    "dot": null,
+    "near": "St. Julien 東",
+    "conf": "rough",
+    "note": "番號被圖塊右緣切掉（可能還有數字），整張圖右緣在東經0.25附近"
+   }
+  ],
+  "notes": "海灣上方有三條很粗的黑色橫條（塗銷的字），約在北緯49.64-49.72、西經1.12-0.58；沒有戰線穿過它們，但兩條細一點的粗線從最西邊兩條橫條的左端往南畫成 Utah 一帶的圈。粗線加xxx記號的是分界線，沒有當成戰線：(a) 從 Périers 附近(-1.40,49.20)往東北到(-1.10,49.45)的一條（中間有xxx）；(b) 1ST／2ND BR（FIRST U.S. 與 SECOND BR）從 Port en B. 西邊一路往南到(-0.80,48.88)；(c) 標著XXX與I的一條，從Bayeux東邊(-0.50,49.29)往南到(-0.50,49.05)；(d) 3 CDN／3 BR 的一條，從(-0.38,49.27)往南到(-0.40,49.09)。「AIR RCN LINE」一行大字沿著(-0.7,49.26)到(-0.5,49.21)斜著寫。從海面往陸地有很多粗箭頭（登陸方向），Orne河口有三支粗箭頭往西南收攏到 Ouistreham 一帶。「ARMD TN」字樣加一支箭頭在(0.17,49.30)。有些符號畫了細桿或旗桿但看不出圓點，位置都標在 box；(561) 那一個iii沒有番號。圖面右緣被切（121 的番號可能不全）。"
+ },
+ "0616": {
+  "front": [
+   {
+    "points": [
+     [
+      -1.278,
+      49.518
+     ],
+     [
+      -1.293,
+      49.515
+     ],
+     [
+      -1.313,
+      49.512
+     ],
+     [
+      -1.334,
+      49.51
+     ],
+     [
+      -1.351,
+      49.504
+     ],
+     [
+      -1.362,
+      49.497
+     ],
+     [
+      -1.366,
+      49.485
+     ],
+     [
+      -1.377,
+      49.476
+     ],
+     [
+      -1.392,
+      49.467
+     ],
+     [
+      -1.404,
+      49.456
+     ],
+     [
+      -1.413,
+      49.445
+     ],
+     [
+      -1.418,
+      49.44
+     ],
+     [
+      -1.432,
+      49.435
+     ],
+     [
+      -1.419,
+      49.436
+     ],
+     [
+      -1.451,
+      49.43
+     ],
+     [
+      -1.486,
+      49.426
+     ],
+     [
+      -1.504,
+      49.418
+     ],
+     [
+      -1.519,
+      49.405
+     ],
+     [
+      -1.529,
+      49.392
+     ],
+     [
+      -1.532,
+      49.383
+     ],
+     [
+      -1.53,
+      49.373
+     ],
+     [
+      -1.512,
+      49.364
+     ],
+     [
+      -1.482,
+      49.354
+     ],
+     [
+      -1.45,
+      49.341
+     ],
+     [
+      -1.421,
+      49.326
+     ],
+     [
+      -1.4,
+      49.317
+     ],
+     [
+      -1.387,
+      49.319
+     ],
+     [
+      -1.367,
+      49.311
+     ],
+     [
+      -1.349,
+      49.301
+     ],
+     [
+      -1.334,
+      49.287
+     ],
+     [
+      -1.32,
+      49.272
+     ],
+     [
+      -1.305,
+      49.265
+     ],
+     [
+      -1.288,
+      49.264
+     ],
+     [
+      -1.273,
+      49.271
+     ],
+     [
+      -1.259,
+      49.279
+     ],
+     [
+      -1.247,
+      49.286
+     ],
+     [
+      -1.23,
+      49.289
+     ],
+     [
+      -1.215,
+      49.29
+     ],
+     [
+      -1.201,
+      49.287
+     ],
+     [
+      -1.18,
+      49.278
+     ],
+     [
+      -1.16,
+      49.268
+     ],
+     [
+      -1.142,
+      49.259
+     ],
+     [
+      -1.125,
+      49.248
+     ],
+     [
+      -1.107,
+      49.244
+     ],
+     [
+      -1.096,
+      49.255
+     ],
+     [
+      -1.091,
+      49.263
+     ],
+     [
+      -1.081,
+      49.25
+     ],
+     [
+      -1.072,
+      49.237
+     ],
+     [
+      -1.062,
+      49.222
+     ],
+     [
+      -1.05,
+      49.206
+     ],
+     [
+      -1.036,
+      49.189
+     ],
+     [
+      -1.019,
+      49.174
+     ],
+     [
+      -0.996,
+      49.163
+     ],
+     [
+      -0.973,
+      49.156
+     ],
+     [
+      -0.958,
+      49.139
+     ],
+     [
+      -0.952,
+      49.132
+     ],
+     [
+      -0.932,
+      49.127
+     ],
+     [
+      -0.905,
+      49.123
+     ],
+     [
+      -0.894,
+      49.113
+     ],
+     [
+      -0.882,
+      49.1
+     ],
+     [
+      -0.867,
+      49.093
+     ],
+     [
+      -0.841,
+      49.088
+     ],
+     [
+      -0.853,
+      49.089
+     ],
+     [
+      -0.819,
+      49.088
+     ],
+     [
+      -0.783,
+      49.087
+     ],
+     [
+      -0.769,
+      49.095
+     ],
+     [
+      -0.762,
+      49.114
+     ],
+     [
+      -0.749,
+      49.129
+     ],
+     [
+      -0.735,
+      49.144
+     ],
+     [
+      -0.719,
+      49.163
+     ],
+     [
+      -0.704,
+      49.173
+     ],
+     [
+      -0.696,
+      49.178
+     ],
+     [
+      -0.68,
+      49.173
+     ],
+     [
+      -0.657,
+      49.17
+     ],
+     [
+      -0.636,
+      49.169
+     ],
+     [
+      -0.617,
+      49.172
+     ],
+     [
+      -0.601,
+      49.18
+     ],
+     [
+      -0.587,
+      49.19
+     ],
+     [
+      -0.569,
+      49.199
+     ],
+     [
+      -0.552,
+      49.206
+     ],
+     [
+      -0.535,
+      49.207
+     ],
+     [
+      -0.517,
+      49.201
+     ],
+     [
+      -0.497,
+      49.196
+     ],
+     [
+      -0.476,
+      49.194
+     ],
+     [
+      -0.458,
+      49.202
+     ],
+     [
+      -0.447,
+      49.213
+     ],
+     [
+      -0.442,
+      49.225
+     ],
+     [
+      -0.43,
+      49.228
+     ],
+     [
+      -0.415,
+      49.223
+     ],
+     [
+      -0.404,
+      49.219
+     ],
+     [
+      -0.378,
+      49.218
+     ],
+     [
+      -0.328,
+      49.215
+     ],
+     [
+      -0.316,
+      49.213
+     ],
+     [
+      -0.303,
+      49.214
+     ],
+     [
+      -0.289,
+      49.217
+     ],
+     [
+      -0.276,
+      49.219
+     ],
+     [
+      -0.264,
+      49.219
+     ],
+     [
+      -0.253,
+      49.217
+     ],
+     [
+      -0.245,
+      49.213
+     ],
+     [
+      -0.238,
+      49.207
+     ],
+     [
+      -0.238,
+      49.2
+     ],
+     [
+      -0.231,
+      49.191
+     ],
+     [
+      -0.22,
+      49.187
+     ],
+     [
+      -0.204,
+      49.186
+     ],
+     [
+      -0.192,
+      49.19
+     ],
+     [
+      -0.192,
+      49.198
+     ],
+     [
+      -0.196,
+      49.207
+     ],
+     [
+      -0.2,
+      49.215
+     ],
+     [
+      -0.202,
+      49.222
+     ],
+     [
+      -0.206,
+      49.231
+     ],
+     [
+      -0.209,
+      49.24
+     ],
+     [
+      -0.212,
+      49.248
+     ],
+     [
+      -0.213,
+      49.257
+     ],
+     [
+      -0.212,
+      49.265
+     ],
+     [
+      -0.207,
+      49.273
+     ],
+     [
+      -0.199,
+      49.28
+     ],
+     [
+      -0.189,
+      49.284
+     ],
+     [
+      -0.185,
+      49.286
+     ]
+    ],
+    "from": "陸地上的一端：Valognes 東邊、Montebourg 西北（約(-1.28,49.52)），沒有接到海岸",
+    "to": "接到海岸，Orne 河口東側、Cabourg 西邊（約(-0.185,49.287)）",
+    "style": "ticked",
+    "ticks": "大致畫在美軍符號那一側，方向在不同段落不一樣（北臂與Utah圈在南／東側；Caen以東在北／西側），我沒有逐段確認",
+    "conf": "rough",
+    "note": "一整條線：從東北端往西南，到西岸 St. Sauveur 附近(-1.47,49.38)轉一個大髮夾彎，再往東南經 Carentan 以南、Airel、St. Lô 以東，向南凹到 Villers Bocage 西邊(-0.75,49.087)再往東北回到(-0.70,49.17)，然後往東經 Caen 北緣，到 Orne 以東繞過符號51再往北到海岸。髮夾彎處(-1.47,49.35-49.38)線斷成兩三個黑點，我連成一條。約(-1.23,49.30)與(-1.10,49.28)有兩個小V形凹口。Caen 西北的粗線幾乎被符號 716、21 蓋住。"
+   }
+  ],
+  "units": [
+   {
+    "label": "319",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.971,
+     49.609
+    ],
+    "dot": null,
+    "near": "",
+    "conf": "clear",
+    "note": "下面寫(Ex Channel Isles.)；右上有一支細箭頭往東北指，箭頭尖旁寫「?」"
+   },
+   {
+    "label": "17 LW",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     0.174,
+     49.571
+    ],
+    "dot": null,
+    "near": "Cauville 南",
+    "conf": "clear",
+    "note": "番號右側寫17，框下寫LW"
+   },
+   {
+    "label": "709",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.379,
+     49.519
+    ],
+    "dot": null,
+    "near": "Valognes 東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "77",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.427,
+     49.486
+    ],
+    "dot": null,
+    "near": "Valognes 南",
+    "conf": "rough",
+    "note": "番號寫成「7.7」，應是77"
+   },
+   {
+    "label": "4",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.331,
+     49.489
+    ],
+    "dot": null,
+    "near": "Montebourg 西",
+    "conf": "clear",
+    "note": "靠戰線內側（美軍畫法），框左邊貼著戰線"
+   },
+   {
+    "label": "90",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.391,
+     49.429
+    ],
+    "dot": null,
+    "near": "Ecausseville 東南",
+    "conf": "clear",
+    "note": "框左上角貼著戰線"
+   },
+   {
+    "label": "9",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.451,
+     49.409
+    ],
+    "dot": null,
+    "near": "Picauville 西北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "82",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "solid",
+    "box": [
+     -1.468,
+     49.373
+    ],
+    "dot": [
+     -1.424,
+     49.375
+    ],
+    "near": "Picauville 西南",
+    "conf": "clear",
+    "note": "框內畫倒三角（盾牌狀）；右邊一條細線連到圓點"
+   },
+   {
+    "label": "4",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.155,
+     49.578
+    ],
+    "dot": [
+     -1.333,
+     49.458
+    ],
+    "near": "Vaast le H. 東南",
+    "conf": "unsure",
+    "note": "排在海灣裡一直排的第一個框，有一條長細線往西南畫到陸地，細線旁寫「bou/c」；線與框的對應是我依角度推的"
+   },
+   {
+    "label": "90",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.155,
+     49.539
+    ],
+    "dot": null,
+    "near": "St. Marcouf 西北",
+    "conf": "unsure",
+    "note": "海灣裡一排框的第二個；長細線往西南，我沒法確定它接到哪個圓點"
+   },
+   {
+    "label": "9",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.155,
+     49.506
+    ],
+    "dot": [
+     -1.383,
+     49.395
+    ],
+    "near": "St. Marcouf 西",
+    "conf": "unsure",
+    "note": "海灣裡一排框的第三個；細線往西南接到圓點（對應是依角度推的）"
+   },
+   {
+    "label": "82",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "solid",
+    "box": [
+     -1.154,
+     49.476
+    ],
+    "dot": [
+     -1.307,
+     49.411
+    ],
+    "near": "St. Marcouf 西南",
+    "conf": "unsure",
+    "note": "海灣裡一排框的第四個，框內倒三角；細線往西南接到圓點（對應是依角度推的）"
+   },
+   {
+    "label": "VII",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "solid",
+    "box": [
+     -1.156,
+     49.446
+    ],
+    "dot": [
+     -1.389,
+     49.412
+    ],
+    "near": "Ste Mère Église 東",
+    "conf": "unsure",
+    "note": "海灣裡一排框的第五個，框內寫VII；細線往西接到圓點（對應是依角度推的）"
+   },
+   {
+    "label": "79",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.157,
+     49.414
+    ],
+    "dot": null,
+    "near": "Ste Mère Église 東",
+    "conf": "clear",
+    "note": "框左邊畫一支箭頭往西指，箭頭尖約在(-1.250,49.413)"
+   },
+   {
+    "label": "VIII",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "solid",
+    "box": [
+     -1.155,
+     49.384
+    ],
+    "dot": [
+     -1.296,
+     49.367
+    ],
+    "near": "Carentan 東北",
+    "conf": "rough",
+    "note": "框內寫VIII，線條比別的框粗；左邊一條細線往西畫到圓點"
+   },
+   {
+    "label": "79",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.262,
+     49.396
+    ],
+    "dot": [
+     -1.307,
+     49.398
+    ],
+    "near": "Ste Mère Église 南",
+    "conf": "clear",
+    "note": "旗桿式V形桿往左上到圓點"
+   },
+   {
+    "label": "101",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "solid",
+    "box": [
+     -1.213,
+     49.359
+    ],
+    "dot": [
+     -1.256,
+     49.364
+    ],
+    "near": "Carentan 北",
+    "conf": "clear",
+    "note": "框內倒三角；V形桿往西北到圓點"
+   },
+   {
+    "label": "101",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "solid",
+    "box": [
+     -1.296,
+     49.296
+    ],
+    "dot": null,
+    "near": "Carentan 西",
+    "conf": "clear",
+    "note": "框內倒三角"
+   },
+   {
+    "label": "30",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.133,
+     49.316
+    ],
+    "dot": [
+     -1.153,
+     49.298
+    ],
+    "near": "Isigny 西",
+    "conf": "clear",
+    "note": "左下一支細桿到圓點"
+   },
+   {
+    "label": "30",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.09,
+     49.283
+    ],
+    "dot": null,
+    "near": "Isigny 西南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "29",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.992,
+     49.29
+    ],
+    "dot": [
+     -1.013,
+     49.267
+    ],
+    "near": "Isigny 東",
+    "conf": "clear",
+    "note": "左下一支細桿到圓點"
+   },
+   {
+    "label": "XIX",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "solid",
+    "box": [
+     -0.951,
+     49.376
+    ],
+    "dot": [
+     -0.974,
+     49.355
+    ],
+    "near": "Grandcamp les B. 東",
+    "conf": "rough",
+    "note": "框內寫XIX，被叉形筆劃蓋住；左邊細桿到圓點"
+   },
+   {
+    "label": "FIRST",
+    "echelon": "xxxx",
+    "kind": "unsure",
+    "drawn": "solid",
+    "box": [
+     -0.966,
+     49.429
+    ],
+    "dot": [
+     -0.995,
+     49.391
+    ],
+    "near": "Pte. de la Percée 西",
+    "conf": "clear",
+    "note": "框內寫FIRST，細桿往下到圓點"
+   },
+   {
+    "label": "V",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "solid",
+    "box": [
+     -0.864,
+     49.314
+    ],
+    "dot": [
+     -0.887,
+     49.291
+    ],
+    "near": "Trévières 北",
+    "conf": "clear",
+    "note": "框內寫V，細桿到圓點"
+   },
+   {
+    "label": "XXX（硬筆畫）",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "hatched",
+    "box": [
+     -1.054,
+     49.142
+    ],
+    "dot": null,
+    "near": "St. Lô 北",
+    "conf": "unsure",
+    "note": "框塗斜線，框內有羅馬數字（像LXXXIV但看不清）；左側有細桿往下到St. Lô字樣上方，桿端沒有看到圓點；旁邊有「?」"
+   },
+   {
+    "label": "352",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.069,
+     49.166
+    ],
+    "dot": null,
+    "near": "St. Lô 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "2",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.91,
+     49.217
+    ],
+    "dot": null,
+    "near": "Littry 西",
+    "conf": "rough",
+    "note": "框被圖塊左緣切掉一部分"
+   },
+   {
+    "label": "2",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.941,
+     49.171
+    ],
+    "dot": null,
+    "near": "Balleroy 西",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "2",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "solid",
+    "box": [
+     -0.897,
+     49.15
+    ],
+    "dot": null,
+    "near": "Balleroy 南",
+    "conf": "clear",
+    "note": "框內橢圓"
+   },
+   {
+    "label": "2",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "solid",
+    "box": [
+     -0.861,
+     49.25
+    ],
+    "dot": [
+     -0.882,
+     49.227
+    ],
+    "near": "Littry 北",
+    "conf": "rough",
+    "note": "框內橢圓；框右邊與左下各有一支細桿，其中左下那支末端有圓點"
+   },
+   {
+    "label": "1",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.782,
+     49.225
+    ],
+    "dot": null,
+    "near": "Littry 東",
+    "conf": "rough",
+    "note": "左側細桿往下，桿端沒有明顯圓點"
+   },
+   {
+    "label": "29",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.02,
+     49.212
+    ],
+    "dot": null,
+    "near": "Airel 東北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "275 (Elements)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.197,
+     49.216
+    ],
+    "dot": null,
+    "near": "Airel 西",
+    "conf": "clear",
+    "note": "番號下寫(Elements)，旁邊另有小字SS或58"
+   },
+   {
+    "label": "6",
+    "echelon": "iii",
+    "kind": "airborne",
+    "drawn": "hatched",
+    "box": [
+     -1.17,
+     49.247
+    ],
+    "dot": null,
+    "near": "Carentan 南",
+    "conf": "clear",
+    "note": "框內倒三角，下面小字SS或58"
+   },
+   {
+    "label": "17",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.251,
+     49.261
+    ],
+    "dot": null,
+    "near": "Sainteny 東",
+    "conf": "clear",
+    "note": "斜線塗得很密"
+   },
+   {
+    "label": "265 (Elements)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.442,
+     49.305
+    ],
+    "dot": null,
+    "near": "Gorges 北",
+    "conf": "rough",
+    "note": "(Elements)寫在框的左邊（B1圖塊上），我認為屬於這個框"
+   },
+   {
+    "label": "91",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.485,
+     49.328
+    ],
+    "dot": null,
+    "near": "St. Jore 西北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "243",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.594,
+     49.394
+    ],
+    "dot": null,
+    "near": "Barneville 東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "245",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.311,
+     49.04
+    ],
+    "dot": null,
+    "near": "Coutances 東",
+    "conf": "clear",
+    "note": "旁邊寫LOCATION DOUBTFULL"
+   },
+   {
+    "label": "3",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "hatched",
+    "box": [
+     -0.985,
+     49.077
+    ],
+    "dot": null,
+    "near": "Condé sur V. 東",
+    "conf": "clear",
+    "note": "框內倒三角（斜線塗滿）"
+   },
+   {
+    "label": "DAS REICH?",
+    "echelon": "xx",
+    "kind": "unsure",
+    "drawn": "hatched",
+    "box": [
+     -0.939,
+     49.015
+    ],
+    "dot": null,
+    "near": "Torigni 東南",
+    "conf": "rough",
+    "note": "框上方寫(MTZ)，框右寫「DAG／DAS REICH?」，框下寫SS"
+   },
+   {
+    "label": "30",
+    "echelon": "x",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.856,
+     49.059
+    ],
+    "dot": null,
+    "near": "St. Amand 東北",
+    "conf": "clear",
+    "note": "框上只有一個x，番號寫30"
+   },
+   {
+    "label": "2",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "hatched",
+    "box": [
+     -0.723,
+     49.074
+    ],
+    "dot": null,
+    "near": "Villers Bocage 西北",
+    "conf": "clear",
+    "note": "框內橢圓"
+   },
+   {
+    "label": "LEHR",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "hatched",
+    "box": [
+     -0.691,
+     49.127
+    ],
+    "dot": null,
+    "near": "Villers Bocage 西北",
+    "conf": "clear",
+    "note": "框內橢圓"
+   },
+   {
+    "label": "12 SS",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "hatched",
+    "box": [
+     -0.575,
+     49.166
+    ],
+    "dot": null,
+    "near": "",
+    "conf": "clear",
+    "note": "番號12，框下寫SS"
+   },
+   {
+    "label": "PZ",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "hatched",
+    "box": [
+     -0.588,
+     48.901
+    ],
+    "dot": [
+     -0.608,
+     48.88
+    ],
+    "near": "Clécy 西",
+    "conf": "rough",
+    "note": "框上XXX，番號看不清只剩PZ字樣；旗桿式細桿往下到圓點"
+   },
+   {
+    "label": "SS PZ",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "hatched",
+    "box": [
+     -0.362,
+     48.956
+    ],
+    "dot": null,
+    "near": "Thury Harcourt 東南",
+    "conf": "clear",
+    "note": "框內有一個I；上方寫UNLOCATED"
+   },
+   {
+    "label": "15",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.526,
+     49.435
+    ],
+    "dot": [
+     -0.544,
+     49.278
+    ],
+    "near": "",
+    "conf": "clear",
+    "note": "虛線框四角有小箭頭；長虛線往下接到圓點（約在Crépon東北）"
+   },
+   {
+    "label": "TWENTY ONE",
+    "echelon": "xxxxx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.497,
+     49.401
+    ],
+    "dot": null,
+    "near": "",
+    "conf": "clear",
+    "note": "框內寫TWENTY ONE，上面五個x；有長虛線往下"
+   },
+   {
+    "label": "SECOND",
+    "echelon": "xxxx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.485,
+     49.375
+    ],
+    "dot": null,
+    "near": "",
+    "conf": "clear",
+    "note": "框內寫SECOND"
+   },
+   {
+    "label": "VIII (TAC)",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "solid",
+    "box": [
+     -0.477,
+     49.339
+    ],
+    "dot": null,
+    "near": "Crépon 東北",
+    "conf": "rough",
+    "note": "框內寫VIII，右邊寫TAC；框線是粗實線"
+   },
+   {
+    "label": "11",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "dashed",
+    "box": [
+     -0.471,
+     49.31
+    ],
+    "dot": null,
+    "near": "Crépon 東",
+    "conf": "rough",
+    "note": "框內橢圓，番號寫在右邊"
+   },
+   {
+    "label": "CDN 3",
+    "echelon": "xx",
+    "kind": "unsure",
+    "drawn": "dashed",
+    "box": [
+     -0.424,
+     49.274
+    ],
+    "dot": null,
+    "near": "Douvres 東南",
+    "conf": "clear",
+    "note": "框內寫CDN"
+   },
+   {
+    "label": "CDN 3",
+    "echelon": "xx",
+    "kind": "unsure",
+    "drawn": "dashed",
+    "box": [
+     -0.488,
+     49.24
+    ],
+    "dot": null,
+    "near": "Bayeux 東",
+    "conf": "clear",
+    "note": "框內寫CDN，框下有長虛線"
+   },
+   {
+    "label": "3",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.343,
+     49.241
+    ],
+    "dot": null,
+    "near": "Ouistreham 南",
+    "conf": "clear",
+    "note": "虛線框，四角有小箭頭"
+   },
+   {
+    "label": "I",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "dashed",
+    "box": [
+     -0.325,
+     49.315
+    ],
+    "dot": null,
+    "near": "St. Aubin 東南",
+    "conf": "clear",
+    "note": "框內寫I，有兩條虛線往下接到圓點"
+   },
+   {
+    "label": "50",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.645,
+     49.303
+    ],
+    "dot": null,
+    "near": "Crépon 西",
+    "conf": "clear",
+    "note": "虛線框，四角小箭頭；下方有虛線到圓點"
+   },
+   {
+    "label": "XXX（框內寫XXX）",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "dashed",
+    "box": [
+     -0.634,
+     49.265
+    ],
+    "dot": null,
+    "near": "Bayeux 東",
+    "conf": "rough",
+    "note": "虛線框，框內寫XXX，無番號"
+   },
+   {
+    "label": "49",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.587,
+     49.246
+    ],
+    "dot": null,
+    "near": "Bayeux 東南",
+    "conf": "clear",
+    "note": "虛線框，四角小箭頭"
+   },
+   {
+    "label": "59?",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.57,
+     49.221
+    ],
+    "dot": null,
+    "near": "Bayeux 東南",
+    "conf": "unsure",
+    "note": "番號被粗線蓋住，像49或59，旁邊的框已經有一個49"
+   },
+   {
+    "label": "50",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.724,
+     49.213
+    ],
+    "dot": null,
+    "near": "Bayeux 南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "7",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "dashed",
+    "box": [
+     -0.651,
+     49.206
+    ],
+    "dot": null,
+    "near": "Tilly 北",
+    "conf": "clear",
+    "note": "框內橢圓"
+   },
+   {
+    "label": "7",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "dashed",
+    "box": [
+     -0.723,
+     49.187
+    ],
+    "dot": null,
+    "near": "Tilly 西",
+    "conf": "clear",
+    "note": "框內橢圓（框有一部分被戰線蓋住）"
+   },
+   {
+    "label": "716 (Remnants)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.433,
+     49.202
+    ],
+    "dot": null,
+    "near": "Caen 西北",
+    "conf": "clear",
+    "note": "番號下寫(Remnants)；框在戰線上緣"
+   },
+   {
+    "label": "21",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.36,
+     49.203
+    ],
+    "dot": null,
+    "near": "Caen 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "711 (Elements)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.169,
+     49.235
+    ],
+    "dot": null,
+    "near": "Colombelles 東北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "346",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.184,
+     49.172
+    ],
+    "dot": null,
+    "near": "Argences 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "6",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "dashed",
+    "box": [
+     -0.234,
+     49.3
+    ],
+    "dot": [
+     -0.253,
+     49.249
+    ],
+    "near": "Ouistreham 東北",
+    "conf": "clear",
+    "note": "框內倒三角；虛線往下到圓點，圓點旁正好是下面那個6的框"
+   },
+   {
+    "label": "6",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "dashed",
+    "box": [
+     -0.255,
+     49.231
+    ],
+    "dot": null,
+    "near": "Colombelles 北",
+    "conf": "clear",
+    "note": "框內倒三角，上方XX"
+   },
+   {
+    "label": "51",
+    "echelon": "xx",
+    "kind": "unsure",
+    "drawn": "hatched",
+    "box": [
+     -0.216,
+     49.198
+    ],
+    "dot": null,
+    "near": "Colombelles 東",
+    "conf": "unsure",
+    "note": "塗了網線的一團被戰線圈住，只看到XX與番號51；是不是一個完整長方形看不清"
+   },
+   {
+    "label": "51",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.256,
+     49.343
+    ],
+    "dot": [
+     -0.286,
+     49.275
+    ],
+    "near": "",
+    "conf": "rough",
+    "note": "虛線框，四角小箭頭；虛線往下到圓點(約(-0.287,49.275))"
+   },
+   {
+    "label": "3",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.274,
+     49.37
+    ],
+    "dot": [
+     -0.3,
+     49.275
+    ],
+    "near": "",
+    "conf": "rough",
+    "note": "虛線框，四角小箭頭；虛線往下到圓點(約(-0.303,49.275))"
+   }
+  ],
+  "notes": "圖頂寫著「COPY NO. ____」。海灣北側有一排實線框（4、90、9、82、VII、79、VIII）排在海面上，各有細線往西南畫到陸地上的圓點，細線與框的對應是我依角度推的（4的線旁寫bou/c）；陸地上另外有同番號的框（4、90、9、82、79、101），那些是在戰線內的框。畫面有很多像「∞」的小符號散在 Isigny、Grandcamp、Crépon、Caen 一帶，不是長方形符號，沒有記進 units。分界線（沒有當成戰線）：VII xxx VIII（Gorges一帶）、VIII xxx XIX、XIX xxx V、2/1（St. Lô東南）、FIRST U.S. xxxx SECOND BR（從Port en B.西邊一路往南到Vire東邊）、XXX／I（Evrecy東邊(-0.55,49.12)）、3CDN／xx／3BR（(-0.39,49.1)）。英軍加軍的虛線框在 B3 有好幾個，下面接著長虛線往下到小圓點（15、TWENTY ONE、SECOND、VIII TAC、50、XXX一帶），圓點位置我只記了15那一個，其餘沒記。符號旁的字：319 下寫(Ex Channel Isles.)、245 旁 LOCATION DOUBTFULL、SS PZ 上寫 UNLOCATED、DAS REICH 旁有問號。"
+ },
+ "0625": {
+  "front": [
+   {
+    "points": [
+     [
+      -1.863,
+      49.653
+     ],
+     [
+      -1.842,
+      49.65
+     ],
+     [
+      -1.827,
+      49.658
+     ],
+     [
+      -1.813,
+      49.662
+     ],
+     [
+      -1.804,
+      49.659
+     ],
+     [
+      -1.8,
+      49.649
+     ],
+     [
+      -1.783,
+      49.642
+     ],
+     [
+      -1.757,
+      49.641
+     ],
+     [
+      -1.737,
+      49.644
+     ],
+     [
+      -1.713,
+      49.646
+     ],
+     [
+      -1.699,
+      49.651
+     ],
+     [
+      -1.69,
+      49.664
+     ],
+     [
+      -1.678,
+      49.672
+     ],
+     [
+      -1.666,
+      49.669
+     ],
+     [
+      -1.661,
+      49.657
+     ],
+     [
+      -1.655,
+      49.646
+     ],
+     [
+      -1.649,
+      49.634
+     ],
+     [
+      -1.638,
+      49.629
+     ],
+     [
+      -1.625,
+      49.628
+     ],
+     [
+      -1.611,
+      49.632
+     ],
+     [
+      -1.596,
+      49.636
+     ],
+     [
+      -1.588,
+      49.641
+     ],
+     [
+      -1.582,
+      49.649
+     ],
+     [
+      -1.592,
+      49.655
+     ],
+     [
+      -1.579,
+      49.658
+     ],
+     [
+      -1.558,
+      49.657
+     ],
+     [
+      -1.544,
+      49.66
+     ],
+     [
+      -1.535,
+      49.667
+     ],
+     [
+      -1.515,
+      49.671
+     ],
+     [
+      -1.494,
+      49.669
+     ],
+     [
+      -1.48,
+      49.664
+     ],
+     [
+      -1.471,
+      49.656
+     ],
+     [
+      -1.459,
+      49.651
+     ],
+     [
+      -1.448,
+      49.634
+     ],
+     [
+      -1.434,
+      49.623
+     ],
+     [
+      -1.407,
+      49.618
+     ],
+     [
+      -1.39,
+      49.618
+     ],
+     [
+      -1.378,
+      49.604
+     ],
+     [
+      -1.384,
+      49.589
+     ],
+     [
+      -1.375,
+      49.574
+     ],
+     [
+      -1.355,
+      49.565
+     ],
+     [
+      -1.331,
+      49.56
+     ],
+     [
+      -1.308,
+      49.558
+     ]
+    ],
+    "from": "接到西海岸，Beaumont-Hague 以南、Flamanville 以北（約(-1.86,49.65)）",
+    "to": "停在陸地上、Quettehou 東南（約(-1.31,49.56)），接近 Vaast la H. 後面的淹水區",
+    "style": "ticked",
+    "ticks": "S（小刺長在南側／內陸側）",
+    "conf": "rough",
+    "note": "Cherbourg 半島的線，繞過 Cherbourg 北緣（約(-1.62,49.65)有一處向北凸），經 Tourlaville 再往東南"
+   },
+   {
+    "points": [
+     [
+      -1.7,
+      49.331
+     ],
+     [
+      -1.68,
+      49.337
+     ],
+     [
+      -1.657,
+      49.335
+     ],
+     [
+      -1.636,
+      49.334
+     ],
+     [
+      -1.629,
+      49.342
+     ],
+     [
+      -1.625,
+      49.354
+     ],
+     [
+      -1.618,
+      49.371
+     ],
+     [
+      -1.608,
+      49.384
+     ],
+     [
+      -1.594,
+      49.391
+     ],
+     [
+      -1.573,
+      49.388
+     ],
+     [
+      -1.553,
+      49.387
+     ],
+     [
+      -1.529,
+      49.387
+     ],
+     [
+      -1.512,
+      49.387
+     ],
+     [
+      -1.497,
+      49.383
+     ],
+     [
+      -1.486,
+      49.371
+     ],
+     [
+      -1.474,
+      49.36
+     ],
+     [
+      -1.456,
+      49.35
+     ],
+     [
+      -1.436,
+      49.342
+     ],
+     [
+      -1.412,
+      49.332
+     ],
+     [
+      -1.413,
+      49.332
+     ],
+     [
+      -1.396,
+      49.323
+     ],
+     [
+      -1.378,
+      49.317
+     ],
+     [
+      -1.355,
+      49.312
+     ],
+     [
+      -1.343,
+      49.306
+     ],
+     [
+      -1.334,
+      49.297
+     ],
+     [
+      -1.331,
+      49.287
+     ],
+     [
+      -1.323,
+      49.278
+     ],
+     [
+      -1.311,
+      49.273
+     ],
+     [
+      -1.296,
+      49.275
+     ],
+     [
+      -1.282,
+      49.281
+     ],
+     [
+      -1.267,
+      49.289
+     ],
+     [
+      -1.253,
+      49.296
+     ],
+     [
+      -1.24,
+      49.3
+     ],
+     [
+      -1.224,
+      49.3
+     ],
+     [
+      -1.206,
+      49.294
+     ],
+     [
+      -1.186,
+      49.287
+     ],
+     [
+      -1.168,
+      49.278
+     ],
+     [
+      -1.151,
+      49.269
+     ],
+     [
+      -1.132,
+      49.259
+     ],
+     [
+      -1.114,
+      49.248
+     ],
+     [
+      -1.098,
+      49.238
+     ],
+     [
+      -1.087,
+      49.227
+     ],
+     [
+      -1.078,
+      49.214
+     ],
+     [
+      -1.073,
+      49.201
+     ],
+     [
+      -1.075,
+      49.187
+     ],
+     [
+      -1.083,
+      49.179
+     ],
+     [
+      -1.095,
+      49.172
+     ],
+     [
+      -1.1,
+      49.162
+     ],
+     [
+      -1.093,
+      49.154
+     ],
+     [
+      -1.077,
+      49.151
+     ],
+     [
+      -1.06,
+      49.156
+     ],
+     [
+      -1.042,
+      49.157
+     ],
+     [
+      -1.025,
+      49.152
+     ],
+     [
+      -1.008,
+      49.147
+     ],
+     [
+      -0.991,
+      49.141
+     ],
+     [
+      -0.972,
+      49.136
+     ],
+     [
+      -0.952,
+      49.129
+     ],
+     [
+      -0.917,
+      49.125
+     ],
+     [
+      -0.9,
+      49.113
+     ],
+     [
+      -0.885,
+      49.104
+     ],
+     [
+      -0.867,
+      49.097
+     ],
+     [
+      -0.838,
+      49.091
+     ],
+     [
+      -0.833,
+      49.093
+     ],
+     [
+      -0.807,
+      49.092
+     ],
+     [
+      -0.783,
+      49.094
+     ],
+     [
+      -0.766,
+      49.101
+     ],
+     [
+      -0.758,
+      49.112
+     ],
+     [
+      -0.748,
+      49.125
+     ],
+     [
+      -0.737,
+      49.137
+     ],
+     [
+      -0.726,
+      49.144
+     ],
+     [
+      -0.711,
+      49.148
+     ],
+     [
+      -0.696,
+      49.15
+     ],
+     [
+      -0.68,
+      49.153
+     ],
+     [
+      -0.665,
+      49.155
+     ],
+     [
+      -0.65,
+      49.157
+     ],
+     [
+      -0.637,
+      49.159
+     ],
+     [
+      -0.628,
+      49.163
+     ],
+     [
+      -0.621,
+      49.168
+     ],
+     [
+      -0.611,
+      49.174
+     ],
+     [
+      -0.599,
+      49.177
+     ],
+     [
+      -0.588,
+      49.179
+     ],
+     [
+      -0.584,
+      49.187
+     ],
+     [
+      -0.583,
+      49.196
+     ],
+     [
+      -0.584,
+      49.204
+     ],
+     [
+      -0.587,
+      49.212
+     ],
+     [
+      -0.578,
+      49.217
+     ],
+     [
+      -0.567,
+      49.217
+     ],
+     [
+      -0.555,
+      49.214
+     ],
+     [
+      -0.544,
+      49.209
+     ],
+     [
+      -0.538,
+      49.203
+     ],
+     [
+      -0.532,
+      49.198
+     ],
+     [
+      -0.52,
+      49.196
+     ],
+     [
+      -0.505,
+      49.198
+     ],
+     [
+      -0.491,
+      49.199
+     ],
+     [
+      -0.483,
+      49.201
+     ],
+     [
+      -0.481,
+      49.21
+     ],
+     [
+      -0.481,
+      49.22
+     ],
+     [
+      -0.483,
+      49.228
+     ],
+     [
+      -0.48,
+      49.235
+     ],
+     [
+      -0.474,
+      49.242
+     ],
+     [
+      -0.466,
+      49.245
+     ],
+     [
+      -0.454,
+      49.243
+     ],
+     [
+      -0.443,
+      49.237
+     ],
+     [
+      -0.431,
+      49.234
+     ],
+     [
+      -0.415,
+      49.232
+     ],
+     [
+      -0.4,
+      49.231
+     ],
+     [
+      -0.384,
+      49.232
+     ],
+     [
+      -0.365,
+      49.233
+     ],
+     [
+      -0.339,
+      49.235
+     ],
+     [
+      -0.326,
+      49.235
+     ],
+     [
+      -0.312,
+      49.233
+     ],
+     [
+      -0.301,
+      49.228
+     ],
+     [
+      -0.291,
+      49.223
+     ],
+     [
+      -0.281,
+      49.217
+     ],
+     [
+      -0.272,
+      49.214
+     ],
+     [
+      -0.264,
+      49.21
+     ],
+     [
+      -0.254,
+      49.212
+     ],
+     [
+      -0.242,
+      49.216
+     ],
+     [
+      -0.231,
+      49.22
+     ],
+     [
+      -0.219,
+      49.223
+     ],
+     [
+      -0.211,
+      49.228
+     ],
+     [
+      -0.205,
+      49.237
+     ],
+     [
+      -0.201,
+      49.246
+     ],
+     [
+      -0.203,
+      49.256
+     ],
+     [
+      -0.205,
+      49.265
+     ],
+     [
+      -0.207,
+      49.273
+     ],
+     [
+      -0.209,
+      49.28
+     ],
+     [
+      -0.206,
+      49.285
+     ],
+     [
+      -0.2,
+      49.291
+     ]
+    ],
+    "from": "接到西海岸，Barneville 以南的泥灘邊（約(-1.70,49.33)）",
+    "to": "接到海岸，Orne 河口東側、Cabourg 西邊（約(-0.20,49.29)）",
+    "style": "ticked",
+    "ticks": "方向在不同段落不一樣，沒有逐段確認",
+    "conf": "rough",
+    "note": "一整條線：從西岸往東北凸一個大彎到(-1.59,49.38)，經 Carentan（(-1.20,49.31)有一個交會點，一條粗分界線從那裡往東北）、Airel、St. Lô 西邊，往南到(-0.85,49.09)後往東北；到 Bayeux 以南(-0.60,49.18)再往北凸一個窄的U形（Caen 西邊的突出，最南到約(-0.54,49.20)），然後往東經 Caen 北緣，繞過 Orne 東側的小區域到海岸。Caen 一帶的線和很多虛線框、箭頭、粗線擠在一起，約(-0.45,49.25)到(-0.20,49.29)這段很粗略。"
+   }
+  ],
+  "units": [
+   {
+    "label": "243 (SPLIT)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.626,
+     49.671
+    ],
+    "dot": null,
+    "near": "Cherbourg 北",
+    "conf": "clear",
+    "note": "番號下寫(SPLIT)，框壓在戰線上"
+   },
+   {
+    "label": "709",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.534,
+     49.682
+    ],
+    "dot": null,
+    "near": "Tourlaville 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "9",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.726,
+     49.625
+    ],
+    "dot": null,
+    "near": "Octeville 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "79",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.625,
+     49.61
+    ],
+    "dot": null,
+    "near": "Cherbourg 南",
+    "conf": "clear",
+    "note": "框貼著戰線"
+   },
+   {
+    "label": "4",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.506,
+     49.633
+    ],
+    "dot": null,
+    "near": "Tourlaville 東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "VII",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "solid",
+    "box": [
+     -1.499,
+     49.497
+    ],
+    "dot": null,
+    "near": "Bricquebec 東北",
+    "conf": "clear",
+    "note": "框內寫VII；左側有桿往下，桿端沒有明顯圓點"
+   },
+   {
+    "label": "83",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.219,
+     49.453
+    ],
+    "dot": null,
+    "near": "Montebourg 東南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "82",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "solid",
+    "box": [
+     -1.477,
+     49.401
+    ],
+    "dot": null,
+    "near": "Picauville 西",
+    "conf": "clear",
+    "note": "框內倒三角"
+   },
+   {
+    "label": "77 (SPLIT)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.546,
+     49.338
+    ],
+    "dot": null,
+    "near": "St. Sauveur 南",
+    "conf": "rough",
+    "note": "番號上方寫(SPLIT)；這晚框裡只有叉、沒有斜線"
+   },
+   {
+    "label": "91",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.601,
+     49.315
+    ],
+    "dot": null,
+    "near": "la Haye du P. 北",
+    "conf": "clear",
+    "note": "框貼著戰線"
+   },
+   {
+    "label": "265",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.467,
+     49.307
+    ],
+    "dot": null,
+    "near": "St. Jore 南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "353",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.449,
+     49.233
+    ],
+    "dot": null,
+    "near": "Lessay 東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "90",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.355,
+     49.338
+    ],
+    "dot": null,
+    "near": "Picauville 東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "101",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "solid",
+    "box": [
+     -1.306,
+     49.309
+    ],
+    "dot": null,
+    "near": "Carentan 西北",
+    "conf": "clear",
+    "note": "框內倒三角"
+   },
+   {
+    "label": "6",
+    "echelon": "iii",
+    "kind": "airborne",
+    "drawn": "hatched",
+    "box": [
+     -1.36,
+     49.27
+    ],
+    "dot": null,
+    "near": "Gorges 東",
+    "conf": "clear",
+    "note": "框內倒三角；上方三條短線"
+   },
+   {
+    "label": "755",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.273,
+     49.254
+    ],
+    "dot": null,
+    "near": "Sainteny 東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "275 (ELEMENTS)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.162,
+     49.228
+    ],
+    "dot": null,
+    "near": "Airel 西",
+    "conf": "clear",
+    "note": "這晚框裡只有叉、沒有斜線"
+   },
+   {
+    "label": "30",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.075,
+     49.263
+    ],
+    "dot": null,
+    "near": "Isigny 南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "29",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.045,
+     49.184
+    ],
+    "dot": null,
+    "near": "Airel 東南",
+    "conf": "clear",
+    "note": "戰線繞著框的下緣"
+   },
+   {
+    "label": "2",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.973,
+     49.154
+    ],
+    "dot": null,
+    "near": "Balleroy 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "2",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "solid",
+    "box": [
+     -0.891,
+     49.154
+    ],
+    "dot": null,
+    "near": "Balleroy 東",
+    "conf": "clear",
+    "note": "框內橢圓"
+   },
+   {
+    "label": "352 (REMNANTS)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.129,
+     49.146
+    ],
+    "dot": null,
+    "near": "St. Lô 西北",
+    "conf": "clear",
+    "note": "番號下寫(REMNANTS)"
+   },
+   {
+    "label": "XXX（框內有字）",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "hatched",
+    "box": [
+     -1.327,
+     49.162
+    ],
+    "dot": null,
+    "near": "Périers 東南",
+    "conf": "rough",
+    "note": "框塗斜線，框內有看不清的羅馬數字（像XXXIV或LXXXIV）；左側有旗桿往下，桿端沒有圓點"
+   },
+   {
+    "label": "3",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "solid",
+    "box": [
+     -1.062,
+     49.43
+    ],
+    "dot": null,
+    "near": "Ste Mère Église 東南",
+    "conf": "clear",
+    "note": "框內橢圓"
+   },
+   {
+    "label": "FIRST",
+    "echelon": "xxxx",
+    "kind": "unsure",
+    "drawn": "solid",
+    "box": [
+     -0.969,
+     49.417
+    ],
+    "dot": null,
+    "near": "Grandcamp les B. 北",
+    "conf": "clear",
+    "note": "框內寫FIRST"
+   },
+   {
+    "label": "XIX",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "solid",
+    "box": [
+     -1.006,
+     49.311
+    ],
+    "dot": null,
+    "near": "Isigny 東北",
+    "conf": "rough",
+    "note": "框內寫XIX，被叉形筆劃蓋住；左下有細桿，桿端沒有明顯圓點"
+   },
+   {
+    "label": "V",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "solid",
+    "box": [
+     -0.866,
+     49.319
+    ],
+    "dot": [
+     -0.895,
+     49.302
+    ],
+    "near": "Trévières 北",
+    "conf": "clear",
+    "note": "框內寫V；細桿往下到圓點"
+   },
+   {
+    "label": "VIII",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "solid",
+    "box": [
+     -1.257,
+     49.4
+    ],
+    "dot": null,
+    "near": "Ste Mère Église 東南",
+    "conf": "rough",
+    "note": "框內寫VIII（像XIII），左側旗桿往下，桿端沒有圓點"
+   },
+   {
+    "label": "TWENTY ONE",
+    "echelon": "xxxxx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.81,
+     49.302
+    ],
+    "dot": null,
+    "near": "Trévières 東",
+    "conf": "clear",
+    "note": "框內寫TWENTY ONE，上面五個x"
+   },
+   {
+    "label": "GUARD",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "dashed",
+    "box": [
+     -0.66,
+     49.388
+    ],
+    "dot": null,
+    "near": "Port en B. 北",
+    "conf": "clear",
+    "note": "框內橢圓，旁邊寫GUARD"
+   },
+   {
+    "label": "15",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.549,
+     49.396
+    ],
+    "dot": null,
+    "near": "",
+    "conf": "clear",
+    "note": "虛線框，四角小箭頭"
+   },
+   {
+    "label": "43",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.605,
+     49.363
+    ],
+    "dot": null,
+    "near": "Port en B. 東",
+    "conf": "clear",
+    "note": "虛線框，四角小箭頭"
+   },
+   {
+    "label": "SECOND",
+    "echelon": "xxxx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.555,
+     49.329
+    ],
+    "dot": null,
+    "near": "Crépon 北",
+    "conf": "clear",
+    "note": "框內寫SECOND"
+   },
+   {
+    "label": "FIRST CDN",
+    "echelon": "xxxx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.442,
+     49.323
+    ],
+    "dot": null,
+    "near": "Courseulles 北",
+    "conf": "clear",
+    "note": "框內寫FIRST／CDN兩行"
+   },
+   {
+    "label": "I",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "dashed",
+    "box": [
+     -0.351,
+     49.319
+    ],
+    "dot": null,
+    "near": "St. Aubin 東",
+    "conf": "clear",
+    "note": "框內寫I"
+   },
+   {
+    "label": "XII",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "dashed",
+    "box": [
+     -0.625,
+     49.31
+    ],
+    "dot": null,
+    "near": "Crépon 西",
+    "conf": "rough",
+    "note": "框內寫XII"
+   },
+   {
+    "label": "XXX（框內寫XXX）",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "dashed",
+    "box": [
+     -0.613,
+     49.269
+    ],
+    "dot": null,
+    "near": "Bayeux 東",
+    "conf": "rough",
+    "note": "框內寫XXX，無番號"
+   },
+   {
+    "label": "VIII",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "dashed",
+    "box": [
+     -0.503,
+     49.303
+    ],
+    "dot": null,
+    "near": "Douvres 西",
+    "conf": "rough",
+    "note": "框內寫VIII，上方有XXX記號，位置緊貼粗線"
+   },
+   {
+    "label": "",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "dashed",
+    "box": [
+     -0.506,
+     49.261
+    ],
+    "dot": null,
+    "near": "Douvres 西南",
+    "conf": "rough",
+    "note": "虛線框，框內橢圓，沒有番號"
+   },
+   {
+    "label": "CDN 3",
+    "echelon": "xx",
+    "kind": "unsure",
+    "drawn": "dashed",
+    "box": [
+     -0.436,
+     49.27
+    ],
+    "dot": null,
+    "near": "Douvres 東",
+    "conf": "clear",
+    "note": "框內寫CDN，旁邊寫3"
+   },
+   {
+    "label": "3",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.357,
+     49.255
+    ],
+    "dot": null,
+    "near": "Ouistreham 南",
+    "conf": "clear",
+    "note": "虛線框，四角小箭頭"
+   },
+   {
+    "label": "49",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.634,
+     49.234
+    ],
+    "dot": null,
+    "near": "Bayeux 東",
+    "conf": "clear",
+    "note": "虛線框，四角小箭頭"
+   },
+   {
+    "label": "50",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.677,
+     49.206
+    ],
+    "dot": null,
+    "near": "Bayeux 南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "7",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "dashed",
+    "box": [
+     -0.735,
+     49.174
+    ],
+    "dot": null,
+    "near": "Tilly 西",
+    "conf": "clear",
+    "note": "框內橢圓"
+   },
+   {
+    "label": "12 (SS)",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "hatched",
+    "box": [
+     -0.578,
+     49.157
+    ],
+    "dot": null,
+    "near": "",
+    "conf": "clear",
+    "note": "框內橢圓；框下寫SS"
+   },
+   {
+    "label": "716 (REMNANTS)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.351,
+     49.143
+    ],
+    "dot": null,
+    "near": "Caen 南",
+    "conf": "clear",
+    "note": "番號下寫(REMNANTS)"
+   },
+   {
+    "label": "21",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "hatched",
+    "box": [
+     -0.35,
+     49.215
+    ],
+    "dot": null,
+    "near": "Caen 北東",
+    "conf": "clear",
+    "note": "框內橢圓，貼著戰線下緣"
+   },
+   {
+    "label": "6",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "dashed",
+    "box": [
+     -0.262,
+     49.288
+    ],
+    "dot": null,
+    "near": "Ouistreham 東",
+    "conf": "rough",
+    "note": "虛線框，框內倒三角"
+   },
+   {
+    "label": "51",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.28,
+     49.249
+    ],
+    "dot": null,
+    "near": "Ouistreham 東",
+    "conf": "rough",
+    "note": "虛線框，四角小箭頭，位置在戰線圍起的小區域內"
+   },
+   {
+    "label": "711 (ELEMENTS)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.163,
+     49.246
+    ],
+    "dot": null,
+    "near": "Colombelles 東北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "346",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.166,
+     49.172
+    ],
+    "dot": null,
+    "near": "Argences 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "1",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.836,
+     49.119
+    ],
+    "dot": null,
+    "near": "Villers Bocage 西北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "3",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "hatched",
+    "box": [
+     -0.902,
+     49.074
+    ],
+    "dot": null,
+    "near": "Condé sur V. 東",
+    "conf": "clear",
+    "note": "框內倒三角"
+   },
+   {
+    "label": "2",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "hatched",
+    "box": [
+     -1.038,
+     49.037
+    ],
+    "dot": null,
+    "near": "Torigni 西",
+    "conf": "clear",
+    "note": "框內橢圓；框下寫SS"
+   },
+   {
+    "label": "2",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "hatched",
+    "box": [
+     -0.743,
+     49.07
+    ],
+    "dot": null,
+    "near": "Villers Bocage 西北",
+    "conf": "rough",
+    "note": "框內橢圓"
+   },
+   {
+    "label": "LEHR",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "solid",
+    "box": [
+     -0.639,
+     49.124
+    ],
+    "dot": null,
+    "near": "Villers Bocage 北",
+    "conf": "rough",
+    "note": "框內橢圓，是否塗斜線看不清"
+   },
+   {
+    "label": "245",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.305,
+     49.052
+    ],
+    "dot": null,
+    "near": "Coutances 東",
+    "conf": "clear",
+    "note": "框上方寫LOCATION DOUBTFUL"
+   },
+   {
+    "label": "PRCHT",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "hatched",
+    "box": [
+     -1.113,
+     48.985
+    ],
+    "dot": null,
+    "near": "Tessy 北",
+    "conf": "clear",
+    "note": "框內寫II，旁邊寫PRCHT"
+   },
+   {
+    "label": "1 (SS)",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "hatched",
+    "box": [
+     -0.447,
+     49.004
+    ],
+    "dot": null,
+    "near": "Thury Harcourt 西北",
+    "conf": "rough",
+    "note": "框內橢圓；框下寫SS；番號1在右邊"
+   },
+   {
+    "label": "SS PZ",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "hatched",
+    "box": [
+     -0.354,
+     48.973
+    ],
+    "dot": null,
+    "near": "Thury Harcourt 東",
+    "conf": "clear",
+    "note": "框內有一個I"
+   },
+   {
+    "label": "XLVII PZ",
+    "echelon": "xxx",
+    "kind": "unsure",
+    "drawn": "hatched",
+    "box": [
+     -0.588,
+     48.898
+    ],
+    "dot": null,
+    "near": "Clécy 西",
+    "conf": "rough",
+    "note": "框內羅馬數字像XLVII；旁邊寫PZ；旗桿往下，桿端沒有圓點"
+   }
+  ],
+  "notes": "圖頂寫著「COPY NO. ____」。很多「∞」形小符號散在 Ste Mère Église、Grandcamp、Crépon、Caen 一帶，不是長方形符號，沒有記進 units。不是戰線的粗線：一條沒有小刺的粗線從西岸 Barneville 東邊(-1.67,49.37)往東到 Ste Mère Église 附近(-1.35,49.40)，線上有xxx記號、旁邊寫VII與VIII（VII xxx VIII 分界線）；從 Carentan 往東北到(-1.13,49.40)的一條粗線（標VII、XIX）；FIRST U.S. xxxx SECOND BR 的一條，從Port en B.西邊(-0.73,49.37)往南一直到Villers Bocage西邊；一條沿(-0.50,49.35)往南接到戰線凹口的粗線（上端寫XXX與I）。英軍加軍的虛線框在這晚多半畫得很粗、擠在 Bayeux 到 Ouistreham 之間，有幾個框互相疊住，番號讀不清的我標了rough；一個框內寫XXX、旁寫I的位置在(-0.54,49.38)附近，我當成分界線上的記號沒有記成符號。符號旁的字：245 上寫LOCATION DOUBTFUL、77 上寫(SPLIT)、243 下寫(SPLIT)、352 與 716 下寫(REMNANTS)、711 下寫(ELEMENTS)。"
+ }
+}

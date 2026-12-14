@@ -10,7 +10,8 @@ export type ChapterId =
   | 'shanghai-1937'
   | 'nanjing-1937'
   | 'wuhan-1938'
-  | 'stalingrad-1942';
+  | 'stalingrad-1942'
+  | 'normandy-1944';
 
 /**
  * One chapter: a scenario and the map it plays on. Each chapter has its own region, so its

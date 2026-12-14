@@ -24,6 +24,7 @@ const CHAPTERS = {
   'nanjing-1937': { epoch: '1937-11-13', exportName: 'NANJING_FRONTS', short: 'nanjing' },
   'wuhan-1938': { epoch: '1938-06-12', exportName: 'WUHAN_FRONTS', short: 'wuhan' },
   'stalingrad-1942': { epoch: '1942-07-17', exportName: 'STALINGRAD_FRONTS', short: 'stalingrad' },
+  'normandy-1944': { epoch: '1944-06-06', exportName: 'NORMANDY_FRONTS', short: 'normandy' },
 };
 
 const chapterId = process.argv[2];

@@ -1,0 +1,3309 @@
+{
+ "0613": {
+  "front": [
+   {
+    "points": [
+     [
+      -1.268,
+      49.509
+     ],
+     [
+      -1.277,
+      49.512
+     ],
+     [
+      -1.292,
+      49.513
+     ],
+     [
+      -1.308,
+      49.513
+     ],
+     [
+      -1.323,
+      49.511
+     ],
+     [
+      -1.337,
+      49.508
+     ],
+     [
+      -1.348,
+      49.504
+     ],
+     [
+      -1.36,
+      49.499
+     ],
+     [
+      -1.37,
+      49.492
+     ],
+     [
+      -1.381,
+      49.485
+     ],
+     [
+      -1.391,
+      49.477
+     ],
+     [
+      -1.399,
+      49.471
+     ],
+     [
+      -1.405,
+      49.465
+     ],
+     [
+      -1.408,
+      49.458
+     ],
+     [
+      -1.406,
+      49.451
+     ],
+     [
+      -1.404,
+      49.443
+     ],
+     [
+      -1.401,
+      49.448
+     ],
+     [
+      -1.402,
+      49.438
+     ],
+     [
+      -1.4,
+      49.428
+     ],
+     [
+      -1.398,
+      49.417
+     ],
+     [
+      -1.401,
+      49.406
+     ],
+     [
+      -1.409,
+      49.398
+     ],
+     [
+      -1.417,
+      49.391
+     ],
+     [
+      -1.418,
+      49.385
+     ],
+     [
+      -1.415,
+      49.377
+     ],
+     [
+      -1.407,
+      49.371
+     ],
+     [
+      -1.395,
+      49.366
+     ],
+     [
+      -1.384,
+      49.361
+     ],
+     [
+      -1.372,
+      49.357
+     ],
+     [
+      -1.361,
+      49.35
+     ],
+     [
+      -1.349,
+      49.342
+     ],
+     [
+      -1.337,
+      49.335
+     ],
+     [
+      -1.334,
+      49.327
+     ],
+     [
+      -1.325,
+      49.29
+     ],
+     [
+      -1.29,
+      49.288
+     ],
+     [
+      -1.262,
+      49.286
+     ],
+     [
+      -1.249,
+      49.284
+     ],
+     [
+      -1.233,
+      49.283
+     ],
+     [
+      -1.226,
+      49.282
+     ],
+     [
+      -1.216,
+      49.286
+     ],
+     [
+      -1.206,
+      49.289
+     ],
+     [
+      -1.198,
+      49.288
+     ],
+     [
+      -1.193,
+      49.283
+     ],
+     [
+      -1.185,
+      49.276
+     ],
+     [
+      -1.177,
+      49.271
+     ],
+     [
+      -1.167,
+      49.269
+     ],
+     [
+      -1.154,
+      49.269
+     ],
+     [
+      -1.142,
+      49.271
+     ],
+     [
+      -1.135,
+      49.276
+     ],
+     [
+      -1.133,
+      49.282
+     ],
+     [
+      -1.125,
+      49.28
+     ],
+     [
+      -1.117,
+      49.272
+     ],
+     [
+      -1.109,
+      49.265
+     ],
+     [
+      -1.104,
+      49.257
+     ],
+     [
+      -1.098,
+      49.247
+     ],
+     [
+      -1.092,
+      49.237
+     ],
+     [
+      -1.088,
+      49.225
+     ],
+     [
+      -1.069,
+      49.209
+     ],
+     [
+      -1.05,
+      49.196
+     ],
+     [
+      -1.03,
+      49.184
+     ],
+     [
+      -1.011,
+      49.174
+     ],
+     [
+      -0.992,
+      49.165
+     ],
+     [
+      -0.976,
+      49.162
+     ],
+     [
+      -0.972,
+      49.157
+     ],
+     [
+      -0.969,
+      49.147
+     ],
+     [
+      -0.968,
+      49.137
+     ],
+     [
+      -0.961,
+      49.131
+     ],
+     [
+      -0.943,
+      49.13
+     ],
+     [
+      -0.926,
+      49.128
+     ],
+     [
+      -0.916,
+      49.126
+     ],
+     [
+      -0.905,
+      49.117
+     ],
+     [
+      -0.891,
+      49.106
+     ],
+     [
+      -0.879,
+      49.097
+     ],
+     [
+      -0.87,
+      49.091
+     ],
+     [
+      -0.854,
+      49.088
+     ],
+     [
+      -0.831,
+      49.088
+     ],
+     [
+      -0.814,
+      49.088
+     ],
+     [
+      -0.804,
+      49.093
+     ],
+     [
+      -0.794,
+      49.102
+     ],
+     [
+      -0.785,
+      49.112
+     ],
+     [
+      -0.775,
+      49.124
+     ],
+     [
+      -0.765,
+      49.135
+     ],
+     [
+      -0.755,
+      49.146
+     ],
+     [
+      -0.748,
+      49.158
+     ],
+     [
+      -0.742,
+      49.168
+     ],
+     [
+      -0.737,
+      49.177
+     ],
+     [
+      -0.732,
+      49.184
+     ],
+     [
+      -0.723,
+      49.18
+     ],
+     [
+      -0.728,
+      49.184
+     ],
+     [
+      -0.712,
+      49.18
+     ],
+     [
+      -0.697,
+      49.176
+     ],
+     [
+      -0.683,
+      49.171
+     ],
+     [
+      -0.67,
+      49.168
+     ],
+     [
+      -0.658,
+      49.167
+     ],
+     [
+      -0.645,
+      49.169
+     ],
+     [
+      -0.635,
+      49.171
+     ],
+     [
+      -0.625,
+      49.174
+     ],
+     [
+      -0.617,
+      49.177
+     ],
+     [
+      -0.61,
+      49.184
+     ],
+     [
+      -0.602,
+      49.191
+     ],
+     [
+      -0.594,
+      49.198
+     ],
+     [
+      -0.585,
+      49.204
+     ],
+     [
+      -0.575,
+      49.208
+     ],
+     [
+      -0.563,
+      49.209
+     ],
+     [
+      -0.554,
+      49.208
+     ],
+     [
+      -0.544,
+      49.205
+     ],
+     [
+      -0.536,
+      49.201
+     ],
+     [
+      -0.526,
+      49.198
+     ],
+     [
+      -0.515,
+      49.194
+     ],
+     [
+      -0.503,
+      49.191
+     ],
+     [
+      -0.492,
+      49.193
+     ],
+     [
+      -0.483,
+      49.197
+     ],
+     [
+      -0.477,
+      49.205
+     ],
+     [
+      -0.472,
+      49.211
+     ],
+     [
+      -0.464,
+      49.214
+     ],
+     [
+      -0.454,
+      49.214
+     ],
+     [
+      -0.443,
+      49.212
+     ],
+     [
+      -0.427,
+      49.214
+     ],
+     [
+      -0.412,
+      49.216
+     ],
+     [
+      -0.396,
+      49.219
+     ],
+     [
+      -0.381,
+      49.219
+     ],
+     [
+      -0.365,
+      49.219
+     ],
+     [
+      -0.35,
+      49.219
+     ],
+     [
+      -0.334,
+      49.219
+     ],
+     [
+      -0.323,
+      49.216
+     ],
+     [
+      -0.319,
+      49.213
+     ],
+     [
+      -0.301,
+      49.209
+     ],
+     [
+      -0.29,
+      49.205
+     ],
+     [
+      -0.28,
+      49.205
+     ],
+     [
+      -0.27,
+      49.209
+     ],
+     [
+      -0.257,
+      49.212
+     ],
+     [
+      -0.247,
+      49.215
+     ],
+     [
+      -0.239,
+      49.211
+     ],
+     [
+      -0.235,
+      49.203
+     ],
+     [
+      -0.234,
+      49.195
+     ],
+     [
+      -0.23,
+      49.188
+     ],
+     [
+      -0.22,
+      49.185
+     ],
+     [
+      -0.206,
+      49.188
+     ],
+     [
+      -0.196,
+      49.194
+     ],
+     [
+      -0.197,
+      49.201
+     ],
+     [
+      -0.205,
+      49.209
+     ],
+     [
+      -0.211,
+      49.217
+     ],
+     [
+      -0.215,
+      49.226
+     ],
+     [
+      -0.22,
+      49.236
+     ],
+     [
+      -0.22,
+      49.245
+     ],
+     [
+      -0.214,
+      49.253
+     ],
+     [
+      -0.208,
+      49.26
+     ],
+     [
+      -0.201,
+      49.269
+     ],
+     [
+      -0.193,
+      49.278
+     ],
+     [
+      -0.182,
+      49.289
+     ]
+    ],
+    "from": "stops on land near the north end of the beachhead, just under/west of the 4 xx box near the 'Montebourg' print, close to the marsh inlet but not touching the water",
+    "to": "stops on land east of Caen near Colombelles/Cabourg, after a U-shaped dip; does not clearly reach the coast",
+    "style": "ticked",
+    "ticks": "toward the Allied side: S at north end, E along west side, N along south side, W along the east arm",
+    "conf": "rough",
+    "note": "thick boundary lines crossing it are not traced; east end has a small U-dip near [-0.20,49.19] then the line runs north-east to about [-0.18,49.29]"
+   }
+  ],
+  "units": [
+   {
+    "label": "319",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.96,
+     49.626
+    ],
+    "dot": null,
+    "near": "Beaumont-Hague 西",
+    "conf": "clear",
+    "note": "'(Ex Channel Isles)' written below; a short arrow from the box points to a '?' at about [-1.854,49.645] (just west of the Beaumont-Hague print), no pole or dot"
+   },
+   {
+    "label": "709",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.395,
+     49.521
+    ],
+    "dot": null,
+    "near": "Va(partly hidden by box) 東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "4",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.317,
+     49.531
+    ],
+    "dot": [
+     -1.326,
+     49.459
+    ],
+    "near": "Ste Mere Eglise 北西",
+    "conf": "clear",
+    "note": "pole runs from left edge of box straight down then angles to the dot"
+   },
+   {
+    "label": "4",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.291,
+     49.486
+    ],
+    "dot": null,
+    "near": "Montebourg(print) 上",
+    "conf": "clear",
+    "note": "second box with number 4; sits just under the front arc at the north end; no pole"
+   },
+   {
+    "label": "82",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "solid",
+    "box": [
+     -1.294,
+     49.459
+    ],
+    "dot": [
+     -1.316,
+     49.418
+    ],
+    "near": "Ste Mere Eglise 西北",
+    "conf": "clear",
+    "note": "inverted-triangle (parachute) symbol"
+   },
+   {
+    "label": "VII",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "solid",
+    "box": [
+     -1.22,
+     49.441
+    ],
+    "dot": [
+     -1.239,
+     49.416
+    ],
+    "near": "Ste Mere Eglise 東北",
+    "conf": "clear",
+    "note": "roman numeral VII in box (corps)"
+   },
+   {
+    "label": "90",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.454,
+     49.434
+    ],
+    "dot": [
+     -1.395,
+     49.386
+    ],
+    "near": "Pierreville 東",
+    "conf": "rough",
+    "note": "pole goes down from left edge then angles to a thick dot just east of the front line near the Pierreville print; dot partly merged with the front"
+   },
+   {
+    "label": "90",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.361,
+     49.432
+    ],
+    "dot": null,
+    "near": "Ste Mere Eglise 西",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "77",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.578,
+     49.405
+    ],
+    "dot": null,
+    "near": "Barneville 東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "91",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.468,
+     49.368
+    ],
+    "dot": null,
+    "near": "St. Jores 北西",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "82",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "solid",
+    "box": [
+     -1.338,
+     49.378
+    ],
+    "dot": null,
+    "near": "Ste Mere Eglise 南西",
+    "conf": "rough",
+    "note": "box has the letters AB; the number 82 is written to the right of it beside a vertical pole that belongs to the 9 box above (see next); label association 82-AB is a reading"
+   },
+   {
+    "label": "9",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.291,
+     49.405
+    ],
+    "dot": [
+     -1.31,
+     49.372
+    ],
+    "near": "Ste Mere Eglise 南",
+    "conf": "clear",
+    "note": "pole from lower-left of box down to dot; the numeral '82' is written next to this pole"
+   },
+   {
+    "label": "9",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.299,
+     49.348
+    ],
+    "dot": [
+     -1.317,
+     49.333
+    ],
+    "near": "Carentan 西北西",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "101",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "solid",
+    "box": [
+     -1.236,
+     49.393
+    ],
+    "dot": [
+     -1.256,
+     49.369
+    ],
+    "near": "Ste Mere Eglise 東南",
+    "conf": "clear",
+    "note": "parachute-type symbol"
+   },
+   {
+    "label": "101",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "solid",
+    "box": [
+     -1.26,
+     49.318
+    ],
+    "dot": null,
+    "near": "Carentan 西",
+    "conf": "clear",
+    "note": "box has letters AB; number 101 to the right"
+   },
+   {
+    "label": "6 (REMNANTS)",
+    "echelon": "iii",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.261,
+     49.245
+    ],
+    "dot": null,
+    "near": "Carentan 南",
+    "conf": "clear",
+    "note": "three tick marks above box (regiment); '(REMNANTS)' written left of box"
+   },
+   {
+    "label": "17 SS",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.202,
+     49.231
+    ],
+    "dot": null,
+    "near": "Carentan 南",
+    "conf": "clear",
+    "note": "'S.S.' written below box"
+   },
+   {
+    "label": "29",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.995,
+     49.335
+    ],
+    "dot": [
+     -1.017,
+     49.302
+    ],
+    "near": "Isigny sur M. 東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "29",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.023,
+     49.219
+    ],
+    "dot": null,
+    "near": "Airel 北西",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "FIRST",
+    "echelon": "xxxx",
+    "kind": "other",
+    "drawn": "solid",
+    "box": [
+     -0.996,
+     49.435
+    ],
+    "dot": [
+     -1.03,
+     49.387
+    ],
+    "near": "Grandcamp 西",
+    "conf": "clear",
+    "note": "army; word FIRST in box"
+   },
+   {
+    "label": "V",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "solid",
+    "box": [
+     -0.855,
+     49.437
+    ],
+    "dot": [
+     -0.873,
+     49.363
+    ],
+    "near": "Treviares(Treviéres print) 北",
+    "conf": "clear",
+    "note": "roman V in box"
+   },
+   {
+    "label": "352 (REMNANTS)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.075,
+     49.17
+    ],
+    "dot": null,
+    "near": "St. Lo 北西",
+    "conf": "clear",
+    "note": "'(REMNANTS)' written left of box"
+   },
+   {
+    "label": "unreadable (xxx box)",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "hatched",
+    "box": [
+     -1.062,
+     49.141
+    ],
+    "dot": [
+     -1.098,
+     49.117
+    ],
+    "near": "St. Lo 北",
+    "conf": "unsure",
+    "note": "hatched box with writing inside that I cannot read (looks like several x or a roman numeral); pole down from left edge to a thick end"
+   },
+   {
+    "label": "2",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.935,
+     49.161
+    ],
+    "dot": null,
+    "near": "St. Lo 東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "2",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "solid",
+    "box": [
+     -0.883,
+     49.179
+    ],
+    "dot": null,
+    "near": "St. Lo 東北東",
+    "conf": "clear",
+    "note": "oval inside"
+   },
+   {
+    "label": "30",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.996,
+     49.114
+    ],
+    "dot": null,
+    "near": "St. Lo 南",
+    "conf": "rough",
+    "note": "only one x clearly visible above box (second may be hidden)"
+   },
+   {
+    "label": "3",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.903,
+     49.082
+    ],
+    "dot": null,
+    "near": "St. Amand 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "245 (PRESENCE DOUBTFULL)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.29,
+     49.044
+    ],
+    "dot": null,
+    "near": "Coutances 東",
+    "conf": "clear",
+    "note": "text '(PRESENCE DOUBTFULL)' below"
+   },
+   {
+    "label": "2 (FIRST ELEMENT)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.628,
+     49.051
+    ],
+    "dot": null,
+    "near": "Villers(Bocage) 南",
+    "conf": "clear",
+    "note": "text '(FIRST ELEMENT)' below"
+   },
+   {
+    "label": "LEHR",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.588,
+     49.135
+    ],
+    "dot": null,
+    "near": "Tilly 南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "12 SS",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.57,
+     49.18
+    ],
+    "dot": null,
+    "near": "Tilly 東",
+    "conf": "clear",
+    "note": "'SS' after 12"
+   },
+   {
+    "label": "1",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.817,
+     49.131
+    ],
+    "dot": null,
+    "near": "St. Lo 東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "1",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.81,
+     49.241
+    ],
+    "dot": [
+     -0.833,
+     49.206
+    ],
+    "near": "Littry 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "2",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.855,
+     49.311
+    ],
+    "dot": [
+     -0.878,
+     49.243
+    ],
+    "near": "Littry 西北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "2",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "solid",
+    "box": [
+     -0.828,
+     49.284
+    ],
+    "dot": [
+     -0.851,
+     49.227
+    ],
+    "near": "Littry 北",
+    "conf": "rough",
+    "note": "pole end estimated from tile only"
+   },
+   {
+    "label": "7",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "dashed",
+    "box": [
+     -0.619,
+     49.244
+    ],
+    "dot": [
+     -0.641,
+     49.217
+    ],
+    "near": "Tilly 北",
+    "conf": "rough",
+    "note": "dashed box with oval; pole ends under the second '7' box"
+   },
+   {
+    "label": "7",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "dashed",
+    "box": [
+     -0.643,
+     49.199
+    ],
+    "dot": null,
+    "near": "Tilly 北",
+    "conf": "rough",
+    "note": "dashed box with oval; xx marks overlapped by the pole end of the other 7"
+   },
+   {
+    "label": "50",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.71,
+     49.205
+    ],
+    "dot": null,
+    "near": "Tilly 西",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "50",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.617,
+     49.326
+    ],
+    "dot": [
+     -0.64,
+     49.288
+    ],
+    "near": "Bayeux 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "49",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.674,
+     49.256
+    ],
+    "dot": null,
+    "near": "Bayeux 南西",
+    "conf": "rough",
+    "note": "number 49 partly hidden under the Bayeux print"
+   },
+   {
+    "label": "49",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.562,
+     49.404
+    ],
+    "dot": [
+     -0.577,
+     49.341
+    ],
+    "near": "Crepon 北東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "XXX",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "solid",
+    "box": [
+     -0.623,
+     49.41
+    ],
+    "dot": [
+     -0.647,
+     49.323
+    ],
+    "near": "Port en B. 東南東",
+    "conf": "rough",
+    "note": "box frame looks solid but pole is dashed (British style); text XXX inside"
+   },
+   {
+    "label": "TWENTY ONE",
+    "echelon": "xxxxx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.519,
+     49.365
+    ],
+    "dot": [
+     -0.545,
+     49.289
+    ],
+    "near": "Crepon 南東",
+    "conf": "clear",
+    "note": "five x above box; text TWENTY ONE inside (army group)"
+   },
+   {
+    "label": "SECOND",
+    "echelon": "xxxx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.447,
+     49.389
+    ],
+    "dot": [
+     -0.486,
+     49.315
+    ],
+    "near": "Courseulles(print) 東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "CDN 3",
+    "echelon": "xx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.444,
+     49.304
+    ],
+    "dot": [
+     -0.46,
+     49.268
+    ],
+    "near": "Louvres 北",
+    "conf": "clear",
+    "note": "box contains the text CDN only, number 3 outside right"
+   },
+   {
+    "label": "CDN 3",
+    "echelon": "xx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.498,
+     49.234
+    ],
+    "dot": null,
+    "near": "Caen 西北西",
+    "conf": "clear",
+    "note": "same style"
+   },
+   {
+    "label": "3",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.344,
+     49.24
+    ],
+    "dot": null,
+    "near": "Caen 北東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "51",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.294,
+     49.248
+    ],
+    "dot": null,
+    "near": "Ouistre-ham 南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "51 BR",
+    "echelon": "xx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.294,
+     49.362
+    ],
+    "dot": [
+     -0.357,
+     49.291
+    ],
+    "near": "Plumetot 北",
+    "conf": "rough",
+    "note": "text BR inside box, 51 outside; dashed pole down then slanting dashes to dot; box is over the sea"
+   },
+   {
+    "label": "I",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.327,
+     49.449
+    ],
+    "dot": [
+     -0.352,
+     49.305
+    ],
+    "near": "Plumetot 北東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "6",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "dashed",
+    "box": [
+     -0.223,
+     49.336
+    ],
+    "dot": [
+     -0.253,
+     49.23
+    ],
+    "near": "Colombelles 北",
+    "conf": "clear",
+    "note": "parachute-type symbol; dashed pole"
+   },
+   {
+    "label": "3",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.279,
+     49.297
+    ],
+    "dot": null,
+    "near": "Ouistre-ham 北",
+    "conf": "rough",
+    "note": "box sits on the shore line; left edge drawn heavy"
+   },
+   {
+    "label": "21",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.336,
+     49.191
+    ],
+    "dot": null,
+    "near": "Caen 東",
+    "conf": "rough",
+    "note": "heavy dark fill, hatching hard to see"
+   },
+   {
+    "label": "715 (REMNANTS)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.363,
+     49.165
+    ],
+    "dot": null,
+    "near": "Caen 東南",
+    "conf": "rough",
+    "note": "heavy dark; xx partly hidden by box above"
+   },
+   {
+    "label": "711 (elements)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.129,
+     49.279
+    ],
+    "dot": null,
+    "near": "Cabourg 南東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "346",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.159,
+     49.248
+    ],
+    "dot": null,
+    "near": "Cabourg 南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "6",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "dashed",
+    "box": [
+     -0.167,
+     49.213
+    ],
+    "dot": null,
+    "near": "Colombelles 東",
+    "conf": "clear",
+    "note": "box has letters AB"
+   }
+  ],
+  "notes": "No front segment other than one continuous ticked line. Ticks point toward the side where the solid/dashed (Allied-style) boxes are: south at the north end, east on the west coast, north along the southern line, west along the east arm. Not fronts: thick boundary lines (First US / Second BR at about lon -0.76 to -0.5 running north-south, another north-south thick line near lon -0.55 to -0.50 through 12 SS/Lehr, the 3CDN/3BR line near lon -0.4 to -0.35, a diagonal VII/V line at Carentan marked VII xxx V). Also a corps boundary label 'XXX | I' near [-0.54,49.10] (hatched-looking XXX with a vertical line, not a box). Many small figure-eight '∞' marks near the coast and Bayeux (meaning unknown). A '?' with an arrow at the east map edge near Honfleur at about [0.21,49.36]. No arrows from the sea. 0613 scan is blurry: 21/715 boxes and the 30 box are hard to read. Dots for 82 (AB box) and 9 are ambiguous."
+ },
+ "0622": {
+  "front": [
+   {
+    "points": [
+     [
+      -1.855,
+      49.622
+     ],
+     [
+      -1.846,
+      49.628
+     ],
+     [
+      -1.837,
+      49.633
+     ],
+     [
+      -1.827,
+      49.637
+     ],
+     [
+      -1.817,
+      49.638
+     ],
+     [
+      -1.81,
+      49.635
+     ],
+     [
+      -1.804,
+      49.63
+     ],
+     [
+      -1.802,
+      49.623
+     ],
+     [
+      -1.802,
+      49.616
+     ],
+     [
+      -1.794,
+      49.613
+     ],
+     [
+      -1.785,
+      49.611
+     ],
+     [
+      -1.773,
+      49.609
+     ],
+     [
+      -1.759,
+      49.608
+     ],
+     [
+      -1.748,
+      49.606
+     ],
+     [
+      -1.738,
+      49.603
+     ],
+     [
+      -1.73,
+      49.597
+     ],
+     [
+      -1.723,
+      49.591
+     ],
+     [
+      -1.715,
+      49.585
+     ],
+     [
+      -1.705,
+      49.579
+     ],
+     [
+      -1.695,
+      49.575
+     ],
+     [
+      -1.683,
+      49.572
+     ],
+     [
+      -1.671,
+      49.563
+     ],
+     [
+      -1.659,
+      49.561
+     ],
+     [
+      -1.648,
+      49.56
+     ],
+     [
+      -1.634,
+      49.562
+     ],
+     [
+      -1.625,
+      49.567
+     ],
+     [
+      -1.619,
+      49.575
+     ],
+     [
+      -1.613,
+      49.582
+     ],
+     [
+      -1.607,
+      49.589
+     ],
+     [
+      -1.599,
+      49.592
+     ],
+     [
+      -1.59,
+      49.592
+     ],
+     [
+      -1.582,
+      49.589
+     ],
+     [
+      -1.574,
+      49.582
+     ],
+     [
+      -1.564,
+      49.577
+     ],
+     [
+      -1.555,
+      49.574
+     ],
+     [
+      -1.543,
+      49.575
+     ],
+     [
+      -1.534,
+      49.58
+     ],
+     [
+      -1.526,
+      49.587
+     ],
+     [
+      -1.518,
+      49.596
+     ],
+     [
+      -1.512,
+      49.603
+     ],
+     [
+      -1.507,
+      49.613
+     ],
+     [
+      -1.502,
+      49.619
+     ],
+     [
+      -1.5,
+      49.63
+     ],
+     [
+      -1.499,
+      49.643
+     ],
+     [
+      -1.497,
+      49.65
+     ],
+     [
+      -1.488,
+      49.654
+     ],
+     [
+      -1.472,
+      49.654
+     ],
+     [
+      -1.461,
+      49.648
+     ],
+     [
+      -1.455,
+      49.639
+     ],
+     [
+      -1.451,
+      49.63
+     ],
+     [
+      -1.445,
+      49.619
+     ],
+     [
+      -1.437,
+      49.614
+     ],
+     [
+      -1.424,
+      49.613
+     ],
+     [
+      -1.406,
+      49.613
+     ],
+     [
+      -1.4,
+      49.609
+     ],
+     [
+      -1.397,
+      49.6
+     ],
+     [
+      -1.406,
+      49.591
+     ],
+     [
+      -1.408,
+      49.581
+     ],
+     [
+      -1.404,
+      49.572
+     ],
+     [
+      -1.397,
+      49.571
+     ],
+     [
+      -1.385,
+      49.569
+     ],
+     [
+      -1.372,
+      49.567
+     ],
+     [
+      -1.356,
+      49.566
+     ],
+     [
+      -1.341,
+      49.564
+     ],
+     [
+      -1.327,
+      49.562
+     ],
+     [
+      -1.316,
+      49.564
+     ]
+    ],
+    "from": "west coast near Flottemanville (Dielette to the south)",
+    "to": "stops on land with a short east-west hook south of the 319 A/T box, west of the marsh inlet",
+    "style": "ticked",
+    "ticks": "S/E toward the solid-box side (inside the Allied bulges)",
+    "conf": "rough",
+    "note": "boundary lines 9|79 and 79|4 start on this line but are not front"
+   },
+   {
+    "points": [
+     [
+      -1.679,
+      49.286
+     ],
+     [
+      -1.682,
+      49.295
+     ],
+     [
+      -1.681,
+      49.303
+     ],
+     [
+      -1.676,
+      49.313
+     ],
+     [
+      -1.672,
+      49.321
+     ],
+     [
+      -1.664,
+      49.333
+     ],
+     [
+      -1.656,
+      49.35
+     ],
+     [
+      -1.648,
+      49.357
+     ],
+     [
+      -1.639,
+      49.364
+     ],
+     [
+      -1.629,
+      49.369
+     ],
+     [
+      -1.619,
+      49.371
+     ],
+     [
+      -1.608,
+      49.371
+     ],
+     [
+      -1.6,
+      49.367
+     ],
+     [
+      -1.592,
+      49.365
+     ],
+     [
+      -1.581,
+      49.366
+     ],
+     [
+      -1.567,
+      49.369
+     ],
+     [
+      -1.554,
+      49.373
+     ],
+     [
+      -1.542,
+      49.375
+     ],
+     [
+      -1.528,
+      49.379
+     ],
+     [
+      -1.517,
+      49.381
+     ],
+     [
+      -1.507,
+      49.379
+     ],
+     [
+      -1.499,
+      49.375
+     ],
+     [
+      -1.494,
+      49.376
+     ],
+     [
+      -1.496,
+      49.37
+     ],
+     [
+      -1.494,
+      49.361
+     ],
+     [
+      -1.49,
+      49.352
+     ],
+     [
+      -1.479,
+      49.343
+     ],
+     [
+      -1.463,
+      49.336
+     ],
+     [
+      -1.408,
+      49.314
+     ],
+     [
+      -1.388,
+      49.309
+     ],
+     [
+      -1.373,
+      49.305
+     ],
+     [
+      -1.357,
+      49.303
+     ],
+     [
+      -1.35,
+      49.297
+     ],
+     [
+      -1.346,
+      49.294
+     ],
+     [
+      -1.338,
+      49.286
+     ],
+     [
+      -1.33,
+      49.28
+     ],
+     [
+      -1.321,
+      49.272
+     ],
+     [
+      -1.311,
+      49.267
+     ],
+     [
+      -1.303,
+      49.269
+     ],
+     [
+      -1.292,
+      49.276
+     ],
+     [
+      -1.28,
+      49.284
+     ],
+     [
+      -1.27,
+      49.287
+     ],
+     [
+      -1.261,
+      49.291
+     ],
+     [
+      -1.251,
+      49.292
+     ],
+     [
+      -1.243,
+      49.293
+     ],
+     [
+      -1.234,
+      49.29
+     ],
+     [
+      -1.226,
+      49.285
+     ],
+     [
+      -1.214,
+      49.281
+     ],
+     [
+      -1.199,
+      49.276
+     ],
+     [
+      -1.183,
+      49.271
+     ],
+     [
+      -1.166,
+      49.269
+     ],
+     [
+      -1.166,
+      49.273
+     ],
+     [
+      -1.154,
+      49.27
+     ],
+     [
+      -1.146,
+      49.266
+     ],
+     [
+      -1.145,
+      49.263
+     ],
+     [
+      -1.137,
+      49.257
+     ],
+     [
+      -1.127,
+      49.254
+     ],
+     [
+      -1.115,
+      49.251
+     ],
+     [
+      -1.108,
+      49.249
+     ],
+     [
+      -1.102,
+      49.242
+     ],
+     [
+      -1.096,
+      49.236
+     ],
+     [
+      -1.09,
+      49.23
+     ],
+     [
+      -1.086,
+      49.223
+     ],
+     [
+      -1.088,
+      49.215
+     ],
+     [
+      -1.092,
+      49.207
+     ],
+     [
+      -1.096,
+      49.201
+     ],
+     [
+      -1.099,
+      49.193
+     ],
+     [
+      -1.105,
+      49.18
+     ],
+     [
+      -1.104,
+      49.168
+     ],
+     [
+      -1.099,
+      49.159
+     ],
+     [
+      -1.089,
+      49.153
+     ],
+     [
+      -1.077,
+      49.155
+     ],
+     [
+      -1.068,
+      49.159
+     ],
+     [
+      -1.054,
+      49.162
+     ],
+     [
+      -1.043,
+      49.161
+     ],
+     [
+      -1.035,
+      49.155
+     ],
+     [
+      -1.031,
+      49.147
+     ],
+     [
+      -1.025,
+      49.142
+     ],
+     [
+      -1.014,
+      49.137
+     ],
+     [
+      -1.0,
+      49.134
+     ],
+     [
+      -0.984,
+      49.131
+     ],
+     [
+      -0.967,
+      49.129
+     ],
+     [
+      -0.948,
+      49.126
+     ],
+     [
+      -0.924,
+      49.124
+     ],
+     [
+      -0.912,
+      49.117
+     ],
+     [
+      -0.905,
+      49.105
+     ],
+     [
+      -0.899,
+      49.098
+     ],
+     [
+      -0.893,
+      49.091
+     ],
+     [
+      -0.883,
+      49.086
+     ],
+     [
+      -0.874,
+      49.084
+     ],
+     [
+      -0.864,
+      49.085
+     ],
+     [
+      -0.854,
+      49.09
+     ],
+     [
+      -0.848,
+      49.094
+     ],
+     [
+      -0.839,
+      49.095
+     ],
+     [
+      -0.829,
+      49.093
+     ],
+     [
+      -0.819,
+      49.09
+     ],
+     [
+      -0.81,
+      49.086
+     ],
+     [
+      -0.798,
+      49.085
+     ],
+     [
+      -0.788,
+      49.086
+     ],
+     [
+      -0.772,
+      49.089
+     ],
+     [
+      -0.757,
+      49.092
+     ],
+     [
+      -0.745,
+      49.094
+     ],
+     [
+      -0.741,
+      49.101
+     ],
+     [
+      -0.74,
+      49.115
+     ],
+     [
+      -0.738,
+      49.13
+     ],
+     [
+      -0.737,
+      49.14
+     ],
+     [
+      -0.735,
+      49.149
+     ],
+     [
+      -0.73,
+      49.155
+     ],
+     [
+      -0.722,
+      49.16
+     ],
+     [
+      -0.714,
+      49.165
+     ],
+     [
+      -0.712,
+      49.167
+     ],
+     [
+      -0.696,
+      49.176
+     ],
+     [
+      -0.685,
+      49.179
+     ],
+     [
+      -0.675,
+      49.176
+     ],
+     [
+      -0.669,
+      49.17
+     ],
+     [
+      -0.659,
+      49.162
+     ],
+     [
+      -0.65,
+      49.157
+     ],
+     [
+      -0.642,
+      49.162
+     ],
+     [
+      -0.634,
+      49.167
+     ],
+     [
+      -0.623,
+      49.174
+     ],
+     [
+      -0.609,
+      49.176
+     ],
+     [
+      -0.595,
+      49.179
+     ],
+     [
+      -0.603,
+      49.177
+     ],
+     [
+      -0.589,
+      49.185
+     ],
+     [
+      -0.579,
+      49.195
+     ],
+     [
+      -0.575,
+      49.205
+     ],
+     [
+      -0.568,
+      49.211
+     ],
+     [
+      -0.56,
+      49.214
+     ],
+     [
+      -0.55,
+      49.207
+     ],
+     [
+      -0.543,
+      49.201
+     ],
+     [
+      -0.527,
+      49.197
+     ],
+     [
+      -0.512,
+      49.196
+     ],
+     [
+      -0.496,
+      49.197
+     ],
+     [
+      -0.485,
+      49.201
+     ],
+     [
+      -0.477,
+      49.209
+     ],
+     [
+      -0.475,
+      49.217
+     ],
+     [
+      -0.477,
+      49.227
+     ],
+     [
+      -0.475,
+      49.235
+     ],
+     [
+      -0.467,
+      49.241
+     ],
+     [
+      -0.457,
+      49.244
+     ],
+     [
+      -0.444,
+      49.239
+     ],
+     [
+      -0.432,
+      49.235
+     ],
+     [
+      -0.417,
+      49.238
+     ],
+     [
+      -0.399,
+      49.24
+     ],
+     [
+      -0.386,
+      49.242
+     ],
+     [
+      -0.372,
+      49.244
+     ],
+     [
+      -0.366,
+      49.24
+     ],
+     [
+      -0.349,
+      49.235
+     ],
+     [
+      -0.335,
+      49.231
+     ],
+     [
+      -0.32,
+      49.231
+     ],
+     [
+      -0.304,
+      49.227
+     ],
+     [
+      -0.293,
+      49.225
+     ],
+     [
+      -0.283,
+      49.227
+     ],
+     [
+      -0.273,
+      49.229
+     ],
+     [
+      -0.264,
+      49.23
+     ],
+     [
+      -0.254,
+      49.226
+     ],
+     [
+      -0.244,
+      49.219
+     ],
+     [
+      -0.236,
+      49.209
+     ],
+     [
+      -0.233,
+      49.2
+     ],
+     [
+      -0.229,
+      49.192
+     ],
+     [
+      -0.221,
+      49.189
+     ],
+     [
+      -0.207,
+      49.192
+     ],
+     [
+      -0.196,
+      49.195
+     ],
+     [
+      -0.191,
+      49.2
+     ],
+     [
+      -0.196,
+      49.21
+     ],
+     [
+      -0.202,
+      49.22
+     ],
+     [
+      -0.207,
+      49.231
+     ],
+     [
+      -0.21,
+      49.243
+     ],
+     [
+      -0.213,
+      49.254
+     ],
+     [
+      -0.217,
+      49.263
+     ],
+     [
+      -0.213,
+      49.271
+     ],
+     [
+      -0.205,
+      49.282
+     ],
+     [
+      -0.201,
+      49.288
+     ]
+    ],
+    "from": "coast of the Passage de la Deroute south of Barneville (tidal flat edge)",
+    "to": "stops on land near Cabourg side at about [-0.20,49.29], end of the Colombelles finger",
+    "style": "ticked",
+    "ticks": "toward Allied-style boxes: outward from the Barneville pocket (N/W), S and E elsewhere around the units; into the salients",
+    "conf": "rough",
+    "note": "exact path rough where thick boundary lines merge with it (St. Lo, lon -0.75 salient, Carpiquet); 29 xx box sits on the line near St. Lo"
+   }
+  ],
+  "units": [
+   {
+    "label": "9",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.794,
+     49.591
+    ],
+    "dot": null,
+    "near": "Flottemanville 南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "243 (SPLIT)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.688,
+     49.621
+    ],
+    "dot": null,
+    "near": "Flottemanville 東",
+    "conf": "clear",
+    "note": "'(SPLIT)' written below"
+   },
+   {
+    "label": "709",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.534,
+     49.661
+    ],
+    "dot": [
+     -1.535,
+     49.635
+    ],
+    "near": "Tourlaville 北",
+    "conf": "rough",
+    "note": "dashed pole straight down from box; end not a clear dot"
+   },
+   {
+    "label": "79",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.583,
+     49.556
+    ],
+    "dot": null,
+    "near": "Cherbourg 南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "4",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.477,
+     49.592
+    ],
+    "dot": null,
+    "near": "Montaigu 西北西",
+    "conf": "clear",
+    "note": "box sits inside a northward bulge of the front"
+   },
+   {
+    "label": "VII",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "solid",
+    "box": [
+     -1.499,
+     49.504
+    ],
+    "dot": [
+     -1.525,
+     49.486
+    ],
+    "near": "Valognes 西南西",
+    "conf": "clear",
+    "note": "roman VII in box; pole down from left edge"
+   },
+   {
+    "label": "319 A/T",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.361,
+     49.603
+    ],
+    "dot": null,
+    "near": "Montaigu 東北東",
+    "conf": "clear",
+    "note": "sits just north of the hook at the end of the Cherbourg line"
+   },
+   {
+    "label": "82",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "solid",
+    "box": [
+     -1.452,
+     49.376
+    ],
+    "dot": null,
+    "near": "Picauville 西",
+    "conf": "clear",
+    "note": "parachute-type symbol"
+   },
+   {
+    "label": "77",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.563,
+     49.32
+    ],
+    "dot": [
+     -1.523,
+     49.349
+    ],
+    "near": "St. Sauveur le V. 南東",
+    "conf": "rough",
+    "note": "dashed pole from upper right corner going up to the dot; inside the Barneville pocket"
+   },
+   {
+    "label": "91",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.604,
+     49.281
+    ],
+    "dot": [
+     -1.637,
+     49.324
+    ],
+    "near": "Barneville 南東",
+    "conf": "rough",
+    "note": "dashed pole going up-left from box; end of dashes, not a clear dot"
+   },
+   {
+    "label": "265 (ELEMENTS)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.49,
+     49.301
+    ],
+    "dot": null,
+    "near": "St. Jores 西",
+    "conf": "rough",
+    "note": "'(ELEMENTS)' below box"
+   },
+   {
+    "label": "VIII",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "solid",
+    "box": [
+     -1.27,
+     49.407
+    ],
+    "dot": [
+     -1.293,
+     49.382
+    ],
+    "near": "Ste Mere Eglise 南",
+    "conf": "clear",
+    "note": "roman VIII in box"
+   },
+   {
+    "label": "90",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.383,
+     49.33
+    ],
+    "dot": null,
+    "near": "Picauville 南南西",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "101",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "solid",
+    "box": [
+     -1.309,
+     49.306
+    ],
+    "dot": null,
+    "near": "Carentan 西",
+    "conf": "clear",
+    "note": "parachute-type symbol"
+   },
+   {
+    "label": "17",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.279,
+     49.25
+    ],
+    "dot": null,
+    "near": "Carentan 南西",
+    "conf": "clear",
+    "note": "dense hatching/heavy marks"
+   },
+   {
+    "label": "275 (ELEMENTS)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.168,
+     49.225
+    ],
+    "dot": null,
+    "near": "Carentan 南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "30",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.106,
+     49.271
+    ],
+    "dot": null,
+    "near": "Isigny sur M. 西南西",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "XIX",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "solid",
+    "box": [
+     -1.005,
+     49.298
+    ],
+    "dot": [
+     -1.029,
+     49.279
+    ],
+    "near": "Isigny sur M. 東",
+    "conf": "rough",
+    "note": "pole from left edge, end thick but no clear dot"
+   },
+   {
+    "label": "29",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.074,
+     49.174
+    ],
+    "dot": null,
+    "near": "St. Lo 北",
+    "conf": "clear",
+    "note": "box sits on the front line"
+   },
+   {
+    "label": "352",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -1.137,
+     49.145
+    ],
+    "dot": null,
+    "near": "St. Lo 西北西",
+    "conf": "rough",
+    "note": "heavy dark box; hatching hard to tell from cross"
+   },
+   {
+    "label": "2",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.967,
+     49.154
+    ],
+    "dot": null,
+    "near": "St. Lo 東北東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "353 (REMNANTS)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.988,
+     49.11
+    ],
+    "dot": null,
+    "near": "St. Lo 南東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "2",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "solid",
+    "box": [
+     -0.899,
+     49.164
+    ],
+    "dot": null,
+    "near": "St. Lo 東",
+    "conf": "clear",
+    "note": "oval inside"
+   },
+   {
+    "label": "1",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -0.841,
+     49.113
+    ],
+    "dot": null,
+    "near": "St. Lo 東南東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "3",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "hatched",
+    "box": [
+     -0.905,
+     49.064
+    ],
+    "dot": null,
+    "near": "St. Amand 北",
+    "conf": "clear",
+    "note": "hatched box with inverted triangle"
+   },
+   {
+    "label": "2 SS",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "hatched",
+    "box": [
+     -1.029,
+     49.027
+    ],
+    "dot": null,
+    "near": "Condé sur V. 南",
+    "conf": "clear",
+    "note": "SS written under box; oval hatched"
+   },
+   {
+    "label": "1 PRCHT",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "hatched",
+    "box": [
+     -1.119,
+     48.98
+    ],
+    "dot": null,
+    "near": "Tessy sur V.(print under box) 北",
+    "conf": "rough",
+    "note": "numeral inside box looks like I; PRCHT written right of box"
+   },
+   {
+    "label": "245 (LOCATION DOUBTFUL)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "solid",
+    "box": [
+     -1.32,
+     48.91
+    ],
+    "dot": null,
+    "near": "Gavray 北",
+    "conf": "clear",
+    "note": "text LOCATION DOUBTFUL above box; box drawn plain (no hatching)"
+   },
+   {
+    "label": "LXXXIV",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "hatched",
+    "box": [
+     -1.334,
+     49.15
+    ],
+    "dot": [
+     -1.358,
+     49.129
+    ],
+    "near": "Marigny 北",
+    "conf": "rough",
+    "note": "roman LXXXIV in box, light hatching; pole down from left edge"
+   },
+   {
+    "label": "3",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "solid",
+    "box": [
+     -1.057,
+     49.414
+    ],
+    "dot": null,
+    "near": "Grandcamp 西北",
+    "conf": "clear",
+    "note": "oval inside; box sits on the shore marsh"
+   },
+   {
+    "label": "FIRST",
+    "echelon": "xxxx",
+    "kind": "other",
+    "drawn": "solid",
+    "box": [
+     -0.981,
+     49.411
+    ],
+    "dot": [
+     -1.006,
+     49.389
+    ],
+    "near": "Grandcamp 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "V",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "solid",
+    "box": [
+     -0.877,
+     49.314
+    ],
+    "dot": [
+     -0.901,
+     49.294
+    ],
+    "near": "Treviares(Trévières print) 北",
+    "conf": "rough",
+    "note": "pole end not a clear dot"
+   },
+   {
+    "label": "12 SS",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "hatched",
+    "box": [
+     -0.584,
+     49.158
+    ],
+    "dot": null,
+    "near": "Carpiquet 南西",
+    "conf": "clear",
+    "note": "SS under the 12"
+   },
+   {
+    "label": "LEHR",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "hatched",
+    "box": [
+     -0.646,
+     49.118
+    ],
+    "dot": null,
+    "near": "Tilly 南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "2",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "hatched",
+    "box": [
+     -0.774,
+     49.037
+    ],
+    "dot": null,
+    "near": "Cahagnes 西",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "XLVII Pz",
+    "echelon": "xxx",
+    "kind": "armoured",
+    "drawn": "hatched",
+    "box": [
+     -0.591,
+     48.886
+    ],
+    "dot": [
+     -0.617,
+     48.866
+    ],
+    "near": "Clécy 西",
+    "conf": "rough",
+    "note": "half the box hatched; Pz written right of box; pole down from left edge"
+   },
+   {
+    "label": "7",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "dashed",
+    "box": [
+     -0.718,
+     49.229
+    ],
+    "dot": [
+     -0.756,
+     49.117
+    ],
+    "near": "Littry 東",
+    "conf": "rough",
+    "note": "long dashed pole south; no clear dot at its end"
+   },
+   {
+    "label": "50",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.665,
+     49.193
+    ],
+    "dot": null,
+    "near": "Tilly 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "49",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.609,
+     49.226
+    ],
+    "dot": null,
+    "near": "Bayeux 南南東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "CDN 3",
+    "echelon": "xx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.514,
+     49.22
+    ],
+    "dot": null,
+    "near": "Carpiquet 北",
+    "conf": "clear",
+    "note": "box text CDN, number 3 outside; sits inside the loop of the front"
+   },
+   {
+    "label": "11",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "dashed",
+    "box": [
+     -0.51,
+     49.255
+    ],
+    "dot": null,
+    "near": "Douvres 南西",
+    "conf": "clear",
+    "note": "oval inside"
+   },
+   {
+    "label": "43",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.435,
+     49.353
+    ],
+    "dot": null,
+    "near": "Courseulles sur M. 北東",
+    "conf": "clear",
+    "note": "box on shore marsh"
+   },
+   {
+    "label": "GUARD",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "dashed",
+    "box": [
+     -0.356,
+     49.379
+    ],
+    "dot": null,
+    "near": "St. Aubin sur M. 北東",
+    "conf": "clear",
+    "note": "oval inside; GUARD written right"
+   },
+   {
+    "label": "I",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.286,
+     49.342
+    ],
+    "dot": [
+     -0.334,
+     49.303
+    ],
+    "near": "Lion sur M. 北",
+    "conf": "rough",
+    "note": "dashed pole down then slanting; end not a clear dot"
+   },
+   {
+    "label": "51",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.241,
+     49.313
+    ],
+    "dot": [
+     -0.229,
+     49.197
+    ],
+    "near": "Lion sur M. 東",
+    "conf": "rough",
+    "note": "long dashed pole down the middle of the narrow southern finger of the front; end near Colombelles, no clear dot"
+   },
+   {
+    "label": "3",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "dashed",
+    "box": [
+     -0.341,
+     49.254
+    ],
+    "dot": null,
+    "near": "Ouistre-ham 南西",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "6",
+    "echelon": "xx",
+    "kind": "airborne",
+    "drawn": "dashed",
+    "box": [
+     -0.277,
+     49.247
+    ],
+    "dot": null,
+    "near": "Ouistre-ham 南東",
+    "conf": "clear",
+    "note": "parachute-type symbol"
+   },
+   {
+    "label": "21",
+    "echelon": "xx",
+    "kind": "armoured",
+    "drawn": "hatched",
+    "box": [
+     -0.345,
+     49.212
+    ],
+    "dot": null,
+    "near": "Caen 北",
+    "conf": "clear",
+    "note": "oval hatched"
+   },
+   {
+    "label": "716 (REMNANTS)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.338,
+     49.137
+    ],
+    "dot": null,
+    "near": "Caen 南",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "346",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.177,
+     49.169
+    ],
+    "dot": null,
+    "near": "Argences 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "711 (ELEMENTS)",
+    "echelon": "xx",
+    "kind": "infantry",
+    "drawn": "hatched",
+    "box": [
+     -0.169,
+     49.249
+    ],
+    "dot": null,
+    "near": "Colombelles 東北東",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "XII",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.621,
+     49.3
+    ],
+    "dot": null,
+    "near": "Crepon 西",
+    "conf": "clear",
+    "note": "dashed frame, roman XII, xxx above; stacked with the next two inside one larger dashed outline"
+   },
+   {
+    "label": "XXX",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.619,
+     49.27
+    ],
+    "dot": null,
+    "near": "Bayeux 東",
+    "conf": "clear",
+    "note": "dashed frame; text XXX"
+   },
+   {
+    "label": "VIII (TAC)",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.565,
+     49.279
+    ],
+    "dot": null,
+    "near": "Crepon 南東",
+    "conf": "rough",
+    "note": "dashed frame; the word TAC written above/left of it"
+   },
+   {
+    "label": "TWENTY ONE",
+    "echelon": "xxxxx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.608,
+     49.345
+    ],
+    "dot": null,
+    "near": "Port en B. 東",
+    "conf": "clear",
+    "note": "five x above; army group"
+   },
+   {
+    "label": "SECOND",
+    "echelon": "xxxx",
+    "kind": "other",
+    "drawn": "dashed",
+    "box": [
+     -0.546,
+     49.33
+    ],
+    "dot": null,
+    "near": "Crepon 北",
+    "conf": "clear",
+    "note": ""
+   },
+   {
+    "label": "XXX (bold, no frame)",
+    "echelon": "xxx",
+    "kind": "other",
+    "drawn": "solid",
+    "box": [
+     -0.532,
+     49.366
+    ],
+    "dot": null,
+    "near": "Crepon 北",
+    "conf": "unsure",
+    "note": "heavy lettering XXX with bars above and below, no box; could be a corps boundary label rather than a unit"
+   }
+  ],
+  "notes": "Two front segments: (1) Cherbourg: ticked line from the west coast near Flottemanville, bumps (north bump near Tourlaville/Octeville, southward dip near 79, north bulge around 4), ends in a hook on land south of the 319 A/T box; (2) main line from the Passage de la Déroute coast south of Barneville, around a pocket holding hatched 77/91/265 (ticks point outward, toward the solid-box side), SE past 82 and 101 to Carentan, south around 30, 29 and 352 near St. Lo, a deep southern bulge near [-0.87,49.085], a narrow salient (finger) at lon -0.75 between a thick boundary and the line, then east past Tilly (a tooth at about [-0.65,49.16]), a loop around CDN 3 near Carpiquet, east to Caen, and a narrow southern finger at Colombelles ending near [-0.21,49.29]. Ticks always point toward the Allied-style boxes. NOT counted as front (thick lines with xxx marks or labels): plain thick line from the Barneville coast east to Ste Mere Eglise with 'xxx' marks and a stacked VII / xxx / VIII label (boundary); diagonal line from Carentan to the Vire inlet with 'VII + XIX' label; lines labelled 'XIX xx V' south of Isigny; two long north-south thick lines near Isigny/Treviares; '9 / 79' and '79 / 4' crossed lines south of Cherbourg; 'FIRST U.S. xxxx SECOND BR.' long north-south line at lon about -0.75 to -0.57 (partly merges with the front at the southern salient); '3CDN xx 3BR' line at lon about -0.36; a thick line through 12 SS/Lehr region. Many small figure-eight marks near the coast, meaning unknown. Where thick lines merge with the front (St. Lo, the finger at lon -0.75, Carpiquet) the exact front path is rough (0.02 deg). Dots for several units are the ends of long poles, not clear round dots."
+ }
+}

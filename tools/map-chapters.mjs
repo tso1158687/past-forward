@@ -795,6 +795,99 @@ const STALINGRAD_1942 = {
   },
 };
 
+/** The Normandy campaign, June 1944 (skeleton). */
+const NORMANDY_1944 = {
+  /** Cotentin peninsula to Caen, the Bay of the Seine to the Channel. Degrees, WGS84. */
+  bounds: { west: -2.0, east: 0.25, south: 48.8, north: 49.9 },
+  /** The region is about 160 km across, a fifth of the other chapters', so it is drawn larger. */
+  mapScale: 5,
+  /** At five times the size a zoom-8 pixel is far too coarse; zoom 10 is about 0.1 km a pixel. */
+  tileZoom: 10,
+  /** At this zoom the bocage and the fields show as a grain; flat ground is smoothed. */
+  calmFlats: FLAT_GROUND,
+  /**
+   * The marshes of the Douve and the Taute around Carentan lie at sea level and show in the
+   * elevation data as open water. No lake here counts as water; where the Germans had flooded
+   * these valleys in 1944 is not drawn.
+   */
+  landMask: { lakes: [] },
+  /**
+   * Natural Earth's rivers are too coarse at this scale, so every waterway comes from
+   * OpenStreetMap.
+   */
+  naturalEarthRivers: false,
+  waterways: [
+    // OpenStreetMap relation ids, found by name with Overpass. The larger rivers get a lower rank
+    // (drawn wider), the small ones the default. Drôme: the one in Calvados, not the one near
+    // Saint-Lô (relation 4114683).
+    { name: 'Orne', relation: 1075690, scaleRank: 7 },
+    { name: 'Canal de Caen à la Mer', relation: 7403018, scaleRank: 9 },
+    { name: 'Dives', relation: 136211, scaleRank: 9 },
+    { name: 'Seulles', relation: 1259838, scaleRank: 10 },
+    { name: 'Aure', relation: 1593549, scaleRank: 10 },
+    { name: 'Vire', relation: 1260107, scaleRank: 8 },
+    { name: 'Taute', relation: 2889859, scaleRank: 10 },
+    { name: 'Douve', relation: 379638, scaleRank: 9 },
+    { name: 'Merderet', relation: 3045050 },
+    { name: 'Odon', relation: 2868508 },
+    { name: 'Drôme', relation: 2868498 },
+  ],
+  /** The whole map lies inside France: no border crosses it. */
+  borders: { source: 'natural-earth', lines: [] },
+  /**
+   * The lines open in June 1944 that still have track to follow: the Paris–Cherbourg line from
+   * Lisieux, the Lison–Lamballe line down to Folligny, the Paris–Granville line from Flers, the
+   * Mézidon–Argentan line and the two lines to Trouville-Deauville. The branches that are lifted
+   * or disused today are not drawn. Recorded in docs/research/normandy-railways.md.
+   */
+  railways: {
+    researchDocument: 'docs/research/normandy-railways.md',
+    lines: [
+      {
+        id: 'paris-cherbourg',
+        // Lisieux, Mézidon-Canon, Moult - Argences, Frénouville - Cagny, Caen, Bretteville-Norrey,
+        // Audrieu, Bayeux, Le Molay-Littry, Lison, Carentan, Valognes, Cherbourg. Carentan is the
+        // station's main entrance, Valognes and Cherbourg the node nearest the building's centre:
+        // those stations are mapped as buildings, not as nodes. Between Valognes and Cherbourg the
+        // track swings south-west round Sottevast (28 km of track for 17 km straight, over the
+        // limit), so a node on the line there (2603501473, 49.529 N 1.598 W, no station) is listed.
+        stations: [
+          5310242686, 11135900285, 3467078193, 3467074093, 5598384401, 2015018013, 3467066693,
+          5598395305, 4966009012, 8862955467, 13471031353, 13287370779, 2603501473, 10923682785,
+        ],
+      },
+      {
+        id: 'lison-folligny',
+        // Lison, Pont-Hébert, Saint-Lô, Coutances, Folligny (Pont-Hébert and Saint-Lô: building nodes)
+        stations: [8862955467, 2351574923, 474407814, 8862955466, 12107173238],
+      },
+      {
+        id: 'paris-granville',
+        // Flers, Vire, Saint-Sever, Villedieu-les-Poêles, Folligny, Granville
+        stations: [13271119899, 5307181730, 5606597266, 13270982143, 12107173238, 13236290404],
+      },
+      {
+        id: 'mezidon-argentan',
+        // Mézidon-Canon, Saint-Pierre-sur-Dives, Argentan
+        stations: [11135900285, 3467079293, 13239075826],
+      },
+      {
+        id: 'lisieux-trouville',
+        // Lisieux, Pont-l'Évêque (building node), Trouville - Deauville
+        stations: [5310242686, 8459248768, 5586374035],
+      },
+      {
+        id: 'dives-trouville',
+        // Trouville - Deauville, Blonville-sur-Mer, Villers-sur-Mer, Houlgate, Dives - Cabourg.
+        // The track leaves Trouville to the south-east and comes back west (8 km of track for 5 km
+        // straight to Blonville, over the limit), so a node on the line there (6237206665,
+        // 49.329 N 0.078 E, no station) is listed.
+        stations: [5586374035, 6237206665, 773868867, 2003105196, 5558800184, 3467070893],
+      },
+    ],
+  },
+};
+
 export const MAP_CHAPTERS = {
   'minsk-1941': MINSK_1941,
   'france-1940': FRANCE_1940,
@@ -803,4 +896,5 @@ export const MAP_CHAPTERS = {
   'nanjing-1937': NANJING_1937,
   'wuhan-1938': WUHAN_1938,
   'stalingrad-1942': STALINGRAD_1942,
+  'normandy-1944': NORMANDY_1944,
 };

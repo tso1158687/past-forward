@@ -934,7 +934,9 @@ async function bakeRailways() {
   const stationIds = [...new Set(RAILWAYS.flatMap((railway) => railway.stations))];
   const stationsResponse = await queryOsm(
     `[out:json][timeout:60];node(id:${stationIds.join(',')});out;`,
-    `osm/stations-${stationIds.length}.json`,
+    // The chapter is part of the name: two chapters with the same number of stations (Wuhan and
+    // Normandy both list 31) would otherwise read each other's cached answer.
+    `osm/stations-${CHAPTER_ID}-${stationIds.length}.json`,
   );
   const stations = new Map(
     stationsResponse.elements.map((node) => [

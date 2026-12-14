@@ -1,0 +1,284 @@
+{
+ "0607": {
+  "readers": [
+   "A1",
+   "B2"
+  ],
+  "lengthKm": 86.0,
+  "meanKm": 0.26,
+  "apart": [
+   {
+    "reader": "B",
+    "from": [
+     -1.131,
+     49.652
+    ],
+    "to": [
+     -1.219,
+     49.505
+    ],
+    "worstKm": 20.7,
+    "ruling": "left out: B 組把猶他那一圈粗線的北端一路讀到海面上的黑色塗銷條；那一段是從塗銷條拉下來的兩條細引線之一，不是戰線。圈的北端到聖馬爾庫夫一帶的海邊為止。"
+   }
+  ],
+  "doubledBackKm": 0.0
+ },
+ "0608": {
+  "readers": [
+   "A1",
+   "B3"
+  ],
+  "lengthKm": 118.9,
+  "meanKm": 0.21,
+  "apart": [],
+  "doubledBackKm": 0.1
+ },
+ "0609": {
+  "readers": [
+   "A2",
+   "B4"
+  ],
+  "lengthKm": 136.0,
+  "meanKm": 0.26,
+  "apart": [],
+  "doubledBackKm": 0.3
+ },
+ "0610": {
+  "readers": [
+   "A2",
+   "B5"
+  ],
+  "lengthKm": 125.4,
+  "meanKm": 0.27,
+  "apart": [],
+  "doubledBackKm": 0.0
+ },
+ "0611": {
+  "readers": [
+   "A2",
+   "B6"
+  ],
+  "lengthKm": 150.8,
+  "meanKm": 0.26,
+  "apart": [
+   {
+    "reader": "A",
+    "from": [
+     -0.158,
+     49.31
+    ],
+    "to": [
+     -0.123,
+     49.32
+    ],
+    "worstKm": 5.9,
+    "ruling": "left out: 帶刺的線沿奧恩河以東往北，在梅維爾—弗朗瑟維爾一帶到海邊為止。A 組從線頭再往東北讀到「SS 1」虛線框的那一段，是那個框的細引線，不是戰線。"
+   }
+  ],
+  "doubledBackKm": 0.2
+ },
+ "0612": {
+  "readers": [
+   "A3",
+   "B7"
+  ],
+  "lengthKm": 142.5,
+  "meanKm": 0.18,
+  "apart": [],
+  "doubledBackKm": 0.0
+ },
+ "0613": {
+  "readers": [
+   "A3",
+   "B8"
+  ],
+  "lengthKm": 153.4,
+  "meanKm": 0.17,
+  "apart": [],
+  "doubledBackKm": 1.4
+ },
+ "0614": {
+  "readers": [
+   "A3",
+   "B9"
+  ],
+  "lengthKm": 153.3,
+  "meanKm": 0.23,
+  "apart": [],
+  "doubledBackKm": 0.2
+ },
+ "0615": {
+  "readers": [
+   "A4",
+   "B1"
+  ],
+  "lengthKm": 154.1,
+  "meanKm": 0.28,
+  "apart": [],
+  "doubledBackKm": 0.0
+ },
+ "0616": {
+  "readers": [
+   "A4",
+   "B2"
+  ],
+  "lengthKm": 161.2,
+  "meanKm": 0.27,
+  "apart": [],
+  "doubledBackKm": 7.5
+ },
+ "0617": {
+  "readers": [
+   "A4",
+   "B3"
+  ],
+  "lengthKm": 175.3,
+  "meanKm": 0.31,
+  "apart": [
+   {
+    "reader": "B",
+    "from": [
+     -0.712,
+     49.139
+    ],
+    "to": [
+     -0.702,
+     49.14
+    ],
+    "worstKm": 3.3,
+    "ruling": "B: 科蒙以東：帶刺的線在美英兩軍分界線上斷開，分界線東側另起一段，先往東北、再折向東、再折向北，繞過英國第 7 裝甲師的符號。A 組從科蒙直接連到符號左緣，沒有跟著墨線。分界線兩側兩段線頭相距約 2 公里，圖上沒有畫線，這裡用直線接上。"
+   }
+  ],
+  "doubledBackKm": 0.0
+ },
+ "0618": {
+  "readers": [
+   "A5",
+   "B4"
+  ],
+  "lengthKm": 191.7,
+  "meanKm": 0.23,
+  "apart": [],
+  "doubledBackKm": 0.0
+ },
+ "0619": {
+  "readers": [
+   "A5",
+   "B5"
+  ],
+  "lengthKm": 194.6,
+  "meanKm": 0.36,
+  "apart": [],
+  "doubledBackKm": 7.0
+ },
+ "0620": {
+  "readers": [
+   "A5",
+   "B6"
+  ],
+  "lengthKm": 211.2,
+  "meanKm": 0.27,
+  "apart": [],
+  "doubledBackKm": 0.5
+ },
+ "0621": {
+  "readers": [
+   "A6",
+   "B7"
+  ],
+  "lengthKm": 221.1,
+  "meanKm": 0.2,
+  "apart": [],
+  "doubledBackKm": 0.1
+ },
+ "0622": {
+  "readers": [
+   "A6",
+   "B8"
+  ],
+  "lengthKm": 225.6,
+  "meanKm": 0.18,
+  "apart": [],
+  "doubledBackKm": 0.0
+ },
+ "0623": {
+  "readers": [
+   "A6",
+   "B9"
+  ],
+  "lengthKm": 222.5,
+  "meanKm": 0.19,
+  "apart": [],
+  "doubledBackKm": 0.0
+ },
+ "0624": {
+  "readers": [
+   "A7",
+   "B1"
+  ],
+  "lengthKm": 210.2,
+  "meanKm": 0.3,
+  "apart": [],
+  "doubledBackKm": 4.3
+ },
+ "0625": {
+  "readers": [
+   "A7",
+   "B2"
+  ],
+  "lengthKm": 207.6,
+  "meanKm": 0.43,
+  "apart": [],
+  "doubledBackKm": 3.8
+ },
+ "0626": {
+  "readers": [
+   "A7",
+   "B3"
+  ],
+  "lengthKm": 204.1,
+  "meanKm": 0.34,
+  "apart": [],
+  "doubledBackKm": 9.0
+ },
+ "0627": {
+  "readers": [
+   "A8",
+   "B4"
+  ],
+  "lengthKm": 189.8,
+  "meanKm": 0.26,
+  "apart": [],
+  "doubledBackKm": 2.0
+ },
+ "0628": {
+  "readers": [
+   "A8",
+   "B5"
+  ],
+  "lengthKm": 163.3,
+  "meanKm": 0.27,
+  "apart": [],
+  "doubledBackKm": 3.9
+ },
+ "0629": {
+  "readers": [
+   "A9",
+   "B6"
+  ],
+  "lengthKm": 165.0,
+  "meanKm": 0.23,
+  "apart": [],
+  "doubledBackKm": 0.0
+ },
+ "0630": {
+  "readers": [
+   "A9",
+   "B7"
+  ],
+  "lengthKm": 162.2,
+  "meanKm": 0.21,
+  "apart": [],
+  "doubledBackKm": 0.0
+ }
+}

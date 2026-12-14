@@ -9,6 +9,7 @@ export const CHAPTER_IDS: readonly ChapterId[] = [
   'nanjing-1937',
   'wuhan-1938',
   'stalingrad-1942',
+  'normandy-1944',
 ];
 
 /** The chapter shown when the address names none, or one that does not exist. */
@@ -31,6 +32,8 @@ const LOADERS: Readonly<Record<ChapterId, () => Promise<Chapter>>> = {
   'wuhan-1938': () => import('../scenarios/wuhan-1938/chapter').then((file) => file.WUHAN_CHAPTER),
   'stalingrad-1942': () =>
     import('../scenarios/stalingrad-1942/chapter').then((file) => file.STALINGRAD_CHAPTER),
+  'normandy-1944': () =>
+    import('../scenarios/normandy-1944/chapter').then((file) => file.NORMANDY_CHAPTER),
 };
 
 /** The chapter a name stands for; the default one when the name is missing or unknown. */

@@ -44,7 +44,14 @@ export type Faction =
   | 'chinese'
   | 'japanese'
   | 'romanian'
-  | 'italian';
+  | 'italian'
+  | 'american'
+  | 'canadian'
+  /**
+   * The western Allies as a whole. Only a chapter's `attacker` may be this; no piece belongs to it,
+   * because the pieces are American, British or Canadian.
+   */
+  | 'allied';
 
 /** What kind of formation a unit is; decides the symbol on its piece. */
 /**
@@ -54,7 +61,15 @@ export type Faction =
  * force, and the Chinese corps (軍) and army group (集團軍).
  */
 export type UnitType =
-  'motorized-corps' | 'army' | 'division' | 'detachment' | 'landing-force' | 'corps' | 'army-group';
+  | 'motorized-corps'
+  | 'army'
+  | 'division'
+  | 'detachment'
+  | 'landing-force'
+  | 'corps'
+  | 'army-group'
+  | 'armoured-division'
+  | 'airborne-division';
 
 export interface MilitaryUnit {
   readonly id: string;

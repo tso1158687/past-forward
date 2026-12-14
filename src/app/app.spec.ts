@@ -6,6 +6,7 @@ import { HistoricalBorder } from './core/history/scenario';
 import { City } from './data/map/city';
 import { FRANCE_CHAPTER } from './data/scenarios/france-1940/chapter';
 import { NANJING_CHAPTER } from './data/scenarios/nanjing-1937/chapter';
+import { NORMANDY_CHAPTER } from './data/scenarios/normandy-1944/chapter';
 import { SHANGHAI_CHAPTER } from './data/scenarios/shanghai-1937/chapter';
 import { STALINGRAD_CHAPTER } from './data/scenarios/stalingrad-1942/chapter';
 import { VYAZMA_CHAPTER } from './data/scenarios/vyazma-1941/chapter';
@@ -363,6 +364,7 @@ describe('App', () => {
       '?chapter=nanjing-1937',
       '?chapter=wuhan-1938',
       '?chapter=stalingrad-1942',
+      '?chapter=normandy-1944',
     ]);
     expect(links[0].textContent).toContain('法國戰役');
     expect(links[1].textContent).toContain('颱風行動');
@@ -679,6 +681,7 @@ describe('App on the Vyazma chapter', () => {
       '?chapter=nanjing-1937',
       '?chapter=wuhan-1938',
       '?chapter=stalingrad-1942',
+      '?chapter=normandy-1944',
     ]);
   });
 
@@ -753,6 +756,7 @@ describe('App on the Shanghai chapter', () => {
       '?chapter=nanjing-1937',
       '?chapter=wuhan-1938',
       '?chapter=stalingrad-1942',
+      '?chapter=normandy-1944',
     ]);
   });
 
@@ -833,6 +837,7 @@ describe('App on the Nanjing chapter', () => {
       '?chapter=shanghai-1937',
       '?chapter=wuhan-1938',
       '?chapter=stalingrad-1942',
+      '?chapter=normandy-1944',
     ]);
   });
 
@@ -902,6 +907,7 @@ describe('App on the Wuhan chapter', () => {
       '?chapter=shanghai-1937',
       '?chapter=nanjing-1937',
       '?chapter=stalingrad-1942',
+      '?chapter=normandy-1944',
     ]);
   });
 
@@ -965,6 +971,7 @@ describe('App on the Stalingrad chapter', () => {
       '?chapter=shanghai-1937',
       '?chapter=nanjing-1937',
       '?chapter=wuhan-1938',
+      '?chapter=normandy-1944',
     ]);
   });
 
@@ -996,5 +1003,97 @@ describe('App on the Stalingrad chapter', () => {
     store.seek(3.5);
     await fixture.whenStable();
     expect(map.situation()?.frontLabel).toBe('德軍戰線（7月17日晚的估計）');
+  });
+});
+
+describe('App on the Normandy chapter', () => {
+  async function render() {
+    TestBed.overrideProvider(CURRENT_CHAPTER, { useValue: NORMANDY_CHAPTER });
+    TestBed.overrideComponent(App, {
+      remove: { imports: [MapView] },
+      add: { imports: [MapViewStub] },
+    });
+    const fixture = TestBed.createComponent(App);
+    await fixture.whenStable();
+    const element = fixture.nativeElement as HTMLElement;
+    const map = fixture.debugElement.children
+      .map((child) => child.componentInstance as unknown)
+      .find((instance): instance is MapViewStub => instance instanceof MapViewStub)!;
+    return { fixture, element, map, store: TestBed.inject(TimelineStore) };
+  }
+
+  it('shows the chapter, its own notice and the way to the other chapters', async () => {
+    const { element } = await render();
+    expect(element.querySelector('h1')?.textContent).toContain('諾曼第登陸');
+    const notice = element.querySelector('.data-notice')?.textContent;
+    expect(notice).toContain('是盟軍情報當晚的判斷，不是德軍自己的紀錄');
+    expect(notice).toContain('只照加拿大官方戰史的原句寫');
+    expect(notice).not.toContain('資料還在查證中');
+    const links = [...element.querySelectorAll<HTMLAnchorElement>('.chapter-menu a')];
+    expect(links.map((link) => link.getAttribute('href'))).toEqual([
+      '?chapter=minsk-1941',
+      '?chapter=france-1940',
+      '?chapter=vyazma-1941',
+      '?chapter=shanghai-1937',
+      '?chapter=nanjing-1937',
+      '?chapter=wuhan-1938',
+      '?chapter=stalingrad-1942',
+    ]);
+  });
+
+  it('offers the chapter in the menu of another chapter, with an address that opens it', async () => {
+    TestBed.overrideProvider(CURRENT_CHAPTER, { useValue: STALINGRAD_CHAPTER });
+    TestBed.overrideComponent(App, {
+      remove: { imports: [MapView] },
+      add: { imports: [MapViewStub] },
+    });
+    const fixture = TestBed.createComponent(App);
+    await fixture.whenStable();
+    const links = [
+      ...(fixture.nativeElement as HTMLElement).querySelectorAll<HTMLAnchorElement>(
+        '.chapter-menu a',
+      ),
+    ];
+    const link = links.find(
+      (candidate) => candidate.getAttribute('href') === '?chapter=normandy-1944',
+    );
+    expect(link?.textContent).toContain('諾曼第登陸（1944）');
+  });
+
+  it('plays the 25 days from 6 June 1944 with the places of this chapter and no border', async () => {
+    const { element, map, store } = await render();
+    expect(store.scenario).toBe(NORMANDY_CHAPTER.scenario);
+    expect(element.querySelector('app-timeline-bar')?.textContent).toContain('1944年6月6日');
+    expect(map.cities().map((city) => city.id)).toContain('caen');
+    expect(map.borders()).toEqual([]);
+  });
+
+  it('opens on 6 June with the nine divisions that landed and the German formations a history places that day', async () => {
+    const { fixture, map, store } = await render();
+    const pieceOf = (id: string) => map.units().find((unit) => unit.id === id);
+    const allied = map.units().filter((unit) => !unit.id.startsWith('de-'));
+    expect(allied.map((unit) => unit.id).sort()).toEqual(
+      ['ca-3', 'gb-3', 'gb-50', 'gb-6ab', 'us-1', 'us-101ab', 'us-29', 'us-4', 'us-82ab'].sort(),
+    );
+    expect(pieceOf('us-1')?.number).toBe('1');
+    expect(pieceOf('de-21pz')?.number).toBe('21');
+    // 20 June: the divisions that came ashore later are on the map, placed by their symbols.
+    store.seek(14.5);
+    await fixture.whenStable();
+    expect(pieceOf('us-9')?.basis).toBe('estimated');
+    expect(pieceOf('gb-7ad')?.basis).toBe('estimated');
+    // The 3rd British Division is told on the sheets of 22 and 27 June, not between.
+    store.seek(18.5);
+    await fixture.whenStable();
+    expect(pieceOf('gb-3')?.basis).toBe('interpolated');
+  });
+
+  it('shows the Allied line of that evening, and from 18 June the Germans cut off in the Cotentin', async () => {
+    const { fixture, map, store } = await render();
+    expect(map.situation()?.frontLabel).toBe('盟軍戰線（估計）');
+    expect(map.situation()?.pockets).toEqual([]);
+    store.seek(12.5);
+    await fixture.whenStable();
+    expect(map.situation()?.pockets.length).toBeGreaterThan(0);
   });
 });

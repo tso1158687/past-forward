@@ -1,0 +1,8144 @@
+{
+ "0607": {
+  "readers": [
+   "A1",
+   "B2"
+  ],
+  "used": [
+   {
+    "id": "de-709",
+    "at": [
+     -1.44,
+     49.558
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.207,
+     49.441
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.315,
+     49.398
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.266,
+     49.37
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.427,
+     49.295
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.7
+   },
+   {
+    "id": "de-243",
+    "at": [
+     -1.632,
+     49.413
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.6
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.651,
+     49.191
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.248,
+     49.245
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.22,
+     49.153
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   }
+  ],
+  "left": [
+   {
+    "symbol": "29 solid",
+    "at": [
+     -0.845,
+     49.438
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "50 dashed",
+    "at": [
+     -0.504,
+     49.383
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "3 dashed",
+    "at": [
+     -0.365,
+     49.463
+    ],
+    "why": "at sea"
+   }
+  ]
+ },
+ "0608": {
+  "readers": [
+   "A1",
+   "B3"
+  ],
+  "used": [
+   {
+    "id": "de-709",
+    "at": [
+     -1.438,
+     49.577
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.363,
+     49.47
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-243",
+    "at": [
+     -1.632,
+     49.413
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.9
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.651,
+     49.191
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 1.1
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.693,
+     49.072
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.351,
+     49.117
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.6
+   }
+  ],
+  "left": [
+   {
+    "symbol": "4 solid",
+    "at": [
+     -1.043,
+     49.583
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "29 solid",
+    "at": [
+     -0.942,
+     49.63
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "82 solid",
+    "at": [
+     -1.046,
+     49.499
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "90 solid",
+    "at": [
+     -1.159,
+     49.464
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "101 solid",
+    "at": [
+     -1.046,
+     49.461
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "2 solid",
+    "at": [
+     -0.735,
+     49.716
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "1 solid",
+    "at": [
+     -0.738,
+     49.582
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "7 dashed",
+    "at": [
+     -0.552,
+     49.483
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "50 dashed",
+    "at": [
+     -0.546,
+     49.39
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "3 dashed",
+    "at": [
+     -0.355,
+     49.424
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "3 dashed",
+    "at": [
+     -0.1,
+     49.718
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "6 dashed",
+    "at": [
+     -0.1,
+     49.516
+    ],
+    "why": "at sea"
+   }
+  ]
+ },
+ "0609": {
+  "readers": [
+   "A2",
+   "B4"
+  ],
+  "used": [
+   {
+    "id": "de-709",
+    "at": [
+     -1.451,
+     49.558
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-243",
+    "at": [
+     -1.632,
+     49.413
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.381,
+     49.407
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-fjr6",
+    "at": [
+     -1.216,
+     49.296
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.303,
+     49.468
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.243,
+     49.469
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.297,
+     49.435
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.224,
+     49.403
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.903,
+     49.381
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.063,
+     49.358
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.851,
+     49.367
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -0.902,
+     49.284
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.603,
+     49.207
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-711",
+    "at": [
+     0.1,
+     49.215
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.251,
+     49.102
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.374,
+     49.082
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.673,
+     49.269
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.8
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.481,
+     49.324
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.417,
+     49.281
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.248,
+     49.245
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.567,
+     49.268
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   }
+  ],
+  "left": [
+   {
+    "symbol": "4 solid",
+    "at": [
+     -1.19,
+     49.463
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "7 dashed",
+    "at": [
+     -0.613,
+     49.386
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "3 dashed",
+    "at": [
+     -0.391,
+     49.376
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "3 dashed",
+    "at": [
+     -0.359,
+     49.258
+    ],
+    "why": "cannot tell which division"
+   },
+   {
+    "symbol": "3 dashed",
+    "at": [
+     -0.309,
+     49.285
+    ],
+    "why": "cannot tell which division"
+   }
+  ]
+ },
+ "0610": {
+  "readers": [
+   "A2",
+   "B5"
+  ],
+  "used": [
+   {
+    "id": "de-709",
+    "at": [
+     -1.387,
+     49.511
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-243",
+    "at": [
+     -1.445,
+     49.43
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.8
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.445,
+     49.378
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 1.1
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.303,
+     49.468
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.343,
+     49.385
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.233,
+     49.344
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.331,
+     49.361
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -0.984,
+     49.378
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.919,
+     49.383
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 2.2
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.865,
+     49.355
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -0.925,
+     49.268
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.9
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.483,
+     49.231
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.414,
+     49.233
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.673,
+     49.269
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.359,
+     49.196
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.494,
+     49.165
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-711",
+    "at": [
+     -0.174,
+     49.245
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.197,
+     49.213
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   }
+  ],
+  "left": [
+   {
+    "symbol": "9 solid",
+    "at": [
+     -1.21,
+     49.502
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "1 solid",
+    "at": [
+     -0.81,
+     49.373
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "49 dashed",
+    "at": [
+     -0.656,
+     49.372
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "7 dashed",
+    "at": [
+     -0.587,
+     49.362
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "3 dashed",
+    "at": [
+     -0.343,
+     49.23
+    ],
+    "why": "cannot tell which division"
+   },
+   {
+    "symbol": "3 dashed",
+    "at": [
+     -0.316,
+     49.255
+    ],
+    "why": "cannot tell which division"
+   }
+  ]
+ },
+ "0611": {
+  "readers": [
+   "A2",
+   "B6"
+  ],
+  "used": [
+   {
+    "id": "de-709",
+    "at": [
+     -1.426,
+     49.525
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-9",
+    "at": [
+     -1.295,
+     49.479
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.387,
+     49.471
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.9
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.377,
+     49.377
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.343,
+     49.385
+    ],
+    "staffed": true,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.269,
+     49.347
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.919,
+     49.383
+    ],
+    "staffed": true,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.92,
+     49.202
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.7
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.807,
+     49.352
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.042,
+     49.254
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.6
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -0.956,
+     49.094
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-243",
+    "at": [
+     -1.445,
+     49.43
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.445,
+     49.378
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.585,
+     49.161
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.72,
+     49.261
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.591,
+     49.207
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.454,
+     49.294
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.43,
+     49.294
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-3",
+    "at": [
+     -0.295,
+     49.284
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.359,
+     49.196
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.45,
+     49.191
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.197,
+     49.213
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.8
+   }
+  ],
+  "left": [
+   {
+    "symbol": "29 solid",
+    "at": [
+     -0.974,
+     49.435
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "49 dashed",
+    "at": [
+     -0.671,
+     49.38
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "3 dashed",
+    "at": [
+     -0.32,
+     49.234
+    ],
+    "why": "cannot tell which division"
+   }
+  ]
+ },
+ "0612": {
+  "readers": [
+   "A3",
+   "B7"
+  ],
+  "used": [
+   {
+    "id": "us-9",
+    "at": [
+     -1.277,
+     49.406
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.306,
+     49.465
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-709",
+    "at": [
+     -1.426,
+     49.525
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.363,
+     49.425
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.343,
+     49.385
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.239,
+     49.319
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-fjr6",
+    "at": [
+     -1.243,
+     49.268
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.007,
+     49.206
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.937,
+     49.177
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.86,
+     49.2
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.799,
+     49.325
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.6
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.635,
+     49.249
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.641,
+     49.219
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.306,
+     49.237
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.235,
+     49.228
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.369,
+     49.237
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.641,
+     49.186
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.712,
+     49.151
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.585,
+     49.161
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.463,
+     49.172
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.359,
+     49.196
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-711",
+    "at": [
+     -0.141,
+     49.23
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.158,
+     49.2
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-243",
+    "at": [
+     -1.48,
+     49.457
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.511,
+     49.362
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-17ss",
+    "at": [
+     -1.004,
+     49.131
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -0.916,
+     49.124
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   }
+  ],
+  "left": [
+   {
+    "symbol": "82 solid",
+    "at": [
+     -1.337,
+     49.578
+    ],
+    "why": "beyond the front"
+   },
+   {
+    "symbol": "90 solid",
+    "at": [
+     -1.337,
+     49.546
+    ],
+    "why": "beyond the front"
+   },
+   {
+    "symbol": "3 dashed",
+    "at": [
+     -0.452,
+     49.246
+    ],
+    "why": "cannot tell which division"
+   }
+  ]
+ },
+ "0613": {
+  "readers": [
+   "A3",
+   "B8"
+  ],
+  "used": [
+   {
+    "id": "de-709",
+    "at": [
+     -1.395,
+     49.52
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.291,
+     49.486
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.343,
+     49.385
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.363,
+     49.425
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "us-9",
+    "at": [
+     -1.31,
+     49.372
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.239,
+     49.319
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.469,
+     49.367
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-77",
+    "at": [
+     -1.577,
+     49.403
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.007,
+     49.206
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-fjr6",
+    "at": [
+     -1.261,
+     49.245
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-17ss",
+    "at": [
+     -1.202,
+     49.23
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.075,
+     49.169
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.901,
+     49.081
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.937,
+     49.177
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.882,
+     49.18
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.817,
+     49.131
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.589,
+     49.136
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.57,
+     49.18
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.641,
+     49.186
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.714,
+     49.205
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.673,
+     49.256
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.498,
+     49.234
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.306,
+     49.237
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.235,
+     49.228
+    ],
+    "staffed": true,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.359,
+     49.196
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.159,
+     49.249
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-3",
+    "at": [
+     -0.348,
+     49.241
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.6
+   }
+  ],
+  "left": [
+   {
+    "symbol": "2 hatched",
+    "at": [
+     -0.63,
+     49.051
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "6 dashed",
+    "at": [
+     -0.166,
+     49.213
+    ],
+    "why": "beyond the front"
+   },
+   {
+    "symbol": "711 hatched",
+    "at": [
+     -0.129,
+     49.279
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "3 dashed",
+    "at": [
+     -0.279,
+     49.298
+    ],
+    "why": "cannot tell which division"
+   }
+  ]
+ },
+ "0614": {
+  "readers": [
+   "A3",
+   "B9"
+  ],
+  "used": [
+   {
+    "id": "de-709",
+    "at": [
+     -1.395,
+     49.52
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.345,
+     49.466
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.385,
+     49.441
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.377,
+     49.333
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-9",
+    "at": [
+     -1.294,
+     49.341
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.239,
+     49.319
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -0.916,
+     49.382
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.481,
+     49.346
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-77",
+    "at": [
+     -1.474,
+     49.453
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-243",
+    "at": [
+     -1.479,
+     49.486
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.8
+   },
+   {
+    "id": "de-fjr6",
+    "at": [
+     -1.261,
+     49.245
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-17ss",
+    "at": [
+     -1.202,
+     49.23
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.007,
+     49.206
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.937,
+     49.177
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.899,
+     49.151
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.8
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.845,
+     49.118
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.05,
+     49.16
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.901,
+     49.081
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-2pz",
+    "at": [
+     -0.75,
+     49.081
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.677,
+     49.195
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.714,
+     49.205
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.698,
+     49.133
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.585,
+     49.163
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.579,
+     49.239
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.498,
+     49.234
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.463,
+     49.172
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.359,
+     49.196
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.175,
+     49.16
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.286,
+     49.255
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.243,
+     49.247
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-3",
+    "at": [
+     -0.348,
+     49.241
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   }
+  ],
+  "left": [
+   {
+    "symbol": "51 dashed",
+    "at": [
+     -0.177,
+     49.217
+    ],
+    "why": "beyond the front"
+   },
+   {
+    "symbol": "711 hatched",
+    "at": [
+     -0.127,
+     49.246
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "3 dashed",
+    "at": [
+     -0.292,
+     49.272
+    ],
+    "why": "cannot tell which division"
+   }
+  ]
+ },
+ "0615": {
+  "readers": [
+   "A4",
+   "B1"
+  ],
+  "used": [
+   {
+    "id": "de-77",
+    "at": [
+     -1.429,
+     49.487
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.345,
+     49.466
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-79",
+    "at": [
+     -1.317,
+     49.405
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.397,
+     49.408
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.377,
+     49.333
+    ],
+    "staffed": true,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "us-9",
+    "at": [
+     -1.294,
+     49.341
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.239,
+     49.319
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -1.079,
+     49.283
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-17ss",
+    "at": [
+     -1.274,
+     49.258
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.6
+   },
+   {
+    "id": "de-fjr6",
+    "at": [
+     -1.173,
+     49.24
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.075,
+     49.168
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.007,
+     49.206
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.905,
+     49.218
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.899,
+     49.151
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.845,
+     49.118
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.988,
+     49.076
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.698,
+     49.133
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-2pz",
+    "at": [
+     -0.736,
+     49.065
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.585,
+     49.163
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.441,
+     49.195
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.359,
+     49.196
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.714,
+     49.205
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.579,
+     49.239
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.677,
+     49.195
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-15",
+    "at": [
+     -0.54,
+     49.278
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 1.9
+   },
+   {
+    "id": "gb-11ad",
+    "at": [
+     -0.48,
+     49.305
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.498,
+     49.234
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.221,
+     49.205
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.8
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.175,
+     49.16
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.481,
+     49.346
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-243",
+    "at": [
+     -1.514,
+     49.401
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.9
+   },
+   {
+    "id": "gb-3",
+    "at": [
+     -0.348,
+     49.241
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 2.5
+   }
+  ],
+  "left": [
+   {
+    "symbol": "90 solid",
+    "at": [
+     -1.177,
+     49.486
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "79 solid",
+    "at": [
+     -1.146,
+     49.423
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "6 dashed",
+    "at": [
+     -0.238,
+     49.407
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "6 dashed",
+    "at": [
+     -0.222,
+     49.372
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "711 hatched",
+    "at": [
+     -0.165,
+     49.232
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "3 dashed",
+    "at": [
+     -0.307,
+     49.269
+    ],
+    "why": "cannot tell which division"
+   }
+  ]
+ },
+ "0616": {
+  "readers": [
+   "A4",
+   "B2"
+  ],
+  "used": [
+   {
+    "id": "de-77",
+    "at": [
+     -1.429,
+     49.487
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.333,
+     49.489
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-79",
+    "at": [
+     -1.317,
+     49.405
+    ],
+    "staffed": true,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.295,
+     49.295
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.422,
+     49.372
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0.7
+   },
+   {
+    "id": "us-9",
+    "at": [
+     -1.453,
+     49.409
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.391,
+     49.428
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.481,
+     49.346
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-243",
+    "at": [
+     -1.595,
+     49.393
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-kg265",
+    "at": [
+     -1.437,
+     49.304
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.8
+   },
+   {
+    "id": "de-17ss",
+    "at": [
+     -1.274,
+     49.258
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-fjr6",
+    "at": [
+     -1.173,
+     49.24
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-kg275",
+    "at": [
+     -1.197,
+     49.216
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -1.079,
+     49.283
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.007,
+     49.206
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.905,
+     49.218
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.075,
+     49.168
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.899,
+     49.151
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.783,
+     49.224
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.988,
+     49.076
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.698,
+     49.133
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "de-2pz",
+    "at": [
+     -0.736,
+     49.065
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.585,
+     49.163
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.441,
+     49.195
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.359,
+     49.196
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.714,
+     49.205
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.579,
+     49.239
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.649,
+     49.206
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-11ad",
+    "at": [
+     -0.48,
+     49.305
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.498,
+     49.234
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.243,
+     49.247
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.175,
+     49.16
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "gb-3",
+    "at": [
+     -0.348,
+     49.241
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   }
+  ],
+  "left": [
+   {
+    "symbol": "90 solid",
+    "at": [
+     -1.155,
+     49.54
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "9 solid",
+    "at": [
+     -1.155,
+     49.507
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "82 solid",
+    "at": [
+     -1.155,
+     49.476
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "79 solid",
+    "at": [
+     -1.157,
+     49.415
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "15 dashed",
+    "at": [
+     -0.526,
+     49.436
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "51 dashed",
+    "at": [
+     -0.256,
+     49.343
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "6 dashed",
+    "at": [
+     -0.234,
+     49.301
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "711 hatched",
+    "at": [
+     -0.169,
+     49.235
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "3 dashed",
+    "at": [
+     -0.274,
+     49.37
+    ],
+    "why": "cannot tell which division"
+   }
+  ]
+ },
+ "0617": {
+  "readers": [
+   "A4",
+   "B3"
+  ],
+  "used": [
+   {
+    "id": "de-709",
+    "at": [
+     -1.387,
+     49.567
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-77",
+    "at": [
+     -1.429,
+     49.487
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.333,
+     49.489
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.386,
+     49.448
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-79",
+    "at": [
+     -1.401,
+     49.405
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.295,
+     49.295
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.5,
+     49.386
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.7
+   },
+   {
+    "id": "us-9",
+    "at": [
+     -1.605,
+     49.4
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-243",
+    "at": [
+     -1.657,
+     49.355
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.6
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.518,
+     49.338
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -1.065,
+     49.267
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.007,
+     49.206
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.905,
+     49.218
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.899,
+     49.151
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-17ss",
+    "at": [
+     -1.274,
+     49.258
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.095,
+     49.148
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.996,
+     49.094
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-2ss",
+    "at": [
+     -0.934,
+     49.002
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 1
+   },
+   {
+    "id": "de-2pz",
+    "at": [
+     -0.736,
+     49.065
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.698,
+     49.133
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.853,
+     49.117
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.498,
+     49.234
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.579,
+     49.239
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.661,
+     49.2
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.73,
+     49.188
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.585,
+     49.163
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.467,
+     49.178
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.359,
+     49.196
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.243,
+     49.247
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.221,
+     49.205
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.145,
+     49.177
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.8
+   },
+   {
+    "id": "gb-3",
+    "at": [
+     -0.348,
+     49.241
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   }
+  ],
+  "left": [
+   {
+    "symbol": "4 solid",
+    "at": [
+     -1.163,
+     49.55
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "90 solid",
+    "at": [
+     -1.163,
+     49.494
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "79 solid",
+    "at": [
+     -1.162,
+     49.435
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "9 solid",
+    "at": [
+     -1.516,
+     49.476
+    ],
+    "why": "beyond the front"
+   },
+   {
+    "symbol": "50 dashed",
+    "at": [
+     -0.664,
+     49.453
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "15 dashed",
+    "at": [
+     -0.527,
+     49.448
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "51 dashed",
+    "at": [
+     -0.247,
+     49.319
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "6 dashed",
+    "at": [
+     -0.162,
+     49.316
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "711 hatched",
+    "at": [
+     -0.161,
+     49.242
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "3 dashed",
+    "at": [
+     -0.273,
+     49.359
+    ],
+    "why": "cannot tell which division"
+   }
+  ]
+ },
+ "0618": {
+  "readers": [
+   "A5",
+   "B4"
+  ],
+  "used": [
+   {
+    "id": "de-243",
+    "at": [
+     -1.755,
+     49.443
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-9",
+    "at": [
+     -1.632,
+     49.407
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.5,
+     49.386
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.434,
+     49.463
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-77",
+    "at": [
+     -1.518,
+     49.489
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-709",
+    "at": [
+     -1.392,
+     49.534
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.6
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.333,
+     49.489
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.244,
+     49.371
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.043,
+     49.183
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-79",
+    "at": [
+     -1.415,
+     49.365
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.518,
+     49.338
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "de-kg265",
+    "at": [
+     -1.437,
+     49.304
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-kg275",
+    "at": [
+     -1.2,
+     49.251
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -1.125,
+     49.269
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.095,
+     49.148
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.905,
+     49.218
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.889,
+     49.176
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.853,
+     49.117
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.891,
+     49.076
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-2ss",
+    "at": [
+     -0.954,
+     49.014
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.648,
+     49.119
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.585,
+     49.163
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.434,
+     49.205
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.359,
+     49.196
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.145,
+     49.177
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.435,
+     49.278
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.694,
+     49.203
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.579,
+     49.239
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.243,
+     49.247
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.239,
+     49.226
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.6
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.76,
+     49.173
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-3",
+    "at": [
+     -0.348,
+     49.241
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   }
+  ],
+  "left": [
+   {
+    "symbol": "353 hatched",
+    "at": [
+     -1.006,
+     49.117
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "711 hatched",
+    "at": [
+     -0.164,
+     49.255
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "49 dashed",
+    "at": [
+     -0.615,
+     49.473
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "15 dashed",
+    "at": [
+     -0.594,
+     49.436
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "6 dashed",
+    "at": [
+     -0.174,
+     49.322
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "3 dashed",
+    "at": [
+     -0.3,
+     49.326
+    ],
+    "why": "cannot tell which division"
+   }
+  ]
+ },
+ "0619": {
+  "readers": [
+   "A5",
+   "B5"
+  ],
+  "used": [
+   {
+    "id": "de-243",
+    "at": [
+     -1.777,
+     49.526
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-9",
+    "at": [
+     -1.698,
+     49.492
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-79",
+    "at": [
+     -1.538,
+     49.464
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.6
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.434,
+     49.463
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.403,
+     49.498
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.64,
+     49.395
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-77",
+    "at": [
+     -1.604,
+     49.334
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.8
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.518,
+     49.338
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-kg265",
+    "at": [
+     -1.476,
+     49.294
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.305,
+     49.308
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.6
+   },
+   {
+    "id": "de-17ss",
+    "at": [
+     -1.274,
+     49.258
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-kg275",
+    "at": [
+     -1.2,
+     49.251
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -1.125,
+     49.269
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.043,
+     49.183
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.039,
+     49.136
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.891,
+     49.076
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.889,
+     49.176
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.853,
+     49.117
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.758,
+     49.111
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.648,
+     49.119
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "de-2ss",
+    "at": [
+     -0.954,
+     49.014
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.8
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.585,
+     49.163
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.434,
+     49.205
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.359,
+     49.196
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 1
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.222,
+     49.181
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.579,
+     49.239
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.694,
+     49.203
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-11ad",
+    "at": [
+     -0.505,
+     49.257
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.497,
+     49.227
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.289,
+     49.233
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.239,
+     49.226
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-3",
+    "at": [
+     -0.348,
+     49.241
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   }
+  ],
+  "left": [
+   {
+    "symbol": "353 hatched",
+    "at": [
+     -0.995,
+     49.106
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "711 hatched",
+    "at": [
+     -0.171,
+     49.244
+    ],
+    "why": "elements only"
+   }
+  ]
+ },
+ "0620": {
+  "readers": [
+   "A5",
+   "B6"
+  ],
+  "used": [
+   {
+    "id": "us-9",
+    "at": [
+     -1.771,
+     49.575
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-79",
+    "at": [
+     -1.611,
+     49.531
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.393,
+     49.54
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.7
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.434,
+     49.463
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.415,
+     49.339
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.305,
+     49.308
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.405,
+     49.276
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-kg265",
+    "at": [
+     -1.347,
+     49.253
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-17ss",
+    "at": [
+     -1.274,
+     49.258
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-kg275",
+    "at": [
+     -1.163,
+     49.219
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -1.125,
+     49.269
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.043,
+     49.183
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.103,
+     49.131
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-353",
+    "at": [
+     -1.068,
+     49.105
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.984,
+     49.1
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-2ss",
+    "at": [
+     -1.075,
+     49.041
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.955,
+     49.161
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-2pz",
+    "at": [
+     -0.869,
+     49.064
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.827,
+     49.112
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.758,
+     49.111
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.685,
+     49.12
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.579,
+     49.239
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.521,
+     49.153
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.417,
+     49.113
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.327,
+     49.164
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.222,
+     49.181
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-11ad",
+    "at": [
+     -0.505,
+     49.257
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.497,
+     49.227
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.289,
+     49.233
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.21,
+     49.215
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-3",
+    "at": [
+     -0.348,
+     49.241
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   }
+  ],
+  "left": [
+   {
+    "symbol": "43 dashed",
+    "at": [
+     -0.446,
+     49.395
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "GUARDS dashed",
+    "at": [
+     -0.351,
+     49.404
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "15 dashed",
+    "at": [
+     -0.429,
+     49.357
+    ],
+    "why": "at sea"
+   }
+  ]
+ },
+ "0621": {
+  "readers": [
+   "A6",
+   "B7"
+  ],
+  "used": [
+   {
+    "id": "us-9",
+    "at": [
+     -1.791,
+     49.598
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-243",
+    "at": [
+     -1.662,
+     49.599
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-79",
+    "at": [
+     -1.579,
+     49.558
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.475,
+     49.597
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-709",
+    "at": [
+     -1.44,
+     49.64
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.442,
+     49.35
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.384,
+     49.331
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.305,
+     49.308
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-77",
+    "at": [
+     -1.508,
+     49.314
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.405,
+     49.276
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-kg265",
+    "at": [
+     -1.347,
+     49.253
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-kg275",
+    "at": [
+     -1.163,
+     49.219
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -1.125,
+     49.269
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.043,
+     49.183
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.955,
+     49.161
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.889,
+     49.176
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.103,
+     49.131
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-353",
+    "at": [
+     -1.068,
+     49.105
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.984,
+     49.1
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-2ss",
+    "at": [
+     -1.075,
+     49.041
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.827,
+     49.112
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-2pz",
+    "at": [
+     -0.869,
+     49.064
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.758,
+     49.111
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.685,
+     49.12
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.521,
+     49.153
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.417,
+     49.113
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.694,
+     49.203
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.579,
+     49.239
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-11ad",
+    "at": [
+     -0.505,
+     49.257
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.497,
+     49.227
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.289,
+     49.233
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-711",
+    "at": [
+     -0.167,
+     49.273
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.222,
+     49.181
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.327,
+     49.164
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-3",
+    "at": [
+     -0.348,
+     49.241
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   }
+  ],
+  "left": [
+   {
+    "symbol": "43 dashed",
+    "at": [
+     -0.432,
+     49.395
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "15 dashed",
+    "at": [
+     -0.433,
+     49.358
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "GUARDS dashed",
+    "at": [
+     -0.359,
+     49.415
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "51 dashed",
+    "at": [
+     -0.239,
+     49.306
+    ],
+    "why": "at sea"
+   }
+  ]
+ },
+ "0622": {
+  "readers": [
+   "A6",
+   "B8"
+  ],
+  "used": [
+   {
+    "id": "us-9",
+    "at": [
+     -1.791,
+     49.598
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "de-243",
+    "at": [
+     -1.688,
+     49.62
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-79",
+    "at": [
+     -1.579,
+     49.558
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.475,
+     49.597
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-709",
+    "at": [
+     -1.535,
+     49.635
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.451,
+     49.374
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.384,
+     49.331
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.305,
+     49.308
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "de-77",
+    "at": [
+     -1.523,
+     49.349
+    ],
+    "staffed": true,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.604,
+     49.282
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-kg265",
+    "at": [
+     -1.49,
+     49.302
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-17ss",
+    "at": [
+     -1.274,
+     49.258
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-kg275",
+    "at": [
+     -1.163,
+     49.219
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -1.125,
+     49.269
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.074,
+     49.174
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.137,
+     49.145
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-353",
+    "at": [
+     -0.988,
+     49.11
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.955,
+     49.161
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.889,
+     49.176
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.827,
+     49.112
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.905,
+     49.064
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "de-2ss",
+    "at": [
+     -1.031,
+     49.027
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-2pz",
+    "at": [
+     -0.774,
+     49.037
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.646,
+     49.118
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.583,
+     49.157
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.337,
+     49.142
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 1.1
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.718,
+     49.229
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.665,
+     49.195
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.609,
+     49.227
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-11ad",
+    "at": [
+     -0.505,
+     49.257
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.497,
+     49.227
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.289,
+     49.233
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.345,
+     49.213
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.179,
+     49.17
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-3",
+    "at": [
+     -0.348,
+     49.241
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   }
+  ],
+  "left": [
+   {
+    "symbol": "3 solid",
+    "at": [
+     -1.058,
+     49.413
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "43 dashed",
+    "at": [
+     -0.432,
+     49.354
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "GUARDS dashed",
+    "at": [
+     -0.355,
+     49.377
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "51 dashed",
+    "at": [
+     -0.24,
+     49.311
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "711 hatched",
+    "at": [
+     -0.168,
+     49.248
+    ],
+    "why": "elements only"
+   }
+  ]
+ },
+ "0623": {
+  "readers": [
+   "A6",
+   "B9"
+  ],
+  "used": [
+   {
+    "id": "us-9",
+    "at": [
+     -1.791,
+     49.598
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-243",
+    "at": [
+     -1.664,
+     49.654
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-709",
+    "at": [
+     -1.578,
+     49.637
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-79",
+    "at": [
+     -1.579,
+     49.558
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.475,
+     49.597
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.451,
+     49.374
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.384,
+     49.331
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.305,
+     49.308
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.604,
+     49.313
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "de-77",
+    "at": [
+     -1.548,
+     49.333
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-kg265",
+    "at": [
+     -1.49,
+     49.302
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-kg275",
+    "at": [
+     -1.163,
+     49.219
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -1.125,
+     49.269
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.074,
+     49.174
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.137,
+     49.145
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.955,
+     49.161
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.887,
+     49.156
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.827,
+     49.112
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "de-2pz",
+    "at": [
+     -0.746,
+     49.067
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-2ss",
+    "at": [
+     -1.031,
+     49.027
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.735,
+     49.164
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.665,
+     49.195
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.583,
+     49.157
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.646,
+     49.118
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-11ad",
+    "at": [
+     -0.505,
+     49.257
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.497,
+     49.227
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.345,
+     49.213
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.337,
+     49.142
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.21,
+     49.215
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 1.9
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.179,
+     49.17
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.9
+   }
+  ],
+  "left": [
+   {
+    "symbol": "353 hatched",
+    "at": [
+     -0.99,
+     49.109
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "43 dashed",
+    "at": [
+     -0.434,
+     49.356
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "GUARDS dashed",
+    "at": [
+     -0.364,
+     49.401
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "711 hatched",
+    "at": [
+     -0.163,
+     49.246
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "3 solid",
+    "at": [
+     -1.051,
+     49.418
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "17 hatched",
+    "at": [
+     0.168,
+     49.606
+    ],
+    "why": "another formation with this number"
+   }
+  ]
+ },
+ "0624": {
+  "readers": [
+   "A7",
+   "B1"
+  ],
+  "used": [
+   {
+    "id": "us-9",
+    "at": [
+     -1.727,
+     49.606
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.6
+   },
+   {
+    "id": "us-79",
+    "at": [
+     -1.626,
+     49.596
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.7
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.534,
+     49.599
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.7
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.47,
+     49.392
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.354,
+     49.334
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.305,
+     49.308
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "de-17ss",
+    "at": [
+     -1.274,
+     49.258
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -1.073,
+     49.258
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.043,
+     49.178
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.955,
+     49.161
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.887,
+     49.156
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.137,
+     49.145
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "gb-11ad",
+    "at": [
+     -0.505,
+     49.257
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.433,
+     49.264
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.735,
+     49.164
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.264,
+     49.276
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.6
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.275,
+     49.243
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.905,
+     49.064
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.827,
+     49.112
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-2pz",
+    "at": [
+     -0.746,
+     49.067
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   }
+  ],
+  "left": [
+   {
+    "symbol": "83 solid",
+    "at": [
+     -1.135,
+     49.474
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "3 solid",
+    "at": [
+     -1.057,
+     49.422
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "GUARDS dashed",
+    "at": [
+     -0.661,
+     49.383
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "43 dashed",
+    "at": [
+     -0.604,
+     49.359
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "15 dashed",
+    "at": [
+     -0.542,
+     49.392
+    ],
+    "why": "at sea"
+   }
+  ]
+ },
+ "0625": {
+  "readers": [
+   "A7",
+   "B2"
+  ],
+  "used": [
+   {
+    "id": "us-9",
+    "at": [
+     -1.728,
+     49.625
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-79",
+    "at": [
+     -1.626,
+     49.596
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.506,
+     49.631
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "us-83",
+    "at": [
+     -1.219,
+     49.454
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.47,
+     49.392
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.8
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.604,
+     49.313
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-kg265",
+    "at": [
+     -1.49,
+     49.302
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.9
+   },
+   {
+    "id": "de-353",
+    "at": [
+     -1.445,
+     49.23
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 1
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.354,
+     49.334
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.305,
+     49.308
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "de-fjr6",
+    "at": [
+     -1.36,
+     49.271
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -1.073,
+     49.258
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.043,
+     49.178
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.955,
+     49.161
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.887,
+     49.156
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.8
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.137,
+     49.145
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.433,
+     49.264
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.609,
+     49.227
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.665,
+     49.195
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.735,
+     49.164
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.583,
+     49.157
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.264,
+     49.276
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.275,
+     49.243
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.179,
+     49.17
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.337,
+     49.142
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.905,
+     49.064
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.827,
+     49.112
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-2pz",
+    "at": [
+     -0.746,
+     49.067
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-2ss",
+    "at": [
+     -1.031,
+     49.027
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   }
+  ],
+  "left": [
+   {
+    "symbol": "243 hatched",
+    "at": [
+     -1.624,
+     49.671
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "709 hatched",
+    "at": [
+     -1.534,
+     49.679
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "3 solid",
+    "at": [
+     -1.058,
+     49.43
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "GUARDS dashed",
+    "at": [
+     -0.661,
+     49.387
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "43 dashed",
+    "at": [
+     -0.607,
+     49.363
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "15 dashed",
+    "at": [
+     -0.548,
+     49.395
+    ],
+    "why": "at sea"
+   }
+  ]
+ },
+ "0626": {
+  "readers": [
+   "A7",
+   "B3"
+  ],
+  "used": [
+   {
+    "id": "us-9",
+    "at": [
+     -1.728,
+     49.625
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "us-79",
+    "at": [
+     -1.626,
+     49.596
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.506,
+     49.631
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-83",
+    "at": [
+     -1.219,
+     49.454
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.8
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.47,
+     49.392
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "de-77",
+    "at": [
+     -1.548,
+     49.333
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.604,
+     49.313
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-kg265",
+    "at": [
+     -1.49,
+     49.302
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-353",
+    "at": [
+     -1.445,
+     49.23
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.8
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.354,
+     49.334
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.9
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.305,
+     49.308
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "de-fjr6",
+    "at": [
+     -1.36,
+     49.271
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   },
+   {
+    "id": "de-17ss",
+    "at": [
+     -1.274,
+     49.258
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-kg275",
+    "at": [
+     -1.163,
+     49.219
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -1.073,
+     49.258
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-3ad",
+    "at": [
+     -1.078,
+     49.29
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.043,
+     49.178
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.8
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.955,
+     49.161
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.887,
+     49.156
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.137,
+     49.145
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.433,
+     49.264
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-15",
+    "at": [
+     -0.555,
+     49.226
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.595,
+     49.168
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.679,
+     49.168
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.776,
+     49.139
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.522,
+     49.127
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.345,
+     49.213
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.264,
+     49.276
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.275,
+     49.243
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.179,
+     49.17
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.337,
+     49.142
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 1.2
+   },
+   {
+    "id": "de-2ss",
+    "at": [
+     -1.031,
+     49.027
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.905,
+     49.064
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.827,
+     49.112
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-2pz",
+    "at": [
+     -0.746,
+     49.067
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.646,
+     49.118
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   }
+  ],
+  "left": [
+   {
+    "symbol": "243 hatched",
+    "at": [
+     -1.633,
+     49.673
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "709 hatched",
+    "at": [
+     -1.541,
+     49.678
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "GUARDS dashed",
+    "at": [
+     -0.669,
+     49.382
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "43 dashed",
+    "at": [
+     -0.605,
+     49.358
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "711 hatched",
+    "at": [
+     -0.167,
+     49.24
+    ],
+    "why": "elements only"
+   }
+  ]
+ },
+ "0627": {
+  "readers": [
+   "A8",
+   "B4"
+  ],
+  "used": [
+   {
+    "id": "de-243",
+    "at": [
+     -1.745,
+     49.677
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-9",
+    "at": [
+     -1.728,
+     49.625
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "us-79",
+    "at": [
+     -1.626,
+     49.596
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.506,
+     49.631
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.47,
+     49.392
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-77",
+    "at": [
+     -1.548,
+     49.333
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-kg265",
+    "at": [
+     -1.456,
+     49.302
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-353",
+    "at": [
+     -1.445,
+     49.23
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.8
+   },
+   {
+    "id": "us-83",
+    "at": [
+     -1.222,
+     49.358
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.354,
+     49.334
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.305,
+     49.308
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-fjr6",
+    "at": [
+     -1.36,
+     49.271
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-17ss",
+    "at": [
+     -1.274,
+     49.258
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-kg275",
+    "at": [
+     -1.163,
+     49.219
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -1.073,
+     49.258
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "us-3ad",
+    "at": [
+     -1.031,
+     49.226
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.043,
+     49.178
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.137,
+     49.145
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.955,
+     49.161
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 1.3
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.887,
+     49.156
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.905,
+     49.064
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-2ss",
+    "at": [
+     -1.031,
+     49.027
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.827,
+     49.112
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-2pz",
+    "at": [
+     -0.746,
+     49.067
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.646,
+     49.118
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.522,
+     49.127
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.337,
+     49.142
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.179,
+     49.17
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.345,
+     49.213
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "gb-15",
+    "at": [
+     -0.467,
+     49.281
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.433,
+     49.264
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.275,
+     49.243
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.264,
+     49.276
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-11ad",
+    "at": [
+     -0.594,
+     49.23
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.6
+   },
+   {
+    "id": "gb-43",
+    "at": [
+     -0.593,
+     49.199
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.679,
+     49.168
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.595,
+     49.168
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.776,
+     49.139
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-3",
+    "at": [
+     -0.348,
+     49.241
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   }
+  ],
+  "left": [
+   {
+    "symbol": "709 hatched",
+    "at": [
+     -1.62,
+     49.686
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "91 hatched",
+    "at": [
+     -1.591,
+     49.316
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "243 hatched",
+    "at": [
+     -1.61,
+     49.272
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "711 hatched",
+    "at": [
+     -0.159,
+     49.24
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "GUARDS dashed",
+    "at": [
+     -0.654,
+     49.385
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "53 dashed",
+    "at": [
+     -0.596,
+     49.36
+    ],
+    "why": "at sea"
+   }
+  ]
+ },
+ "0628": {
+  "readers": [
+   "A8",
+   "B5"
+  ],
+  "used": [
+   {
+    "id": "us-9",
+    "at": [
+     -1.728,
+     49.625
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-79",
+    "at": [
+     -1.626,
+     49.596
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.522,
+     49.651
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.555,
+     49.396
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.47,
+     49.392
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.604,
+     49.313
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-kg265",
+    "at": [
+     -1.456,
+     49.302
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-353",
+    "at": [
+     -1.445,
+     49.23
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.354,
+     49.334
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-fjr6",
+    "at": [
+     -1.36,
+     49.271
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-17ss",
+    "at": [
+     -1.274,
+     49.258
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "de-kg275",
+    "at": [
+     -1.163,
+     49.219
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 2.1
+   },
+   {
+    "id": "us-3ad",
+    "at": [
+     -1.091,
+     49.293
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.6
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -1.073,
+     49.258
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.043,
+     49.178
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.137,
+     49.145
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.955,
+     49.161
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.887,
+     49.156
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.9
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.905,
+     49.064
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-2ss",
+    "at": [
+     -1.031,
+     49.027
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.827,
+     49.112
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-2pz",
+    "at": [
+     -0.746,
+     49.067
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.646,
+     49.118
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.497,
+     49.092
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-716",
+    "at": [
+     -0.421,
+     49.175
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.179,
+     49.17
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.345,
+     49.213
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-7ad",
+    "at": [
+     -0.776,
+     49.139
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-15",
+    "at": [
+     -0.467,
+     49.281
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.433,
+     49.264
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.275,
+     49.243
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.264,
+     49.276
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-43",
+    "at": [
+     -0.605,
+     49.236
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-11ad",
+    "at": [
+     -0.603,
+     49.201
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.595,
+     49.168
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.679,
+     49.168
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   }
+  ],
+  "left": [
+   {
+    "symbol": "709 hatched",
+    "at": [
+     -1.613,
+     49.689
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "77 hatched",
+    "at": [
+     -1.545,
+     49.331
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "243 hatched",
+    "at": [
+     -1.617,
+     49.264
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "711 hatched",
+    "at": [
+     -0.169,
+     49.239
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "59 dashed",
+    "at": [
+     -0.709,
+     49.359
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "GUARDS dashed",
+    "at": [
+     -0.666,
+     49.386
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "53 dashed",
+    "at": [
+     -0.609,
+     49.359
+    ],
+    "why": "at sea"
+   }
+  ]
+ },
+ "0629": {
+  "readers": [
+   "A9",
+   "B6"
+  ],
+  "used": [
+   {
+    "id": "de-709",
+    "at": [
+     -1.81,
+     49.679
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-9",
+    "at": [
+     -1.728,
+     49.625
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.614,
+     49.532
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-79",
+    "at": [
+     -1.675,
+     49.372
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.555,
+     49.396
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.47,
+     49.392
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.604,
+     49.313
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-kg265",
+    "at": [
+     -1.456,
+     49.302
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-353",
+    "at": [
+     -1.445,
+     49.23
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.354,
+     49.334
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-83",
+    "at": [
+     -1.306,
+     49.298
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-fjr6",
+    "at": [
+     -1.36,
+     49.271
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-kg275",
+    "at": [
+     -1.163,
+     49.219
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-3ad",
+    "at": [
+     -1.091,
+     49.293
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -1.073,
+     49.258
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.043,
+     49.178
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.955,
+     49.161
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.887,
+     49.156
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.137,
+     49.145
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.905,
+     49.064
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.827,
+     49.112
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-2pz",
+    "at": [
+     -0.746,
+     49.067
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.646,
+     49.118
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "de-2ss",
+    "at": [
+     -0.589,
+     49.09
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.456,
+     49.165
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.345,
+     49.213
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.179,
+     49.17
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "gb-gad",
+    "at": [
+     -0.708,
+     49.358
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.433,
+     49.264
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "gb-11ad",
+    "at": [
+     -0.603,
+     49.201
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-43",
+    "at": [
+     -0.605,
+     49.236
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.679,
+     49.168
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.595,
+     49.168
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.264,
+     49.276
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.275,
+     49.243
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   },
+   {
+    "id": "gb-3",
+    "at": [
+     -0.348,
+     49.241
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.7
+   }
+  ],
+  "left": [
+   {
+    "symbol": "77 hatched",
+    "at": [
+     -1.545,
+     49.322
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "243 hatched",
+    "at": [
+     -1.621,
+     49.26
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "17 hatched",
+    "at": [
+     -1.275,
+     49.245
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "711 hatched",
+    "at": [
+     -0.17,
+     49.238
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "53 dashed",
+    "at": [
+     -0.609,
+     49.358
+    ],
+    "why": "at sea"
+   },
+   {
+    "symbol": "59 dashed",
+    "at": [
+     -0.397,
+     49.346
+    ],
+    "why": "at sea"
+   }
+  ]
+ },
+ "0630": {
+  "readers": [
+   "A9",
+   "B7"
+  ],
+  "used": [
+   {
+    "id": "de-709",
+    "at": [
+     -1.897,
+     49.702
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-9",
+    "at": [
+     -1.802,
+     49.649
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-101ab",
+    "at": [
+     -1.626,
+     49.623
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.6
+   },
+   {
+    "id": "us-4",
+    "at": [
+     -1.546,
+     49.514
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.5
+   },
+   {
+    "id": "us-79",
+    "at": [
+     -1.675,
+     49.372
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-82ab",
+    "at": [
+     -1.47,
+     49.392
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "de-91",
+    "at": [
+     -1.604,
+     49.313
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-kg265",
+    "at": [
+     -1.456,
+     49.302
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.5
+   },
+   {
+    "id": "de-353",
+    "at": [
+     -1.445,
+     49.23
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-90",
+    "at": [
+     -1.354,
+     49.334
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-83",
+    "at": [
+     -1.306,
+     49.298
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-fjr6",
+    "at": [
+     -1.36,
+     49.271
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "de-17ss",
+    "at": [
+     -1.274,
+     49.258
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-kg275",
+    "at": [
+     -1.163,
+     49.219
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-3ad",
+    "at": [
+     -1.091,
+     49.293
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 1.5
+   },
+   {
+    "id": "us-30",
+    "at": [
+     -1.073,
+     49.258
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "us-29",
+    "at": [
+     -1.043,
+     49.178
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "de-352",
+    "at": [
+     -1.137,
+     49.145
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-2",
+    "at": [
+     -0.955,
+     49.161
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.2
+   },
+   {
+    "id": "us-2ad",
+    "at": [
+     -0.887,
+     49.156
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "us-1",
+    "at": [
+     -0.827,
+     49.112
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-3para",
+    "at": [
+     -0.905,
+     49.064
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-2pz",
+    "at": [
+     -0.746,
+     49.067
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-lehr",
+    "at": [
+     -0.646,
+     49.118
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-2ss",
+    "at": [
+     -0.589,
+     49.09
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "de-12ss",
+    "at": [
+     -0.456,
+     49.165
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0
+   },
+   {
+    "id": "de-21pz",
+    "at": [
+     -0.345,
+     49.213
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "de-346",
+    "at": [
+     -0.179,
+     49.17
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-59",
+    "at": [
+     -0.409,
+     49.33
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0
+   },
+   {
+    "id": "ca-3",
+    "at": [
+     -0.433,
+     49.264
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-6ab",
+    "at": [
+     -0.264,
+     49.276
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-51",
+    "at": [
+     -0.275,
+     49.243
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.3
+   },
+   {
+    "id": "gb-49",
+    "at": [
+     -0.679,
+     49.204
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-50",
+    "at": [
+     -0.679,
+     49.168
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   },
+   {
+    "id": "gb-11ad",
+    "at": [
+     -0.577,
+     49.157
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-15",
+    "at": [
+     -0.588,
+     49.192
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.4
+   },
+   {
+    "id": "gb-43",
+    "at": [
+     -0.506,
+     49.187
+    ],
+    "staffed": false,
+    "stays": false,
+    "apartKm": 0.1
+   },
+   {
+    "id": "gb-3",
+    "at": [
+     -0.348,
+     49.241
+    ],
+    "staffed": false,
+    "stays": true,
+    "apartKm": 0.6
+   }
+  ],
+  "left": [
+   {
+    "symbol": "77 hatched",
+    "at": [
+     -1.543,
+     49.322
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "243 hatched",
+    "at": [
+     -1.616,
+     49.257
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "711 hatched",
+    "at": [
+     -0.17,
+     49.239
+    ],
+    "why": "elements only"
+   },
+   {
+    "symbol": "GUARDS dashed",
+    "at": [
+     -0.639,
+     49.36
+    ],
+    "why": "at sea"
+   }
+  ]
+ }
+}

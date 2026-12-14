@@ -1,7 +1,10 @@
 import { CHAPTER_IDS, chapterIdOf, DEFAULT_CHAPTER_ID, loadChapter } from './chapters';
 
+/** Chapters whose map is in place but whose history is not yet researched; remove one when it has content. */
+const SKELETON_CHAPTERS: readonly string[] = [];
+
 describe('chapters', () => {
-  it('lists seven chapters, the first of which is the default', () => {
+  it('lists eight chapters, the first of which is the default', () => {
     expect(CHAPTER_IDS).toEqual([
       'minsk-1941',
       'france-1940',
@@ -10,6 +13,7 @@ describe('chapters', () => {
       'nanjing-1937',
       'wuhan-1938',
       'stalingrad-1942',
+      'normandy-1944',
     ]);
     expect(DEFAULT_CHAPTER_ID).toBe(CHAPTER_IDS[0]);
   });
@@ -24,6 +28,7 @@ describe('chapters', () => {
     for (const id of CHAPTER_IDS) {
       const chapter = await loadChapter(id);
       expect(chapter.id).toBe(id);
+      if (SKELETON_CHAPTERS.includes(id)) continue;
       expect(chapter.scenario.events.length, id).toBeGreaterThan(0);
       expect(chapter.cities.length, id).toBeGreaterThan(0);
       expect(Object.keys(chapter.riverNames).length, id).toBeGreaterThan(0);

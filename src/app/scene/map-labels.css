@@ -142,6 +142,16 @@
     0 0 5px #fff0ec;
 }
 
+.situation-label-front[data-tone='olive'] {
+  color: #1f3d27;
+  text-shadow:
+    0 0 3px #eef6e8,
+    0 0 3px #eef6e8,
+    0 0 5px #eef6e8;
+}
+
+/* The forces cut off behind the Allies are shaded blue, like the German pieces. */
+.situation-label-pocket[data-tone='olive'],
 .situation-label-pocket[data-tone='red'] {
   color: #123a7a;
   text-shadow:
@@ -209,6 +219,17 @@
   background: rgb(54 47 22 / 92%);
 }
 
+.unit-marker[data-faction='american'],
+.unit-marker[data-faction='allied'] {
+  border-color: #7fb08a;
+  background: rgb(30 46 35 / 92%);
+}
+
+.unit-marker[data-faction='canadian'] {
+  border-color: #d4a46a;
+  background: rgb(56 36 18 / 92%);
+}
+
 .unit-marker[data-faction='belgian'] {
   border-color: #e3b548;
   background: rgb(70 48 10 / 92%);
@@ -242,6 +263,9 @@
 /* These sides have no emblem; the piece itself carries the country's character. */
 .unit-marker[data-faction='french']::before,
 .unit-marker[data-faction='british']::before,
+.unit-marker[data-faction='american']::before,
+.unit-marker[data-faction='canadian']::before,
+.unit-marker[data-faction='allied']::before,
 .unit-marker[data-faction='belgian']::before,
 .unit-marker[data-faction='dutch']::before,
 .unit-marker[data-faction='chinese']::before,

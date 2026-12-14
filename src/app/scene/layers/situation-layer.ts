@@ -80,14 +80,37 @@ const RED: Tone = {
   arrowCasing: 'rgba(255, 238, 232, 0.75)',
 };
 
+/** The western Allies' advance, in the olive of the American and British pieces. */
+const OLIVE: Tone = {
+  advanceFill: 'rgba(92, 122, 70, 0.28)',
+  frontStroke: 'rgba(46, 78, 52, 0.85)',
+  pocketFill: 'rgba(92, 122, 70, 0.3)',
+  pocketStroke: 'rgba(40, 70, 46, 0.9)',
+  hatchStroke: 'rgba(40, 70, 46, 0.55)',
+  arrowStroke: 'rgba(36, 64, 42, 0.95)',
+  arrowCasing: 'rgba(238, 246, 232, 0.75)',
+};
+
+interface Tones {
+  /** Names the pair in the label styles (`data-tone` in map-labels.css). */
+  readonly name: string;
+  readonly advance: Tone;
+  readonly pocket: Tone;
+}
+
 /**
  * The attacker's advance is shaded in the colour of its pieces and the forces cut off behind it
- * in the other one: blue and red for the German offensives, red and blue for the Japanese one.
+ * in the other one: blue and red for the German offensives, red and blue for the Japanese one,
+ * olive and blue for the western Allies, whose opponent is the German blue.
  */
-function tonesFor(attacker: Faction): { readonly name: string; advance: Tone; pocket: Tone } {
-  return attacker === 'japanese'
-    ? { name: 'red', advance: RED, pocket: BLUE }
-    : { name: 'blue', advance: BLUE, pocket: RED };
+const TONES_BY_ATTACKER: Readonly<Partial<Record<Faction, Tones>>> = {
+  japanese: { name: 'red', advance: RED, pocket: BLUE },
+  allied: { name: 'olive', advance: OLIVE, pocket: BLUE },
+};
+const DEFAULT_TONES: Tones = { name: 'blue', advance: BLUE, pocket: RED };
+
+function tonesFor(attacker: Faction): Tones {
+  return TONES_BY_ATTACKER[attacker] ?? DEFAULT_TONES;
 }
 
 const HATCH_SPACING_PIXELS = 7;

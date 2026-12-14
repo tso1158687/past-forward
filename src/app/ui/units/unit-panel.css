@@ -59,6 +59,15 @@ ul {
   color: #d6c577;
 }
 
+.faction[data-faction='american'],
+.faction[data-faction='allied'] {
+  color: #7fb08a;
+}
+
+.faction[data-faction='canadian'] {
+  color: #d4a46a;
+}
+
 .faction[data-faction='belgian'] {
   color: #e9bf5a;
 }

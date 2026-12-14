@@ -76,6 +76,9 @@ const TRAIL_COLORS: Readonly<Record<Faction, string>> = {
   japanese: '#d8432f',
   romanian: '#3f9aa3',
   italian: '#7f9a5c',
+  american: '#5f9a6c',
+  canadian: '#c98a3f',
+  allied: '#5f9a6c',
 };
 const TRAIL_WIDTH_PIXELS = 3.5;
 const TRAIL_LIFT = 0.4;
